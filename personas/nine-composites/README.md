@@ -4,6 +4,8 @@ Original nine Roberts/Dragonfly-derived lenses. All proposed; none adopted.
 
 Documentation grouping only; Michael has not adopted a group stance.
 
+**[Compare currencies and reversal rules](../compare.md)** · **[Understand the persona internals](../reading-guide.md)**
+
 ## Members and complete records
 
 * [Builders](builders/)
@@ -18,11 +20,11 @@ Documentation grouping only; Michael has not adopted a group stance.
 
 ## Comparison and review
 
-Read each member’s currency, decision question, strongest objection and evidence limits before comparing. Shared sources are not independent corroboration. Hypothetical conflicts and designed commitments are not observed consensus. Preserve disagreements; Michael supplies synthesis.
+Read each memberâ€™s currency, decision question, strongest objection and evidence limits before comparing. Shared sources are not independent corroboration. Hypothetical conflicts and designed commitments are not observed consensus. Preserve disagreements; Michael supplies synthesis.
 
 ## Creation trail
 
-[Creation record](https://github.com/mkant18/ai-class-persona-project/blob/main/process/revision-2026-10-14-nine-composite-personas.md) · [Original group overview](https://github.com/mkant18/ai-class-persona-project/blob/main/process/revision-2026-10-14-nine-composite-personas/roster-v0.1.md)
+[Creation record](https://github.com/mkant18/ai-class-persona-project/blob/main/process/revision-2026-10-14-nine-composite-personas.md) Â· [Original group overview](https://github.com/mkant18/ai-class-persona-project/blob/main/process/revision-2026-10-14-nine-composite-personas/roster-v0.1.md)
 
 ## Version and open work
 

@@ -4,15 +4,23 @@ Status: unselected research lead; no adopted card, interview or behavioral calib
 
 ## Existing proposal
 
-Real interests: Regional institutions and development-oriented states, including AU. Distinct question: Can local development goals outrank frontier strategic rivalry? Possible absorption: Geopolitical Hawks / Builders. Evidence: more-development-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
+**Real interests:** Regional institutions and development-oriented states, including AU.
+
+**Distinct question:** Can local development goals outrank frontier strategic rivalry? Possible absorption: Geopolitical Hawks / Builders. Evidence: more-development-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
 
 ## Source cards and design reasoning
 
-**more-development-D001.** Institutional inputs: African Union and member-state development interests; not an invented unified African citizen voice \[more-development-S001]. Currency: development bargaining space, regional coordination, capability on locally chosen priorities. Missing question: can countries choose beneficial partnerships without treating frontier dominance as the main goal? Hypothetical decision: prioritize regional agricultural/service infrastructure and compatible cooperation over financing a national prestige frontier model or an exclusive strategic alliance. Mechanism hypothesis: coordinated development needs change investments and bargaining conditions. Objection: regional institutions can subordinate citizens to government ambition and reproduce elite extraction. Absorption: Geopolitical Hawks now includes third-country agency, Builders diffusion. Distinct only if development goals outrank relative strategic dominance. “Nonalignment” is a possible interview question, not an attributed AU stance from this source.
+**more-development-D001.** Institutional inputs: African Union and member-state development interests; not an invented unified African citizen voice \[more-development-S001].
+
+**Currency:** development bargaining space, regional coordination, capability on locally chosen priorities. Missing question: can countries choose beneficial partnerships without treating frontier dominance as the main goal? Hypothetical decision: prioritize regional agricultural/service infrastructure and compatible cooperation over financing a national prestige frontier model or an exclusive strategic alliance.
+
+**Mechanism hypothesis:** coordinated development needs change investments and bargaining conditions. Objection: regional institutions can subordinate citizens to government ambition and reproduce elite extraction. Absorption: Geopolitical Hawks now includes third-country agency, Builders diffusion. Distinct only if development goals outrank relative strategic dominance. “Nonalignment” is a possible interview question, not an attributed AU stance from this source.
 
 **more-development-S001 — verified original institutional strategy description.** African Union. (2024, August 9). _Continental artificial intelligence strategy_. https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy
 
-Read: original document description, lines 247–260. Paraphrase: AU describes an Africa-centric development focus and regional/global cooperation, with Executive Council endorsement July 18–19, 2024. Official strategic aspirations, not achieved outcomes or continental popular consensus. COI: institutional development/integration agenda; implementation/funders unassessed. Page date/title and endorsement dates verified; full July strategy PDF not read. No correction notice observed in accessed description.
+Read: original document description, lines 247–260.
+
+**Paraphrase:** AU describes an Africa-centric development focus and regional/global cooperation, with Executive Council endorsement July 18–19, 2024. Official strategic aspirations, not achieved outcomes or continental popular consensus. COI: institutional development/integration agenda; implementation/funders unassessed. Page date/title and endorsement dates verified; full July strategy PDF not read. No correction notice observed in accessed description.
 
 ## Creation and exact history
 

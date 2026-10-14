@@ -1,4 +1,6 @@
-# Table of contents
+# Round 02
 
-* [placeholder-a](README.md)
-* [placeholder-b](placeholder-b.md)
+* [Round overview](README.md)
+* [Placeholder A — resilience advocate](placeholder-a.md)
+* [Placeholder B — systemic risk skeptic](placeholder-b.md)
+* [Original landing-page output](original-landing-output-v0.1.md)

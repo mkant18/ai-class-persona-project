@@ -1,6 +1,18 @@
-Act as coordinator for this project. Read AGENTS.md and docs/chambers.md. New discussions use the chamber series: Michael's public question, frozen adopted roster and evidence, independent justice initial thoughts and clerk notes, chamber memoranda, simultaneous public arguments, sealed reasoned ballots, strict roster majority, one winning author, and separate concurrence/dissent/abstention briefs. Michael retains synthesis and conclusions. Use prompts/chamber-dispatch.md and templates/chamber-case.md; record every exact artifact in Notion and GitBook. Only coordinator accesses tools and filing destinations. Secure mode is blocked on shared-workspace subagents until a verified isolated runner exists. Never quietly substitute an instruction-only trial. No question or adopted roster means prepare the case intake, not fabricated deliberation.
+# Prompt library
 
-If Michael explicitly requests a historical blind round, use prompts/persona-dispatch.md and templates/round.md: freeze packet and assignment, fresh child per adopted persona, no peer drafts until all finish, separate outputs and Michael's synthesis.
+Reusable coordinator instructions. Choose a prompt by task; fill its inputs and preserve the exact dispatched version in the process record.
 
-Read docs/notion-process.md and reconcile local pending records. Build each exact dispatch from prompts/persona-dispatch.md, including Methods filing fields. Save the frozen packet and exact prompts before spawning. Complete templates/round.md with actual runtime details, failures, artifact versions, and verification limits. File one stable-ID child under the configured Notion process page and a matching process/<stable-record-id>.md GitBook record. Update process/SUMMARY.md, verify exact contents, publish task-owned files through repository Git Sync, and save independent destination receipts. Use templates/process-document.md for non-round work. If filing fails, preserve exact contents in process/ and report each pending destination separately. Never give personas Notion or GitBook access to satisfy the filing requirement.
+| Task | Prompt | Before use |
+| --- | --- | --- |
+| Coordinate project work | [Coordinator protocol](coordinator.md) | Refresh primary metadata; retain Michael’s ownership of selection and synthesis. |
+| Create or revise a persona | [Persona intake](persona-intake.md) | Identify baseline, requested changes and protected commitments. |
+| Identify missing perspectives | [Missing-lens diagnostic](missing-lenses-diagnostic-v0.1.md) | Treat additions as proposals, not an adopted roster. |
+| Continue that diagnostic in a fresh session | [New-session diagnostic](missing-lenses-new-session-v0.1.md) | Supply the required frozen context. |
+| Run an explicitly requested historical blind round | [Fresh persona dispatch](persona-dispatch.md) | Freeze assignment, adopted card and evidence; disclose actual isolation limits. |
+| Import historical process records | [Notion import](gitbook-notion-import.md) | Preserve exact exports and record incomplete access. |
 
+New discussions default to the chamber series described in Workflow and methods. Its stage dispatch remains subject to the secure-run capability check; a prompt alone cannot establish isolation.
+
+## Dispatch discipline
+
+Save exact prompts before dispatch and exact outputs after collection. Release only phase-authorized inputs. Personas return their filing handoff in Methods; the coordinator performs destination writes and verifies each independently.

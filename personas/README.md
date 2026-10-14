@@ -1,8 +1,12 @@
-# Library overview
+# Persona library
 
 Deep homes for nine proposed composites, two historical placeholders and sixteen unselected candidate lenses. Michael owns adoption, synthesis and conclusions.
 
-## Browse groups
+> **Review status:** nine proposed composites; sixteen unselected candidate lenses; two historical placeholders. Michael has not adopted a roster through this documentation.
+
+**[Compare the nine composites](compare.md)** · **[Inside a persona](reading-guide.md)**
+
+## Browse perspectives
 
 * [Nine proposed composites](nine-composites/)
 * [Work, capability and strategic power](work-power.md)
@@ -22,4 +26,4 @@ Documented source positions, coordinator-designed commitments, inferred extensio
 
 ## Version and publication
 
-Documentation v0.1, 14 October 2026. Persona baselines unchanged. Same-space links are relative; creation records in other GitBook spaces use repository URLs until actual rendered routes can be checked. New versions must preserve historical records and add exact diff, intake and decision links.
+Documentation v0.2, 14 October 2026. Persona baselines unchanged. Same-space links are relative; creation records in other GitBook spaces use repository URLs until actual rendered routes can be checked. New versions must preserve historical records and add exact diff, intake and decision links.

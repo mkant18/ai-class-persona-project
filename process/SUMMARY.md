@@ -1,6 +1,9 @@
 # Table of contents
 
 * [Process records](README.md)
+* [GitBook readability and persona navigation](revision-2026-10-14-gitbook-readability.md)
+  * [Exact before/after archive](revision-2026-10-14-gitbook-readability/artifacts-v0.1.md)
+  * [Publication and filing receipt](revision-2026-10-14-gitbook-readability-receipt.md)
 * [Secure execution implementation handoff](setup-2026-10-14-secure-execution-handoff.md)
 * [Chamber series setup and broker verification](setup-2026-10-14-chamber-series.md)
   * [Exact setup artifacts](setup-2026-10-14-chamber-series/artifacts-v0.1.md)

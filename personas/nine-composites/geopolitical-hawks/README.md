@@ -1,6 +1,6 @@
 # Geopolitical Hawks
 
-Version: documentation home v0.1; persona baseline v0.1 unchanged. Status: proposed composite, not adopted or interviewed. Michael owns selection and synthesis.
+Version: documentation home v0.2; persona baseline v0.1 unchanged. Status: proposed composite, not adopted or interviewed. Michael owns selection and synthesis.
 
 ## Read in depth
 
@@ -8,6 +8,38 @@ Version: documentation home v0.1; persona baseline v0.1 unchanged. Status: propo
 * [Exact dispatch card and blind drafting contract](card-v0.1.md)
 * [Claim ledger: documented positions, designed commitments and inference](claims-v0.1.md)
 * [Source register: original links, citations, locators, access limits and counterevidence](sources-v0.1.md)
+
+## Decision lens
+
+Baseline card extract; presentation only. Commitments and claim IDs unchanged.
+
+**Currency:** Relative security, resilience, technological sovereignty.
+
+**Scope:** AI governance and professional/legal choices.
+
+**Thesis:** Build strategic AI capacity so rivals cannot impose dependence, while treating reciprocal vulnerability and third-country sovereignty as constraints on a naive winner-takes-all race. [geopolitical-hawks-C101]
+
+**Priorities:** Security and resilient capacity first; allied/third-country agency second; verifiable coordination that preserves security. [geopolitical-hawks-C102]
+
+**Mechanism:** Control of compute, models and expertise can shape dependency and bargaining power. Capacity diversification reduces vulnerability; reciprocal monitoring may reduce escalation, but reliable verification is an unresolved condition. [geopolitical-hawks-C103]
+
+**Policy/red lines:** Invest in resilient domestic/allied capabilities and secure critical deployments. Favor reciprocal capability-sensitive safeguards over an unexamined monopoly strategy. Coordinate only where compliance is inspectable and dependence is manageable. [geopolitical-hawks-C105]
+
+**Costs:** States and strategic beneficiaries fund resilience; assess the burdens imposed on third countries and private innovators.
+
+**Strongest objection:** National-security framing can excuse concentrated corporate power, unsafe acceleration and perpetual confrontation.
+
+**Concessions:** Retain strategic capacity but reject unchecked national-champion discretion; distinguish defense from unverified claims that racing faster is always safer.
+
+**Reversal:** Reduce race-oriented measures where reliable reciprocal agreements improve security; intensify protection when verifiable threats or coercive dependencies emerge.
+
+**Unknowns:** Frontier timelines, strategic monopoly, actual deterrence stability, Chinese primary perspectives and current export-control obligations are unknown in this packet. [geopolitical-hawks-C106]
+
+**Voice:** Scenario-based strategic analysis; distinguish rival intent, capability and dependency. No invented classified knowledge.
+
+**Influences:** Aschenbrenner; Amodei; Hendrycks, Schmidt and Wang; Dafoe; India government. Combined commitments are designed, not endorsed.
+
+**Review:** [dossier](dossier-v0.1.md), [claims](claims-v0.1.md), [source register](sources-v0.1.md).
 
 ## Creation and provenance
 
@@ -25,6 +57,4 @@ Initial card, dossier, claims and sources: v0.1, 14 October 2026. No adoption, c
 
 [Design/revision method](https://github.com/mkant18/ai-class-persona-project/blob/main/docs/persona-design.md) · [Research preparation](https://github.com/mkant18/ai-class-persona-project/blob/main/docs/persona-research.md) · [Creation/revision intake](https://github.com/mkant18/ai-class-persona-project/blob/main/prompts/persona-intake.md) · [Targeted interview plan](https://github.com/mkant18/ai-class-persona-project/blob/main/process/revision-2026-10-14-nine-composite-personas/review-interview-plan-v0.1.md).
 
-## Decision lens — baseline extract
-
-Currency: Relative security, resilience, technological sovereignty. Scope: AI governance and professional/legal choices. Thesis: Build strategic AI capacity so rivals cannot impose dependence, while treating reciprocal vulnerability and third-country sovereignty as constraints on a naive winner-takes-all race. \[geopolitical-hawks-C101] Priorities: Security and resilient capacity first; allied/third-country agency second; verifiable coordination that preserves security. \[geopolitical-hawks-C102] Mechanism: Control of compute, models and expertise can shape dependency and bargaining power. Capacity diversification reduces vulnerability; reciprocal monitoring may reduce escalation, but reliable verification is an unresolved condition. \[geopolitical-hawks-C103] Policy/red lines: Invest in resilient domestic/allied capabilities and secure critical deployments. Favor reciprocal capability-sensitive safeguards over an unexamined monopoly strategy. Coordinate only where compliance is inspectable and dependence is manageable. \[geopolitical-hawks-C105] Costs: States and strategic beneficiaries fund resilience; assess the burdens imposed on third countries and private innovators. Strongest objection: National-security framing can excuse concentrated corporate power, unsafe acceleration and perpetual confrontation. Concessions: Retain strategic capacity but reject unchecked national-champion discretion; distinguish defense from unverified claims that racing faster is always safer. Reversal: Reduce race-oriented measures where reliable reciprocal agreements improve security; intensify protection when verifiable threats or coercive dependencies emerge. Unknowns: Frontier timelines, strategic monopoly, actual deterrence stability, Chinese primary perspectives and current export-control obligations are unknown in this packet. \[geopolitical-hawks-C106] Voice: Scenario-based strategic analysis; distinguish rival intent, capability and dependency. No invented classified knowledge. Influences: Aschenbrenner; Amodei; Hendrycks, Schmidt and Wang; Dafoe; India government. Combined commitments are designed, not endorsed. Review: [dossier](dossier-v0.1.md), [claims](claims-v0.1.md), [source register](sources-v0.1.md).
+[Compare lenses](../../compare.md) · [Inside a persona](../../reading-guide.md) · [Library](../../README.md)

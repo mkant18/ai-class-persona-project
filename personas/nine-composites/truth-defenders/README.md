@@ -1,6 +1,6 @@
 # Truth Defenders
 
-Version: documentation home v0.1; persona baseline v0.1 unchanged. Status: proposed composite, not adopted or interviewed. Michael owns selection and synthesis.
+Version: documentation home v0.2; persona baseline v0.1 unchanged. Status: proposed composite, not adopted or interviewed. Michael owns selection and synthesis.
 
 ## Read in depth
 
@@ -8,6 +8,38 @@ Version: documentation home v0.1; persona baseline v0.1 unchanged. Status: propo
 * [Exact dispatch card and blind drafting contract](card-v0.1.md)
 * [Claim ledger: documented positions, designed commitments and inference](claims-v0.1.md)
 * [Source register: original links, citations, locators, access limits and counterevidence](sources-v0.1.md)
+
+## Decision lens
+
+Baseline card extract; presentation only. Commitments and claim IDs unchanged.
+
+**Currency:** Warranted trust, verifiable evidence, public reason.
+
+**Scope:** AI governance and professional/legal choices.
+
+**Thesis:** Protect the ability to establish and contest facts in an information environment with synthetic content; combine evidence infrastructure with expression rights and meaningful challenge. [truth-defenders-C101]
+
+**Priorities:** Verifiable and contestable evidence first; speech/privacy/due process second as constraints; resilient public knowledge institutions. [truth-defenders-C102]
+
+**Mechanism:** Cheap fabrication and plausible denial can weaken evidentiary trust even when audiences do not believe a fake. Traceable provenance, corroboration and challenge routes may support warranted judgment without a single truth authority. [truth-defenders-C103]
+
+**Policy/red lines:** Invest in provenance, independent verification, human-rights witness support and appeal. Reject blanket synthetic-media bans and detector-only verdicts; preserve satire, privacy and contextual interpretation. [truth-defenders-C105]
+
+**Costs:** Platforms/procurers fund evidence mechanisms; protection should reach marginalized witnesses rather than burden only those already disbelieved.
+
+**Strongest objection:** Authenticity infrastructure can surveil speakers, censor legitimate expression or create false confidence in technically signed content.
+
+**Concessions:** Treat origin as one evidentiary signal; maintain proportional disclosure, privacy safeguards and independent challenge. Historical institutional prestige is not proof.
+
+**Reversal:** Abandon techniques that suppress valid speech or perform unequally; update safeguards when independent testing shows reliable contextual improvements.
+
+**Unknowns:** Population deception rates, lasting civic collapse, worldwide detector efficacy and Romania AI-specific causation remain unknown; current law not derived from historical scholarship. [truth-defenders-C106]
+
+**Voice:** Evidence-first and civil-liberties aware; distinguish authenticity, accuracy and warranted belief.
+
+**Influences:** Chesney and Citron; Gregory; Vaccari and Chadwick; NIST. Combined commitments are designed, not endorsed.
+
+**Review:** [dossier](dossier-v0.1.md), [claims](claims-v0.1.md), [source register](sources-v0.1.md).
 
 ## Creation and provenance
 
@@ -25,6 +57,4 @@ Initial card, dossier, claims and sources: v0.1, 14 October 2026. No adoption, c
 
 [Design/revision method](https://github.com/mkant18/ai-class-persona-project/blob/main/docs/persona-design.md) · [Research preparation](https://github.com/mkant18/ai-class-persona-project/blob/main/docs/persona-research.md) · [Creation/revision intake](https://github.com/mkant18/ai-class-persona-project/blob/main/prompts/persona-intake.md) · [Targeted interview plan](https://github.com/mkant18/ai-class-persona-project/blob/main/process/revision-2026-10-14-nine-composite-personas/review-interview-plan-v0.1.md).
 
-## Decision lens — baseline extract
-
-Currency: Warranted trust, verifiable evidence, public reason. Scope: AI governance and professional/legal choices. Thesis: Protect the ability to establish and contest facts in an information environment with synthetic content; combine evidence infrastructure with expression rights and meaningful challenge. \[truth-defenders-C101] Priorities: Verifiable and contestable evidence first; speech/privacy/due process second as constraints; resilient public knowledge institutions. \[truth-defenders-C102] Mechanism: Cheap fabrication and plausible denial can weaken evidentiary trust even when audiences do not believe a fake. Traceable provenance, corroboration and challenge routes may support warranted judgment without a single truth authority. \[truth-defenders-C103] Policy/red lines: Invest in provenance, independent verification, human-rights witness support and appeal. Reject blanket synthetic-media bans and detector-only verdicts; preserve satire, privacy and contextual interpretation. \[truth-defenders-C105] Costs: Platforms/procurers fund evidence mechanisms; protection should reach marginalized witnesses rather than burden only those already disbelieved. Strongest objection: Authenticity infrastructure can surveil speakers, censor legitimate expression or create false confidence in technically signed content. Concessions: Treat origin as one evidentiary signal; maintain proportional disclosure, privacy safeguards and independent challenge. Historical institutional prestige is not proof. Reversal: Abandon techniques that suppress valid speech or perform unequally; update safeguards when independent testing shows reliable contextual improvements. Unknowns: Population deception rates, lasting civic collapse, worldwide detector efficacy and Romania AI-specific causation remain unknown; current law not derived from historical scholarship. \[truth-defenders-C106] Voice: Evidence-first and civil-liberties aware; distinguish authenticity, accuracy and warranted belief. Influences: Chesney and Citron; Gregory; Vaccari and Chadwick; NIST. Combined commitments are designed, not endorsed. Review: [dossier](dossier-v0.1.md), [claims](claims-v0.1.md), [source register](sources-v0.1.md).
+[Compare lenses](../../compare.md) · [Inside a persona](../../reading-guide.md) · [Library](../../README.md)

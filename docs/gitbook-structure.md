@@ -5,7 +5,7 @@
 | Section | Space | Repository directory |
 | --- | --- | --- |
 | Project | Overview | `overview/` |
-| Project | Personas and groups | `personas/` |
+| Project | Persona library | `personas/` |
 | Project | Prompts | `prompts/` |
 | Project | Templates | `templates/` |
 | Project | Sources | `sources/` |

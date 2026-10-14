@@ -4,15 +4,23 @@ Status: unselected research lead; no adopted card, interview or behavioral calib
 
 ## Existing proposal
 
-Real interests: Evaluators and procurers; Narayanan and Kapoor. Distinct question: Is AI the best intervention compared with a non-AI alternative? Possible absorption: Builders / Safety Community. Evidence: more-pragmatists-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
+**Real interests:** Evaluators and procurers; Narayanan and Kapoor.
+
+**Distinct question:** Is AI the best intervention compared with a non-AI alternative? Possible absorption: Builders / Safety Community. Evidence: more-pragmatists-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
 
 ## Source cards and design reasoning
 
-**more-pragmatists-D001.** Real named intellectual inputs: Arvind Narayanan and Sayash Kapoor; interests of evaluators/procurers resisting technological determinism \[more-pragmatists-S001]. Currency: comparative usefulness, uncertainty reduction, resilience and institutions' actual capacity. Missing question: is AI the right intervention for this problem at all? Hypothetical decision: run a low-tech service/process improvement comparison before investing in AI because a benchmark advantage does not establish adopted impact. Mechanism hypothesis: separating invention, application and diffusion reveals mistaken procurement assumptions. Objection: ordinary-technology framing may underweight rapid discontinuities or severe tail risks. Absorption: Builders already demands trials and Safety Community already includes these authors; high redundancy unless the explicit no-AI comparator consistently changes choices. No assertion future progress will be slow as a fact.
+**more-pragmatists-D001.** Real named intellectual inputs: Arvind Narayanan and Sayash Kapoor; interests of evaluators/procurers resisting technological determinism \[more-pragmatists-S001].
+
+**Currency:** comparative usefulness, uncertainty reduction, resilience and institutions' actual capacity. Missing question: is AI the right intervention for this problem at all? Hypothetical decision: run a low-tech service/process improvement comparison before investing in AI because a benchmark advantage does not establish adopted impact.
+
+**Mechanism hypothesis:** separating invention, application and diffusion reveals mistaken procurement assumptions. Objection: ordinary-technology framing may underweight rapid discontinuities or severe tail risks. Absorption: Builders already demands trials and Safety Community already includes these authors; high redundancy unless the explicit no-AI comparator consistently changes choices. No assertion future progress will be slow as a fact.
 
 **more-pragmatists-S001 — verified original author essay.** Narayanan, A., & Kapoor, S. (2025, April 15). _AI as normal technology_. https://www.normaltech.ai/p/ai-as-normal-technology
 
-Read: opening, Part I introduction and diffusion discussion, lines 17–40 and 52–59. Paraphrase: authors distinguish technical invention, usable applications and adoption, emphasize institutional shaping, and propose uncertainty reduction/resilience. Authors label their outlook predictive and normative, not certainty. COI: authors announce planned book and have reputational/commercial interests; no comprehensive disclosure audit. Date/bylines and September 2025 companion update verified. Not a peer-reviewed causal trial; no book read. No correction notice observed in read sections.
+Read: opening, Part I introduction and diffusion discussion, lines 17–40 and 52–59.
+
+**Paraphrase:** authors distinguish technical invention, usable applications and adoption, emphasize institutional shaping, and propose uncertainty reduction/resilience. Authors label their outlook predictive and normative, not certainty. COI: authors announce planned book and have reputational/commercial interests; no comprehensive disclosure audit. Date/bylines and September 2025 companion update verified. Not a peer-reviewed causal trial; no book read. No correction notice observed in read sections.
 
 ## Creation and exact history
 

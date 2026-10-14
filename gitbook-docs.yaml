@@ -17,7 +17,7 @@ site:
             directory: ./overview
         - type: space
           key: space-personas
-          title: Personas and groups
+          title: Persona library
           path: personas
           content:
             directory: ./personas
