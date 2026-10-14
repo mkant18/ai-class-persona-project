@@ -1,0 +1,60 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: AI class persona project
+  structure:
+    - type: section
+      key: section-project
+      title: Project
+      path: project
+      default: true
+      children:
+        - type: space
+          key: space-overview
+          title: Overview
+          path: overview
+          default: true
+          content:
+            directory: ./
+        - type: space
+          key: space-personas
+          title: Personas
+          path: personas
+          content:
+            directory: ./personas
+        - type: space
+          key: space-prompts
+          title: Prompts
+          path: prompts
+          content:
+            directory: ./prompts
+        - type: space
+          key: space-templates
+          title: Templates
+          path: templates
+          content:
+            directory: ./templates
+        - type: space
+          key: space-sources
+          title: Sources
+          path: sources
+          content:
+            directory: ./sources
+    - type: section
+      key: section-rounds
+      title: Discussion rounds
+      path: rounds
+      children:
+        - type: space
+          key: space-round01
+          title: Round 01
+          path: round01
+          default: true
+          content:
+            directory: ./rounds/round01
+        - type: space
+          key: space-round02
+          title: Round 02
+          path: round02
+          content:
+            directory: ./rounds/round02
