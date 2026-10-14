@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Process records](README.md)
+* [Secure execution implementation handoff](setup-2026-10-14-secure-execution-handoff.md)
 * [Chamber series setup and broker verification](setup-2026-10-14-chamber-series.md)
   * [Exact setup artifacts](setup-2026-10-14-chamber-series/artifacts-v0.1.md)
   * [Independent filing receipt](setup-2026-10-14-chamber-series-receipt.md)
