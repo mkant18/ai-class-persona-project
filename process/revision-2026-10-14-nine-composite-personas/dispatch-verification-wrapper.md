@@ -1,0 +1,1 @@
+Read and execute process/revision-2026-10-14-nine-composite-personas/dispatch-verification-audit.md exactly. Tool-enabled ARS central evidence audit, not blind drafting. Own only verification-audit-v0.1.md; preserve other edits. Include coordinator-only dual-filing handoff in Methods.

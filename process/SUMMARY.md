@@ -8,3 +8,9 @@
 
 * [Default Notion and GitBook filing](revision-2026-10-14-dual-process-filing.md)
 * [Roberts / Dragonfly AI narratives source intake](source-intake-2026-10-14-roberts-dragonfly-ai.md)
+* [Nine proposed composite personas](revision-2026-10-14-nine-composite-personas.md)
+  * [Review roster](revision-2026-10-14-nine-composite-personas/roster-v0.1.md)
+  * [Work and geopolitics exact archive](revision-2026-10-14-nine-composite-personas/archive-work_power-v0.1.md)
+  * [Institutions and truth exact archive](revision-2026-10-14-nine-composite-personas/archive-institutions_truth-v0.1.md)
+  * [Environment, safety and human agency exact archive](revision-2026-10-14-nine-composite-personas/archive-planet_human_safety-v0.1.md)
+  * [Intake, audit and review plan exact archive](revision-2026-10-14-nine-composite-personas/archive-common-v0.1.md)

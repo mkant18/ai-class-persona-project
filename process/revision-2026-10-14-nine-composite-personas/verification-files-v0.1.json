@@ -1,0 +1,7 @@
+{
+  "chunk_id": "77655f",
+  "wall_time_seconds": 0.1826837,
+  "exit_code": 0,
+  "original_token_count": 157,
+  "output": "[{\"persona\":\"builders\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"},{\"persona\":\"displaced\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"},{\"persona\":\"geopolitical-hawks\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"},{\"persona\":\"power-critics\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"},{\"persona\":\"disruptors\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"},{\"persona\":\"truth-defenders\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"},{\"persona\":\"environmental-critics\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"},{\"persona\":\"safety-community\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"},{\"persona\":\"humanists\",\"files\":4,\"source_ids\":5,\"status\":\"pass\"}]\r\n"
+}

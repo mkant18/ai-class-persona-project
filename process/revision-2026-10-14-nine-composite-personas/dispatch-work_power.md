@@ -1,0 +1,1 @@
+Read and execute process/revision-2026-10-14-nine-composite-personas/prompt-work_power.md exactly. This is tool-enabled research preparation, not blind persona drafting. Own only its assigned research output file; preserve other agents' changes. Return evidence report, not persona cards. Include filing handoff in Methods; coordinator alone files Notion/GitBook.
