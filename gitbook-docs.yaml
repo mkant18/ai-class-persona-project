@@ -15,7 +15,7 @@ site:
           path: overview
           default: true
           content:
-            directory: ./
+            directory: ./overview
         - type: space
           key: space-personas
           title: Personas
@@ -40,6 +40,36 @@ site:
           path: sources
           content:
             directory: ./sources
+    - type: section
+      key: section-process
+      title: Writing and creation process
+      path: process
+      children:
+        - type: space
+          key: space-methods
+          title: Workflow and methods
+          path: methods
+          default: true
+          content:
+            directory: ./docs
+        - type: space
+          key: space-process-records
+          title: Process records
+          path: records
+          content:
+            directory: ./process
+    - type: section
+      key: section-writing
+      title: Writing
+      path: writing
+      children:
+        - type: space
+          key: space-manuscript
+          title: Plans, drafts and revisions
+          path: manuscript
+          default: true
+          content:
+            directory: ./writing
     - type: section
       key: section-rounds
       title: Discussion rounds
