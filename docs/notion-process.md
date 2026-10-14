@@ -6,6 +6,8 @@ GitBook destination: Process records space, `process/` in this repository, mappe
 
 The coordinator owns all writes. Drafting personas have no Notion or GitBook access and receive no process-page contents or peer outputs during blind rounds.
 
+GitBook is the primary project metadata reference. Follow [freshness and publication](gitbook-metadata.md) before coordinator work, before freezing dispatches and after completed changes. Notion remains a required archival mirror. Repository-backed reads and authenticated live GitBook reads have separate verification statuses.
+
 ## Record lifecycle
 
 1. Allocate a stable ID: `setup-YYYY-MM-DD-slug`, `revision-YYYY-MM-DD-slug`, or the next unused `roundNN`. Check local records and destination children to avoid collisions. Title each child `ID — descriptive title`.
@@ -28,4 +30,4 @@ If either destination's access, write, publication or verification fails, retain
 
 Setup/import provenance; persona and protocol revisions; source intake and exclusions; frozen round inputs; independent outputs; verification evidence and limits; Michael's explicit decisions, separately from suggestions. Preserve supplied project material needed for reproducibility. Exclude credentials, tokens, and unrelated private data; document any redaction and its effect on reproducibility.
 
-This is a documented workflow, not an automatic background sync service. Custom-agent configuration loading and capability enforcement require separate runtime verification.
+Task-boundary synchronization is mandatory. An hourly Codex heartbeat checks freshness and pending filing as documented in gitbook-metadata.md; it is not a continuous background sync service. Custom-agent configuration loading and capability enforcement require separate runtime verification.

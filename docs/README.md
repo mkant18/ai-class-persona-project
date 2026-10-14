@@ -4,6 +4,8 @@ Version: 0.1. Navigation and workflow documentation; not an adopted research fin
 
 ## From question to manuscript
 
+Before coordinator work, refresh and read the primary project metadata through [GitBook freshness and publication](gitbook-metadata.md). Repeat before dispatch; publish completed task changes afterward. Notion remains the archival mirror.
+
 1. Michael defines the question, assignment, hypothesis and intended deliverable. Record unresolved choices instead of inventing answers.
 2. Prepare sources with provenance, read scope, supporting and challenging evidence, and explicit exclusions. Follow [research preparation](persona-research.md).
 3. Create or revise personas through [persona design](persona-design.md). Preserve baseline versions, distinguish attributed views from designed commitments and inference, calibrate changes, and obtain Michael's explicit adoption.

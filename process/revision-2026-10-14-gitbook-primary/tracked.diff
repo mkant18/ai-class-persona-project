@@ -1,0 +1,75 @@
+diff --git a/AGENTS.md b/AGENTS.md
+index 8e64f3b..fed8a76 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -2,6 +2,8 @@
+ 
+ Michael owns synthesis and conclusions. Personas are placeholders until replaced by Michael.
+ 
++For this repository only, GitBook is the primary reference for project process, requirements, decisions and other metadata. Before coordinator work, follow docs/gitbook-metadata.md: fetch origin/main, safely integrate incoming changes, and read the current GitBook-backed workflow and relevant process records. Publish completed changes and exact records through the existing Git Sync route after each task and before freezing dependent work. Recheck freshness before dispatch. Notion remains a required archival mirror. Keep repository publication and live GitBook rendering verification separate; disclose stale or unavailable sources. These requirements apply to coordinators and tool-using project agents, never to blind drafting personas.
++
+ For creation or revision of any persona follow docs/persona-design.md, docs/persona-research.md and prompts/persona-intake.md. Support named speakers, composites and original perspectives. Revisions start from the exact baseline, capture requested changes and protected commitments, and return a versioned diff with targeted calibration. Accept articles, books and interviews with provenance and read-scope limits. Use academic-research-suite in coordinator research preparation; blind drafting personas remain no-tools and cite the frozen packet. Distinguish documented speaker positions, designed commitments, inferred extensions and independent academic evidence. Never fabricate speaker statements, interview answers or endorsements. Michael adopts new or revised cards explicitly; preserve baseline versions and historical rounds. Archive copyrighted sources only within permitted scope; record short supporting excerpts, locators and access limits instead of reproducing entire books without permission.
+ 
+ For a discussion request, act as coordinator: freeze topic, assignment, source packet, and persona versions; spawn one fresh child per persona with no inherited transcript (fork_turns="none" where available). Explicitly provide shared rules and exactly one persona card. Never forward drafts or verdicts during the blind round. Batch when concurrency is limited. Collect outputs centrally after all drafts finish.
+diff --git a/docs/README.md b/docs/README.md
+index 75e731a..83c0be6 100644
+--- a/docs/README.md
++++ b/docs/README.md
+@@ -4,6 +4,8 @@ Version: 0.1. Navigation and workflow documentation; not an adopted research fin
+ 
+ ## From question to manuscript
+ 
++Before coordinator work, refresh and read the primary project metadata through [GitBook freshness and publication](gitbook-metadata.md). Repeat before dispatch; publish completed task changes afterward. Notion remains the archival mirror.
++
+ 1. Michael defines the question, assignment, hypothesis and intended deliverable. Record unresolved choices instead of inventing answers.
+ 2. Prepare sources with provenance, read scope, supporting and challenging evidence, and explicit exclusions. Follow [research preparation](persona-research.md).
+ 3. Create or revise personas through [persona design](persona-design.md). Preserve baseline versions, distinguish attributed views from designed commitments and inference, calibrate changes, and obtain Michael's explicit adoption.
+diff --git a/docs/notion-process.md b/docs/notion-process.md
+index b68d711..a77aad6 100644
+--- a/docs/notion-process.md
++++ b/docs/notion-process.md
+@@ -6,6 +6,8 @@ GitBook destination: Process records space, `process/` in this repository, mappe
+ 
+ The coordinator owns all writes. Drafting personas have no Notion or GitBook access and receive no process-page contents or peer outputs during blind rounds.
+ 
++GitBook is the primary project metadata reference. Follow [freshness and publication](gitbook-metadata.md) before coordinator work, before freezing dispatches and after completed changes. Notion remains a required archival mirror. Repository-backed reads and authenticated live GitBook reads have separate verification statuses.
++
+ ## Record lifecycle
+ 
+ 1. Allocate a stable ID: `setup-YYYY-MM-DD-slug`, `revision-YYYY-MM-DD-slug`, or the next unused `roundNN`. Check local records and destination children to avoid collisions. Title each child `ID — descriptive title`.
+@@ -28,4 +30,4 @@ If either destination's access, write, publication or verification fails, retain
+ 
+ Setup/import provenance; persona and protocol revisions; source intake and exclusions; frozen round inputs; independent outputs; verification evidence and limits; Michael's explicit decisions, separately from suggestions. Preserve supplied project material needed for reproducibility. Exclude credentials, tokens, and unrelated private data; document any redaction and its effect on reproducibility.
+ 
+-This is a documented workflow, not an automatic background sync service. Custom-agent configuration loading and capability enforcement require separate runtime verification.
++Task-boundary synchronization is mandatory. An hourly Codex heartbeat checks freshness and pending filing as documented in gitbook-metadata.md; it is not a continuous background sync service. Custom-agent configuration loading and capability enforcement require separate runtime verification.
+diff --git a/overview/README.md b/overview/README.md
+index 58dfb03..50a9347 100644
+--- a/overview/README.md
++++ b/overview/README.md
+@@ -9,6 +9,6 @@ Independent persona arguments support Michael's seminar project. Michael selects
+ - **Writing:** planning documents, outlines, manuscript drafts and Michael's revisions.
+ - **Discussion rounds:** frozen historical assignments and independent drafts, organized by round.
+ 
+-Start with Workflow and methods. The Notion process archive remains at https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48. Every new process record is filed in both Notion and GitBook by the coordinator; no background synchronization is installed.
++Start with Workflow and methods. GitBook is the primary reference for this project's process, requirements and metadata. Coordinators refresh repository-backed metadata before work and dispatch, then publish completed changes through Git Sync. An hourly Codex heartbeat checks freshness and pending filing; rendered freshness remains unverified until an accessible site URL is recorded. The Notion process archive remains a required mirror at https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48.
+ 
+ Historical test reports describe their original runs. They do not verify the current client or prove enforced persona isolation.
+diff --git a/process/SUMMARY.md b/process/SUMMARY.md
+index c1a023b..93b0600 100644
+--- a/process/SUMMARY.md
++++ b/process/SUMMARY.md
+@@ -1,6 +1,7 @@
+ # Process archive navigation
+ 
+ * [Process records](README.md)
++* [GitBook primary metadata and recurring freshness](revision-2026-10-14-gitbook-primary.md)
+ * [Repository adoption (Notion source)](https://app.notion.com/p/3f9550ccf4a781848813f2e06ce3ad86)
+ * [Persona intake revision (Notion source)](https://app.notion.com/p/3f9550ccf4a78177a6abc33e2c60623c)
+ 
+@@ -23,3 +24,5 @@
+ * [Twelve further lens alternatives and diagnostic prompt](revision-2026-10-14-more-missed-lenses.md)
+   * [Candidate overview](revision-2026-10-14-more-missed-lenses/overview-v0.1.md)
+   * [Exact research and new-session prompts](revision-2026-10-14-more-missed-lenses/archive-v0.1.md)
++
++* [Deep persona and group library](revision-2026-10-14-persona-library.md)

@@ -1,6 +1,7 @@
 # Process archive navigation
 
 * [Process records](README.md)
+* [GitBook primary metadata and recurring freshness](revision-2026-10-14-gitbook-primary.md)
 * [Repository adoption (Notion source)](https://app.notion.com/p/3f9550ccf4a781848813f2e06ce3ad86)
 * [Persona intake revision (Notion source)](https://app.notion.com/p/3f9550ccf4a78177a6abc33e2c60623c)
 
@@ -23,3 +24,5 @@
 * [Twelve further lens alternatives and diagnostic prompt](revision-2026-10-14-more-missed-lenses.md)
   * [Candidate overview](revision-2026-10-14-more-missed-lenses/overview-v0.1.md)
   * [Exact research and new-session prompts](revision-2026-10-14-more-missed-lenses/archive-v0.1.md)
+
+* [Deep persona and group library](revision-2026-10-14-persona-library.md)

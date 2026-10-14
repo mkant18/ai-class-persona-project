@@ -1,0 +1,16 @@
+{
+  "prompt": "For this project only, maintain GitBook freshness in M:\\Coding_Projects\\ai_ap_outcomes. Follow repository AGENTS.md and docs/gitbook-metadata.md. Fetch origin/main before using process metadata; integrate incoming changes only with fast-forward and without overwriting local work. Reconcile pending filing receipts in Notion and GitBook. Publish only clearly attributed, completed coordinator documentation changes and their exact process archives; never stage unrelated edits or in-progress persona rounds, never force-push, and stop dependent work on conflicts. Verify remote publication commit and, when an authenticated rendered GitBook URL is recorded, read the actual site and compare affected content. Preserve separate Notion read-back, repository publication and live rendering statuses. Do not infer persona adoption or Michael's conclusions. Stay quiet while unchanged or non-actionable; notify only on meaningful incoming requirements changes, completed pending filing, failure, or required user action. Record changed artifacts and verification using the existing dual-filing workflow. If the same live GitBook access limitation persists, keep it pending without repeating notifications. Do not modify global agent settings or other projects.",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Created automation in the app."
+      },
+      {
+        "type": "text",
+        "text": "{\"automationId\":\"ai-persona-project-gitbook-sync\",\"mode\":\"create\",\"status\":\"ACTIVE\"}"
+      }
+    ],
+    "isError": false
+  }
+}
