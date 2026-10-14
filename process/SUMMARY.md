@@ -19,3 +19,7 @@
 * [Four candidate overlooked lenses](revision-2026-10-14-missed-lenses.md)
   * [Candidate review overview](revision-2026-10-14-missed-lenses/overview-v0.1.md)
   * [Exact prompt and research archive](revision-2026-10-14-missed-lenses/archive-v0.1.md)
+  * [Filing receipt and Michael's later feedback](revision-2026-10-14-missed-lenses-receipt.md)
+* [Twelve further lens alternatives and diagnostic prompt](revision-2026-10-14-more-missed-lenses.md)
+  * [Candidate overview](revision-2026-10-14-more-missed-lenses/overview-v0.1.md)
+  * [Exact research and new-session prompts](revision-2026-10-14-more-missed-lenses/archive-v0.1.md)

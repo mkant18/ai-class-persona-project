@@ -1,0 +1,1 @@
+Please finish within your bounded scope: twelve candidates and source cards sufficient; no broader formal review needed. Ensure obvious overlaps are marked potential absorptions rather than assert all twelve entirely missing. New-session prompt will solicit nine blind diagnostic outputs without prior candidate lists. Save report and return complete handoff when ready.

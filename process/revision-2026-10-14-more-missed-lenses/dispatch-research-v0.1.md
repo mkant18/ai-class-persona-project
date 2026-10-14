@@ -1,0 +1,1 @@
+Read and execute process/revision-2026-10-14-more-missed-lenses/prompt-research-v0.1.md exactly. Continue tool-enabled ARS gap preparation. Own only assigned research-v0.1.md; preserve others' edits. Propose 10–12 additional lenses, not adopted personas. Include coordinator-only exact Notion/GitBook filing handoff.
