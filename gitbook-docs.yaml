@@ -18,10 +18,12 @@ site:
             directory: ./overview
         - type: space
           key: space-personas
-          title: Personas
+          title: Personas and groups
           path: personas
           content:
+            # SUMMARY.md organizes persona homes, groups, dossiers and sources.
             directory: ./personas
+            language: en
         - type: space
           key: space-prompts
           title: Prompts

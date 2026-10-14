@@ -5,7 +5,7 @@
 | Section | Space | Repository directory |
 | --- | --- | --- |
 | Project | Overview | `overview/` |
-| Project | Personas | `personas/` |
+| Project | Personas and groups | `personas/` |
 | Project | Prompts | `prompts/` |
 | Project | Templates | `templates/` |
 | Project | Sources | `sources/` |
@@ -15,6 +15,8 @@
 | Discussion rounds | Round 01 / Round 02 | `rounds/round01/` / `rounds/round02/` |
 
 ## Import placement
+
+The existing `space-personas` key and `personas` route cover the complete English-language persona library. `personas/SUMMARY.md` supplies individual persona homes, group pages, dossiers, claim ledgers, source registers, candidates and historical placeholders. Pages are navigation entries within this space, not separate YAML space nodes; preserve the key and route when updating the library.
 
 Import the Notion process parent as `process/notion-process-overview.md`. Import each child as `process/notion/<stable-record-id>.md`; use `notion-<page-id>` when no stable ID exists. Preserve source titles. Keep historical Pi, council and host options as historical records, not current operating instructions. Framework, tests, setup, persona revisions, verification and decisions belong in Process records.
 
