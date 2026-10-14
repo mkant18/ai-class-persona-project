@@ -7,3 +7,4 @@
 <!-- Notion import agent: add imported overview, manifest and record links here. Preserve existing entries. -->
 
 * [Default Notion and GitBook filing](revision-2026-10-14-dual-process-filing.md)
+* [Roberts / Dragonfly AI narratives source intake](source-intake-2026-10-14-roberts-dragonfly-ai.md)
