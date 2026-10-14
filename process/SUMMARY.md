@@ -31,3 +31,4 @@
 * [Round03 — independent missing-lenses diagnostic](round03.md)
   * [Candidate map and Michael interview questions](round03/candidate-map-v0.1.md)
   * [Exact inputs, outputs and verification](round03/README.md)
+  * [Verified Notion and repository publication receipt](round03-receipt.md)
