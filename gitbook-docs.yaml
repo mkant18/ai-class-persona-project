@@ -1,5 +1,4 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
   title: AI class persona project
   structure:
@@ -21,7 +20,6 @@ site:
           title: Personas and groups
           path: personas
           content:
-            # SUMMARY.md organizes persona homes, groups, dossiers and sources.
             directory: ./personas
             language: en
         - type: space
