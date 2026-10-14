@@ -6,6 +6,8 @@ Version: 0.1. Navigation and workflow documentation; not an adopted research fin
 
 Before coordinator work, refresh and read the primary project metadata through [GitBook freshness and publication](gitbook-metadata.md). Repeat before dispatch; publish completed task changes afterward. Notion remains the archival mirror.
 
+New discussions default to the [chamber series](chambers.md): isolated clerk/justice preparation, public hearing, vote and separate briefs. Secure execution remains blocked until worker isolation is verified. The independent drafting procedure below also remains available when Michael explicitly requests a historical blind round.
+
 1. Michael defines the question, assignment, hypothesis and intended deliverable. Record unresolved choices instead of inventing answers.
 2. Prepare sources with provenance, read scope, supporting and challenging evidence, and explicit exclusions. Follow [research preparation](persona-research.md).
 3. Create or revise personas through [persona design](persona-design.md). Preserve baseline versions, distinguish attributed views from designed commitments and inference, calibrate changes, and obtain Michael's explicit adoption.

@@ -1,0 +1,19 @@
+{
+  "AGENTS.md": "263d5d2b7f80c896ca0689e4233e75d090f807b7a9ec650ce7b76d7879835f5b",
+  "docs/chambers.md": "41fd7939610339dbac24fd4c9cc62ac6cc1816580789126b84a8fb78d4da21a2",
+  "docs/README.md": "1c664d99ea760e803118fe91d43bf2e9a3a64310ec21b1a3e63e43beb844158b",
+  "docs/SUMMARY.md": "562b985e14fa161d276452e154473198082f9d61f32610c7bf80a6056f28e108",
+  "docs/notion-process.md": "a4940c84112f65fff64d1262877b491bd0f6d4f88d305b11e1de59e74c6e0e49",
+  "docs/persona-research.md": "db94cd86d641242da3030ce3cac6eb5c9c20671cb28b8c872830c14551fe1d46",
+  "prompts/coordinator.md": "c04b2558fdce57f134618054b468cbc4172db6b7c14df57f40b2fcda027a83cf",
+  "prompts/README.md": "c04b2558fdce57f134618054b468cbc4172db6b7c14df57f40b2fcda027a83cf",
+  "prompts/SUMMARY.md": "c315303d608ba1daa62965ebd1dd679ab0ccfea569363599a3e18af2d98f5b71",
+  "prompts/chamber-dispatch.md": "4f5ca3be2a27f962c2dfb24ed5157c6620afe2dc8f2b71c6db4df28916b36408",
+  "templates/chamber-case.md": "28b6aad0884a63df0cdaa110363e9e147189809ba304efb8d436cb6fd37f3323",
+  "templates/SUMMARY.md": "1488e0dd4ba4bd41ac0593641b1db4e844da0da637b4b7816916e0fb6b65fb94",
+  "process/SUMMARY.md": "165645a17593ddf353dcfb43c00b0f8e26a50074c71116a4c01660c9ded515d7",
+  "scripts/chamber_forum.py": "fe2bee58a9f33e38577cb589e061b44bda5266a44868ded8089aab027f5facaa",
+  "tests/test_chamber_forum.py": "42f350fb07f1b11722d9c7d3049b4c3a6d392df857f18d87b448a5589d1e7cd6",
+  "process/setup-2026-10-14-chamber-series/request-v0.1.txt": "1580c28bfd04ef909799643e769ed3706c9b4fdc046fbd85db040d2c5acfa48b",
+  "process/setup-2026-10-14-chamber-series/verification-v0.1.txt": "ff3f856c4f69babeab36b55f8405cbc5dafc5f77364194fdee1ab22a7ef4a56a"
+}

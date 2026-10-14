@@ -6,6 +6,8 @@ GitBook destination: Process records space, `process/` in this repository, mappe
 
 The coordinator owns all writes. Drafting personas have no Notion or GitBook access and receive no process-page contents or peer outputs during blind rounds.
 
+Chamber-series cases follow chambers.md and templates/chamber-case.md. Archive all private preparation and public stages, including clerk notes, research requests/results, initial thoughts, memoranda, arguments, ballot attempts, abstention decisions, tally and separate briefs. Worker access stays phase-restricted even when coordinator archives content to GitBook. No archive access for workers. Existing numbered blind rounds remain historical.
+
 GitBook is the primary project metadata reference. Follow [freshness and publication](gitbook-metadata.md) before coordinator work, before freezing dispatches and after completed changes. Notion remains a required archival mirror. Repository-backed reads and authenticated live GitBook reads have separate verification statuses.
 
 ## Record lifecycle

@@ -1,0 +1,10 @@
+test_abstention_does_not_reduce_denominator_deadlock (test_chamber_forum.ChamberTests.test_abstention_does_not_reduce_denominator_deadlock) ... ok
+test_ballots_sealed_majority_author_and_briefs (test_chamber_forum.ChamberTests.test_ballots_sealed_majority_author_and_briefs) ... ok
+test_identity_channels_blindness_and_barriers (test_chamber_forum.ChamberTests.test_identity_channels_blindness_and_barriers) ... ok
+test_same_round_arguments_sealed_and_previous_round_released (test_chamber_forum.ChamberTests.test_same_round_arguments_sealed_and_previous_round_released) ... ok
+test_secure_mode_fails_closed (test_chamber_forum.ChamberTests.test_secure_mode_fails_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK

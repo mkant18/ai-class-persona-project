@@ -1,6 +1,7 @@
 # Workflow and methods
 
 * [Workflow](README.md)
+* [Chamber series and secure forum boundaries](chambers.md)
 * [GitBook project metadata and freshness](gitbook-metadata.md)
 * [Persona design](persona-design.md)
 * [Research preparation](persona-research.md)

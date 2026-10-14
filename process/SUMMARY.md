@@ -1,6 +1,9 @@
 # Table of contents
 
 * [Process records](README.md)
+* [Chamber series setup and broker verification](setup-2026-10-14-chamber-series.md)
+  * [Exact setup artifacts](setup-2026-10-14-chamber-series/artifacts-v0.1.md)
+  * [Independent filing receipt](setup-2026-10-14-chamber-series-receipt.md)
 * [GitBook primary metadata and recurring freshness](revision-2026-10-14-gitbook-primary.md)
 * [Repository adoption (Notion source)](https://app.notion.com/p/3f9550ccf4a781848813f2e06ce3ad86)
 * [Persona intake revision (Notion source)](https://app.notion.com/p/3f9550ccf4a78177a6abc33e2c60623c)

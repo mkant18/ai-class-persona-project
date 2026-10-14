@@ -1,5 +1,7 @@
 # Academic Research Suite bridge v0.1
 
+Chamber research uses the same provenance and evidence rules through coordinator-brokered requests (see chambers.md). Justices and clerks identify gaps and independently analyze returned common packet versions. Only coordinator performs external retrieval. Shared evidence supplements are public before argument or voting; changed blind packets require fresh drafts. Preserve private request strategies and all research records for eventual case publication.
+
 Skill: `academic-research-suite`; installed entry: `C:/Users/micha/.codex/skills/academic-research-suite/SKILL.md` (adapter 3.23.0 inspected for this design). Resolve from the active skill catalog on other machines. Read its router and chosen WORKFLOW.md before each new research workflow; do not vendor the suite or assume hooks are installed.
 
 ## Research preparation
