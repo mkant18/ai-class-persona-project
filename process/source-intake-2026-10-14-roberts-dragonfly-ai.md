@@ -2,7 +2,7 @@
 
 Date and timezone: 2026-10-14, America/New_York
 Kind: source intake and research preparation
-Status: Notion sync pending; GitBook repository publication pending; live GitBook verification unavailable
+Status: GitBook repository publication confirmed before Notion update; Notion sync verified; live GitBook verification unavailable
 Repository/base commit: `57b5a51548c9fa6e3108a7ff9e26cf23a74197ba` (working tree had pre-existing unrelated edits; see limitations)
 Request: “Here is the .md file noting our personas from the dragonfly method (these need to attribute to Anthea Roberts and DragonFly consulting/thinking), please ingest these, then find additional sources to deepen it.”
 
@@ -34,13 +34,13 @@ The complete source dossier is archived as the versioned file `sources/roberts-d
 - ILO working-paper full text was not read; used the ILO research brief.
 - de Vries-Gao full text was not read; used official repository metadata/abstract. Range is modeled amid limited workload/disclosure data.
 - Giovanelli et al. article notes a 2025 correction; no longitudinal causal proof of generalized cognitive harm was established.
-- No persona card, interview, calibration, adoption decision, Notion write, GitBook publication or live-site check was completed in this run.
+- No persona card, interview, calibration, or adoption decision was completed. The Notion child was initially created before GitBook publication by mistake; GitBook publication was then completed first, followed by the Notion update/read-back.
 - Working tree already contained unrelated changes before this task in persona placeholders, process records and templates. They were not modified or reverted by this task.
 
 ## Filing and next step
 
-Notion sync: verified 2026-10-14 (America/New_York). Child page `https://app.notion.com/p/3f9550ccf4a781c498a1cda3b5f1e398`; fetched after creation; required attribution, source list, limits and record links present. The Notion page is a concise process record; the full source register and exact attachment are in versioned repository files.
-GitBook repository publication: pending; no commit/push performed.
+Notion sync: verified after GitBook publication on 2026-10-14 (America/New_York). Child page `https://app.notion.com/p/3f9550ccf4a781c498a1cda3b5f1e398`; updated with repository publication receipt and fetched for read-back.
+GitBook repository publication: published first, commit `a13baaa794811eccb340630a01823692cb056715` on `main`; remote branch head confirmed. Only the four task files were committed; pre-existing unrelated worktree edits remain uncommitted.
 Live GitBook verification: unavailable; rendered destination not checked.
 Navigation: linked from `process/SUMMARY.md`.
 
