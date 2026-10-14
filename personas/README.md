@@ -1,16 +1,16 @@
-# Personas and groups — library v0.1
+# Library overview
 
 Deep homes for nine proposed composites, two historical placeholders and sixteen unselected candidate lenses. Michael owns adoption, synthesis and conclusions.
 
 ## Browse groups
 
-* [Nine proposed composites](groups/nine-composites.md)
-* [Work, capability and strategic power](groups/work-power.md)
-* [Institutions, gatekeepers and truth](groups/institutions-truth.md)
-* [Ecology, human agency and safety](groups/planet-human-safety.md)
-* [First four candidate additions](groups/first-four-candidates.md)
-* [Twelve further candidate alternatives](groups/further-twelve-candidates.md)
-* [Historical test placeholders](groups/historical-placeholders.md)
+* [Nine proposed composites](nine-composites/)
+* [Work, capability and strategic power](work-power.md)
+* [Institutions, gatekeepers and truth](institutions-truth.md)
+* [Ecology, human agency and safety](planet-human-safety.md)
+* [First four candidate additions](first-four-candidates/)
+* [Twelve further candidate alternatives](further-twelve-candidates/)
+* [Historical test placeholders](historical-placeholders/)
 
 ## What each home contains
 
