@@ -27,3 +27,7 @@
   * [Exact research and new-session prompts](revision-2026-10-14-more-missed-lenses/archive-v0.1.md)
 * [Deep persona and group library](revision-2026-10-14-persona-library.md)
 * [GitBook persona-library YAML mapping](revision-2026-10-14-gitbook-persona-mapping.md)
+
+* [Round03 — independent missing-lenses diagnostic](round03.md)
+  * [Candidate map and Michael interview questions](round03/candidate-map-v0.1.md)
+  * [Exact inputs, outputs and verification](round03/README.md)

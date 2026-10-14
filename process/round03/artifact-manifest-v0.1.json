@@ -1,0 +1,337 @@
+[
+  {
+    "path": "process/round03/assignment-v0.1.md",
+    "sha256": "55576dd474512c56173d4d788102c08547c2fc52eeee7baafb831e45c23a9bf7",
+    "bytes": 671
+  },
+  {
+    "path": "process/round03/candidate-map-v0.1.md",
+    "sha256": "dfe54605af5f27f252609c30a330549a961d12368f521a902855fbce8c739bd5",
+    "bytes": 15817
+  },
+  {
+    "path": "process/round03/card-builders-v0.1.md",
+    "sha256": "cb04c5cacc763db91537e45bb41ec82a4adcc77320e98f65e8415d608bb7fbbd",
+    "bytes": 3803
+  },
+  {
+    "path": "process/round03/card-displaced-v0.1.md",
+    "sha256": "db1da15a4b28d881289a7e879c676b2a5c0c8599594be9dd83cb5d33fdd24c39",
+    "bytes": 3940
+  },
+  {
+    "path": "process/round03/card-disruptors-v0.1.md",
+    "sha256": "6d8ec99ce8efd088e8a2b97bf0fc67860f64404ef9775e0cb1e33c3e088c3e1f",
+    "bytes": 3937
+  },
+  {
+    "path": "process/round03/card-environmental-critics-v0.1.md",
+    "sha256": "17432fb370d545b15263330848aaab8259499fa755d8e481471a1f5987240cb0",
+    "bytes": 4067
+  },
+  {
+    "path": "process/round03/card-geopolitical-hawks-v0.1.md",
+    "sha256": "ca933145165615f519e28b93aa2889cc0ad2f038453fb2500558792ec2c9a884",
+    "bytes": 3981
+  },
+  {
+    "path": "process/round03/card-humanists-v0.1.md",
+    "sha256": "77710eae035b8ae952b5e12c51b86e6cd7c66b0b9af8b6a7885c606376d51223",
+    "bytes": 3888
+  },
+  {
+    "path": "process/round03/card-power-critics-v0.1.md",
+    "sha256": "7d285145265c93780803874ead0b6dd0e66c5c590b8053c2e8ecd2f3d92f0724",
+    "bytes": 3912
+  },
+  {
+    "path": "process/round03/card-safety-community-v0.1.md",
+    "sha256": "34731ab23071fadbdebdad285b844588bbb8921db1b89e1e369ca71ef08c1636",
+    "bytes": 4122
+  },
+  {
+    "path": "process/round03/card-truth-defenders-v0.1.md",
+    "sha256": "288e71dbb15957eaf22537d07b253d777a3b8e6c14f71c94124afe922038dbdf",
+    "bytes": 3936
+  },
+  {
+    "path": "process/round03/claims-builders-v0.1.md",
+    "sha256": "e76dd9d987945308d6b5f96e7612f8d95233c42136eb7150cfb044b2499eb3cc",
+    "bytes": 10020
+  },
+  {
+    "path": "process/round03/claims-displaced-v0.1.md",
+    "sha256": "a3b5b3a0d1ce30ca6ae055d6794570d9c625765d03adb2a4e5abb0f953156a6b",
+    "bytes": 10406
+  },
+  {
+    "path": "process/round03/claims-disruptors-v0.1.md",
+    "sha256": "4c5db03c3d06c55cfee01a0c5ff0bdf03d9aea5d35a06157e67ba96b6b9ae4d4",
+    "bytes": 10339
+  },
+  {
+    "path": "process/round03/claims-environmental-critics-v0.1.md",
+    "sha256": "eaa2670eb5c40ba60ad0cfd156d4c06e277e8e9d2f1b07445c7de9b6f1f458bd",
+    "bytes": 10659
+  },
+  {
+    "path": "process/round03/claims-geopolitical-hawks-v0.1.md",
+    "sha256": "43935cf8c4ef0cfd457cca0f7d8f12dcb77f39673f2663719343f727273656df",
+    "bytes": 10594
+  },
+  {
+    "path": "process/round03/claims-humanists-v0.1.md",
+    "sha256": "39146a72c448c40df97bac0c1539f7d4d4640d2c91a2ccd7dc2c088206895db0",
+    "bytes": 10688
+  },
+  {
+    "path": "process/round03/claims-power-critics-v0.1.md",
+    "sha256": "1ef84517fafbf4a2e1fac6cc16813ac47ddb4006ebcef644fde925ae8735e2d6",
+    "bytes": 10564
+  },
+  {
+    "path": "process/round03/claims-safety-community-v0.1.md",
+    "sha256": "7466fef03bfd037964a78400d92faf7820315c75152e3a1ef188d67f97e7b2a5",
+    "bytes": 11033
+  },
+  {
+    "path": "process/round03/claims-truth-defenders-v0.1.md",
+    "sha256": "47e2e2fab089a35a0937f9622402b880c7c07a922a3bee463d9ad0a967c1b77f",
+    "bytes": 10845
+  },
+  {
+    "path": "process/round03/framework-source-v1.md",
+    "sha256": "8195583848d4d7eb35afb3bc7238e6bd9feaef3d66f1624765263bf751c128fb",
+    "bytes": 18194
+  },
+  {
+    "path": "process/round03/inherited-ars-audit-v0.1.md",
+    "sha256": "96a19569af3ee2c3daf11c39b47715fcd6813fff8d2d4e0cbfb52aae97596027",
+    "bytes": 12239
+  },
+  {
+    "path": "process/round03/output-builders-v0.1.md",
+    "sha256": "90e1131d0947b0d1d847891fa58dbc39cc5e391d3a326aaeb0684d63cacaa480",
+    "bytes": 8213
+  },
+  {
+    "path": "process/round03/output-displaced-v0.1.md",
+    "sha256": "756b80267c72a7a7ee2467d0cc52e7ca6bc06d2c74923c2e1ca34dc130ae8435",
+    "bytes": 9455
+  },
+  {
+    "path": "process/round03/output-disruptors-v0.1.md",
+    "sha256": "89fc62d343fc5370bee82e5cfcf1971f8c377bcf7766eeb2830aca67916dcd65",
+    "bytes": 8697
+  },
+  {
+    "path": "process/round03/output-environmental-critics-v0.1.md",
+    "sha256": "0797a10694ae4bb33070e462aaf27b0ad54f94f80987b08ec4f7090a11b8c5b9",
+    "bytes": 10138
+  },
+  {
+    "path": "process/round03/output-geopolitical-hawks-v0.1.md",
+    "sha256": "91e2a53f865f2c8b54e8e548631ac65a552bf275578a571605594d790aef7b73",
+    "bytes": 8567
+  },
+  {
+    "path": "process/round03/output-humanists-v0.1.md",
+    "sha256": "5e6f38d9e521449b7f4310ae533c64e4313ea5631c161ddfb1d3048a468c9c43",
+    "bytes": 8279
+  },
+  {
+    "path": "process/round03/output-power-critics-v0.1.md",
+    "sha256": "b989d8b74fbe1f9bc9aad281d372e3ad91dd73b17578720c594254cc523f3093",
+    "bytes": 8008
+  },
+  {
+    "path": "process/round03/output-safety-community-v0.1.md",
+    "sha256": "25f358c8d961e1d04e573fa5f9c81a06d811d38b421d9da0a3bab19e394eed10",
+    "bytes": 7676
+  },
+  {
+    "path": "process/round03/output-truth-defenders-v0.1.md",
+    "sha256": "bb5af1c294445f51774c6d96b4e3fe78714c8351b3a30dcacfcb16fd92ff6ae6",
+    "bytes": 9419
+  },
+  {
+    "path": "process/round03/packet-v0.1.md",
+    "sha256": "f4b771c99368762c5a1093de76d05f72f7671dd3de09df346d5a986e006bf244",
+    "bytes": 11331
+  },
+  {
+    "path": "process/round03/packet-v0.2.md",
+    "sha256": "e530b1983a42e1d7990df5127c65de805f69377be2faf939bccb471118e8868f",
+    "bytes": 8169
+  },
+  {
+    "path": "process/round03/post-collection-research-v0.1.md",
+    "sha256": "9c718483dd4ea6e8f1d2b35bc7cd8a2640916a74a88c918cfe76ec4c948a4950",
+    "bytes": 7682
+  },
+  {
+    "path": "process/round03/prompt-builders-v0.1.md",
+    "sha256": "8b2d405fb3465e5681086310055bc871b9937ad31a98ba670e750f528de7493d",
+    "bytes": 16888
+  },
+  {
+    "path": "process/round03/prompt-builders-v0.2.md",
+    "sha256": "b753875ee277b9ce2833f9c132019650400d8135403f37e7645c43cdb2bb3a19",
+    "bytes": 13726
+  },
+  {
+    "path": "process/round03/prompt-displaced-v0.1.md",
+    "sha256": "2c9008c05a8c910f89c51b92dbbc9ed03a22771662b9b0b587e2dea3ec995a41",
+    "bytes": 17026
+  },
+  {
+    "path": "process/round03/prompt-displaced-v0.2.md",
+    "sha256": "4a542192ed45bcd3532d2004119a33cfdff10804e4b4ec10ed47957ab3ad8488",
+    "bytes": 13864
+  },
+  {
+    "path": "process/round03/prompt-disruptors-v0.1.md",
+    "sha256": "ec5fe765b554c069213db6364775b0e1e98fd57d600f6eaead70845a904f9885",
+    "bytes": 17024
+  },
+  {
+    "path": "process/round03/prompt-disruptors-v0.2.md",
+    "sha256": "34714e4ec49e7b27032c25a49ed8137082a6202d8c27896dc7de78947af94ebf",
+    "bytes": 13862
+  },
+  {
+    "path": "process/round03/prompt-environmental-critics-v0.1.md",
+    "sha256": "ac1c777ed08e8b5bf51d3a7f6b9b9074d4a60c70019b4719b0a43d0cab0b35ff",
+    "bytes": 17165
+  },
+  {
+    "path": "process/round03/prompt-environmental-critics-v0.2.md",
+    "sha256": "4aeaff225f251f24f7e1dda24164027a93dad10d66a5349ef9130204b5a39d7e",
+    "bytes": 14003
+  },
+  {
+    "path": "process/round03/prompt-geopolitical-hawks-v0.1.md",
+    "sha256": "3750ec96734ae7d29d9d38e744d7e4423063c45eb441da606623be7319aaa572",
+    "bytes": 17076
+  },
+  {
+    "path": "process/round03/prompt-geopolitical-hawks-v0.2.md",
+    "sha256": "e49ba4ba44f0f12490c492e34067ba4552affd6cf900052a293088f86c3a5275",
+    "bytes": 13914
+  },
+  {
+    "path": "process/round03/prompt-humanists-v0.1.md",
+    "sha256": "5efd63d7011422d66359b8b9397b8fcc159ce04cf88cad79543808b09251030a",
+    "bytes": 16974
+  },
+  {
+    "path": "process/round03/prompt-humanists-v0.2.md",
+    "sha256": "f2f848431b079e244bfaef6520a7897f77b0759faed595f7dfd2d1e6d9be46dc",
+    "bytes": 13812
+  },
+  {
+    "path": "process/round03/prompt-power-critics-v0.1.md",
+    "sha256": "550087af134035a77bc3b3b594b9b3ad61c6ef58a131c4c1dc07f7a8f38aa375",
+    "bytes": 17002
+  },
+  {
+    "path": "process/round03/prompt-power-critics-v0.2.md",
+    "sha256": "51928e4e73fe6f4bca12fc8c937f71a5bde8d904658ebf206526c807dab7fbb1",
+    "bytes": 13840
+  },
+  {
+    "path": "process/round03/prompt-safety-community-v0.1.md",
+    "sha256": "42246c31bbdc8839a5d8796afd04f30f33f18ab6ece98f8759415e4d6cd24fe4",
+    "bytes": 17215
+  },
+  {
+    "path": "process/round03/prompt-safety-community-v0.2.md",
+    "sha256": "0eed1d3f7ce76ecbec556859e7a5bd91da4c5a107b4bff8fa6086f5f29072e23",
+    "bytes": 14053
+  },
+  {
+    "path": "process/round03/prompt-truth-defenders-v0.1.md",
+    "sha256": "a27e987470d095f95f03ef9b584c886ace295f8105f8922a151e162b6890c36d",
+    "bytes": 17028
+  },
+  {
+    "path": "process/round03/prompt-truth-defenders-v0.2.md",
+    "sha256": "440e8e3e8dc3c2f9d0893c509d9b5708ae2c98ae5fd24a01a48fec627955fea7",
+    "bytes": 13866
+  },
+  {
+    "path": "process/round03/README.md",
+    "sha256": "025fef92700dd7391e161332034a271d519ed3381ed11e07f0c7d03f679e3cdf",
+    "bytes": 1869
+  },
+  {
+    "path": "process/round03/request-v0.1.md",
+    "sha256": "db69a0b6893c3fb0464371f87adbb2a271c2f2610bbe34e6ff1979cdc87021d2",
+    "bytes": 5033
+  },
+  {
+    "path": "process/round03/runtime-v0.2.json",
+    "sha256": "385745a513e551ebc559e04b1feee225795253c89c1e8449419343660430680e",
+    "bytes": 4780
+  },
+  {
+    "path": "process/round03/runtime-v0.3.json",
+    "sha256": "3fbbc43794ca2d8130252f04b44ea044d2e54283a60414e443b51069604d5561",
+    "bytes": 4914
+  },
+  {
+    "path": "process/round03/sources-builders-v0.1.md",
+    "sha256": "073bc08cbb12532b24df9d7f5921a65423403d764c660cabfe821b0767c03321",
+    "bytes": 6675
+  },
+  {
+    "path": "process/round03/sources-displaced-v0.1.md",
+    "sha256": "2718fed8c8ec76358a4f8799bae2b0bd97916539f2da3eafc45bd306b1ca0e2e",
+    "bytes": 7385
+  },
+  {
+    "path": "process/round03/sources-disruptors-v0.1.md",
+    "sha256": "b9c87285c8d7ebb6359fa0b672cd8a36bdafb535654095bd7fdf09945ee4cc6f",
+    "bytes": 7182
+  },
+  {
+    "path": "process/round03/sources-environmental-critics-v0.1.md",
+    "sha256": "203a15fcc98578e277eaac3914428c75a6e52318be1fe6294fcd1916fcb1ab41",
+    "bytes": 5207
+  },
+  {
+    "path": "process/round03/sources-geopolitical-hawks-v0.1.md",
+    "sha256": "eb75649403b3622ae33439b8b4c33ab8e892e0188b4e1dcdb11e5494bd606381",
+    "bytes": 5699
+  },
+  {
+    "path": "process/round03/sources-humanists-v0.1.md",
+    "sha256": "8992a049b20a8361d88321fb3ba65d222ea960c7ad77f0846ea452d9518869d5",
+    "bytes": 6714
+  },
+  {
+    "path": "process/round03/sources-power-critics-v0.1.md",
+    "sha256": "f782dd48633122508544b2d8de6544e3366798ef02ed743344020ab754a4e44d",
+    "bytes": 7615
+  },
+  {
+    "path": "process/round03/sources-safety-community-v0.1.md",
+    "sha256": "777bd8c61b605899bc5f2b7fc070a24901e1eecfeecf7d65c4bb5ef15a04f77c",
+    "bytes": 5741
+  },
+  {
+    "path": "process/round03/sources-truth-defenders-v0.1.md",
+    "sha256": "df46259082cdf46cc83ff00346ac9065731349c4914e8be289dc887da98078a6",
+    "bytes": 7290
+  },
+  {
+    "path": "process/round03/user-instructions-v0.1.md",
+    "sha256": "1a0cfa2ae0fab81cce5fc2c55d5351075cac39b0ebf61739bf9b98f001df9e05",
+    "bytes": 514
+  },
+  {
+    "path": "process/round03/verification-v0.1.md",
+    "sha256": "56cbcf5a6b1ad8bd5b29fca2089c42255a84e19458cc4a7d441120bd086faa1e",
+    "bytes": 4796
+  }
+]

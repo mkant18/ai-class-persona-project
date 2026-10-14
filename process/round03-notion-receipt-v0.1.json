@@ -1,0 +1,52 @@
+{
+  "stable_id": "round03",
+  "date": "2026-10-14",
+  "timezone": "America/New_York",
+  "page_url": "https://app.notion.com/p/3f9550ccf4a781c79eaace4a410dd0c8",
+  "page_readback": true,
+  "attachments": [
+    {
+      "filename": "round03-archive-part1-v0.1.json",
+      "file_upload_id": "3f9550cc-f4a7-8128-8e82-00b24e3b78c8",
+      "exact": true,
+      "bytes": 169733
+    },
+    {
+      "filename": "round03-archive-part2-v0.1.json",
+      "file_upload_id": "3f9550cc-f4a7-8195-b6cd-00b2b45c8db7",
+      "exact": true,
+      "bytes": 168824
+    },
+    {
+      "filename": "round03-archive-part3-v0.1.json",
+      "file_upload_id": "3f9550cc-f4a7-81aa-bf48-00b21f40b122",
+      "exact": true,
+      "bytes": 156810
+    },
+    {
+      "filename": "round03-archive-part4-v0.1.json",
+      "file_upload_id": "3f9550cc-f4a7-81de-b1e5-00b2e43463fd",
+      "exact": true,
+      "bytes": 162238
+    },
+    {
+      "filename": "round03-artifact-manifest-v0.1.json",
+      "file_upload_id": "3f9550cc-f4a7-8190-937e-00b2c8d28bc7",
+      "exact": true,
+      "bytes": 11581
+    },
+    {
+      "filename": "round03-record-v0.1.md",
+      "file_upload_id": "3f9550cc-f4a7-816c-9ca6-00b2f2020277",
+      "exact": true,
+      "bytes": 6273
+    },
+    {
+      "filename": "round03-candidate-map-v0.1.md",
+      "file_upload_id": "3f9550cc-f4a7-813c-95f5-00b2e6225a87",
+      "exact": true,
+      "bytes": 15817
+    }
+  ],
+  "status": "Notion exact-content read-back verified; repository publication independently pending; live rendering unavailable"
+}
