@@ -5,3 +5,5 @@
 * [Persona intake revision (Notion source)](https://app.notion.com/p/3f9550ccf4a78177a6abc33e2c60623c)
 
 <!-- Notion import agent: add imported overview, manifest and record links here. Preserve existing entries. -->
+
+* [Default Notion and GitBook filing](revision-2026-10-14-dual-process-filing.md)

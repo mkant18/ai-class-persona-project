@@ -11,7 +11,7 @@ Version: 0.1. Navigation and workflow documentation; not an adopted research fin
 5. Collect drafts after every blind draft finishes. Archive exact outputs and Methods, including failures. Michael evaluates arguments and decides synthesis; coordinator suggestions remain labeled proposals.
 6. Save planning, outline and manuscript versions in `writing/`. Record source IDs and locators, Michael's decisions, changes from the prior version, and unresolved claims. Do not turn persona outputs into empirical evidence.
 7. Review attribution, citations, objections and evidence limits. Record actual checks and their scope; preserve failed checks and earlier versions.
-8. File exact artifacts using [Notion process filing](notion-process.md). Import records into GitBook using [structure and import format](gitbook-structure.md). Verify each destination before claiming synchronization or publication.
+8. File exact artifacts using [Notion process filing](notion-process.md). Publish every new process record to GitBook by default using [structure and import format](gitbook-structure.md). Verify each destination before claiming synchronization or publication.
 
 ## Record destinations
 

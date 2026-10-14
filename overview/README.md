@@ -9,6 +9,6 @@ Independent persona arguments support Michael's seminar project. Michael selects
 - **Writing:** planning documents, outlines, manuscript drafts and Michael's revisions.
 - **Discussion rounds:** frozen historical assignments and independent drafts, organized by round.
 
-Start with Workflow and methods. The Notion process archive remains at https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48. GitBook is its documented publication/import destination; no background synchronization is installed.
+Start with Workflow and methods. The Notion process archive remains at https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48. Every new process record is filed in both Notion and GitBook by the coordinator; no background synchronization is installed.
 
 Historical test reports describe their original runs. They do not verify the current client or prove enforced persona isolation.
