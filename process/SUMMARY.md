@@ -14,3 +14,8 @@
   * [Institutions and truth exact archive](revision-2026-10-14-nine-composite-personas/archive-institutions_truth-v0.1.md)
   * [Environment, safety and human agency exact archive](revision-2026-10-14-nine-composite-personas/archive-planet_human_safety-v0.1.md)
   * [Intake, audit and review plan exact archive](revision-2026-10-14-nine-composite-personas/archive-common-v0.1.md)
+  * [Confirmed filing receipt](revision-2026-10-14-nine-composite-personas-receipt.md)
+  * [Whitespace check clarification](revision-2026-10-14-nine-composite-personas-whitespace-receipt.md)
+* [Four candidate overlooked lenses](revision-2026-10-14-missed-lenses.md)
+  * [Candidate review overview](revision-2026-10-14-missed-lenses/overview-v0.1.md)
+  * [Exact prompt and research archive](revision-2026-10-14-missed-lenses/archive-v0.1.md)

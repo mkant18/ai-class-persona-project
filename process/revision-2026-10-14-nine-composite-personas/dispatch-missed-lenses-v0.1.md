@@ -1,0 +1,1 @@
+Read and execute process/revision-2026-10-14-nine-composite-personas/prompt-missed-lenses-v0.1.md exactly. Fresh tool-enabled ARS gap research. Own only missed-lenses-research-v0.1.md; preserve others' changes. Propose four evidence-grounded overlooked lenses separate from Roberts's nine, not adopted personas. Include coordinator-only Notion/GitBook filing handoff.

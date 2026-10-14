@@ -1,0 +1,1 @@
+Nine composites now filed and repository published. Keep your four candidates separate from Roberts's nine; final report will become extension record revision-2026-10-14-missed-lenses. Please surface tentative lens labels/nonredundancy when available while completing source checks.
