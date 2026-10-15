@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_verify.py", line 158, in <module>
+    main()
+    ~~~~^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_verify.py", line 154, in main
+    print(json.dumps(verify(args.output), indent=2))
+                     ~~~~~~^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_verify.py", line 20, in verify
+    raise RuntimeError("Verification requires Python checks enabled; omit -O")
+RuntimeError: Verification requires Python checks enabled; omit -O

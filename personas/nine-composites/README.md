@@ -1,6 +1,6 @@
-# Nine proposed composites
+# Nine composite baselines
 
-Original nine Roberts/Dragonfly-derived lenses. All proposed; none adopted.
+Original nine Roberts/Dragonfly-derived lenses. Michael accepted the unmodified v0.1 roster/cards on 2026-10-15; see [exact adoption record](../roster-adoption-2026-10-15.md). Original card/dossier status text remains historical. Targeted behavioral calibration and secure execution remain pending.
 
 Documentation grouping only; Michael has not adopted a group stance.
 

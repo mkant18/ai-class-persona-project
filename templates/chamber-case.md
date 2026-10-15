@@ -1,7 +1,8 @@
 # [chamberNN] — [Michael's public question title]
 
 Date/timezone: [date; America/New_York]
-Protocol: chambers v0.1
+Protocol: chambers v0.2
+Central public hearing channel: MAIN_Chamber
 Status: [setup / initial / memorandum / argument / ballot / briefs / deadlocked / closed / failed]
 Security: [blocked / instruction-only trial / verified isolated runner with receipt]
 Michael's exact public question: [complete text]
@@ -19,6 +20,8 @@ Manifest of every exact prompt, input, output and event, path/version/hash and c
 ## Runtime and verification
 
 Agent IDs / fresh-context settings / identity-bound runner sessions:
+Actual runner/gateway enforcement receipt (not bearer possession or model-supplied actor):
+Durable store/recovery receipts; exact prompts saved before each dependent dispatch:
 Context supplied per stage and observed receipts:
 Configured capabilities versus verified denied access:
 Adversarial isolation checks and exact receipts:

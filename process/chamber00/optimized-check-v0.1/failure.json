@@ -1,0 +1,4 @@
+{
+  "error": "RuntimeError",
+  "reason": "Verification failed; inspect archived synthetic receipts. Exception text omitted to exclude secrets."
+}

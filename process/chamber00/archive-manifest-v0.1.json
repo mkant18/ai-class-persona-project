@@ -1,0 +1,372 @@
+{
+  "version": "0.1",
+  "base_commit": "310a443eb26f9081fa9e6f49e2b4ac12502d9951",
+  "scope": "Final working-byte contents, excluding recursive archive files and separate overview/receipts; Git normalizes text publication independently.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "a8e842b7eb9283b370dbefa6f0c59467bc2eceaa3b0485909e7d0f9f5fa2ab1b",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/SUMMARY.md",
+      "sha256": "fc43e7f8fc966b5e216f70655941d2b12b467ad724044efdf5b19c9d01864157",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/chamber-runtime.md",
+      "sha256": "0030418371c53ec365888f793ea3beab1d2ad3f065ece0bd922531b1aa566c40",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/chambers.md",
+      "sha256": "a8e02dc47abe20d88019be0a77403747cd3a72580c0626fc6f95c23a94b500f9",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/persona-design.md",
+      "sha256": "04263aeccc7cbe141f352ade217caef93878d867abc13ce51dbb82d62033354e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "personas/README.md",
+      "sha256": "de68e22b67c92df5e7ed14d0afa906dc5786d511bd0198cb2213e25d9b433902",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "personas/SUMMARY.md",
+      "sha256": "8c3688640e1346971a216dc020e322a619b3023d7fc69ba35da849bb588ea157",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "personas/compare.md",
+      "sha256": "595ef43bdc66a5e42d2a2491f5a02a4ea5ee392b3ac4b39deef43af6c1c99055",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "personas/nine-composites/README.md",
+      "sha256": "55ae289c3c8da2fff8a88bd3261534b5ca9fca5880ca084242fd84b6ee125ec6",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "personas/roster-adoption-2026-10-15.md",
+      "sha256": "b7f3e141a50160c46b41ba340ee222638fa5c298315dcd565f131afdee5cec68",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/SUMMARY.md",
+      "sha256": "07f7f717605a4ee2e35716d2fce8c60384231ca736106927cde7495a58a4bd8b",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/adversarial-scope-v0.1.md",
+      "sha256": "7a83180b3646926da6cbce735965487fc2fd5def7a57b69f0dade86891ecd8a4",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/builder-prompt-v0.1.txt",
+      "sha256": "94205f428aa6cbd4d735a8c5e2d6f623f1d14f024fdb482d175b89c2af3c8595",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/builder-report-v0.1.md",
+      "sha256": "bdc4b9ca4a3b762df8acc7dc54279f642815a4c19368c600c49e882cf7d021e6",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/central-chamber-instruction-v0.1.txt",
+      "sha256": "5b9714156a2e14840e2ba61460857c38a0b68d03ab731063dd0af3bf1219e51a",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/collaboration-ledger-v0.1.json",
+      "sha256": "12e2f1ae58dbc67f3ea937a5a1623d447a0b5c05111a6f27487532c0a9a3db7a",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/first-case-intake-request-v0.1.txt",
+      "sha256": "443625f0e17eb5a614646f545269890d21b2cef7537ddfd1cf3b705404005018",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/integration-final-v0.1.md",
+      "sha256": "7c37f9de99f04473804232c78b891c2d214d66925526ad9d3e35ad6ca3ae1d59",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/metadata-read-v0.1.md",
+      "sha256": "220553013faf7520f52517a86a1517379f1f83c07cb9ce5e820cbd89b19420c4",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/optimized-check-v0.1/command-output.txt",
+      "sha256": "828cac053ddb3b35bed848897d65166bb507c1fefa7bda1c829837ee88a733b1",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/optimized-check-v0.1/failure.json",
+      "sha256": "8e51f627a53c5a6bbae8c79d8263f95a9a3f04056ba833ed7972a41cb830a095",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/readiness-v0.1.json",
+      "sha256": "f1d8c0825e8efb11908714b61103a2dd9e20ee116f55498c1533f4fdc8efd2b5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/reviewer-final-prompt-v0.1.txt",
+      "sha256": "45a168a71a4b0433315f6fcdf57775bfde8bbfbf5ae8428fd3193e0bdda4e382",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/reviewer-final-report-v0.1.md",
+      "sha256": "e291617928a998ff60bb07148a1e826addd7adc84ad4b75af09786956b1536c0",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/reviewer-fix-notice-v0.1.txt",
+      "sha256": "ca2eec6abefe9678bc723fc0ee99ce6cb9ff678aa82c3ffe210ad295e691c82f",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/reviewer-prompt-v0.1.txt",
+      "sha256": "4cfe24f0ffc4221a811a7006e6fb6114f84c66e687f2d073f4732787e7c32bac",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/reviewer-report-v0.1.md",
+      "sha256": "9a594247c7d991132cc80daf76c437be15ad8490e5c53b1d60fe737208d24da3",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/reviewer-steering-prompt-v0.1.txt",
+      "sha256": "3a5c3f506d715721148e649be84dc7085668d1cd7335c567c2655c41bb711765",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/reviewer-steering-report-v0.1.md",
+      "sha256": "3e3c8d8be4203081e4fdb71a36b787072349326f8bf8875471a15fd664eb250b",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/roster-approval-v0.1.txt",
+      "sha256": "3e301196e5fc0bd9bbe8552a7738287d5a9d239e32d72cabe9fa526fbfc13327",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/roster-proposal-v0.1.md",
+      "sha256": "d27561b56dbadad0d6e2de924ebf05a0a471f50cb382cad6e9094934f3a3de67",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/scout-evidence-v0.1.json",
+      "sha256": "79f4589c77404a2460e24439e9d219cd47887c9c5e3d96fc14d0b9ab80a68a30",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/scout-prompt-v0.1.txt",
+      "sha256": "ffef56febf678f9549236bd2e0d0bc38fd1e220983c00c767cc71cadbff29f57",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/scout-report-v0.1.md",
+      "sha256": "dffa9ab493b0b6866c63db02973d49526a8db2a3ca791b9934ef4d410037088d",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/secure-invocation-v0.1.txt",
+      "sha256": "745f09f1d001b073f728dd4188065ca75adc48c2fa13ea6c0f798911fbf4dd29",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/tests-final-v0.1.txt",
+      "sha256": "b2bced78c4605383aa228d5b53f81741072d2e925672593e5bb8504c00c867d8",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/tests-final-v0.2.txt",
+      "sha256": "03fd0c5f60cb37ee2568ffb9cec533274da169be41cb786b7f127dad2aecee4e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/tests-final-v0.3.txt",
+      "sha256": "349523089cab176c7a3922a44e91436c55ebcb36f141912661d9179e30484dcc",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.1/failure.md",
+      "sha256": "640ab8e3becafd15077c131aa8aaac838b7506e748cec4af0a947299f1b64844",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.1/harness-reconstructed.py",
+      "sha256": "f3f81d046dbee972287b0b808512ff603fc2760805147d715caaf3ef5f271b38",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.2/forum/README.md",
+      "sha256": "374f9f37ba7a29d84c00ccc509c07704908d1363dd53a28e452dfcae936feab5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.2/forum/events.json",
+      "sha256": "b1a77ee2c60750c8334007059fc9b0dbb96453c7a2f5ab3346cbed37d59b047e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.2/harness-exact.py",
+      "sha256": "71f91a75dae2a01f3c14b8f17be725e80b9dfeb1d5923c1131bfd5d7c6330c6e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.2/operations.jsonl",
+      "sha256": "f65b36651f56fca6c33a966e5c80f0f47ea076704f3d6db3c63b4432bb575ad4",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.2/transport-receipts.jsonl",
+      "sha256": "5ea99356b960b26fac9e6c22671c46279617ce959e8500faf4401dc8be4e59ec",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.2/verification.json",
+      "sha256": "d5a3fb1099241f258ebb8264c80904ba00496d6cb0ead780dfb990e0a0b3763e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.3/forum/README.md",
+      "sha256": "374f9f37ba7a29d84c00ccc509c07704908d1363dd53a28e452dfcae936feab5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.3/forum/events.json",
+      "sha256": "b1a77ee2c60750c8334007059fc9b0dbb96453c7a2f5ab3346cbed37d59b047e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.3/harness-exact.py",
+      "sha256": "d840c415a84ad259313a4e0905629d8dc79d4b290c0381f703e007567eb43565",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.3/operations.jsonl",
+      "sha256": "f65b36651f56fca6c33a966e5c80f0f47ea076704f3d6db3c63b4432bb575ad4",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.3/transport-receipts.jsonl",
+      "sha256": "5ea99356b960b26fac9e6c22671c46279617ce959e8500faf4401dc8be4e59ec",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.3/verification.json",
+      "sha256": "d5a3fb1099241f258ebb8264c80904ba00496d6cb0ead780dfb990e0a0b3763e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.4/forum/README.md",
+      "sha256": "c9bbe38678409ac7fd09c78c2a3693afde92b007dcb145a7ca3bf50f1047ab00",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.4/forum/events.json",
+      "sha256": "e5a4fd7cb1f14e26aba8e8d04cc1c0b795a71c89eb5962d2998d3c940408d195",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.4/operations.jsonl",
+      "sha256": "07b9821c4c7f07b5bd482c8acc995d4c603c58ee65c7898057cab472c581468c",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.4/runtime-exact.py",
+      "sha256": "a7a572f9137df1cf88251cb2cede982b4fe84b2f0b952ea540b490f9b06ffaa5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.4/transport-receipts.jsonl",
+      "sha256": "8c34088ffb05ce09f7023cda67a616686ca51016eb972dbfb041bc5ae0372c53",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.4/verification.json",
+      "sha256": "db34c65b835ef350c98b541c52160e604c4de17b7a1a0df8c57095cbdca11eb3",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.5/forum/README.md",
+      "sha256": "c9bbe38678409ac7fd09c78c2a3693afde92b007dcb145a7ca3bf50f1047ab00",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.5/forum/events.json",
+      "sha256": "e5a4fd7cb1f14e26aba8e8d04cc1c0b795a71c89eb5962d2998d3c940408d195",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.5/operations.jsonl",
+      "sha256": "07b9821c4c7f07b5bd482c8acc995d4c603c58ee65c7898057cab472c581468c",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.5/transport-receipts.jsonl",
+      "sha256": "8c34088ffb05ce09f7023cda67a616686ca51016eb972dbfb041bc5ae0372c53",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/transport-check-v0.5/verification.json",
+      "sha256": "db34c65b835ef350c98b541c52160e604c4de17b7a1a0df8c57095cbdca11eb3",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "process/chamber00/user-request-v0.1.txt",
+      "sha256": "c8b5a007fccc95e4b3e65374521951e716f472a4c69c3b792e12ed99d2249b5d",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "prompts/chamber-dispatch.md",
+      "sha256": "07563f8cb231f54197e02eee2328ef690ab7be6c43114e32e26e0e4b4e6be3c3",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "scripts/chamber_forum.py",
+      "sha256": "e40ccf790c7c37bef5eb8ca56b1a97a1589752d7d24239ce05b0a39f2df41905",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "scripts/chamber_runtime.py",
+      "sha256": "4c2b5abc832e8459994d3fd9137fcb14f6392c76707c070603a1b3d43a832d8c",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "scripts/chamber_verify.py",
+      "sha256": "30e6d6a69e5b8419c9c48597a8111ea042f2adb22c2ee36ca7ef865d59b9ce23",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "scripts/chamber_worker.py",
+      "sha256": "9ed5ce029d867b48e771cabc203030aad3b5f9959a77612e78e5fe8fb0dbc241",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "templates/chamber-case.md",
+      "sha256": "46bb02ba760cf90d6381524c76479ade7ab0c0aadc6abdf1f450058ee3a5a2df",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "tests/test_chamber_forum.py",
+      "sha256": "513a05696588003388f6b5b7a509b0e1451bb8fcf6e0081146dbb59ef35f450f",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "tests/test_chamber_runtime.py",
+      "sha256": "5838a6d0092f1022e72d48481d03ded0f856d13aa8a38ef732f1401c91cefba9",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "tests/test_chamber_security_review.py",
+      "sha256": "8bc591394728e1e1ff4e574d3913f28fc3b693abe87d7e5957e28538b9c7523b",
+      "encoding": "utf-8"
+    }
+  ]
+}

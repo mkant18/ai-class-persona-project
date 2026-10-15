@@ -1,12 +1,13 @@
-# Fresh chamber stage dispatch v0.1
+# Fresh chamber stage dispatch v0.2
 
-Coordinator: save the fully substituted exact prompt before spawning with fork_turns="none". No unresolved placeholders. Exactly one card per worker. Dispatch only after authorized prior artifacts are saved and filing/freshness gates checked. This template supplies no credentials and grants no tools.
+Coordinator: save the fully substituted exact prompt before dispatching a fresh isolated context. No unresolved placeholders. Exactly one card per worker. Dispatch only after actual runner enforcement and adversarial receipts pass, authorized prior artifacts are saved, and filing/freshness gates are checked. Shared-workspace subagents with fork_turns="none" are insufficient. This template supplies no credentials and grants no tools. See docs/chamber-runtime.md; secure execution currently remains blocked.
 
 ---
 
 Case ID / protocol version: [IDs]
 Identity / card version: [justice or clerk ID; exactly one complete card]
 Role / chamber / stage: [justice or independent clerk; owner; initial, clerk note, memorandum, argument round, ballot, or brief]
+Central public hearing: MAIN_Chamber; private chamber access remains limited to the assigned owner.
 Michael's complete public question: [identical frozen question]
 Assignment and required output: [phase task, including clerk specialty if applicable]
 Common evidence: [complete frozen packet and admitted supplements, IDs, versions, excerpts, provenance and read limits]

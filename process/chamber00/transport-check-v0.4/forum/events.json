@@ -1,0 +1,419 @@
+{
+  "mode": "instruction-only protocol",
+  "phase": "closed",
+  "roster": [
+    "fixture-a",
+    "fixture-b",
+    "fixture-c"
+  ],
+  "clerks": {
+    "fixture-a-oppose": "fixture-a",
+    "fixture-a-support": "fixture-a",
+    "fixture-b-oppose": "fixture-b",
+    "fixture-b-support": "fixture-b",
+    "fixture-c-oppose": "fixture-c",
+    "fixture-c-support": "fixture-c"
+  },
+  "events": [
+    {
+      "id": 1,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "initial",
+      "round": 1,
+      "kind": "question",
+      "body": "SYNTHETIC SOFTWARE FIXTURE: choose fixture answer x or y; no research conclusion."
+    },
+    {
+      "id": 2,
+      "actor": "fixture-a",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "SYNTHETIC fixture-a. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 3,
+      "actor": "fixture-b",
+      "channel": "fixture-b",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "SYNTHETIC fixture-b. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 4,
+      "actor": "fixture-c",
+      "channel": "fixture-c",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "SYNTHETIC fixture-c. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 5,
+      "actor": "fixture-a-support",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "SYNTHETIC fixture-a-support. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 6,
+      "actor": "fixture-a-oppose",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "SYNTHETIC fixture-a-oppose. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 7,
+      "actor": "fixture-b-support",
+      "channel": "fixture-b",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "SYNTHETIC fixture-b-support. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 8,
+      "actor": "fixture-b-oppose",
+      "channel": "fixture-b",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "SYNTHETIC fixture-b-oppose. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 9,
+      "actor": "fixture-c-support",
+      "channel": "fixture-c",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "SYNTHETIC fixture-c-support. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 10,
+      "actor": "fixture-c-oppose",
+      "channel": "fixture-c",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "SYNTHETIC fixture-c-oppose. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 11,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "phase",
+      "body": "memorandum"
+    },
+    {
+      "id": 12,
+      "actor": "fixture-a",
+      "channel": "fixture-a",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "memorandum",
+      "body": "SYNTHETIC memorandum fixture-a. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 13,
+      "actor": "fixture-b",
+      "channel": "fixture-b",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "memorandum",
+      "body": "SYNTHETIC memorandum fixture-b. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 14,
+      "actor": "fixture-c",
+      "channel": "fixture-c",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "memorandum",
+      "body": "SYNTHETIC memorandum fixture-c. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 15,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "phase",
+      "body": "argument"
+    },
+    {
+      "id": 16,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "evidence-supplement",
+      "body": {
+        "id": "synthetic-s1",
+        "text": "SYNTHETIC shared evidence; no external source."
+      }
+    },
+    {
+      "id": 17,
+      "actor": "fixture-a",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "candidate",
+      "body": {
+        "id": "x",
+        "answer": "SYNTHETIC operative answer x"
+      }
+    },
+    {
+      "id": 18,
+      "actor": "fixture-a",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "argument",
+      "body": "SYNTHETIC round 1 fixture-a. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 19,
+      "actor": "fixture-b",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "candidate",
+      "body": {
+        "id": "y",
+        "answer": "SYNTHETIC operative answer y"
+      }
+    },
+    {
+      "id": 20,
+      "actor": "fixture-b",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "argument",
+      "body": "SYNTHETIC round 1 fixture-b. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 21,
+      "actor": "fixture-c",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "argument",
+      "body": "SYNTHETIC round 1 fixture-c. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 22,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 2,
+      "kind": "phase",
+      "body": "argument"
+    },
+    {
+      "id": 23,
+      "actor": "fixture-a",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 2,
+      "kind": "argument",
+      "body": "SYNTHETIC round 2 fixture-a. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 24,
+      "actor": "fixture-b",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 2,
+      "kind": "argument",
+      "body": "SYNTHETIC round 2 fixture-b. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 25,
+      "actor": "fixture-c",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 2,
+      "kind": "argument",
+      "body": "SYNTHETIC round 2 fixture-c. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 26,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 3,
+      "kind": "phase",
+      "body": "argument"
+    },
+    {
+      "id": 27,
+      "actor": "fixture-a",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 3,
+      "kind": "argument",
+      "body": "SYNTHETIC round 3 fixture-a. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 28,
+      "actor": "fixture-b",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 3,
+      "kind": "argument",
+      "body": "SYNTHETIC round 3 fixture-b. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 29,
+      "actor": "fixture-c",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 3,
+      "kind": "argument",
+      "body": "SYNTHETIC round 3 fixture-c. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+    },
+    {
+      "id": 30,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "ballot",
+      "round": 3,
+      "kind": "phase",
+      "body": "ballot"
+    },
+    {
+      "id": 31,
+      "actor": "fixture-a",
+      "channel": "fixture-a",
+      "phase": "ballot",
+      "round": 3,
+      "kind": "ballot",
+      "body": {
+        "answer": "x",
+        "rationale": "SYNTHETIC ballot a. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation.",
+        "nomination": "fixture-a"
+      }
+    },
+    {
+      "id": 32,
+      "actor": "fixture-b",
+      "channel": "fixture-b",
+      "phase": "ballot",
+      "round": 3,
+      "kind": "ballot",
+      "body": {
+        "answer": "x",
+        "rationale": "SYNTHETIC ballot b. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation.",
+        "nomination": "fixture-a"
+      }
+    },
+    {
+      "id": 33,
+      "actor": "fixture-c",
+      "channel": "fixture-c",
+      "phase": "ballot",
+      "round": 3,
+      "kind": "ballot",
+      "body": {
+        "answer": "y",
+        "rationale": "SYNTHETIC ballot c. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation.",
+        "nomination": "fixture-c"
+      }
+    },
+    {
+      "id": 34,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "briefs",
+      "round": 3,
+      "kind": "tally",
+      "body": {
+        "answer": "x",
+        "author": "fixture-a",
+        "counts": {
+          "x": 2,
+          "y": 1
+        },
+        "denominator": 3,
+        "nominations": {
+          "fixture-a": 2
+        },
+        "ballots": {
+          "fixture-a": {
+            "answer": "x",
+            "rationale": "SYNTHETIC ballot a. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation.",
+            "nomination": "fixture-a"
+          },
+          "fixture-b": {
+            "answer": "x",
+            "rationale": "SYNTHETIC ballot b. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation.",
+            "nomination": "fixture-a"
+          },
+          "fixture-c": {
+            "answer": "y",
+            "rationale": "SYNTHETIC ballot c. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation.",
+            "nomination": "fixture-c"
+          }
+        }
+      }
+    },
+    {
+      "id": 35,
+      "actor": "fixture-a",
+      "channel": "MAIN_Chamber",
+      "phase": "briefs",
+      "round": 3,
+      "kind": "brief",
+      "body": {
+        "kind": "winning",
+        "text": "SYNTHETIC winning fixture-a. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+      }
+    },
+    {
+      "id": 36,
+      "actor": "fixture-b",
+      "channel": "MAIN_Chamber",
+      "phase": "briefs",
+      "round": 3,
+      "kind": "brief",
+      "body": {
+        "kind": "concurrence",
+        "text": "SYNTHETIC concurrence fixture-b. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+      }
+    },
+    {
+      "id": 37,
+      "actor": "fixture-c",
+      "channel": "MAIN_Chamber",
+      "phase": "briefs",
+      "round": 3,
+      "kind": "brief",
+      "body": {
+        "kind": "dissent",
+        "text": "SYNTHETIC dissent fixture-c. Position: fixture choice. Mechanism: scripted transition. Strongest objection: no model exercised. Evidence limits: protocol fixture only. Methods: deterministic coordinator test; no persona or enforced isolation."
+      }
+    },
+    {
+      "id": 38,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "closed",
+      "round": 3,
+      "kind": "phase",
+      "body": "closed; filing receipts still required"
+    }
+  ]
+}

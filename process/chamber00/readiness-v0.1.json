@@ -1,0 +1,36 @@
+{
+  "id": "chamber00",
+  "kind": "infrastructure preparation and synthetic software verification",
+  "real_first_case_id": "chamber01",
+  "central_chamber": "MAIN_Chamber",
+  "michael_question": null,
+  "michael_task": null,
+  "michael_answer_form": null,
+  "roster_adopted": true,
+  "adoption_record": "personas/roster-adoption-2026-10-15.md",
+  "michael_adoption_words": "I accept the roster proposal.",
+  "persona_cards_modified": false,
+  "secure_execution": "blocked",
+  "isolated_model_end_to_end": "not run",
+  "protocol_transport_fixture": "passed; not a persona discussion",
+  "unit_tests": {"passed": 32, "failed": 0},
+  "model_dispatch_selection": {
+    "scout": "gpt-6-luna",
+    "builder": "gpt-6-sol",
+    "reviewer": "gpt-6.1-sol",
+    "fork_turns": "none",
+    "spawn_results": "all accepted; canonical task names returned",
+    "served_model_attestation": "not exposed"
+  },
+  "blockers": [
+    "No implemented or verified worker filesystem/process/memory isolation boundary",
+    "Docker Linux engine service unavailable in probe",
+    "Tested WSL network namespace creation denied; Bubblewrap payload did not launch",
+    "Tested Codex Windows command sandbox could read host repository AGENTS.md",
+    "No demonstrated constrained model gateway or external authenticated runner identity binding",
+    "Actual hostile-worker capability denial tests and isolated synthetic model case not run"
+  ],
+  "next_inputs": ["First-case question/task/answer form deferred to follow-up session by Michael"],
+  "behavioral_calibration": "pending targeted case calibration",
+  "author": "Michael alone; synthesis and conclusions remain his"
+}

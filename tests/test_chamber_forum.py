@@ -24,7 +24,7 @@ class ChamberTests(unittest.TestCase):
         self.f.candidate(self.keys["b"], "no", "Exact answer no")
         for index in range(2):
             for j in self.f.roster:
-                self.f.post(self.keys[j], "public", "argument", "argument " + j)
+                self.f.post(self.keys[j], "MAIN_Chamber", "argument", "argument " + j)
             if not complete and index == 0:
                 return
             self.f.advance(self.admin)
@@ -41,7 +41,7 @@ class ChamberTests(unittest.TestCase):
         with self.assertRaises(PermissionError):
             self.f.post(self.keys["a"], "b", "initial", "leak")
         with self.assertRaises(PermissionError):
-            self.f.post(self.keys["a-clerk"], "public", "argument", "leak")
+            self.f.post(self.keys["a-clerk"], "MAIN_Chamber", "argument", "leak")
         self.f.post(self.keys["a-clerk"], "a", "clerk-note", "secret clerk note")
         self.f.post(self.keys["a"], "a", "initial", "secret initial")
         self.assertEqual([e["kind"] for e in self.f.read(self.keys["b"])], ["question"])
@@ -60,7 +60,7 @@ class ChamberTests(unittest.TestCase):
         self.assertEqual(sum(e["kind"] == "argument" for e in self.f.read(self.keys["b"])), 1)
         self.f.advance(self.admin)
         self.assertEqual(sum(e["kind"] == "argument" for e in self.f.read(self.keys["b"])), 3)
-        self.f.post(self.keys["a"], "public", "argument", "new argument")
+        self.f.post(self.keys["a"], "MAIN_Chamber", "argument", "new argument")
         self.assertEqual(sum(e["kind"] == "argument" for e in self.f.read(self.keys["b"])), 3)
 
     def test_ballots_sealed_majority_author_and_briefs(self):
@@ -109,6 +109,33 @@ class ChamberTests(unittest.TestCase):
         self.assertEqual(self.f.phase, "deadlocked")
         with self.assertRaises(PermissionError):
             self.f.brief(self.keys["a"], "winning", "invented winner")
+
+    def test_shared_supplement_requires_equal_response_opportunity(self):
+        with self.assertRaises(PermissionError):
+            self.f.supplement(self.admin, "s1", "premature")
+        for j in self.f.roster:
+            self.f.post(self.keys[j], j, "initial", "initial")
+            self.f.post(self.keys[j + "-clerk"], j, "clerk-note", "note")
+        self.f.advance(self.admin)
+        for j in self.f.roster:
+            self.f.post(self.keys[j], j, "memorandum", "memorandum")
+        self.f.advance(self.admin)
+        with self.assertRaises(PermissionError):
+            self.f.supplement(self.keys["a"], "s1", "worker cannot admit evidence")
+        self.f.supplement(self.admin, "s1", "SYNTHETIC shared source and read scope")
+        copies = [[e for e in self.f.read(self.keys[j]) if e["kind"] == "evidence-supplement"]
+                  for j in self.f.roster]
+        self.assertEqual(copies[0], copies[1])
+        self.assertEqual(copies[1], copies[2])
+        self.f.post(self.keys["a"], "MAIN_Chamber", "argument", "response started")
+        with self.assertRaises(PermissionError):
+            self.f.supplement(self.admin, "s2", "mid-round change")
+        for j in ("b", "c"):
+            self.f.post(self.keys[j], "MAIN_Chamber", "argument", "response")
+        self.f.advance(self.admin)
+        with self.assertRaises(PermissionError):
+            self.f.supplement(self.admin, "s1", "replace earlier evidence")
+        self.f.supplement(self.admin, "s2", "next common evidence version")
 
 
 if __name__ == "__main__":

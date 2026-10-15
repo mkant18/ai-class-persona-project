@@ -1,6 +1,6 @@
 # Compare the nine composites
 
-Nine different decision lenses, all **proposed and unadopted**. The comparison below reproduces each baseline card’s currency and reversal rule; it adds no ranking, research or adopted position.
+Nine different decision lenses. Michael accepted their unmodified v0.1 cards as the roster on 2026-10-15; see [exact adoption record](roster-adoption-2026-10-15.md). The comparison below reproduces each baseline card’s currency and reversal rule; it adds no ranking or new research. Baseline files retain their historical proposed status text. Behavioral calibration and secure execution remain pending.
 
 | Persona | What it values | What would change its position |
 | --- | --- | --- |

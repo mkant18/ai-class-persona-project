@@ -1,9 +1,10 @@
 # Table of contents
 
 * [Persona library](README.md)
+* [Michael's nine-persona roster adoption](roster-adoption-2026-10-15.md)
 * [Compare the nine composites](compare.md)
 * [Inside a persona](reading-guide.md)
-* [Nine proposed composites](nine-composites/README.md)
+* [Nine composite baselines](nine-composites/README.md)
   * [Builders](nine-composites/builders/README.md)
     * [Dispatch card](nine-composites/builders/card-v0.1.md)
     * [Deep dossier](nine-composites/builders/dossier-v0.1.md)

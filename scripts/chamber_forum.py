@@ -8,6 +8,9 @@ from collections import Counter
 from pathlib import Path
 
 
+MAIN_CHAMBER = "MAIN_Chamber"
+
+
 class Forum:
     def __init__(self, roster, clerks, question, *, mode="secure", rounds=3):
         if mode != "protocol":
@@ -29,7 +32,7 @@ class Forum:
         self._identities[self.coordinator] = "coordinator"
         self.events, self.answers, self.ballots, self.approvals, self.briefs = [], {}, {}, {}, {}
         self.result = None
-        self._event("coordinator", "public", "question", question)
+        self._event("coordinator", MAIN_CHAMBER, "question", question)
 
     @staticmethod
     def _text(value):
@@ -58,8 +61,8 @@ class Forum:
         actor = self._actor(credential)
         self._text(body)
         if actor == "coordinator":
-            if channel != "public" or kind != "notice":
-                raise PermissionError("Coordinator may post public procedural notices only")
+            if channel != MAIN_CHAMBER or kind != "notice":
+                raise PermissionError("Coordinator may post MAIN_Chamber procedural notices only")
         else:
             owner = self._owner(actor)
             if kind == "research-request":
@@ -67,7 +70,7 @@ class Forum:
             else:
                 expected = {"initial": "clerk-note" if actor in self.clerks else "initial",
                             "memorandum": "memorandum", "argument": "argument"}.get(self.phase)
-                allowed = kind == expected and channel == ("public" if self.phase == "argument" else owner)
+                allowed = kind == expected and channel == (MAIN_CHAMBER if self.phase == "argument" else owner)
                 if self.phase != "initial" and actor in self.clerks:
                     allowed = False
                 if any(e["actor"] == actor and e["kind"] == kind and e["phase"] == self.phase
@@ -82,8 +85,9 @@ class Forum:
         visible = []
         for e in self.events:
             allow = actor == "coordinator" or e["actor"] == actor
-            if e["channel"] == "public":
-                allow |= not (e["kind"] == "argument" and self.phase == "argument" and e["round"] == self.round)
+            if e["channel"] == MAIN_CHAMBER:
+                allow |= not (e["kind"] in {"argument", "candidate"} and self.phase == "argument"
+                              and e["round"] == self.round)
             elif actor in self.roster:
                 allow |= e["channel"] == actor and self.phase != "initial"
                 allow |= self.phase in {"argument", "ballot", "briefs", "closed", "deadlocked"} and e["kind"] in {"initial", "clerk-note", "memorandum"}
@@ -111,7 +115,7 @@ class Forum:
         if self.phase == "argument" and next_phase == "argument":
             self.round += 1
         self.phase = next_phase
-        self._event("coordinator", "public", "phase", self.phase)
+        self._event("coordinator", MAIN_CHAMBER, "phase", self.phase)
 
     def candidate(self, credential, answer_id, body):
         actor = self._actor(credential)
@@ -121,7 +125,20 @@ class Forum:
                 or answer_id in self.answers):
             raise PermissionError("Only justices register unique answers during argument")
         self.answers[answer_id] = body
-        self._event(actor, "public", "candidate", dict(id=answer_id, answer=body))
+        self._event(actor, MAIN_CHAMBER, "candidate", dict(id=answer_id, answer=body))
+
+    def supplement(self, credential, supplement_id, body):
+        self._admin(credential)
+        self._text(body)
+        if (self.phase != "argument" or not isinstance(supplement_id, str)
+                or not re.fullmatch(r"[a-z][a-z0-9-]{0,63}", supplement_id)
+                or any(e["kind"] == "evidence-supplement" and e["body"]["id"] == supplement_id
+                       for e in self.events)
+                or any(e["phase"] == "argument" and e["round"] == self.round
+                       and e["kind"] in {"argument", "candidate"} for e in self.events)):
+            raise PermissionError("Unique shared evidence only before an argument round starts")
+        return self._event("coordinator", MAIN_CHAMBER, "evidence-supplement",
+                           dict(id=supplement_id, text=body))
 
     def approve_abstention(self, credential, actor, decision):
         self._admin(credential)
@@ -129,7 +146,7 @@ class Forum:
         if actor not in self.roster or self.phase != "ballot" or actor in self.ballots:
             raise ValueError("Approve before ballot; reference Michael's public decision")
         self.approvals[actor] = decision
-        self._event("coordinator", "public", "abstention-approval", dict(actor=actor, decision=decision))
+        self._event("coordinator", MAIN_CHAMBER, "abstention-approval", dict(actor=actor, decision=decision))
 
     def vote(self, credential, answer, rationale, nomination=None):
         actor = self._actor(credential)
@@ -158,7 +175,7 @@ class Forum:
         self.result = dict(answer=winner, author=author, counts=dict(counts), denominator=len(self.roster),
                            nominations=dict(nominations), ballots=self.ballots)
         self.phase = "briefs" if winner else "deadlocked"
-        self._event("coordinator", "public", "tally", self.result)
+        self._event("coordinator", MAIN_CHAMBER, "tally", self.result)
         return json.loads(json.dumps(self.result))
 
     def brief(self, credential, kind, body):
@@ -173,10 +190,10 @@ class Forum:
         if kind not in expected or (actor != author and author not in self.briefs):
             raise ValueError("Winning author briefs first; separate brief must match ballot")
         self.briefs[actor] = kind
-        self._event(actor, "public", "brief", dict(kind=kind, text=body))
+        self._event(actor, MAIN_CHAMBER, "brief", dict(kind=kind, text=body))
         if set(self.briefs) == set(self.roster):
             self.phase = "closed"
-            self._event("coordinator", "public", "phase", "closed; filing receipts still required")
+            self._event("coordinator", MAIN_CHAMBER, "phase", "closed; filing receipts still required")
 
     def export(self, credential, directory):
         self._admin(credential)

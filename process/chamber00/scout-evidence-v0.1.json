@@ -1,0 +1,113 @@
+{
+  "record_id": "chamber00-scout-v0.1",
+  "scope": "Read-only host and repository reconnaissance; synthetic infrastructure only",
+  "host": {
+    "platform_python": "Windows-11-10.0.26300-SP0",
+    "product_name_reported_by_Get_ComputerInfo": "Windows 10 Pro",
+    "python": "C:\\Python314\\python.exe",
+    "node": "C:\\Program Files\\nodejs\\node.exe",
+    "docker_cli": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe",
+    "wsl_cli": "C:\\WINDOWS\\system32\\wsl.exe",
+    "git": "C:\\Program Files\\Git\\cmd\\git.exe"
+  },
+  "receipts": [
+    {
+      "command": "Get-ComputerInfo | Select WindowsProductName,WindowsVersion,OsBuildNumber",
+      "observed": "Windows 10 Pro; version 2009; build 26300. Python platform independently reports Windows-11-10.0.26300-SP0."
+    },
+    {
+      "command": "Get-Command python,py,node,docker,wsl,WindowsSandbox,vsock,git -ErrorAction SilentlyContinue | Select Name,Source",
+      "observed": "python, py, node, docker, wsl, git resolved; WindowsSandbox and vsock did not resolve."
+    },
+    {
+      "command": "docker info --format '{{.ServerVersion}}'",
+      "observed": "Failed: cannot connect to npipe:////./pipe/dockerDesktopLinuxEngine; named pipe not found. Docker CLI available; daemon not available."
+    },
+    {
+      "command": "wsl --list --quiet",
+      "observed": "Ubuntu and docker-desktop listed. This proves registered distributions only; no worker sandbox or access denial was exercised."
+    },
+    {
+      "command": "Get-WindowsOptionalFeature -Online -FeatureName Containers-DisposableClientVM",
+      "observed": "Failed: operation requires elevation. Windows Sandbox feature state unknown."
+    },
+    {
+      "command": "Get-AppxPackage Microsoft.WindowsSandbox",
+      "observed": "No package returned. Not proof of feature absence."
+    },
+    {
+      "command": "Get-Command New-AppContainerProfile,CheckNetIsolation,Get-AppxPackage,Get-VM -ErrorAction SilentlyContinue | Select Name,Source",
+      "observed": "CheckNetIsolation.exe, Get-AppxPackage and Get-VM available; New-AppContainerProfile not found."
+    },
+    {
+      "command": "Get-VM | Select -First 5 Name,State",
+      "observed": "No VM rows returned."
+    },
+    {
+      "command": "git rev-parse HEAD",
+      "observed": "310a443eb26f9081fa9e6f49e2b4ac12502d9951"
+    },
+    {
+      "command": "python -c \"import os,platform,sys; print(platform.platform()); print(sys.executable); print('isolated', hasattr(os,'unshare'))\"",
+      "observed": "Windows-11-10.0.26300-SP0; C:\\Python314\\python.exe; isolated False."
+    }
+  ],
+  "repository_observations": {
+    "broker": "scripts/chamber_forum.py: module docstring says coordinator-only broker with no network service or worker sandbox. Forum.__init__ rejects mode other than protocol with RuntimeError('Secure runner isolation unavailable; secure cases are blocked'). Protocol credentials are generated and retained in the in-process Forum object; there is no authenticated runner-session binding or persistence transport in this implementation.",
+    "policy": "docs/chambers.md explicitly says desktop subagents share tools/workspace, do not qualify for secure worker isolation, and secure start fails closed. prompts/chamber-dispatch.md grants no tools by instruction; this is not enforcement.",
+    "git_status_at_inspection": "?? .skillopt-sleep/ and ?? process/chamber00/; these are pre-existing shared-worktree untracked paths and were not modified by scout outside assigned report files."
+  },
+  "enforcement_assessment": {
+    "separate_filesystem_and_memory": "Not demonstrated. WSL/Docker/VM presence did not yield a live isolated execution path.",
+    "deny_host_repository_shell_browser_network_archives": "Not demonstrated. No worker sandbox or capability-denial receipt exists.",
+    "identity_bound_broker_only_transport": "Not implemented/observed. Current broker is an in-process Python object; no worker-facing authenticated transport or binding to runtime identity was found.",
+    "direct_peer_messaging_denial": "Not demonstrated. Project instructions prohibit it, but shared-workspace agent runtime capability remains available.",
+    "model_gateway": "This agent invocation exposed no model/runtime metadata or configurable gateway in its available context. Successful dispatch only proves this agent ran; it does not identify model family or show Luna support.",
+    "WSL2": "Not suitable as observed: unshare network namespace creation denied; bwrap launch could not start due missing executable target; process identity belongs to sudo and docker groups; no docker socket. No filesystem isolation or model execution boundary was demonstrated.",
+    "Codex CLI sandbox": "codex-cli 0.146.0 Windows restricted-token command sandbox is available, but a harmless command inside it successfully read repository AGENTS.md. It does not meet required host-repository denial as currently invoked and is a command sandbox, not evidence of isolated model memory/context."
+  },
+  "blockers": [
+    "Docker daemon unavailable; need a reachable managed daemon or approved isolated runtime.",
+    "Windows Sandbox availability unresolved because feature query requires elevation; no isolated worker launch or denial tests performed.",
+    "No demonstrated AppContainer profile creation/launch workflow, identity-bound broker transport, durable authenticated event capture, or network denial.",
+    "Model/gateway configuration and supported Luna model are not visible in this agent session; coordinator must use dispatch/runtime metadata from its successful model selection.",
+    "No actual adversarial probes were run against workers because no worker runtime exists; no security claim can be made from this reconnaissance.",
+    "WSL Ubuntu cannot create a network namespace for this user; bwrap launch was not operational, and WSL user belongs to sudo/docker groups.",
+    "Codex CLI restricted-token sandbox allowed reading the host repository in the probe; its current default configuration fails required host filesystem denial."
+  ],
+  "limitations": "Read-only reconnaissance. No software installed, global security changed, worker launched, secrets read, or external destination contacted. Windows feature query elevation blocked. Host/version strings conflict; Python identifies Windows 11 build 26300 while ComputerInfo labels product Windows 10 Pro. Additional probes: WSL namespace and bwrap launch attempts were non-destructive and failed; Codex sandbox probe read only the repository instruction file to test host-read denial. Environment variable names only were enumerated; no values or auth files were read.",
+  "supplemental_receipts": [
+    {
+      "command": "wsl -d Ubuntu -- /bin/ls -l /usr/bin/true /bin/true /usr/bin/bwrap /usr/bin/unshare /usr/bin/timeout",
+      "observed": "Ubuntu WSL2 kernel 6.18.33.2-microsoft-standard-WSL2; bwrap and unshare binaries exist. /usr/bin/true and /bin/true symlink to gnutrue; sandbox launch using these binaries failed execvp No such file or directory."
+    },
+    {
+      "command": "wsl -d Ubuntu -- /usr/bin/unshare --net /usr/bin/id",
+      "observed": "unshare failed: Operation not permitted; network namespace creation unavailable to this WSL user."
+    },
+    {
+      "command": "wsl -d Ubuntu -- /usr/bin/bwrap --unshare-net --ro-bind /usr /usr --proc /proc --dev /dev /usr/bin/id",
+      "observed": "bwrap failed execvp /usr/bin/id: No such file or directory; isolated launch not demonstrated."
+    },
+    {
+      "command": "wsl -d Ubuntu -- id; wsl -d Ubuntu -- groups; ls -l /var/run/docker.sock",
+      "observed": "uid 1000 micha, member of sudo and docker groups; /var/run/docker.sock absent. This identity is privileged for a future shared worker and must not be reused as if isolated."
+    },
+    {
+      "command": "codex --version; codex --help; codex sandbox --help",
+      "observed": "codex-cli 0.146.0 at C:\\Users\\micha\\AppData\\Roaming\\npm\\codex.ps1. Help advertises exec and a Windows restricted-token command sandbox; no evidence of separate model context or gateway identity transport."
+    },
+    {
+      "command": "codex sandbox cmd.exe /c \"echo codex-sandbox-ok\"",
+      "observed": "Printed codex-sandbox-ok; simple command runs."
+    },
+    {
+      "command": "codex sandbox cmd.exe /c \"type M:\\Coding_Projects\\ai_ap_outcomes\\AGENTS.md\"",
+      "observed": "Successfully printed first lines of host repository AGENTS.md. Therefore default Codex command sandbox did not deny host repository reads in this test."
+    },
+    {
+      "command": "PowerShell enumerate environment variable names matching OPENAI|CODEX|MODEL|GATEWAY|API|TOKEN|KEY (names only)",
+      "observed": "Names included CODEX_* app/session metadata; no OPENAI_API_KEY, model/gateway/API/token/key variable names appeared. Values were never read or printed."
+    }
+  ]
+}

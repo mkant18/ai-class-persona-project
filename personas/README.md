@@ -1,8 +1,8 @@
 # Persona library
 
-Deep homes for nine proposed composites, two historical placeholders and sixteen unselected candidate lenses. Michael owns adoption, synthesis and conclusions.
+Deep homes for nine composites, two historical placeholders and sixteen unselected candidate lenses. Michael owns adoption, synthesis and conclusions.
 
-> **Review status:** nine proposed composites; sixteen unselected candidate lenses; two historical placeholders. Michael has not adopted a roster through this documentation.
+> **Current decision:** Michael accepted the nine-persona roster and unmodified v0.1 cards on 2026-10-15. See [exact adoption record](roster-adoption-2026-10-15.md). Behavioral calibration and secure execution remain pending. Sixteen candidate lenses remain unselected; two placeholders remain historical. Original baseline cards preserve their earlier proposed status text.
 
 **[Compare the nine composites](compare.md)** · **[Inside a persona](reading-guide.md)**
 

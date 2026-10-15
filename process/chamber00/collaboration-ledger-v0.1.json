@@ -1,0 +1,84 @@
+{
+  "version": "0.1",
+  "date": "2026-10-15",
+  "base": "310a443eb26f9081fa9e6f49e2b4ac12502d9951",
+  "dispatches": [
+    {
+      "role": "scout",
+      "prompt": "Implementation collaboration for Michael's AI class persona project at M:\\Coding_Projects\\ai_ap_outcomes. You are an implementation collaborator, not a chamber participant. You share this checkout with coordinator and other agents: preserve others' edits; do not revert or change outside your ownership. Base commit 310a443eb26f9081fa9e6f49e2b4ac12502d9951; origin fetched and main current 2026-10-15. Read applicable AGENTS.md, docs/gitbook-metadata.md, docs/chambers.md, docs/notion-process.md, prompts/chamber-dispatch.md and current code. Coordinator handles publication and Notion/GitBook filing; do not publish or contact external recipients. No real case or persona adoption; synthetic fixtures only. No credentials in prompts, logs or artifacts. Do not claim security from prompts, booleans, shared-workspace agents or unit tests. Return exact findings and Methods filing handoff: files changed, commands and observations, limitations, model/runtime, failures. Save your final complete output at your assigned report path.\nRole SCOUT. Own only process/chamber00/scout-report-v0.1.md and process/chamber00/scout-evidence-v0.1.json. Inspect actual host OS isolation mechanisms, available runtimes (Docker/WSL/Windows sandbox/AppContainer or comparable), model invocation/gateway, relevant project code. Probe non-destructively; never print environment secret values or credential files. Determine what can actually enforce inaccessible worker filesystems/memory, no host repo/shell/network/archives/peer messaging, identity-bound broker transport. Report executable paths, observed command receipts, exact missing prerequisites, and distinguish model availability from isolation. Send useful findings to coordinator and builder promptly. Do not install host software or alter global security. Independently check supported Luna model via your successful dispatch/runtime facts; do not silently substitute. Need actual enforcement, not proposals alone.",
+      "model": "gpt-6-luna",
+      "fork_turns": "none",
+      "task_name": "/root/scout",
+      "result": "accepted; served-model identity not exposed"
+    },
+    {
+      "role": "builder",
+      "prompt": "Implementation collaboration for Michael's AI class persona project at M:\\Coding_Projects\\ai_ap_outcomes. You are an implementation collaborator, not a chamber participant. You share this checkout with coordinator and other agents: preserve others' edits; do not revert or change outside your ownership. Base commit 310a443eb26f9081fa9e6f49e2b4ac12502d9951; origin fetched and main current 2026-10-15. Read applicable AGENTS.md, docs/gitbook-metadata.md, docs/chambers.md, docs/notion-process.md, prompts/chamber-dispatch.md and current code. Coordinator handles publication and Notion/GitBook filing; do not publish or contact external recipients. No real case or persona adoption; synthetic fixtures only. No credentials in prompts, logs or artifacts. Do not claim security from prompts, booleans, shared-workspace agents or unit tests. Return exact findings and Methods filing handoff: files changed, commands and observations, limitations, model/runtime, failures. Save your final complete output at your assigned report path.\nRole BUILDER. Own scripts/chamber_runtime.py, scripts/chamber_worker.py, tests/test_chamber_runtime.py and process/chamber00/builder-report-v0.1.md only. Coordinate interfaces with coordinator (owns scripts/chamber_forum.py and its tests) and scout. Implement smallest enforceable isolated worker runtime and authenticated broker transport host actually supports, durable accepted/rejected event storage with crash recovery/idempotency and safe exact artifact capture. Never trust supplied actor identity; bind credentials to runner sessions; coordinator credentials inaccessible. Preserve full chamber protocol via existing Forum API. Secure mode must remain fail-closed unless actual OS/capability and model gateway enforcement passes adversarial checks. If required host/model isolation unavailable, implement useful durable broker and recovery plus explicit runtime preflight/blocked invocation; do not invent fake isolation or weaken gate. Use stdlib/existing deps. Need meaningful tests incl rejected attempts, credential redaction, crash consistency. Before coding inspect host evidence with scout; continue durable broker work independently. Share proposed interface promptly; do not edit coordinator's files.",
+      "model": "gpt-6-sol",
+      "fork_turns": "none",
+      "task_name": "/root/builder",
+      "result": "accepted; served-model identity not exposed"
+    },
+    {
+      "role": "reviewer",
+      "prompt": "Implementation collaboration for Michael's AI class persona project at M:\\Coding_Projects\\ai_ap_outcomes. You are an implementation collaborator, not a chamber participant. You share this checkout with coordinator and other agents: preserve others' edits; do not revert or change outside your ownership. Base commit 310a443eb26f9081fa9e6f49e2b4ac12502d9951; origin fetched and main current 2026-10-15. Read applicable AGENTS.md, docs/gitbook-metadata.md, docs/chambers.md, docs/notion-process.md, prompts/chamber-dispatch.md and current code. Coordinator handles publication and Notion/GitBook filing; do not publish or contact external recipients. No real case or persona adoption; synthetic fixtures only. No credentials in prompts, logs or artifacts. Do not claim security from prompts, booleans, shared-workspace agents or unit tests. Return exact findings and Methods filing handoff: files changed, commands and observations, limitations, model/runtime, failures. Save your final complete output at your assigned report path.\nRole REVIEWER. Own only process/chamber00/reviewer-report-v0.1.md and tests/test_chamber_security_review.py. Independently review protocol/design/current implementation for identity spoofing, phase/channel bypass, cross-chamber leaks, prompt/transcript injection of authority, durable storage failures, secrets, insecure readiness claims. Read pending scripts/chamber_runtime.py and scripts/chamber_worker.py when builder supplies them. Send concrete file/line findings to coordinator/builder promptly; add adversarial regression tests within your ownership. Inspect actual boundaries: worker isolation cannot be established by shared-workspace subagents. Do not change production files. Conclude exact pass/block scope and remaining security prerequisites. Coordinator will request final review once integrated.",
+      "model": "gpt-6.1-sol",
+      "fork_turns": "none",
+      "task_name": "/root/reviewer",
+      "result": "accepted; served-model identity not exposed"
+    }
+  ],
+  "integration_messages": [
+    {
+      "to": "scout",
+      "text": "Please probe actual Ubuntu execution with bounded timeout and inspect bwrap/unshare/nsjail/podman availability and network namespace capability, not only distro listing. Check model gateway env credential presence as booleans/names only and codex CLI paths/help, never credential values or auth files. Need exact blocker if cannot run secure model contexts. Send findings to builder; no global software changes."
+    },
+    {
+      "to": "builder",
+      "text": "Scout: Docker CLI installed but daemon unavailable (Linux engine pipe absent). WSL Ubuntu/docker-desktop listed; scout now probing actual Ubuntu isolation runtimes and gateway presence. Reviewer found candidate() immediate publication leaks simultaneous-round contributions. Coordinator will seal candidate events with arguments and add shared supplement handling. Continue durable broker, session rotation across phase dispatches, crash recovery and reject logging. No secure transport unless actual isolation/gateway demonstrated."
+    },
+    {
+      "to": "reviewer",
+      "text": "Candidate leak fixed: read seals candidate and argument current-round events together. All 10 current Forum/security tests pass. Please review further for protocol mutation or persistence issues after builder file lands. Coordinator considering shared supplement API only at argument round boundary to guarantee equal context; no mid-round evidence updates."
+    },
+    {
+      "to": "builder",
+      "text": "Adding coordinator-only Forum.supplement(credential, supplement_id, body): permits only argument phase BEFORE any current-round argument/candidate; stable unique ID, public evidence-supplement event with version IDs, no blind/mid-round/post-ballot changes. Include supplement in coordinator allowed ops if reasonable. Secure worker impossible per scout: Docker daemon unavailable; WSL `unshare -n` EPERM, bwrap targets missing; codex Windows sandbox can read repository AGENTS.md. No model gateway credential env names found; don't read auth files. Finish explicit blocked runner, no insecure worker launch. Must not log credentials in any field including IDs or unknown ops."
+    },
+    {
+      "to": "reviewer",
+      "text": "Please test runtime two-live-instance journal writers (same store), idempotent result mutation (read/tally returns cached mutable references), phase-captured sessions across transitions, malformed request bounded handling, output redaction across restarts. Report actual unsupported guarantees. Production loopback protocol transport explicitly not secure. Supplement method now landed Forum; coordinator will add own tests."
+    },
+    {
+      "to": "builder",
+      "text": "Coordinator adding scripts/chamber_verify.py verification CLI with BrokerServer/BrokerRuntime real loopback transport, scripted synthetic protocol through 3 justices/6 clerks/3 rounds/ballots/briefs, and explicit secure blocked check. It will not launch unisolated model workers or claim isolated E2E. Please finish files/report and freeze now when ready; reviewer currently reports regressions passing. Need methods close(), operations API stable."
+    }
+  ],
+  "followup_files": [
+    "reviewer-final-prompt-v0.1.txt",
+    "reviewer-fix-notice-v0.1.txt"
+  ],
+  "final_messages": [
+    {
+      "from": "scout",
+      "text": "Scout report and exact evidence receipts are saved in [scout-report-v0.1.md](M:/Coding_Projects/ai_ap_outcomes/process/chamber00/scout-report-v0.1.md) and [scout-evidence-v0.1.json](M:/Coding_Projects/ai_ap_outcomes/process/chamber00/scout-evidence-v0.1.json).\n\nSecure execution remains blocked: Docker’s daemon is unavailable, WSL cannot create a network namespace, and the available Codex command sandbox successfully read the host repository. No isolated model context or Luna model identity was exposed. The evidence JSON parsed successfully."
+    },
+    {
+      "from": "builder",
+      "text": "Implemented the durable protocol broker and worker client in [chamber_runtime.py](M:/Coding_Projects/ai_ap_outcomes/scripts/chamber_runtime.py) and [chamber_worker.py](M:/Coding_Projects/ai_ap_outcomes/scripts/chamber_worker.py). Secure invocation remains blocked because worker isolation and model gateway controls are unverified. All 27 tests pass.\n\nThe exact findings, limits, and filing handoff are in [builder-report-v0.1.md](M:/Coding_Projects/ai_ap_outcomes/process/chamber00/builder-report-v0.1.md). Notion and GitBook filing remain with the coordinator."
+    },
+    {
+      "from": "reviewer-initial",
+      "text": "Review saved: [reviewer-report-v0.1.md](/M:/Coding_Projects/ai_ap_outcomes/process/chamber00/reviewer-report-v0.1.md).\n\n16 reviewer regressions pass; full suite 27/27 passes. Seven identified protocol/persistence findings fixed. Secure execution remains blocked pending enforced worker isolation, restricted model gateway and actual adversarial execution receipts.\n\nChanged only assigned report and security tests. Publication and Notion/GitBook receipts remain coordinator-owned."
+    },
+    {
+      "from": "reviewer-final",
+      "text": "Final report saved: [reviewer-final-report-v0.1.md](/M:/Coding_Projects/ai_ap_outcomes/process/chamber00/reviewer-final-report-v0.1.md).\n\n30/30 tests pass, including 19 reviewer tests. Harness failure archival fixed; optimized execution refuses verification. v0.3 receipts and archive hash checked.\n\nProtocol fixture passes reviewed scope. Secure isolated model execution remains blocked. Owned files frozen; filing remains coordinator-owned."
+    }
+  ],
+  "limitations": [
+    "Intermediate integration messages archived after transmission, not all frozen before sending.",
+    "Collaborators' exact final reports and scout tool receipts are separately archived. Intermediate collaborator chat findings are summarized in those reports; no claim of complete platform transcript/tool-call export.",
+    "All collaborators share workspace/tools. None used as secure personas."
+  ]
+}
