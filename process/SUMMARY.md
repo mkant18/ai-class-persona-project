@@ -1,6 +1,10 @@
 # Table of contents
 
 * [Process records](README.md)
+* [Secure launch computer-setup session prompt](setup-2026-10-15-secure-launch-session-prompt.md)
+  * [Exact reusable prompt](setup-2026-10-15-secure-launch-session-prompt/prompt-v0.1.txt)
+  * [Exact navigation change](setup-2026-10-15-secure-launch-session-prompt/navigation-v0.1.json)
+  * [Destination receipt](setup-2026-10-15-secure-launch-session-prompt-receipt.md)
 * [OAuth launch routes and sandbox requirements](setup-2026-10-15-oauth-chamber-launch.md)
   * [Exact inputs and plan archive](setup-2026-10-15-oauth-chamber-launch/archive-v0.1.md)
   * [Destination receipt](setup-2026-10-15-oauth-chamber-launch-receipt.md)
