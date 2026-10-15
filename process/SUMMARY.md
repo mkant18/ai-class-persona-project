@@ -1,6 +1,15 @@
 # Table of contents
 
 * [Process records](README.md)
+* [Merge all project work into main and verify GitBook](revision-2026-10-15-main-gitbook-sync.md)
+  * [Publication and verification receipt](revision-2026-10-15-main-gitbook-sync-receipt.md)
+  * [Exact publication archive part 1](revision-2026-10-15-main-gitbook-sync/archive-part1-v0.1.md)
+  * [Exact publication archive part 2](revision-2026-10-15-main-gitbook-sync/archive-part2-v0.1.md)
+  * [Exact publication archive part 3](revision-2026-10-15-main-gitbook-sync/archive-part3-v0.1.md)
+  * [Exact publication archive part 4](revision-2026-10-15-main-gitbook-sync/archive-part4-v0.1.md)
+  * [Exact publication archive part 5](revision-2026-10-15-main-gitbook-sync/archive-part5-v0.1.md)
+  * [Exact publication archive part 6](revision-2026-10-15-main-gitbook-sync/archive-part6-v0.1.md)
+  * [Final publication navigation](revision-2026-10-15-main-gitbook-sync/publication-navigation-v0.2.md)
 * [Michael confirmed sole authorship](revision-2026-10-15-sole-authorship.md)
 * [GitBook readability and persona navigation](revision-2026-10-14-gitbook-readability.md)
   * [Exact before/after archive](revision-2026-10-14-gitbook-readability/artifacts-v0.1.md)
@@ -10,8 +19,8 @@
   * [Exact setup artifacts](setup-2026-10-14-chamber-series/artifacts-v0.1.md)
   * [Independent filing receipt](setup-2026-10-14-chamber-series-receipt.md)
 * [GitBook primary metadata and recurring freshness](revision-2026-10-14-gitbook-primary.md)
-* [Repository adoption (Notion source)](https://app.notion.com/p/3f9550ccf4a781848813f2e06ce3ad86)
-* [Persona intake revision (Notion source)](https://app.notion.com/p/3f9550ccf4a78177a6abc33e2c60623c)
+* [Repository adoption](setup-2026-10-14-repository-adoption.md)
+* [Persona intake revision](revision-2026-10-14-persona-intake.md)
 * [Default Notion and GitBook filing](revision-2026-10-14-dual-process-filing.md)
 * [Roberts / Dragonfly AI narratives source intake](source-intake-2026-10-14-roberts-dragonfly-ai.md)
 * [Nine proposed composite personas](revision-2026-10-14-nine-composite-personas/README.md)
@@ -37,3 +46,5 @@
   * [Exact inputs, outputs and verification](round03/README.md)
   * [Verified Notion and repository publication receipt](round03-receipt.md)
 * [Tool-agnostic execution work plan](revision-2026-10-14-tool-agnostic.md)
+
+* [Historical Notion import access limitation](setup-2026-10-14-notion-import-access-blocked.md)
