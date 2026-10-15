@@ -8,8 +8,6 @@
     * [Exact archive part 2](revision-2026-10-15-proposal-alignment/archive-part2-v0.1.md)
     * [Exact archive part 3](revision-2026-10-15-proposal-alignment/archive-part3-v0.1.md)
     * [Exact archive part 4](revision-2026-10-15-proposal-alignment/archive-part4-v0.1.md)
-* [Chamber visualization web app workplan](setup-2026-10-15-chamber-visualization-workplan.md)
-  * [Publication and filing receipt](setup-2026-10-15-chamber-visualization-workplan-receipt.md)
 * [MAIN_Chamber infrastructure, verification and roster adoption](chamber00.md)
   * [Publication and filing receipt](chamber00-receipt.md)
   * [Runtime invocation and blockers](https://github.com/mkant18/ai-class-persona-project/blob/main/docs/chamber-runtime.md)
