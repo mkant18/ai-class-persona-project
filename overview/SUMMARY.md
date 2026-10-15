@@ -1,3 +1,3 @@
 # Table of contents
 
-* [AI class persona project](README.md)
+* [AI Outcomes](README.md)

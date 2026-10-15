@@ -1,0 +1,22 @@
+ M docs/SUMMARY.md
+ M docs/chambers.md
+ M docs/persona-design.md
+ M personas/README.md
+ M personas/SUMMARY.md
+ M personas/compare.md
+ M personas/nine-composites/README.md
+ M prompts/chamber-dispatch.md
+ M scripts/chamber_forum.py
+ M templates/chamber-case.md
+ M tests/test_chamber_forum.py
+?? .gitignore
+?? .skillopt-sleep/
+?? docs/chamber-runtime.md
+?? personas/roster-adoption-2026-10-15.md
+?? process/chamber00/
+?? process/revision-2026-10-15-proposal-alignment/
+?? scripts/chamber_runtime.py
+?? scripts/chamber_verify.py
+?? scripts/chamber_worker.py
+?? tests/test_chamber_runtime.py
+?? tests/test_chamber_security_review.py

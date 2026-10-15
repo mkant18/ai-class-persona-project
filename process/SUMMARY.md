@@ -1,6 +1,9 @@
 # Table of contents
 
 * [Process records](README.md)
+* [AI Outcomes research direction and safeguards](revision-2026-10-15-proposal-alignment.md)
+  * [Destination receipt](revision-2026-10-15-proposal-alignment-receipt.md)
+  * [Exact artifact archive](revision-2026-10-15-proposal-alignment/archive-index-v0.1.md)
 * [Chamber visualization web app workplan](setup-2026-10-15-chamber-visualization-workplan.md)
   * [Publication and filing receipt](setup-2026-10-15-chamber-visualization-workplan-receipt.md)
 * [MAIN_Chamber infrastructure, verification and roster adoption](chamber00.md)

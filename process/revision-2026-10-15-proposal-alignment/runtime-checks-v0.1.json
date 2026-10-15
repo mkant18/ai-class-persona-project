@@ -1,0 +1,50 @@
+[
+  {
+    "check": "protocol_fixture",
+    "command": [
+      "C:\\Users\\micha\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "scripts.chamber_verify",
+      "--output",
+      ".chamber-runtime/proposal-alignment-check-20261015"
+    ],
+    "exit": 0,
+    "stdout": "{\r\n  \"label\": \"SYNTHETIC scripted broker acceptance; no model workers\",\r\n  \"protocol\": \"passed\",\r\n  \"recovery\": \"passed\",\r\n  \"secure\": {\r\n    \"status\": \"blocked\",\r\n    \"reason\": \"Secure worker and model gateway capability denial unverified; secure invocation blocked\",\r\n    \"isolated_end_to_end\": \"not run\"\r\n  },\r\n  \"forum_sha256\": \"e5a4fd7cb1f14e26aba8e8d04cc1c0b795a71c89eb5962d2998d3c940408d195\"\r\n}\r\n",
+    "stderr": ""
+  },
+  {
+    "check": "secure_refusal",
+    "command": [
+      "C:\\Users\\micha\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "scripts.chamber_worker",
+      "--secure"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Secure worker isolation and model gateway verification unavailable\r\n"
+  },
+  {
+    "check": "docker_info",
+    "command": [
+      "docker",
+      "info",
+      "--format",
+      "{{.OSType}}"
+    ],
+    "exit": 1,
+    "stdout": "\n",
+    "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n"
+  },
+  {
+    "check": "wsl_inventory",
+    "command": [
+      "wsl",
+      "--list",
+      "--quiet"
+    ],
+    "exit": 0,
+    "stdout": "U\u0000b\u0000u\u0000n\u0000t\u0000u\u0000\r\u0000\n\u0000d\u0000o\u0000c\u0000k\u0000e\u0000r\u0000-\u0000d\u0000e\u0000s\u0000k\u0000t\u0000o\u0000p\u0000\r\u0000\n\u0000",
+    "stderr": ""
+  }
+]

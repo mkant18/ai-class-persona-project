@@ -1,0 +1,18 @@
+[
+  {
+    "agent": "/root/luna_alignment",
+    "model_requested": "gpt-6-luna",
+    "role": "explorer",
+    "fork_turns": "none",
+    "prompt_file": "luna-prompt-v0.1.txt",
+    "model_request_accepted": true
+  },
+  {
+    "agent": "/root/sol_runtime",
+    "model_requested": "gpt-6-sol",
+    "role": "explorer",
+    "fork_turns": "none",
+    "prompt_file": "sol-prompt-v0.1.txt",
+    "model_request_accepted": true
+  }
+]

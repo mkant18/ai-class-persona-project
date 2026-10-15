@@ -1,6 +1,10 @@
 # Table of contents
 
 * [Record templates](README.md)
+* [Legal source record](legal-source.md)
+* [Research claim and human disposition](research-claim.md)
+* [Legal profession scenario](scenario.md)
+* [AI Outcomes methods appendix](methods-appendix.md)
 * [Process document template](process-document.md)
 * [Round record](round.md)
 * [Chamber case record](chamber-case.md)

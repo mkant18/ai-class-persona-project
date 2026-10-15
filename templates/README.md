@@ -2,6 +2,8 @@
 
 Blank structures for reproducible work. Copy the appropriate template into a versioned artifact; keep the original template reusable.
 
+AI Outcomes research: [Legal source record](legal-source.md), [Claim and human disposition](research-claim.md), [2030/2035 scenario](scenario.md), and [Methods appendix](methods-appendix.md). These implement evidence and human-review gates; blank or AI-filled fields never imply human approval. [Chamber case](chamber-case.md) records the confirmed odd-number jury separately from writer assignments.
+
 | Work | Template | What it captures |
 | --- | --- | --- |
 | Setup, revision, verification or decision | [Process document](process-document.md) | Scope, exact artifacts, checks, limitations and independent filing statuses. |

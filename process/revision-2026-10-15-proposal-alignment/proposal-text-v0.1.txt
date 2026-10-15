@@ -1,0 +1,35 @@
+AI OutcomesMapping Plausible Futures for the Legal Profession
+
+Research proposal for Professor David B. WilkinsMichael Kanter and Max Speckert (proposed coauthors)14 October 2026
+
+Question and initial hypothesis
+
+Under what conditions could AI change who performs legal work, who verifies its quality, and who bears responsibility for its consequences? We propose a structured scenario analysis of U.S. legal services through 2035, with a 2030 checkpoint. Corporate legal work will be the main institutional setting; access to justice, lawyer formation, and courts will test wider consequences. Our working hypothesis is that the allocation of verification and responsibility will explain more of the differences among plausible futures than technical capability alone. We will test this against cost, regulation, and organizational inertia as rival explanations. These are hypotheses, not reported findings or numerical forecasts.
+
+Why this question matters
+
+Max Tegmark’s Life 3.0 offers a model for taking sharply different AI futures seriously without treating any narrative as inevitable. We adapt that scenario impulse to legal institutions rather than importing its claims about advanced intelligence as evidence about law.1 The ABA’s Formal Opinion 512 identifies concrete duties implicated by lawyers’ use of generative AI, including competence, confidentiality, supervision, candor, communication, and reasonable fees.2 Empirical work also gives a reason to resist frictionless automation stories: Dahl and colleagues document legal hallucinations across tested models and legal questions, with performance varying by jurisdiction and other conditions.3 Together these sources make legal AI a question about institutional choices and verification as well as technical capability.
+
+Proposed method
+
+First, we will assemble a dated evidence base from primary legal authorities, professional guidance, peer-reviewed scholarship, and documented studies of legal AI. Each source will receive a citation, relevant passage or locator, jurisdiction, date, and a short statement of what it actually supports. We will distinguish observed conditions, plausible causal pathways, and speculation. The ABA opinion provides a U.S. professional-responsibility anchor, not a universal rule; other jurisdictions will be labeled explicitly. We will identify evidence gaps before writing the scenarios.
+
+Second, Michael will coordinate approximately ten AI writer personas, each assigned one defensible perspective, such as client procurement, legal aid, law-firm training, in-house counsel, professional responsibility, or institutional skepticism. The exact roster will be finalized before the exercise. Each writer will receive a fresh, separately constructed context containing the same frozen question and verified source packet, plus only its own role instructions. A single private GitHub repository will hold the research record, but writers will receive role-specific packets rather than repository-wide access. Packet manifests, source hashes, model and prompt versions, and exposure logs will make the initial isolation claim auditable. Different prompts alone do not establish independence; shared model training and design may produce correlated errors.
+
+Third, after initial drafts are frozen, we will conduct one controlled exchange. A common, pseudonymous packet of claims, objections, and source references will be released to each writer in a new context; the release ledger will record precisely what became visible and when. We will then prepare identity-blind candidate dossiers for five separately instantiated jurors who receive the same question, evidence, and predeclared rubric in fresh contexts. The rubric will assess source fidelity, causal clarity, counterevidence, legal and institutional plausibility, distributional effects, and uncertainty. Jurors will independently recommend retain, revise, or reject before aggregation, preserving dissent. The jury will help select arguments; it cannot authenticate a source or calibrate probabilities merely by voting.
+
+Finally, we will verify every retained factual and legal claim against its underlying source and record human dispositions of jury recommendations, including reasons for overrides. As a modest method check, we propose a single-writer baseline using the same question, source packet, and output constraint; any contrast will be exploratory, not a controlled estimate of performance. We will compare rival pathways in prose and give only conditional, explicitly uncalibrated likelihood judgments. A methods appendix will identify systems, material prompts, accepted and rejected AI output, verification steps, and limitations. The paper will remain under human editorial control, consistent with the course requirement to explain AI use and verification.
+
+Division of work contribution and limits
+
+Michael proposes to own the protocol, evidence ledger, orchestration, and corporate-services strand. Max, if he joins, would lead the access-and-formation strand and independently audit sources and claims. Both would set the question and rubric, cross-review evidence, decide the final argument, and verify cited claims; this division is proposed, not agreed. The syllabus permits a partner project at approximately twice an individual project’s length and complexity; the joint version would therefore develop both strands substantially rather than merely add pages.4 The expected contribution is a transparent map of pathways and discriminating signals, not a prediction contest. Limits include fast-changing tools, selective studies, U.S.-centered sources, model-correlated mistakes, and the inability of an AI jury to establish future frequencies.
+
+References
+
+1. Max Tegmark, Life 3.0: Being Human in the Age of Artificial Intelligence (Knopf, 2017). Scenario inspiration only.
+
+2. American Bar Association Standing Committee on Ethics and Professional Responsibility, Formal Opinion 512, “Generative Artificial Intelligence Tools” (July 29, 2024).
+
+3. Matthew Dahl, Varun Magesh, Mirac Suzgun & Daniel E. Ho, “Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models,” 16 Journal of Legal Analysis 64 (2024).
+
+4. David B. Wilkins & Anthea Roberts, AI, Complex Decision-Making and the Future of the Legal Profession, course syllabus (Sept. 18, 2026), pp. 3-4.

@@ -1,5 +1,7 @@
 # Persona library
 
+For **AI Outcomes**, Michael reconfirmed the nine existing v0.1 composites: chamber panel equals jury. Additional panelists require his adoption and must leave an odd voting total. [Research coverage and proposed additions](https://github.com/mkant18/ai-class-persona-project/blob/main/docs/panel-coverage.md) identifies legal-domain gaps; writer assignments remain unresolved. Existing library candidates remain candidates. Card provenance and historical versions stay intact.
+
 Deep homes for nine composites, two historical placeholders and sixteen unselected candidate lenses. Michael owns adoption, synthesis and conclusions.
 
 > **Current decision:** Michael accepted the nine-persona roster and unmodified v0.1 cards on 2026-10-15. See [exact adoption record](roster-adoption-2026-10-15.md). Behavioral calibration and secure execution remain pending. Sixteen candidate lenses remain unselected; two placeholders remain historical. Original baseline cards preserve their earlier proposed status text.

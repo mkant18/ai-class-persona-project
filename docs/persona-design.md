@@ -1,5 +1,7 @@
 # Persona creation and revision v0.1
 
+Current research scope: [AI Outcomes](project-brief.md). Michael reconfirmed nine existing cards; chamber panel equals jury and additions must preserve odd voting membership. Existing adoption remains valid. Additional panelists, revised cards and writer assignments are separate decisions; use [coverage review](panel-coverage.md) without fabricating credentials, speaker positions, interviews or endorsements. No new card is adopted by this alignment.
+
 Purpose: create new personas or revise existing ones through the same intake, interview, evidence and calibration process. Personas may reconstruct a named speaker, combine explicitly identified influences, or represent an original analytical perspective. Public AI speakers and supplied articles, books, speeches, testimony, interviews and academic literature are optional inputs, not required identity anchors. Named-speaker personas are research reconstructions, never the actual speaker or evidence of endorsement. Michael accepted the nine existing composite v0.1 cards on 2026-10-15; see [exact roster adoption](https://github.com/mkant18/ai-class-persona-project/blob/main/personas/roster-adoption-2026-10-15.md). Targeted behavioral calibration remains pending. Existing placeholders remain available for revision or historical tests.
 
 ## Intake and outputs

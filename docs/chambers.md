@@ -2,6 +2,14 @@
 
 Effective: 2026-10-15 (v0.2; original protocol 2026-10-14). Michael requested this procedure. Persona adoption remains separate; [Michael approved the nine v0.1 roster cards](https://github.com/mkant18/ai-class-persona-project/blob/main/personas/roster-adoption-2026-10-15.md). A chamber decision is the panel's answer; Michael retains synthesis and conclusions. Historical blind rounds remain unchanged.
 
+## Research purpose and jury membership
+
+This hearing contributes structured arguments and recommendations to [AI Outcomes](project-brief.md); it is subordinate to the [evidence and human-disposition method](legal-research-method.md). Votes cannot authenticate sources, establish truth, represent populations or calibrate likelihoods. A winning answer does not verify its factual/legal claims. Preserve rubric-based retain/revise/reject recommendations and dissent separately from operative-answer ballots and briefs.
+
+Michael clarified on 2026-10-15: **chamber panel equals jury**. The nine existing v0.1 composites remain confirmed. Additional panelists may be proposed; Michael adopts exact additions, and the total voting membership must remain odd. Clerks do not count. Before freezing a case, check odd count and adoption/card versions; freeze roster/order for the entire attempt. Membership changes require a new case/ballot version and preserved prior records. Odd count does not prevent abstention or deadlock or change the majority denominator. Legacy protocol fixtures are not adopted rosters or secure cases.
+
+The proposal's five-juror count is superseded by this clarification. Writer assignments and writer/juror exposure remain unresolved. Its planned single writer exchange and exploratory baseline are distinct from this hearing's argument rounds; do not claim the broker implements the complete research sequence. See [coverage and proposed additions](panel-coverage.md). First substantive question/task remains Michael's future input.
+
 ## Security and current readiness
 
 All participant communication passes through the coordinator's forum broker. Public means visible to Michael and the entire panel within this private project, not published to the internet. The coordinator is trusted and can inspect all records. Personas and clerks receive no repository, GitBook, Notion, broker object, coordinator credential, shared filesystem, shell, browser, network, or agent-messaging access.

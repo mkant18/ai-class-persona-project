@@ -1,5 +1,7 @@
 # Sources and provenance
 
+For AI Outcomes start with the [legal profession evidence register](legal-evidence-v0.1.md). It records proposal provenance, bounded ABA/publisher checks and unverified leads. It is a seed register, not a sufficient packet or completed human verification. Follow the [legal research method](https://github.com/mkant18/ai-class-persona-project/blob/main/docs/legal-research-method.md) for jurisdiction, dates, authority, claim support and current-law limits. Narrative matrices below supply perspectives, not established legal-sector outcomes.
+
 Start with attribution and read scope before using a source to support a persona or manuscript claim.
 
 | Reference | What it supplies | Boundary |

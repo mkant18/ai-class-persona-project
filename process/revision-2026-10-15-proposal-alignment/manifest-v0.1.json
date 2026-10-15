@@ -1,0 +1,82 @@
+{
+  "base": "3c1e4c53898a1ac8ffe1d1e2a6690794f6a74f58",
+  "entries": 48,
+  "parts": [
+    {
+      "file": "archive-part1-v0.1.md",
+      "sha256": "830aa6904fa0f55873b8d83a9d98e9b5eefdc6f6f579778633c79f368ade3225",
+      "bytes": 170071,
+      "paths": [
+        "AGENTS.md",
+        "README.md",
+        "docs/README.md",
+        "docs/SUMMARY.md",
+        "docs/chambers.md",
+        "docs/persona-design.md",
+        "docs/persona-research.md",
+        "gitbook-docs.yaml",
+        "overview/README.md",
+        "overview/SUMMARY.md",
+        "personas/README.md",
+        "process/SUMMARY.md",
+        "prompts/chamber-dispatch.md",
+        "prompts/coordinator.md",
+        "sources/README.md",
+        "sources/SUMMARY.md",
+        "sources/manifest.md",
+        "templates/README.md",
+        "templates/SUMMARY.md",
+        "templates/chamber-case.md",
+        "writing/README.md",
+        "docs/project-brief.md",
+        "docs/legal-research-method.md",
+        "docs/panel-coverage.md",
+        "sources/legal-evidence-v0.1.md",
+        "templates/legal-source.md",
+        "templates/research-claim.md"
+      ]
+    },
+    {
+      "file": "archive-part2-v0.1.md",
+      "sha256": "af2e16f57475a601ed4bb4f69d38ce1f41a15c1d06b6388d5b1b4682afc843c6",
+      "bytes": 158356,
+      "paths": [
+        "templates/scenario.md",
+        "templates/methods-appendix.md",
+        "process/revision-2026-10-15-proposal-alignment/baseline-v0.1.json",
+        "process/revision-2026-10-15-proposal-alignment/current-tests-v0.1.txt",
+        "process/revision-2026-10-15-proposal-alignment/dispatch-settings-v0.1.json",
+        "process/revision-2026-10-15-proposal-alignment/documentation-checks-initial-failure-v0.1.json",
+        "process/revision-2026-10-15-proposal-alignment/documentation-checks-v0.2.json",
+        "process/revision-2026-10-15-proposal-alignment/fixture-events.json"
+      ]
+    },
+    {
+      "file": "archive-part3-v0.1.md",
+      "sha256": "6c99d06fe3cd6f4aa6c433ede99958172f879af5bd4af3f209c73aefeb39a497",
+      "bytes": 115916,
+      "paths": [
+        "process/revision-2026-10-15-proposal-alignment/fixture-verification.json",
+        "process/revision-2026-10-15-proposal-alignment/initial-status-v0.1.txt",
+        "process/revision-2026-10-15-proposal-alignment/luna-output-v0.1.md",
+        "process/revision-2026-10-15-proposal-alignment/luna-prompt-v0.1.txt",
+        "process/revision-2026-10-15-proposal-alignment/prior-working-changes.patch",
+        "process/revision-2026-10-15-proposal-alignment/proposal-text-v0.1.txt"
+      ]
+    },
+    {
+      "file": "archive-part4-v0.1.md",
+      "sha256": "ea6764ae7639ca69cd674eefcb79c9f61f299d9dcc03f5956f006fa75b24a4d2",
+      "bytes": 72598,
+      "paths": [
+        "process/revision-2026-10-15-proposal-alignment/proposal-v0.1.docx",
+        "process/revision-2026-10-15-proposal-alignment/runtime-checks-v0.1.json",
+        "process/revision-2026-10-15-proposal-alignment/sol-output-v0.1.md",
+        "process/revision-2026-10-15-proposal-alignment/sol-progress-v0.1.txt",
+        "process/revision-2026-10-15-proposal-alignment/sol-prompt-v0.1.txt",
+        "process/revision-2026-10-15-proposal-alignment/user-request-v0.1.txt",
+        "process/revision-2026-10-15-proposal-alignment/user-steering-v0.1.txt"
+      ]
+    }
+  ]
+}

@@ -15,6 +15,15 @@ Voting: [strict majority of frozen roster; author nomination and roster-order ti
 
 ## Exact artifacts
 
+Research question/scope: [U.S. corporate legal services; work/verification/responsibility; 2030/2035; access/formation/courts tests]
+Jury equals chamber panel: [nine confirmed or Michael-adopted expanded odd total; exact decisions/card versions]
+Odd-count/adoption preflight and fixed membership/order: [coordinator receipt; changes require preserved new attempt]
+Writer assignments and writer/juror exposure resolution: [decision; pending blocks dispatch]
+Identity-blind candidate dossiers / predeclared research rubric / independent retain-revise-reject recommendations and dissent: [exact archive]
+Observed/pathway/speculation claim register / evidence gaps / human source verification and recommendation dispositions/override reasons: [versions; pending claims]
+Single-writer baseline and controlled writer exchange, separately from hearing stages: [plan/receipt or explicit deviation]
+Methods appendix / no votes-as-truth, representation or likelihood claim: [version/check]
+
 Manifest of every exact prompt, input, output and event, path/version/hash and complete archive link. Include initial thoughts, independent clerk notes, chamber memoranda, research requests/searches/results/exclusions, all public arguments, frozen candidates, sealed ballot attempt history, abstention requests and Michael's decisions, published tally and author calculation, winning and all separate briefs, failures and revisions. Preserve rejected attempts and provenance/read-scope limits. Credentials are excluded and never published.
 
 ## Runtime and verification

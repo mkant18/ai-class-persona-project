@@ -1,0 +1,10 @@
+{
+  "summary_targets_checked": 189,
+  "missing_targets": [
+    "process\\SUMMARY.md -> revision-2026-10-15-proposal-alignment/archive-index-v0.1.md",
+    "process/SUMMARY.md -> revision-2026-10-15-proposal-alignment/archive-index-v0.1.md"
+  ],
+  "diff_check_exit": 0,
+  "diff_check_output": "warning: in the working copy of 'prompts/chamber-dispatch.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'templates/chamber-case.md', LF will be replaced by CRLF the next time Git touches it\n",
+  "runtime_sources_unchanged_from_publication_baseline": true
+}

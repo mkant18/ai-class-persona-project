@@ -1,0 +1,7 @@
+{
+  "summary_targets_checked": 189,
+  "missing_targets": [],
+  "diff_check_exit": 0,
+  "diff_check_output": "warning: in the working copy of 'prompts/chamber-dispatch.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'templates/chamber-case.md', LF will be replaced by CRLF the next time Git touches it\n",
+  "runtime_sources_unchanged_from_publication_baseline": true
+}

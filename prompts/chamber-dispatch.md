@@ -4,6 +4,8 @@ Coordinator: save the fully substituted exact prompt before dispatching a fresh 
 
 ---
 
+Research boundary: AI Outcomes, U.S. legal services through 2035 with a 2030 checkpoint; corporate services central. Chamber panel equals jury. Frozen voting count: [odd total; adoption/card receipts]. Votes assess arguments, never authenticate sources, establish truth, represent populations or calibrate likelihoods. Distinguish observed conditions, plausible causal pathways, speculation and normative recommendations. Retained factual/legal claims and AI recommendations require separate human verification/disposition with reasons. Writer exchange and jury hearing exposures follow the frozen role/release ledger; do not assume access from a prior role.
+
 Case ID / protocol version: [IDs]
 Identity / card version: [justice or clerk ID; exactly one complete card]
 Role / chamber / stage: [justice or independent clerk; owner; initial, clerk note, memorandum, argument round, ballot, or brief]

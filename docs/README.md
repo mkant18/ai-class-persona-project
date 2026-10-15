@@ -1,26 +1,19 @@
-# Writing and creation workflow
+# AI Outcomes research workflow
 
-Version: 0.1. Navigation and workflow documentation; not an adopted research finding or completed manuscript.
+Version 0.2, 15 October 2026. Michael is sole author. Start with the [research brief](project-brief.md) and [research method](legal-research-method.md): U.S. legal profession through 2035, 2030 checkpoint, corporate services central. Hypotheses and scenarios remain distinct from findings.
 
-Authorship: Michael is the sole author of this project; there is no co-author (confirmed 2026-10-15). Michael owns synthesis and conclusions.
+## From evidence to manuscript
 
-## From question to manuscript
+1. Refresh origin/main safely, inspect local changes and read primary metadata using [GitBook freshness/publication](gitbook-metadata.md). Preserve unrelated work and reconcile requirements before dependent work.
+2. Michael supplies the substantive task and answer form. Prepare dated primary legal authorities, guidance, scholarship and documented studies with IDs, locators, jurisdiction, dates, provenance and limits. Search counterevidence and rival explanations; record gaps before scenarios. Follow [research preparation](persona-research.md).
+3. Maintain source/claim registers and classify observed conditions, plausible causal pathways, speculation and normative recommendations. Record human verification separately from AI retrieval. Use [research templates](https://github.com/mkant18/ai-class-persona-project/blob/main/templates/README.md).
+4. Review [confirmed panel coverage](panel-coverage.md). Michael reconfirmed nine existing cards; chamber panel equals jury. Only he adopts additions/revisions; voting count stays odd. Writer allocation and exposure rules must be settled before dispatch. Follow [persona design](persona-design.md); preserve exact baselines and historical evidence.
+5. Freeze task, source packet, approved role/card versions, rubric, output limits, manifests, prompts and release ledger. Planned writer drafts and one controlled exchange remain distinct from jury hearing stages. Actual secure worker/gateway capability denial and isolated synthetic end-to-end evidence are required; shared-workspace children do not qualify.
+6. New discussion requests default to [chambers](chambers.md): independent initial preparation, hearing, sealed ballots and separate briefs. Jury recommendations assess arguments, not source authenticity, truth, population views or calibrated likelihood. Preserve retain/revise/reject recommendations and dissent separately from operative-answer ballots. Historical blind rounds require Michael's explicit request.
+7. Compare scenarios at 2030 and 2035 using the same work/verification/responsibility dimensions, rival mechanisms and access/formation/courts tests. Run the retained single-writer baseline only after prerequisites, with identical question/evidence/output constraint; comparisons remain exploratory.
+8. Michael or his explicitly designated human verifies every retained factual/legal claim and disposes of each AI recommendation with reasons, including overrides. Save versioned writing and transparent methods appendix; Michael owns synthesis and conclusions.
+9. Archive exact inputs, outputs, changes, failures and checks through [dual filing](notion-process.md). Verify Notion read-back, GitHub publication and rendered GitBook separately. Recheck freshness before dispatch and publication.
 
-Before coordinator work, refresh and read the primary project metadata through [GitBook freshness and publication](gitbook-metadata.md). Repeat before dispatch; publish completed task changes afterward. Notion remains the archival mirror.
+## Current limits
 
-New discussions default to the [chamber series](chambers.md): isolated clerk/justice preparation, public hearing, vote and separate briefs. Secure execution remains blocked until worker isolation is verified. The independent drafting procedure below also remains available when Michael explicitly requests a historical blind round.
-
-1. Michael defines the question, assignment, hypothesis and intended deliverable. Record unresolved choices instead of inventing answers.
-2. Prepare sources with provenance, read scope, supporting and challenging evidence, and explicit exclusions. Follow [research preparation](persona-research.md).
-3. Create or revise personas through [persona design](persona-design.md). Preserve baseline versions, distinguish attributed views from designed commitments and inference, calibrate changes, and obtain Michael's explicit adoption.
-4. Freeze the assignment, shared source packet, adopted persona versions and exact dispatch prompts. Run fresh independent drafting instances with the restrictions in the dispatch prompt. Record configured restrictions separately from observed behavior.
-5. Collect drafts after every blind draft finishes. Archive exact outputs and Methods, including failures. Michael evaluates arguments and decides synthesis; coordinator suggestions remain labeled proposals.
-6. Save planning, outline and manuscript versions in `writing/`. Record source IDs and locators, Michael's decisions, changes from the prior version, and unresolved claims. Do not turn persona outputs into empirical evidence.
-7. Review attribution, citations, objections and evidence limits. Record actual checks and their scope; preserve failed checks and earlier versions.
-8. File exact artifacts using [Notion process filing](notion-process.md). Publish every new process record to GitBook by default using [structure and import format](gitbook-structure.md). Verify each destination before claiming synchronization or publication.
-
-## Record destinations
-
-Process records document how work was produced. Writing pages contain the resulting plans and prose. Discussion rounds retain their frozen inputs and independent outputs. Persona cards, prompts, templates and sources remain reusable project references.
-
-No manuscript, actual roster, new research or fresh discussion round has been created by this structural update.
+Source intake is a seed register, not a sufficient research packet or human verification. Writer assignments and first-case task remain open. Current broker implements protocol fixtures, not a secure model runner or the complete writer/jury/baseline research design. No substantive case, scenario finding or manuscript has been created by this alignment.
