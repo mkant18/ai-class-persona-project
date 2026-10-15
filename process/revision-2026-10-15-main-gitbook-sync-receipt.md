@@ -16,6 +16,9 @@ Preservation: original tool-agnostic tip 9320315 and original origin/main 2ebc11
 Conflicts: SUMMARY retains entries from both histories; three round03 JSON files have identical parsed values, and exact original origin/main blobs restored for publication. No executable-source changes relative to original main.
 Navigation: 158 local SUMMARY targets exist. Standard publication diff check reports only two pre-existing blank EOF lines in newly published historical records; historical contents preserved. Check with cr-at-eol and -blank-at-eof passes. Original snapshot check similarly passed with historical EOF exception. Fresh origin check before publication: still 2ebc112.
 
-GitBook repository publication: pending current push.
-Live GitBook verification: pending new publication. Reader https://mk-hls.gitbook.io/mk-hls-docs/process/records opened before publication; previous GitHub GitBook checks successful. Final commit statuses and new pages must be checked after push.
-Historical sole-authorship receipt's publication blocker is resolved locally by this merge; publication remains pending until remote confirmation. Existing frozen records and receipts stay unchanged.
+GitBook repository publication: published. Artifact publication c0e22ebcc39effc0e6973630bbf2adf25226f3f1, origin/main; push succeeded and ls-remote exactly matched. Every original local/remote branch tip is an ancestor of main; no commits remain outside main. Final receipt is published by the following commit without changing frozen artifacts.
+Live GitBook verification: verified for c0e22eb on 2026-10-15, America/New_York. All eight GitBook checks succeeded: editor and reader for docs, process, templates and personas. Browser checks confirmed new process navigation and merge record, all six archive links, representative archive JSON code block, sole-authorship record, all five persona template navigation entries, persona dossier content, workflow sole-authorship statement, recorded live reader URL and persona library. Checks used canonical live URLs rather than revision previews.
+Live record: https://mk-hls.gitbook.io/mk-hls-docs/process/records/revision-2026-10-15-main-gitbook-sync
+Live templates: https://mk-hls.gitbook.io/mk-hls-docs/project/templates
+Live metadata: https://mk-hls.gitbook.io/mk-hls-docs/process/gitbook-metadata
+Historical sole-authorship receipt's publication blocker is resolved: canonical authorship files and exact decision record are on origin/main and the record is rendered live. Existing frozen records and receipts stay unchanged.
