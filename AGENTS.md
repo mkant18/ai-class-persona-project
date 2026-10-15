@@ -1,6 +1,6 @@
 # AI class persona project
 
-Michael owns synthesis and conclusions. Personas are placeholders until replaced by Michael.
+Michael is the sole author of this project; there is no co-author (confirmed 2026-10-15). Michael owns synthesis and conclusions. Personas are placeholders until replaced by Michael.
 
 For this repository only, GitBook is the primary reference for project process, requirements, decisions and other metadata. Before coordinator work, follow docs/gitbook-metadata.md: fetch origin/main, safely integrate incoming changes, and read the current GitBook-backed workflow and relevant process records. Publish completed changes and exact records through the existing Git Sync route after each task and before freezing dependent work. Recheck freshness before dispatch. Notion remains a required archival mirror. Keep repository publication and live GitBook rendering verification separate; disclose stale or unavailable sources. These requirements apply to coordinators and tool-using project agents, never to blind drafting personas.
 

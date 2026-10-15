@@ -1,10 +1,16 @@
-**Position:** Firms could use this service as a supervised aid for organizing crisis demand. The packet supports staff review of every proposed priority; it does not establish that firms should depend on the service for crisis management. Michael owns the conclusion. [T1–T3]
+# Round 02 — historical synthetic test
 
-**Mechanism:** Grouping requests by stated deadline could give reviewers a shared queue and help coordinate attention to urgent requests. That benefit is an inference from the described workflow, not a measured result. [T2] Improved monitoring, recovery, or client outcomes are not in source.
+> **Historical record.** These drafts test source discipline using temporary personas and synthetic evidence. They do not establish research findings, an adopted roster or enforced isolation.
 
-**Strongest objection:** Stated deadlines may be incomplete or may fail to capture substantive urgency. Whether either problem occurs here is not in source. Staff review provides a point for correcting proposed priorities, but its effectiveness is unknown because staffing and accuracy data are absent. [T2–T3] Reviewing every proposal could also consume scarce staff time; that burden is not in source.
+## Independent outputs
 
-**Evidence limits:** This is a hypothetical involving two firms after a regional bank failure. No accuracy, staffing, client outcome, or cost data supports a finding that the service manages crisis demand successfully. [T1, T3]
+| Perspective | Draft |
+| --- | --- |
+| Resilience advocate | [Placeholder A](placeholder-a.md) |
+| Systemic risk skeptic | [Placeholder B](placeholder-b.md) |
 
-**Methods:** Supplied inputs: packet T1–T3, question, and temporary resilience advocate persona. Tools used: none. No other draft or prior round was seen.
+## Preservation and limits
 
+The original outputs remain unchanged. The [former landing-page output](original-landing-output-v0.1.md) is preserved exactly, including its original formatting. This index was added on 14 October 2026 to make both drafts equally visible.
+
+Reported no-tools behavior is a self-report, not a capability-denial audit. Michael owns interpretation and conclusions. Read the original Methods sections for each draft’s stated inputs and limitations.

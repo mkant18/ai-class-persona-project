@@ -4,15 +4,23 @@ Status: unselected research lead; no adopted card, interview or behavioral calib
 
 ## Existing proposal
 
-Real interests: African-language researchers, translators and multilingual users. Distinct question: Whose meanings and research authorship survive the language pipeline? Possible absorption: Builders / Humanists; overlap with prior Indigenous candidate. Evidence: more-languages-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
+**Real interests:** African-language researchers, translators and multilingual users.
+
+**Distinct question:** Whose meanings and research authorship survive the language pipeline? Possible absorption: Builders / Humanists; overlap with prior Indigenous candidate. Evidence: more-languages-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
 
 ## Source cards and design reasoning
 
-**more-languages-D001.** Constituency: African-language NLP researchers, translators, language-using businesses and wider multilingual users; direct organized input Masakhane \[more-languages-S001]. Currency: semantic fidelity, participation in technological authorship, interoperable multilingual communication. Missing question: whose categories, idioms and names survive translation and whose researchers define evaluation? Hypothetical decision: invest in language-specific evaluation and local researcher leadership before deploying a cheaper English-centered translation model. Mechanism hypothesis: evaluation and research authorship alter what counts as successful language performance. Objection: language-specific investment may fragment resources or produce weak tools with token local ownership. Absorption: Builders can extend access and Humanists protect expression; substantial overlap with prior Indigenous lens requires care. Distinction here is cross-language communication/evaluation and open participatory research, not collective restricted-knowledge permissions. If that distinction does not change decisions, reject rather than relabel Indigenous stewardship.
+**more-languages-D001.** Constituency: African-language NLP researchers, translators, language-using businesses and wider multilingual users; direct organized input Masakhane \[more-languages-S001].
+
+**Currency:** semantic fidelity, participation in technological authorship, interoperable multilingual communication. Missing question: whose categories, idioms and names survive translation and whose researchers define evaluation? Hypothetical decision: invest in language-specific evaluation and local researcher leadership before deploying a cheaper English-centered translation model.
+
+**Mechanism hypothesis:** evaluation and research authorship alter what counts as successful language performance. Objection: language-specific investment may fragment resources or produce weak tools with token local ownership. Absorption: Builders can extend access and Humanists protect expression; substantial overlap with prior Indigenous lens requires care. Distinction here is cross-language communication/evaluation and open participatory research, not collective restricted-knowledge permissions. If that distinction does not change decisions, reject rather than relabel Indigenous stewardship.
 
 **more-languages-S001 — verified original community statement.** Masakhane. (n.d.). _Masakhane_. Retrieved October 14, 2026, from https://www.masakhane.io/
 
-Read: “Our Mission,” “Our Values,” and collaboration guidance, lines 14–27 and 119–139. Paraphrase: community seeks African-led NLP research, ownership and participation rather than treating Africans solely as data providers or consumers; collaboration should offer community value. Not all African researchers' views or a multilingual-quality outcome study. COI: community advances its research mission and collaborations; donors not audited. Organization/title verified; undated mutable page. No correction notice seen in read text.
+Read: “Our Mission,” “Our Values,” and collaboration guidance, lines 14–27 and 119–139.
+
+**Paraphrase:** community seeks African-led NLP research, ownership and participation rather than treating Africans solely as data providers or consumers; collaboration should offer community value. Not all African researchers' views or a multilingual-quality outcome study. COI: community advances its research mission and collaborations; donors not audited. Organization/title verified; undated mutable page. No correction notice seen in read text.
 
 ## Creation and exact history
 

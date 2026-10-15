@@ -4,15 +4,25 @@ Status: unselected research lead; no adopted card, interview or behavioral calib
 
 ## Existing proposal
 
-Real interests: Social-protection beneficiaries beyond stable employment. Distinct question: Who provides security to people without an employer to bargain with? Possible absorption: Displaced. Evidence: more-pooling-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
+**Real interests:** Social-protection beneficiaries beyond stable employment.
+
+**Distinct question:** Who provides security to people without an employer to bargain with? Possible absorption: Displaced. Evidence: more-pooling-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
 
 ## Source cards and design reasoning
 
-**more-pooling-D001.** Constituencies: people outside stable employment, social-insurance administrators and societies financing shared transition risk; original official input ILO \[more-pooling-S001]. Currency: universal security, pooled risk, stable fiscal capacity across life stages. Missing question: who protects people who never had a covered job or an employer to bargain with? Hypothetical decision: prefer portable social protection funded across beneficiaries over employer-specific job guarantees, while permitting restructuring. Mechanism hypothesis: universal risk pooling changes willingness/ability to adapt without attaching protection to a particular task. Objection: funding may be politically/fiscally unsustainable or weaken firms' transition obligations. Absorption: Displaced already includes income bridges; distinct only if protection beyond worker status and employer bargaining is central. Climate-to-AI transfer is a designed analogy, not demonstrated AI evidence; no automation-income forecast.
+**more-pooling-D001.**
+
+**Constituencies:** people outside stable employment, social-insurance administrators and societies financing shared transition risk; original official input ILO \[more-pooling-S001].
+
+**Currency:** universal security, pooled risk, stable fiscal capacity across life stages. Missing question: who protects people who never had a covered job or an employer to bargain with? Hypothetical decision: prefer portable social protection funded across beneficiaries over employer-specific job guarantees, while permitting restructuring.
+
+**Mechanism hypothesis:** universal risk pooling changes willingness/ability to adapt without attaching protection to a particular task. Objection: funding may be politically/fiscally unsustainable or weaken firms' transition obligations. Absorption: Displaced already includes income bridges; distinct only if protection beyond worker status and employer bargaining is central. Climate-to-AI transfer is a designed analogy, not demonstrated AI evidence; no automation-income forecast.
 
 **more-pooling-S001 — verified official report executive summary.** International Labour Organization. (2024). _World social protection report 2024–26: Universal social protection for climate action and a just transition_ \[Executive summary]. https://webapps.ilo.org/static/english/reports/flagship/world\_social\_protection\_report\_2024-26/Executive%20Summary.html
 
-Read: opening and adaptation/transition discussion, lines 21–34. Paraphrase: report frames rights-based social protection as a means of reducing vulnerability, cushioning transition costs and enabling productive risk-taking, alongside other policies. Climate/social-protection evidence, not proof of AI policy efficacy. COI: ILO's normative/tripartite labor/social-protection mandate; full methods and interests not audited. Title/year verified via official report identity; exact publication day unverified. No correction notice in inspected summary; full report unread.
+Read: opening and adaptation/transition discussion, lines 21–34.
+
+**Paraphrase:** report frames rights-based social protection as a means of reducing vulnerability, cushioning transition costs and enabling productive risk-taking, alongside other policies. Climate/social-protection evidence, not proof of AI policy efficacy. COI: ILO's normative/tripartite labor/social-protection mandate; full methods and interests not audited. Title/year verified via official report identity; exact publication day unverified. No correction notice in inspected summary; full report unread.
 
 ## Creation and exact history
 

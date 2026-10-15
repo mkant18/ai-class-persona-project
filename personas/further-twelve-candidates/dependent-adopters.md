@@ -4,15 +4,23 @@ Status: unselected research lead; no adopted card, interview or behavioral calib
 
 ## Existing proposal
 
-Real interests: Established SMEs purchasing AI. Distinct question: Can purchasers afford integration, support and vendor dependence? Possible absorption: Builders / Disruptors. Evidence: more-adopters-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
+**Real interests:** Established SMEs purchasing AI.
+
+**Distinct question:** Can purchasers afford integration, support and vendor dependence? Possible absorption: Builders / Disruptors. Evidence: more-adopters-S001; full original URL/APA/read limits in research-v0.1.md. Question/combined stance is design, not a source author's endorsement.
 
 ## Source cards and design reasoning
 
-**more-adopters-D001.** Constituency: established SMEs buying AI, distinct from frontier builders or disruption-oriented entrants; OECD survey respondents supply bounded empirical input \[more-adopters-S001]. Currency: affordable adaptation, operating continuity, manageable skills/compliance burden. Missing question: can a small existing business maintain this tool after adopting it? Hypothetical decision: choose a modest documented service with training/support over a powerful open model that requires scarce staff expertise. Mechanism hypothesis: complementary training capacity determines usable adoption. Objection: subsidizing incumbents can protect inefficiency or pass employers' training costs to the public. Absorption: Builders may readily absorb capability diffusion; Disruptors already asks whether openness supplies practical agency. Separate lens useful only when purchaser constraints conflict with both deployment enthusiasm and self-hosting freedom.
+**more-adopters-D001.** Constituency: established SMEs buying AI, distinct from frontier builders or disruption-oriented entrants; OECD survey respondents supply bounded empirical input \[more-adopters-S001].
+
+**Currency:** affordable adaptation, operating continuity, manageable skills/compliance burden. Missing question: can a small existing business maintain this tool after adopting it? Hypothetical decision: choose a modest documented service with training/support over a powerful open model that requires scarce staff expertise.
+
+**Mechanism hypothesis:** complementary training capacity determines usable adoption. Objection: subsidizing incumbents can protect inefficiency or pass employers' training costs to the public. Absorption: Builders may readily absorb capability diffusion; Disruptors already asks whether openness supplies practical agency. Separate lens useful only when purchaser constraints conflict with both deployment enthusiasm and self-hosting freedom.
 
 **more-adopters-S001 — verified official survey report chapter.** OECD. (2025, November 5). _Generative AI and the SME workforce: New survey evidence_ (Chapter 4, “Are SMEs prepared for generative AI?”). OECD Publishing. https://doi.org/10.1787/2d08b99d-en
 
-Read: original chapter at https://www.oecd.org/en/publications/generative-ai-and-the-sme-workforce\_2d08b99d-en/full-report/component-6.html, sections on training, legal research and organizational guidelines, lines 3889–3896 and 3925–3926, metadata 3699–3740. Paraphrase: small firms face training time/resource constraints; guidelines can address undisclosed use and associated concerns. Not causal estimates or all SMEs worldwide. COI: OECD policy remit; survey selection/method not fully read. Title/date/DOI verified. No correction notice in scoped text; report not completely read.
+Read: original chapter at https://www.oecd.org/en/publications/generative-ai-and-the-sme-workforce\_2d08b99d-en/full-report/component-6.html, sections on training, legal research and organizational guidelines, lines 3889–3896 and 3925–3926, metadata 3699–3740.
+
+**Paraphrase:** small firms face training time/resource constraints; guidelines can address undisclosed use and associated concerns. Not causal estimates or all SMEs worldwide. COI: OECD policy remit; survey selection/method not fully read. Title/date/DOI verified. No correction notice in scoped text; report not completely read.
 
 ## Creation and exact history
 

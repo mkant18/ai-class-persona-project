@@ -2,6 +2,8 @@
 
 Version: 0.1. Navigation and workflow documentation; not an adopted research finding or completed manuscript.
 
+Authorship: Michael is the sole author of this project; there is no co-author (confirmed 2026-10-15). Michael owns synthesis and conclusions.
+
 ## From question to manuscript
 
 Before coordinator work, refresh and read the primary project metadata through [GitBook freshness and publication](gitbook-metadata.md). Repeat before dispatch; publish completed task changes afterward. Notion remains the archival mirror.

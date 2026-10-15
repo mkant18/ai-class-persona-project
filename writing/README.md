@@ -1,7 +1,13 @@
 # Plans, drafts and revisions
 
-No manuscript imported yet. Michael owns synthesis and conclusions.
+> **Current state:** no manuscript imported. Michael owns synthesis and conclusions.
 
-Save actual planning documents, outlines and manuscript drafts here when supplied or requested. Use dated/versioned filenames; preserve prior versions. Each version states purpose, source/round references, authorship, draft/adoption status, changes, and unresolved claims. Log exact content and revision decisions in the process archive.
+## Organize the writing
 
-Methods and process history belong in Writing and creation process. Independent persona drafts remain in their original discussion rounds.
+| Stage | Save here | Include |
+| --- | --- | --- |
+| Planning | Dated project plans | Question, hypothesis, intended deliverable and unresolved choices. |
+| Outline | Versioned argument structures | Source and round references; Michael’s decisions about the argument. |
+| Manuscript | Drafts and revisions | Authorship, status, changes from the prior version and unresolved claims. |
+
+Preserve prior versions with dated or versioned filenames. Record exact contents and revision decisions in Process records. Methods belong in Workflow and methods; independent persona drafts remain in their original rounds.

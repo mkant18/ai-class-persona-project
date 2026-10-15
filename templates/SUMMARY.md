@@ -1,5 +1,6 @@
 # Table of contents
 
-* [\[Stable record ID\] — \[Title\]](README.md)
+* [Record templates](README.md)
+* [Process document template](process-document.md)
 * [Round record](round.md)
 * [Chamber case record](chamber-case.md)

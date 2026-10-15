@@ -1,42 +1,16 @@
-# [Stable record ID] — [Title]
+# Record templates
 
-Date and timezone:
-Kind: setup / revision / source intake / verification / decision
-Status: sync pending / synced
-Notion parent: https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48
-Notion child URL:
-Last verified sync:
-Repository and base commit:
-Request and scope:
-Changes and rationale:
-Decisions by Michael versus proposals:
+Blank structures for reproducible work. Copy the appropriate template into a versioned artifact; keep the original template reusable.
 
-## Exact inputs and artifacts
+| Work | Template | What it captures |
+| --- | --- | --- |
+| Setup, revision, verification or decision | [Process document](process-document.md) | Scope, exact artifacts, checks, limitations and independent filing statuses. |
+| Historical blind discussion | [Round record](round.md) | Frozen inputs, exact prompts and outputs, runtime observations and Methods. |
 
-For each input, prompt, output, or changed file: path or source ID, version/SHA-256, purpose, and full exact content in a fenced block or verified linked child/attachment. Include the manifest when split across pages. Label summaries explicitly; they do not substitute for exact contents.
+## Persona development
 
-## Verification
+Persona development follows the intake and design workflow in Workflow and methods. A complete package needs an intake, deep dossier, claim ledger, bounded source register and targeted interview record. Templates record work; filling one does not establish adoption or verified calibration.
 
-Checks performed and actual results:
-Inherited evidence versus current checks:
-Runtime restrictions configured versus observed:
-Limitations, failures, and redactions:
+## Filing checklist
 
-## Filing recovery
-
-Write/read-back result:
-Pending items and next action:
-
-## GitBook filing
-
-GitBook record path (process/<stable-record-id>.md):
-Notion sync: pending / verified
-GitBook repository publication: pending / published
-Publication commit and remote branch:
-Exact archive paths and SHA-256 manifest:
-Navigation entry in process/SUMMARY.md:
-Live GitBook verification: pending / verified / unavailable
-Verified site URL and check date (if available):
-Destination-specific failures and recovery action:
-
-Record content and artifact versions are frozen separately from filing receipts; do not embed the record inside itself. Receipts reference the frozen record and publication commit without recursive re-archiving.
+Allocate a stable ID. Preserve exact contents and prior versions. Record Michael’s decisions separately from coordinator proposals. Track Notion read-back, repository publication and rendered GitBook verification separately; retain pending recovery actions.
