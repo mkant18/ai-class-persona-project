@@ -1,0 +1,10 @@
+codex-cli 0.146.0
+1.0.4
+2.1.296 (Claude Code)
+grok 1.0.50 (c58f321264ba) [stable]
+Logged in using ChatGPT
+{"loggedIn":true,"authMethod":"claude.ai","apiProvider":"firstParty","subscriptionType":"pro"}
+{"provider":"openai-codex","authType":"oauth","status":"ready","error":null}
+{"provider":"anthropic","authType":"oauth","status":"ready","error":null}
+
+failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.

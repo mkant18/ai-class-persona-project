@@ -1,0 +1,14 @@
+PS M:\Coding_Projects\ai_ap_outcomes> python -m scripts.chamber_verify --output .chamber-runtime/check-next
+{
+  "label": "SYNTHETIC scripted broker acceptance; no model workers",
+  "protocol": "passed",
+  "recovery": "passed",
+  "secure": {
+    "status": "blocked",
+    "reason": "Secure worker and model gateway capability denial unverified; secure invocation blocked",
+    "isolated_end_to_end": "not run"
+  },
+  "forum_sha256": "e5a4fd7cb1f14e26aba8e8d04cc1c0b795a71c89eb5962d2998d3c940408d195"
+}"
+
+How can we make this launchable, and consider that we want to make sure we are using ChatGPT OAuth or Pi, Claude Code OAuth, or Grok Build OAuth

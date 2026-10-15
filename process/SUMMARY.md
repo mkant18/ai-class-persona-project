@@ -1,6 +1,9 @@
 # Table of contents
 
 * [Process records](README.md)
+* [OAuth launch routes and sandbox requirements](setup-2026-10-15-oauth-chamber-launch.md)
+  * [Exact inputs and plan archive](setup-2026-10-15-oauth-chamber-launch/archive-v0.1.md)
+  * [Destination receipt](setup-2026-10-15-oauth-chamber-launch-receipt.md)
 * [AI Outcomes research direction and safeguards](revision-2026-10-15-proposal-alignment.md)
   * [Destination receipt](revision-2026-10-15-proposal-alignment-receipt.md)
   * [Exact artifact archive](revision-2026-10-15-proposal-alignment/archive-index-v0.1.md)
