@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Process records](README.md)
+* [Chamber visualization web app workplan](setup-2026-10-15-chamber-visualization-workplan.md)
 * [MAIN_Chamber infrastructure, verification and roster adoption](chamber00.md)
   * [Publication and filing receipt](chamber00-receipt.md)
   * [Runtime invocation and blockers](https://github.com/mkant18/ai-class-persona-project/blob/main/docs/chamber-runtime.md)
