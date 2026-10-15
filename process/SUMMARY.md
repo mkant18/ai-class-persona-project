@@ -80,3 +80,6 @@
 * [Tool-agnostic execution work plan](revision-2026-10-14-tool-agnostic.md)
 
 * [Historical Notion import access limitation](setup-2026-10-14-notion-import-access-blocked.md)
+
+* [Codex/ChatGPT and Pi runtime setup](setup-2026-10-15-secure-runtime.md)
+  * [Exact runtime archive](setup-2026-10-15-secure-runtime/archive/index.md)

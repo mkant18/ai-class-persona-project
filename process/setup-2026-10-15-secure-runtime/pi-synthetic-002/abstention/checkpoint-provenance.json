@@ -1,0 +1,8 @@
+{
+  "source": "M:\\Coding_Projects\\ai_ap_outcomes\\process\\setup-2026-10-15-secure-runtime\\pi-synthetic-002\\pre-ballot-checkpoint",
+  "files": {
+    "config.json": "e93f498e653b2118ebc8e3d8c83a739dab299630ca8f36c2c5d356082873be03",
+    "operations.jsonl": "53e3bd4ebeadb5bc7a0faf1715128fb8859c2a4418e099419cda097eca558b9d"
+  },
+  "scope": "Exact existing synthetic preparation, no inherited worker/model sessions"
+}

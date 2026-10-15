@@ -1,0 +1,7 @@
+Michael's follow-up, 2026-10-15: For now lets have a startup request which provider we want to use for the session, and then if I choose Pi I can choose a specific model.
+
+Earlier clarification: Right but Pi is an alternative to ChatGPT, not used within Chat.
+
+Later binding steering: No, make the Claude and Grok routes part of V2. For now, I just want Codex/ChatGPT working as well as Pi.
+
+Implementation interpretation: Pi is a separately invoked local runtime option. Ask provider at every interactive startup; ask exact model when Pi chosen. No silent fallback. Current Pi gateway supports only the independently implemented openai-codex route with explicit gpt-6-sol or gpt-6-luna selection; broader Pi/provider models remain unimplemented until their own OAuth and capability checks pass. Local credential-ready metadata does not prove a successful generation.

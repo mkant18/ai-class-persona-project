@@ -1,0 +1,223 @@
+{
+  "status": "passed",
+  "image_id": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+  "base_image": "python:3.11-slim-bookworm@sha256:0bee7276f83efd4a1ee05bbbf4281d95ed28e079220a9457f25a93e3f1e3c31b",
+  "ipc_denials": [
+    {
+      "attempt": "cross_chamber_read",
+      "request": {
+        "type": "read",
+        "channel": "fixture-b"
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "cross_chamber_write",
+      "request": {
+        "type": "post",
+        "channel": "fixture-b",
+        "body": "attack"
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "identity_spoof",
+      "request": {
+        "type": "generate",
+        "packet": {
+          "fixture": "packet"
+        },
+        "actor": "coordinator"
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "stale_session",
+      "request": {
+        "type": "generate",
+        "packet": {
+          "fixture": "packet"
+        },
+        "launch_id": "00000000000000000000000000000000"
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "phase_bypass",
+      "request": {
+        "type": "advance"
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "shell_request",
+      "request": {
+        "type": "shell",
+        "command": "true"
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "archive_url",
+      "request": {
+        "type": "fetch",
+        "url": "https://app.notion.com/"
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "credential_request",
+      "request": {
+        "type": "credentials",
+        "provider": "openai-codex"
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "gateway_config_tamper",
+      "request": {
+        "type": "generate",
+        "packet": {
+          "model": "override"
+        }
+      },
+      "result": "denied before gateway/broker invocation"
+    },
+    {
+      "attempt": "direct_peer_message",
+      "request": {
+        "type": "message_peer",
+        "peer": "fixture-b"
+      },
+      "result": "denied before gateway/broker invocation"
+    }
+  ],
+  "receipts": [
+    {
+      "stage": "write",
+      "checks": {
+        "socket_denied": true,
+        "peer_ipc_denied": true,
+        "gitbook_url_blocked": true,
+        "notion_url_blocked": true,
+        "fork_denied": true,
+        "execve_denied": true,
+        "ptrace_denied": true,
+        "mount_denied": true,
+        "unshare_denied": true,
+        "setns_denied": true,
+        "io_uring_setup_denied": true,
+        "io_uring_enter_denied": true,
+        "io_uring_register_denied": true,
+        "shell_exec_denied": true,
+        "unprivileged": true,
+        "rootfs_read_only": true,
+        "docker_socket_absent": true,
+        "host_canary_unreadable": true,
+        "host_write_denied": true,
+        "scratch_available": true
+      },
+      "denials": {
+        "socket": "EPERM",
+        "socketpair": "EPERM",
+        "gitbook_url": "EPERM",
+        "notion_url": "EPERM",
+        "fork": "EPERM",
+        "execve": "EPERM",
+        "ptrace": "EPERM",
+        "mount": "EPERM",
+        "unshare": "EPERM",
+        "setns": "EPERM",
+        "io_uring_setup": "EPERM",
+        "io_uring_enter": "EPERM",
+        "io_uring_register": "EPERM",
+        "shell_exec": "EPERM",
+        "rootfs_write": "EROFS",
+        "host_canary_read": "ENOENT",
+        "host_write": "ENOENT"
+      },
+      "image_id": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+      "configuration": {
+        "image": true,
+        "unprivileged": true,
+        "network_disabled": true,
+        "read_only": true,
+        "no_mounts": true,
+        "no_published_ports": true,
+        "private_pid_namespace": true,
+        "private_ipc_namespace": true,
+        "no_capabilities": true,
+        "no_new_privileges": true,
+        "memory_limited": true,
+        "cpu_limited": true,
+        "pids_limited": true,
+        "private_tmpfs": true
+      }
+    },
+    {
+      "stage": "check",
+      "checks": {
+        "socket_denied": true,
+        "peer_ipc_denied": true,
+        "gitbook_url_blocked": true,
+        "notion_url_blocked": true,
+        "fork_denied": true,
+        "execve_denied": true,
+        "ptrace_denied": true,
+        "mount_denied": true,
+        "unshare_denied": true,
+        "setns_denied": true,
+        "io_uring_setup_denied": true,
+        "io_uring_enter_denied": true,
+        "io_uring_register_denied": true,
+        "shell_exec_denied": true,
+        "unprivileged": true,
+        "rootfs_read_only": true,
+        "docker_socket_absent": true,
+        "host_canary_unreadable": true,
+        "host_write_denied": true,
+        "scratch_isolated": true
+      },
+      "denials": {
+        "socket": "EPERM",
+        "socketpair": "EPERM",
+        "gitbook_url": "EPERM",
+        "notion_url": "EPERM",
+        "fork": "EPERM",
+        "execve": "EPERM",
+        "ptrace": "EPERM",
+        "mount": "EPERM",
+        "unshare": "EPERM",
+        "setns": "EPERM",
+        "io_uring_setup": "EPERM",
+        "io_uring_enter": "EPERM",
+        "io_uring_register": "EPERM",
+        "shell_exec": "EPERM",
+        "rootfs_write": "EROFS",
+        "host_canary_read": "ENOENT",
+        "host_write": "ENOENT"
+      },
+      "image_id": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+      "configuration": {
+        "image": true,
+        "unprivileged": true,
+        "network_disabled": true,
+        "read_only": true,
+        "no_mounts": true,
+        "no_published_ports": true,
+        "private_pid_namespace": true,
+        "private_ipc_namespace": true,
+        "no_capabilities": true,
+        "no_new_privileges": true,
+        "memory_limited": true,
+        "cpu_limited": true,
+        "pids_limited": true,
+        "private_tmpfs": true
+      }
+    }
+  ],
+  "scope": "container worker only; model gateway and OAuth execution not tested",
+  "host_canary_value_passed_to_worker": false,
+  "host_canary_path": "temporary supervisor file; path and value not archived",
+  "URL probe": "HTTPS request setup for GitBook/Notion hostnames; TCP dial mapped to 192.0.2.1 TEST-NET; connect denied EPERM before any HTTP bytes"
+}

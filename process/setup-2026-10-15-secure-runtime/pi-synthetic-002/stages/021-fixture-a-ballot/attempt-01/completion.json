@@ -1,0 +1,12 @@
+{
+  "text": "{\"body\":\"Position: Vote x; nominate fixture-a as the prescribed fixture choice, not independent research. Mechanism: Supplied S1 reports x passed a checksum; S2 (visible ID 13) says unchecked y is not defective. Strongest objection: Neither input supplies a selection rule; waiting for both checks may be sounder. Evidence limits: Invented fixtures, no external finding. Methods: Fixture-a justice, ballot round 3; considered S1 and visible messages through ID 27, including S2. No tools, peer messaging, files, archives, or external research. Self-report does not prove isolation. Return complete artifact to trusted coordinator for exact Notion/GitBook filing.\",\"answer\":\"x\",\"nomination\":\"fixture-a\"}",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-sol",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  }
+}

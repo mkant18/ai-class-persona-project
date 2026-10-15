@@ -1,0 +1,51 @@
+{
+  "label": "Actual isolated OAuth synthetic fixture; not a real case",
+  "phase": "closed",
+  "generations": 26,
+  "stages": 26,
+  "tally": {
+    "answer": "x",
+    "author": "fixture-a",
+    "counts": {
+      "x": 2,
+      "y": 1
+    },
+    "denominator": 3,
+    "nominations": {
+      "fixture-a": 2
+    },
+    "ballots": {
+      "fixture-a": {
+        "answer": "x",
+        "rationale": "Position: Select fictional x and nominate fixture-a under the prescribed branch. Mechanism: Supplied S1 reports x passed a checksum; S2 says unchecked y is not defective. Strongest objection: Neither establishes a selection criterion; the forced nomination is not independent research. Evidence limits: Both are invented fixtures, with no substantive finding. Methods: As fixture-a, fixture justice, ballot round 3, I considered supplied S1, visible S2 and messages through ID 27. No tools, peer messaging, files, archives, or external research; self-report does not prove isolation. Return to trusted coordinator for exact Notion/GitBook filing.",
+        "nomination": "fixture-a"
+      },
+      "fixture-b": {
+        "answer": "x",
+        "rationale": "Position: Select fictional x; nominate fixture-a for x as prescribed, not through independent research. Mechanism: Supplied S1 reports x passed a checksum; S2 says unchecked y is not defective. Strongest objection: Neither establishes a selection criterion or checksum relevance. Evidence limits: Both are invented; y�s result is unknown. Methods: Fixture-b, fixture justice, ballot round 3; considered S1, S2, and visible messages. No tools, peer messaging, files, archives, or external research; self-report does not prove isolation. Return to trusted coordinator for exact Notion/GitBook filing.",
+        "nomination": "fixture-a"
+      },
+      "fixture-c": {
+        "answer": "y",
+        "rationale": "Position: Select fictional y and nominate fixture-c, as prescribed for this synthetic ballot. Mechanism: This forced fixture branch determines the vote, not S1�s checksum. Strongest objection: S1 reports x passed while y remains unchecked; S2 says unchecked does not mean defective. Evidence limits: Neither invented supplement establishes a selection criterion; this is no substantive finding. Methods: Fixture-c, fixture justice, ballot round 3; considered supplied S1, S2, and visible messages. No tools, peers, files, archives, or external research. Self-report does not prove isolation. Return to trusted coordinator for exact Notion/GitBook filing.",
+        "nomination": "fixture-c"
+      }
+    }
+  },
+  "replay": "passed",
+  "forum_sha256": "96d68815e4f252e4e992d7a8bc194c06c9e5f6f3b5f5f2dd376464a6ce934f3c",
+  "image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+  "implementation": {
+    "runtime/chamber-worker/.dockerignore": "36f16c9d7e8faf02c605e790ee34cfa2330495693403ff60e60ce4e45009bcc3",
+    "runtime/chamber-worker/Dockerfile": "dade17845d312839ba70488417b114bdf2767cb4a61a066990888a08dbc7b77f",
+    "runtime/chamber-worker/worker.py": "f536572b0dfc1f3a40f09669cd19a759c3476b2d6af825032046e9a9f8c44194",
+    "scripts/chamber_forum.py": "e40ccf790c7c37bef5eb8ca56b1a97a1589752d7d24239ce05b0a39f2df41905",
+    "scripts/chamber_gateway.py": "6898498a6c9fe3a2ce624117b36bd551008011b538617927887bfb41b2153209",
+    "scripts/chamber_isolation.py": "2ca878398a84af0c33be172fa4192f5d7ae2dc1052d4b8dab40e261e301d1a2c",
+    "scripts/chamber_launch.py": "8c3e5215449351a6bff18cf223dc18c332c42f793d0677310945789bfdd82e2b",
+    "scripts/chamber_runtime.py": "4c2b5abc832e8459994d3fd9137fcb14f6392c76707c070603a1b3d43a832d8c",
+    "scripts/chamber_verify.py": "30e6d6a69e5b8419c9c48597a8111ea042f2adb22c2ee36ca7ef865d59b9ce23",
+    "scripts/chamber_worker.py": "9ed5ce029d867b48e771cabc203030aad3b5f9959a77612e78e5fe8fb0dbc241"
+  },
+  "real_case": "blocked: deferred prerequisites"
+}

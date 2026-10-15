@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6-luna",
+  "inputCount": 1,
+  "toolsPresent": false,
+  "previousResponsePresent": false,
+  "toolChoice": "none",
+  "maxOutputTokens": null
+}

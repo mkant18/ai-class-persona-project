@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6-sol",
+  "inputCount": 1,
+  "toolsPresent": false,
+  "previousResponsePresent": false,
+  "toolChoice": "none",
+  "maxOutputTokens": null
+}

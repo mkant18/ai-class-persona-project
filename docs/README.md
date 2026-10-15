@@ -16,4 +16,4 @@ Version 0.2, 15 October 2026. Michael is sole author. Start with the [research b
 
 ## Current limits
 
-Source intake is a seed register, not a sufficient research packet or human verification. Writer assignments and first-case task remain open. Current broker implements protocol fixtures, not a secure model runner or the complete writer/jury/baseline research design. No substantive case, scenario finding or manuscript has been created by this alignment.
+Source intake is a seed register, not a sufficient research packet or human verification. Writer assignments and first-case task remain open. The broker implements protocol fixtures; restricted Docker worker transport and a text-only Pi OAuth gateway now exist, with separate verification limits. See [startup and operator commands](chamber-operator.md). Secure admission and the complete writer/jury/baseline research design remain incomplete. No substantive case, scenario finding or manuscript has been created by this alignment. V1 session selection is Codex/ChatGPT or Pi with a model choice; Claude and Grok are deferred to V2.

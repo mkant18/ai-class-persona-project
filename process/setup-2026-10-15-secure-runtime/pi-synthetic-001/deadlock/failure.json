@@ -1,0 +1,7 @@
+{
+  "error": "ValueError",
+  "scenario": "deadlock",
+  "phase": "ballot",
+  "generations": 3,
+  "fallback": false
+}

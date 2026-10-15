@@ -1,0 +1,1 @@
+{"clerks": {"fixture-a-clerk": "fixture-a", "fixture-b-clerk": "fixture-b", "fixture-c-clerk": "fixture-c"}, "main_chamber": "MAIN_Chamber", "mode": "instruction-only protocol", "question": "SYNTHETIC INFRASTRUCTURE TEST ONLY: select fictional marker x or y. No legal or research finding.", "roster": ["fixture-a", "fixture-b", "fixture-c"], "rounds": 3}

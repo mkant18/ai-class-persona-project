@@ -1,0 +1,1 @@
+{"status": "blocked", "error": "ValueError", "reason": "Diagnostic failed; inspect safe local evidence"}

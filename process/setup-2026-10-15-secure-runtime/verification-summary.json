@@ -1,0 +1,98 @@
+{
+  "label": "SYNTHETIC infrastructure evidence, not adopted personas or Michael conclusions",
+  "date": "2026-10-15",
+  "timezone": "America/New_York",
+  "python": "3.14.0",
+  "node": "v22.21.0",
+  "docker": "Desktop4.85.0/Engine29.6.2/Linuxamd64",
+  "final_image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+  "source": {
+    "runtime/chamber-worker/.dockerignore": "36f16c9d7e8faf02c605e790ee34cfa2330495693403ff60e60ce4e45009bcc3",
+    "runtime/chamber-worker/Dockerfile": "dade17845d312839ba70488417b114bdf2767cb4a61a066990888a08dbc7b77f",
+    "runtime/chamber-worker/worker.py": "f536572b0dfc1f3a40f09669cd19a759c3476b2d6af825032046e9a9f8c44194",
+    "scripts/chamber_forum.py": "e40ccf790c7c37bef5eb8ca56b1a97a1589752d7d24239ce05b0a39f2df41905",
+    "scripts/chamber_gateway.py": "6898498a6c9fe3a2ce624117b36bd551008011b538617927887bfb41b2153209",
+    "scripts/chamber_isolation.py": "2ca878398a84af0c33be172fa4192f5d7ae2dc1052d4b8dab40e261e301d1a2c",
+    "scripts/chamber_launch.py": "8c3e5215449351a6bff18cf223dc18c332c42f793d0677310945789bfdd82e2b",
+    "scripts/chamber_runtime.py": "4c2b5abc832e8459994d3fd9137fcb14f6392c76707c070603a1b3d43a832d8c",
+    "scripts/chamber_verify.py": "30e6d6a69e5b8419c9c48597a8111ea042f2adb22c2ee36ca7ef865d59b9ce23",
+    "scripts/chamber_worker.py": "9ed5ce029d867b48e771cabc203030aad3b5f9959a77612e78e5fe8fb0dbc241"
+  },
+  "runs": [
+    {
+      "phase": "closed",
+      "generations": 26,
+      "stages": 26,
+      "replay": "passed",
+      "forum_sha256": "fcf474c950d34a5dcedbff6e5f04a0fbc3645d57e2860e4a840fa7f87343e6f8",
+      "image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+      "run": "pi-synthetic-002",
+      "branch": "main"
+    },
+    {
+      "phase": "closed",
+      "generations": 6,
+      "stages": 6,
+      "replay": "passed",
+      "forum_sha256": "e3a7ad8ae805a5445d9b8908025d61958ea3e15f4a8d909c09951658163cbd9b",
+      "image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+      "run": "pi-synthetic-002",
+      "branch": "abstention"
+    },
+    {
+      "phase": "deadlocked",
+      "generations": 3,
+      "stages": 3,
+      "replay": "passed",
+      "forum_sha256": "5558bd71f400b3583462abc18878b26e2308a7d214150e1b4b22cbdb4d1a1a3c",
+      "image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+      "run": "pi-synthetic-002",
+      "branch": "deadlock"
+    },
+    {
+      "phase": "closed",
+      "generations": 26,
+      "stages": 26,
+      "replay": "passed",
+      "forum_sha256": "96d68815e4f252e4e992d7a8bc194c06c9e5f6f3b5f5f2dd376464a6ce934f3c",
+      "image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+      "run": "native-synthetic-001",
+      "branch": "main"
+    },
+    {
+      "phase": "closed",
+      "generations": 6,
+      "stages": 6,
+      "replay": "passed",
+      "forum_sha256": "bbd9c78ac62d4e636911ba98fe9480d827122442b7525ce08106d04557a8bc14",
+      "image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+      "run": "native-synthetic-001",
+      "branch": "abstention"
+    },
+    {
+      "phase": "deadlocked",
+      "generations": 3,
+      "stages": 3,
+      "replay": "passed",
+      "forum_sha256": "0fc41b7d5b54a4ac9cc188f7e567ba903d0f0c63c6cea9a5b7ae2d7970ea3125",
+      "image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+      "run": "native-synthetic-001",
+      "branch": "deadlock"
+    }
+  ],
+  "known_final_case_generations": 70,
+  "tests": "52 passed; tests-004.txt includes actual Docker integration and separately identified software fixtures",
+  "native_binary_sha256": "dd13bdb162a184fa04039488b234a8258ef9b76f84e926c505d5742b19249a6a",
+  "pi_package_dist_sha256": "7e55e132656ba9ce39f7d22f42b7faee383dbb533fc8aa4cdc051f8d51b1d218",
+  "pi_ai_dist_sha256": "7833cdb787437cccbb91e1a33f13b6bda987047be1a54b7ef507c39398cc72fc",
+  "native_catalog_sha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+  "auth": "Native managed ChatGPT OAuth in dedicated home; Pi openai-codex OAuth refreshed through supported SDK",
+  "configured_vs_observed": {
+    "Pi": "outgoing pretransport request tools absent, tool_choice none, one input, no prior response; real model completions",
+    "Codex": "pinned catalog/source-derived tools0, effective config/environments/MCP/instructionSources checked; live final-text-only challenge and full cases; outgoing tools JSON not captured"
+  },
+  "secure_admission": "BLOCKED; existing unconditional refusal retained, no verified boolean added",
+  "real_case": "DEFERRED: Michael task/answer form/writer exposure/evidence/human verification prerequisites",
+  "V2": "Claude and Grok excluded from V1 per Michael",
+  "secrets": "No auth files/tokens/real credential values copied into packets, images or archives"
+}

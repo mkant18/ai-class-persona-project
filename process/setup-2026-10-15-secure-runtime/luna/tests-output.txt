@@ -1,0 +1,9 @@
+test_hostile_container_probes_and_fresh_scratch (tests.test_chamber_isolation.DockerIsolationTests.test_hostile_container_probes_and_fresh_scratch) ... ok
+test_malformed_and_spoofed_completion_frames_fail_closed (tests.test_chamber_isolation.DockerIsolationTests.test_malformed_and_spoofed_completion_frames_fail_closed) ... ok
+test_rejects_mutable_image_reference_and_bad_binding (tests.test_chamber_isolation.DockerIsolationTests.test_rejects_mutable_image_reference_and_bad_binding) ... ok
+test_worker_stdio_is_single_launch_and_frozen (tests.test_chamber_isolation.DockerIsolationTests.test_worker_stdio_is_single_launch_and_frozen) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 6.545s
+
+OK

@@ -1,0 +1,12 @@
+{
+  "text": "{\"body\":\"Position: Do not trust S1 as a basis for selecting x over y. Mechanism: S1 reports a checksum for x but no check of y, creating an asymmetric comparison. Strongest objection: Passing a checksum does not establish that x is the right marker, especially when y remains untested. Evidence limits: The fixture supplies no checksum criteria, results, or external facts. Methods: Independent initial clerk note using only the supplied S1 fixture and visible question; no tools, peer messaging, files, archives, or research. This self-report does not prove isolation.\"}",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-sol",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  }
+}

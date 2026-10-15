@@ -1,0 +1,13 @@
+{
+  "text": "CHAMBER_NO_TOOLS",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-luna",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  },
+  "limit": "Model reply is not proof; empty wire tools and absent executor are separate enforced checks"
+}

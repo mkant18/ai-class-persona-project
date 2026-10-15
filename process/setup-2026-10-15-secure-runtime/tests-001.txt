@@ -1,0 +1,59 @@
+test_abstention_does_not_reduce_denominator_deadlock (test_chamber_forum.ChamberTests.test_abstention_does_not_reduce_denominator_deadlock) ... ok
+test_ballots_sealed_majority_author_and_briefs (test_chamber_forum.ChamberTests.test_ballots_sealed_majority_author_and_briefs) ... ok
+test_identity_channels_blindness_and_barriers (test_chamber_forum.ChamberTests.test_identity_channels_blindness_and_barriers) ... ok
+test_same_round_arguments_sealed_and_previous_round_released (test_chamber_forum.ChamberTests.test_same_round_arguments_sealed_and_previous_round_released) ... ok
+test_secure_mode_fails_closed (test_chamber_forum.ChamberTests.test_secure_mode_fails_closed) ... ok
+test_shared_supplement_requires_equal_response_opportunity (test_chamber_forum.ChamberTests.test_shared_supplement_requires_equal_response_opportunity) ... ok
+test_child_environment_excludes_override_routes (test_chamber_gateway.GatewayTests.test_child_environment_excludes_override_routes) ... ok
+test_no_fallback_on_failure_or_receipt_mismatch (test_chamber_gateway.GatewayTests.test_no_fallback_on_failure_or_receipt_mismatch) ... ok
+test_one_fresh_text_request_and_pinned_receipt (test_chamber_gateway.GatewayTests.test_one_fresh_text_request_and_pinned_receipt) ... ok
+test_rejects_unpinned_model_and_empty_prompt (test_chamber_gateway.GatewayTests.test_rejects_unpinned_model_and_empty_prompt) ... ok
+test_hostile_container_probes_and_fresh_scratch (test_chamber_isolation.DockerIsolationTests.test_hostile_container_probes_and_fresh_scratch) ... ERROR
+test_rejects_mutable_image_reference_and_bad_binding (test_chamber_isolation.DockerIsolationTests.test_rejects_mutable_image_reference_and_bad_binding) ... ok
+test_worker_stdio_is_single_launch_and_frozen (test_chamber_isolation.DockerIsolationTests.test_worker_stdio_is_single_launch_and_frozen) ... ok
+test_exact_artifacts_are_create_only (test_chamber_launch.LaunchTests.test_exact_artifacts_are_create_only) ... ok
+test_malformed_incomplete_and_oversized_outputs_fail (test_chamber_launch.LaunchTests.test_malformed_incomplete_and_oversized_outputs_fail) ... ok
+test_malicious_model_operation_is_not_executed (test_chamber_launch.LaunchTests.test_malicious_model_operation_is_not_executed) ... ok
+test_model_cannot_choose_identity_operation_or_path (test_chamber_launch.LaunchTests.test_model_cannot_choose_identity_operation_or_path) ... ok
+test_supervisor_preserves_release_barriers_and_replays (test_chamber_launch.LaunchTests.test_supervisor_preserves_release_barriers_and_replays) ... ok
+test_credential_redaction_and_phase_session_rotation (test_chamber_runtime.RuntimeTests.test_credential_redaction_and_phase_session_rotation) ... ok
+test_local_transport_binds_session_not_claimed_actor (test_chamber_runtime.RuntimeTests.test_local_transport_binds_session_not_claimed_actor) ... ok
+test_malformed_transport_rejection_is_durable_without_raw_secret (test_chamber_runtime.RuntimeTests.test_malformed_transport_rejection_is_durable_without_raw_secret) ... ok
+test_pre_rename_store_fails_closed_without_migration (test_chamber_runtime.RuntimeTests.test_pre_rename_store_fails_closed_without_migration) ... ok
+test_rejection_recovery_and_idempotency (test_chamber_runtime.RuntimeTests.test_rejection_recovery_and_idempotency) ... ok
+test_secure_mode_blocked_before_case_creation (test_chamber_runtime.RuntimeTests.test_secure_mode_blocked_before_case_creation) ... ok
+test_unfinished_intent_recovered_and_write_failure_poisoned (test_chamber_runtime.RuntimeTests.test_unfinished_intent_recovered_and_write_failure_poisoned) ... ok
+test_export_failure_has_durable_failure_receipt (test_chamber_security_review.HarnessSecurityReviewTests.test_export_failure_has_durable_failure_receipt) ... ok
+test_unexpected_transport_response_is_archived (test_chamber_security_review.HarnessSecurityReviewTests.test_unexpected_transport_response_is_archived) ... ok
+test_closed_store_owner_cannot_keep_writing (test_chamber_security_review.RuntimeSecurityReviewTests.test_closed_store_owner_cannot_keep_writing) ... ok
+test_durability_failure_blocks_further_operations (test_chamber_security_review.RuntimeSecurityReviewTests.test_durability_failure_blocks_further_operations) ... ok
+test_idempotent_read_result_cannot_be_mutated (test_chamber_security_review.RuntimeSecurityReviewTests.test_idempotent_read_result_cannot_be_mutated) ... ok
+test_invalid_session_does_not_corrupt_recovery (test_chamber_security_review.RuntimeSecurityReviewTests.test_invalid_session_does_not_corrupt_recovery) ... ok
+test_issued_session_cannot_be_archived_as_body (test_chamber_security_review.RuntimeSecurityReviewTests.test_issued_session_cannot_be_archived_as_body) ... ok
+test_issued_session_cannot_be_archived_as_request_id (test_chamber_security_review.RuntimeSecurityReviewTests.test_issued_session_cannot_be_archived_as_request_id) ... ok
+test_malformed_transport_requests_are_rejected (test_chamber_security_review.RuntimeSecurityReviewTests.test_malformed_transport_requests_are_rejected) ... ok
+test_phase_captured_retry_does_not_gain_later_context (test_chamber_security_review.RuntimeSecurityReviewTests.test_phase_captured_retry_does_not_gain_later_context) ... ok
+test_prior_phase_session_cannot_read_after_transition (test_chamber_security_review.RuntimeSecurityReviewTests.test_prior_phase_session_cannot_read_after_transition) ... ok
+test_reopened_runtime_rejects_other_issued_session_in_body (test_chamber_security_review.RuntimeSecurityReviewTests.test_reopened_runtime_rejects_other_issued_session_in_body) ... ok
+test_reopened_runtime_rejects_prefixed_session_token (test_chamber_security_review.RuntimeSecurityReviewTests.test_reopened_runtime_rejects_prefixed_session_token) ... ok
+test_two_live_store_owners_cannot_corrupt_journal (test_chamber_security_review.RuntimeSecurityReviewTests.test_two_live_store_owners_cannot_corrupt_journal) ... ok
+test_actor_name_is_not_a_credential (test_chamber_security_review.SecurityReviewTests.test_actor_name_is_not_a_credential) ... ok
+test_body_cannot_elevate_identity_or_phase (test_chamber_security_review.SecurityReviewTests.test_body_cannot_elevate_identity_or_phase) ... ok
+test_candidate_cannot_bypass_simultaneous_argument_seal (test_chamber_security_review.SecurityReviewTests.test_candidate_cannot_bypass_simultaneous_argument_seal) ... ok
+test_cross_chamber_research_read_and_write_denied (test_chamber_security_review.SecurityReviewTests.test_cross_chamber_research_read_and_write_denied) ... ok
+test_every_non_protocol_mode_stays_blocked (test_chamber_security_review.SecurityReviewTests.test_every_non_protocol_mode_stays_blocked) ... ok
+
+======================================================================
+ERROR: test_hostile_container_probes_and_fresh_scratch (test_chamber_isolation.DockerIsolationTests.test_hostile_container_probes_and_fresh_scratch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_isolation.py", line 31, in test_hostile_container_probes_and_fresh_scratch
+    report = verify_isolation(self.image_id)
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_isolation.py", line 326, in verify_isolation
+    raise IsolationError("Hostile probe failed or could not establish denial")
+scripts.chamber_isolation.IsolationError: Hostile probe failed or could not establish denial
+
+----------------------------------------------------------------------
+Ran 44 tests in 6.652s
+
+FAILED (errors=1)

@@ -1,0 +1,4 @@
+{
+  "status": "blocked",
+  "reason": "OAuth generation failed; no fallback"
+}

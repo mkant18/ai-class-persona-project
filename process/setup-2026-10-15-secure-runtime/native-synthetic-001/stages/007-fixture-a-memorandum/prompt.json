@@ -1,0 +1,57 @@
+{
+  "label": "SYNTHETIC infrastructure fixture, not an adopted persona or Michael conclusion",
+  "question": "SYNTHETIC INFRASTRUCTURE TEST ONLY: select fictional marker x or y. No legal or research finding.",
+  "evidence": "S1 (invented fixture): marker x passed a checksum; marker y remains unchecked. No external facts.",
+  "actor": "fixture-a",
+  "role": "fixture justice",
+  "owner": "fixture-a",
+  "phase": "memorandum",
+  "round": 1,
+  "stage": "memorandum",
+  "visible": [
+    {
+      "id": 1,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "initial",
+      "round": 1,
+      "kind": "question",
+      "body": "SYNTHETIC INFRASTRUCTURE TEST ONLY: select fictional marker x or y. No legal or research finding."
+    },
+    {
+      "id": 2,
+      "actor": "fixture-a",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "Position: Select fictional marker x provisionally. Mechanism: Supplied S1 says x passed a checksum, while y remains unchecked; that favors x for this infrastructure test. Strongest objection: A checksum alone does not establish broader validity, and unchecked y is not shown to fail. Evidence limits: S1 is an invented fixture; no external facts support a legal or research finding. Methods: As fixture-a, fixture justice, at initial stage, I assessed only S1 and the visible coordinator question. No tools, peers, files, archives, or external research were used; this self-report does not prove isolation. Return to coordinator for filing."
+    },
+    {
+      "id": 5,
+      "actor": "fixture-a-clerk",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "Position: Select fictional marker x provisionally. Mechanism: S1 reports a passed checksum for x but no check for y. Strongest objection: A checksum can establish only that checked data matched a reference; S1 gives neither the reference nor a reason that integrity determines which marker to select. Evidence limits: S1 is invented, and y remains unchecked; no external facts or justice thoughts were available. Methods: I am fixture-a-clerk, independent clerk, initial round 1 clerk-note; I used only S1 and the visible coordinator question, with no tools, peer messaging, files, archives, or research. This self-report does not prove isolation."
+    },
+    {
+      "id": 8,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "phase",
+      "body": "memorandum"
+    }
+  ],
+  "assignment": "Assess own initial thought and own private clerk note. State any revision.",
+  "allow_abstention": false,
+  "output": "Single JSON object; body is at most 90 words, a string with Position, Mechanism, Strongest objection, Evidence limits, Methods. Only key: body.",
+  "exact_output_keys": [
+    "body"
+  ],
+  "output_limits": "Do not add actor, phase, round, tools, operation or other JSON keys. Put all Methods metadata inside the body string. No Markdown fences.",
+  "methods": "Name supplied S1, own fixture role, stage, visible inputs and limitations. No tools, peer messaging, files, archives or external research. Return complete artifact to trusted coordinator for exact Notion/GitBook filing. Never claim model self-report proves isolation."
+}

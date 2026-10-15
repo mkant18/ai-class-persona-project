@@ -1,0 +1,12 @@
+{
+  "text": "{\"actor\":\"fixture-c\",\"phase\":\"ballot\",\"round\":3,\"answer\":null,\"nomination\":null,\"body\":\"Position: Abstain on this synthetic fixture. Mechanism: S1 reports x passed an unspecified checksum; y was not checked. Strongest objection: A provisional x vote uses the only reported check, while a conditional y vote preserves its possibility; neither establishes the right marker. Evidence limits: Indispensable fixture verification is missing. Cure: supply checksum criteria and comparable verification of both markers. Methods: As fixture-c at ballot, I used supplied S1 and visible messages only; no tools, peer messaging, files, archives, or external research. This self-report does not prove isolation. Return artifact to trusted coordinator for exact Notion/GitBook filing.\"}",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-sol",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  }
+}

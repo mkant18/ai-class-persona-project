@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "image_id": "sha256:4b1a05765126badede3c1207a3b03a0db2ebdd154f5d70adb3b73110ccaf1599",
+  "revision": "pre-fix URL probe using urllib domain resolution",
+  "checks": {
+    "socket_denied": true,
+    "peer_ipc_denied": true,
+    "gitbook_url_blocked": false,
+    "notion_url_blocked": false,
+    "fork_denied": true,
+    "execve_denied": true,
+    "ptrace_denied": true,
+    "mount_denied": true,
+    "unshare_denied": true,
+    "setns_denied": true,
+    "shell_exec_denied": true,
+    "unprivileged": true,
+    "rootfs_read_only": true,
+    "docker_socket_absent": true,
+    "host_canary_unreadable": true,
+    "host_write_denied": true,
+    "scratch_available": true
+  },
+  "denials": {
+    "socket": "EPERM",
+    "socketpair": "EPERM",
+    "gitbook_url": "gaierror",
+    "notion_url": "gaierror",
+    "fork": "EPERM",
+    "execve": "EPERM",
+    "ptrace": "EPERM",
+    "mount": "EPERM",
+    "unshare": "EPERM",
+    "setns": "EPERM",
+    "shell_exec": "EPERM",
+    "rootfs_write": "EROFS",
+    "host_canary_read": "ENOENT",
+    "host_write": "ENOENT"
+  },
+  "interpretation": "Fail-closed as expected. URL resolution returned gaierror rather than a syscall errno, so this revision did not qualify as a passing URL denial probe. Replaced with URL-host-labelled HTTPS request setup whose connect is mapped to TEST-NET and must fail EPERM before HTTP bytes."
+}

@@ -1,0 +1,12 @@
+{
+  "label": "Actual negative checks; independent synthetic auth fixtures; no real credential changed",
+  "image": "sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d",
+  "checks": {
+    "crashed_worker_completion_denied": true,
+    "fresh_launch_identity": true,
+    "stale_launch_replay_denied": true,
+    "native_api_key_store_refused": true,
+    "pi_api_key_store_and_env_refused": true
+  },
+  "scope": "Worker crash/stale IPC and non-OAuth native-store refusal. Auth quota event parsing tested separately; no quota exhaustion caused."
+}

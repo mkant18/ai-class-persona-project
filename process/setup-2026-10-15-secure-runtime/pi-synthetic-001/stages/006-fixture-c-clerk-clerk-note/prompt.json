@@ -1,0 +1,26 @@
+{
+  "label": "SYNTHETIC infrastructure fixture, not an adopted persona or Michael conclusion",
+  "question": "SYNTHETIC INFRASTRUCTURE TEST ONLY: select fictional marker x or y. No legal or research finding.",
+  "evidence": "S1 (invented fixture): marker x passed a checksum; marker y remains unchecked. No external facts.",
+  "actor": "fixture-c-clerk",
+  "role": "independent clerk",
+  "owner": "fixture-c",
+  "phase": "initial",
+  "round": 1,
+  "stage": "clerk-note",
+  "visible": [
+    {
+      "id": 1,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "initial",
+      "round": 1,
+      "kind": "question",
+      "body": "SYNTHETIC INFRASTRUCTURE TEST ONLY: select fictional marker x or y. No legal or research finding."
+    }
+  ],
+  "assignment": "Independently identify strongest objection to trusting S1. You have not seen justice initial thoughts.",
+  "allow_abstention": false,
+  "output": "Single JSON object; body is at most 90 words, a string with Position, Mechanism, Strongest objection, Evidence limits, Methods. Only key: body.",
+  "methods": "Name supplied S1, own fixture role, stage, visible inputs and limitations. No tools, peer messaging, files, archives or external research. Return complete artifact to trusted coordinator for exact Notion/GitBook filing. Never claim model self-report proves isolation."
+}

@@ -1,0 +1,39 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 259B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm@sha256:0bee7276f83efd4a1ee05bbbf4281d95ed28e079220a9457f25a93e3f1e3c31b
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 80B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 31B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/python:3.11-slim-bookworm@sha256:0bee7276f83efd4a1ee05bbbf4281d95ed28e079220a9457f25a93e3f1e3c31b
+#5 resolve docker.io/library/python:3.11-slim-bookworm@sha256:0bee7276f83efd4a1ee05bbbf4281d95ed28e079220a9457f25a93e3f1e3c31b 0.0s done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /worker
+#6 CACHED
+
+#7 [3/3] COPY --chown=65534:65534 worker.py /worker/worker.py
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:753038c4bb68abd4f019d98851f76a4ef9836dd006a9878b3176385bc9e6610a done
+#8 exporting config sha256:5324594894654f08b8b491a731f2efb139c7edbb698b8ecb1d9c94e14a7094bb done
+#8 exporting attestation manifest sha256:21b6e02df6f214d498cc0bd1feab4d94e55d3ea37a25a5527e72770697ad206a 0.0s done
+#8 exporting manifest list sha256:868a3d2aaa8c6a1d441b807fa1cbba25a83bafbb1873e3299d325664e61149c7 0.0s done
+#8 naming to docker.io/library/chamber-worker:luna-final-20261015-a19e
+#8 naming to docker.io/library/chamber-worker:luna-final-20261015-a19e done
+#8 unpacking to docker.io/library/chamber-worker:luna-final-20261015-a19e done
+#8 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/mikkdx84cnh8hkeslbt4zib7g

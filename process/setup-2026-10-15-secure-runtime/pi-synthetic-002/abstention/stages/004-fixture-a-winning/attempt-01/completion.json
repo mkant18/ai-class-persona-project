@@ -1,0 +1,12 @@
+{
+  "text": "{\"body\":\"Position: Provisionally select fictional x; two of three ballots support it. Mechanism: Supplied S1 says x passed a checksum while y remains unchecked; visible S2 says unchecked does not mean defective. Strongest objection: Without a selection rule or checksum scope, checking both first may be preferable. Evidence limits: Invented fixtures only; no substantive, legal, or research finding. Methods: Fixture-a justice, winning-brief stage; considered S1 and visible messages through ID 32 only. No tools, peer messaging, files, archives, or external research. Self-report does not prove isolation. Return complete artifact to trusted coordinator for exact Notion/GitBook filing.\"}",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-sol",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  }
+}

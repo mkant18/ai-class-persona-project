@@ -1,0 +1,12 @@
+{
+  "text": "{\"body\":\"Position: For supplied S1, I propose fictional marker x, provisionally. Mechanism: x passed a checksum; y remains unchecked, so x has the only stated verification. Strongest objection: A checksum does not establish that x is substantively correct, and y might pass if checked. Evidence limits: This is an invented fixture, not a legal or research finding; no external facts are available. Methods: As fixture justice at the initial stage, I assessed only the supplied S1 and visible coordinator question; I used no tools, peer messages, files, archives, or external research. This does not prove isolation.\"}",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-sol",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  }
+}

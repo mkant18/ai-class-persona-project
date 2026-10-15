@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "category": "test setup: image ID lost after concurrent replacement of shared mutable test tag",
+  "missing_image_id": "sha256:7a4387f944dfc13eaf2170db19d66b524f9f7c7b0b69bff2a74cbbe4f42293df",
+  "effect": "worker launch failed before container creation; no containment result",
+  "resolution": "integration tests now use a unique per-run image tag",
+  "final_test_result": "4 passed"
+}

@@ -1,0 +1,12 @@
+{
+  "text": "{\"body\":\"Position: Abstain on fictional x/y. Mechanism: S1 reports x passed an unspecified checksum; y is unchecked, not defective under S2. Indispensable fixture verification is absent. Strongest objection: x has the only reported passing check, but a conditional x vote cannot establish preference; conditional y has no affirmative check. Evidence limits: Invented S1/S2 provide neither comparable verification nor selection criteria. Cure: supply fixture criteria and verify both markers. Methods: Fixture-c, ballot stage; used supplied S1 and visible messages only. No tools, peer messaging, files, archives, or external research; self-report does not prove isolation. Return to trusted coordinator for exact Notion/GitBook filing.\",\"answer\":null,\"nomination\":null}",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-sol",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  }
+}

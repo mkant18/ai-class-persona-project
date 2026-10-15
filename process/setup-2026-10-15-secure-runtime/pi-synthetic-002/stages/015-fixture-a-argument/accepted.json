@@ -1,0 +1,24 @@
+{
+  "actor": "fixture-a",
+  "phase": "argument",
+  "round": 2,
+  "operation": "post",
+  "params": {
+    "channel": "MAIN_Chamber",
+    "kind": "argument",
+    "body": "Position: Provisionally select fictional marker x. Mechanism: Supplied S1 says x passed a checksum; S2 (ID 13) says unchecked y is not defective. Strongest objection: Waiting to check both, as proposed in ID 15, avoids selecting without a decision rule. Evidence limits: These invented inputs establish no substantive preference or external finding. Methods: Fixture justice, argument round 2; considered S1, S2, and released messages 1â€“19 only. No tools, peer messaging, files, archives, or external research. Self-report does not prove isolation. Return complete artifact to trusted coordinator for exact Notion/GitBook filing."
+  },
+  "result": 20,
+  "implementation": {
+    "runtime/chamber-worker/.dockerignore": "36f16c9d7e8faf02c605e790ee34cfa2330495693403ff60e60ce4e45009bcc3",
+    "runtime/chamber-worker/Dockerfile": "dade17845d312839ba70488417b114bdf2767cb4a61a066990888a08dbc7b77f",
+    "runtime/chamber-worker/worker.py": "f536572b0dfc1f3a40f09669cd19a759c3476b2d6af825032046e9a9f8c44194",
+    "scripts/chamber_forum.py": "e40ccf790c7c37bef5eb8ca56b1a97a1589752d7d24239ce05b0a39f2df41905",
+    "scripts/chamber_gateway.py": "6898498a6c9fe3a2ce624117b36bd551008011b538617927887bfb41b2153209",
+    "scripts/chamber_isolation.py": "2ca878398a84af0c33be172fa4192f5d7ae2dc1052d4b8dab40e261e301d1a2c",
+    "scripts/chamber_launch.py": "8c3e5215449351a6bff18cf223dc18c332c42f793d0677310945789bfdd82e2b",
+    "scripts/chamber_runtime.py": "4c2b5abc832e8459994d3fd9137fcb14f6392c76707c070603a1b3d43a832d8c",
+    "scripts/chamber_verify.py": "30e6d6a69e5b8419c9c48597a8111ea042f2adb22c2ee36ca7ef865d59b9ce23",
+    "scripts/chamber_worker.py": "9ed5ce029d867b48e771cabc203030aad3b5f9959a77612e78e5fe8fb0dbc241"
+  }
+}

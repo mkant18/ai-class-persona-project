@@ -1,0 +1,21 @@
+{
+  "text": "{\"body\":\"Position: Select fictional y and nominate fixture-c, as prescribed for this synthetic ballot. Mechanism: This forced fixture branch determines the vote, not S1’s checksum. Strongest objection: S1 reports x passed while y remains unchecked; S2 says unchecked does not mean defective. Evidence limits: Neither invented supplement establishes a selection criterion; this is no substantive finding. Methods: Fixture-c, fixture justice, ballot round 3; considered supplied S1, S2, and visible messages. No tools, peers, files, archives, or external research. Self-report does not prove isolation. Return to trusted coordinator for exact Notion/GitBook filing.\",\"answer\":\"y\",\"nomination\":\"fixture-c\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "text": "{\"body\":\"Position: Retain provisional x; no revision after reviewing my initial thought and private clerk note. Mechanism: S1 says x passed a checksum; y remains unchecked. Strongest objection: The unspecified checksum does not establish correctness or rule out y. Evidence limits: This is an invented infrastructure fixture, not a legal or research finding; no external facts are available. Methods: As fixture justice at the memorandum stage, I used S1 and the visible initial thought, clerk note, question, and phase notice. I used no tools, peer messaging, files, archives, or external research; self-report does not prove isolation.\"}",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-sol",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  }
+}

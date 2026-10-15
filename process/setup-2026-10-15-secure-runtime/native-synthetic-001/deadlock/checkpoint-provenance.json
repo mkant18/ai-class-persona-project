@@ -1,0 +1,8 @@
+{
+  "source": "M:\\Coding_Projects\\ai_ap_outcomes\\process\\setup-2026-10-15-secure-runtime\\native-synthetic-001\\pre-ballot-checkpoint",
+  "files": {
+    "config.json": "e93f498e653b2118ebc8e3d8c83a739dab299630ca8f36c2c5d356082873be03",
+    "operations.jsonl": "aef06141b73ee4bdbe218a412690a2072e8b9d8e327d663173b26aca6d36947b"
+  },
+  "scope": "Exact existing synthetic preparation, no inherited worker/model sessions"
+}

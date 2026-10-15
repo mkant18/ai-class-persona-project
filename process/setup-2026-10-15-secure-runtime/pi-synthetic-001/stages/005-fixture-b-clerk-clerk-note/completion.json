@@ -1,0 +1,12 @@
+{
+  "text": "{\"body\":\"Position: Select x provisionally. Mechanism: S1 reports that x passed a checksum while y remains unchecked. Strongest objection: A passed checksum establishes only that x matched an unspecified check; it does not show x is correct or preferable to y. Evidence limits: The fixture gives no checksum criteria, underlying data, or test of y. Methods: As fixture-b-clerk at the initial clerk-note stage, I used only S1 and the visible coordinator question, without tools or external research. This is a synthetic fixture, not a legal or research finding.\"}",
+  "gateway": {
+    "provider": "openai-codex",
+    "model": "gpt-6-sol",
+    "api": "openai-codex-responses",
+    "endpoint": "https://chatgpt.com/backend-api",
+    "auth": "oauth",
+    "tools": 0,
+    "contextMessages": 1
+  }
+}
