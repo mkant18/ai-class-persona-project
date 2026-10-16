@@ -1,0 +1,17 @@
+# revision-2026-10-15-chamber01-format — preserve complete analytical outputs
+
+Date: 2026-10-15, America/New_York. Frozen v0.1. Base preparation publication: 79888ca838cbc0890633a32bd1939a47d208da09. Continues Michael's authorized full non-secure chamber01 simulation; question, scope, R01–R15 packet, roster, cards and voting rules unchanged. Notion process parent: https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48.
+
+## Failure and recovery
+
+run-001 froze nine initial prompts. Eight model dispatches/completions (four personas, two format attempts each) returned structurally valid JSON with all five required analytical sections but bodies longer than the 1,300-character cap. All eight were rejected; zero initial outputs accepted or applied. Remaining scheduled work was canceled after phase failure. No justice saw a peer draft and no clerk note or vote was generated in this attempt. Its broker reopened/replayed in initial phase with 19 events: question and 18 research requests. Exact prompts, completions, rejections, traceback, recovery and failure receipt remain unchanged. completed_batch_calls=0 in failure.json is a completed-batch counter, not actual invocation count; eight exact completion files establish that count.
+
+The earlier short bound was unsuitable for the requested full answer plus Methods handoff. Revised caps: initial 2,600; clerk note 2,400; memorandum 3,000; each argument 2,000; final candidate 2,800; separate rubric review 2,800; ballot 2,400; winning brief 7,000; separate brief 3,500 characters. Bounds remain enforced with at most one fresh identical-prompt format retry. No output editing/truncation, provider fallback, invented votes or changes to substance.
+
+Larger complete transcripts require native limits of 320,000 prompt characters, 2 MB/event frame and 16 MB total transport, replacing initial preparation bounds. The complete prompt must fit before dispatch; no silent coordinator summarization. Same final-text bound, fresh contexts, auth/provider checks, disabled capabilities and secure refusal. Request-surface evidence remains config/catalog/event-based, not outbound native tool-array capture or verified provider token truncation/cap. Same English-language bounded case inputs, not an assertion of arbitrary-token capacity.
+
+run_case.py now supports a create-only run-002 directory, leaving run-001 intact. Same common packet and role identities; all substantive initial contexts restart fresh. No failed draft is fed into another worker. Software regression tests cover 320,000-character input, rejection at 320,001, oversized 2 MB frames and streams above 16 MB. Sixteen targeted tests, three software orchestration branches and all 52 production tests passed; exact outputs retained. No actual later-stage simulation result claimed by this preparation revision.
+
+## Exact artifacts and filing
+
+Versioned source-format-v0.1 snapshots preserve the prior driver/gateway/tests. Revision archive preserves this record, updated driver/gateway/tests/operator guide, exact failed run/recovery, and current tests; prior source packet, identities and 18 research plans remain in the independently verified preparation archive. Manifest hashes identify exact bytes. No credentials or raw reasoning included. Matching Notion archive read-back and repository publication precede run-002; rendered GitBook status separate. Full case result and final filing follow actual completion.

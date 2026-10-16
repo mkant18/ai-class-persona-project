@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect an earlier, more direct 2027 recruiting process, not a defensible forecast of fewer hires. Recruiting in 2027 for later summer cohorts differs from associates starting in 2027; 2026 recruiting already targeted summer 2027 (R01, pp.1–2; R13, survey overview). Environmental burden should enter procurement and onboarding decisions, not become an unsupported hiring quota.\\nMechanism: Conditionally, firms may test candidates on source-checking, client judgment and supervised AI work; use accessible, human-reviewed work samples rather than assume AI screening is fair. Separate recruiting AI from legal-work AI: covered NYC screening tools face local requirements, not a nationwide rule (R11, agency overview). Offer timelines may remain early; onboard summers and new associates with tool training, verification and mentorship (R08, pp.10–11; R09, abstract; R12, recap). Budget and practice demand could favor laterals, counsel, partners and technical/operations staff alongside juniors; role counts are not in source (R02, pp.1–3; R04, demand sections). Ask vendors for task-level energy/water and lifecycle comparisons, choose adequate smaller systems, and hear affected communities; these are designed recommendations, not observed firm practice (A001, §§3.1–3.3; A002, methods/results).\\nStrongest objection: Demand, turnover and replacement hiring may outweigh automation; resource scrutiny may also obstruct useful substitution (R04, demand sections; R14, announcement; A003, executive summary).\\nEvidence limits: No 2027 count, causal AI staffing effect, local footprint or net ecological offset is established. Test offers, starts, attrition, review costs and resource use separately (R03, pp.1–3; A004, executive summary).\\nMethods: Initial round 1; adopted environmental-critics v0.1; common evidence v0.1. Supplied packet only; no clerk or peer outputs, tools or external checks. Scenario: continued investment, unspecified rate. Human verification pending; no deviations.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 216809,
+    "transportLimitBytes": 8000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

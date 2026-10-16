@@ -116,7 +116,7 @@ class NativeGatewayTests(unittest.TestCase):
         with self.assertRaises(GatewayError):
             self.gateway.complete(" ")
         with self.assertRaises(GatewayError):
-            self.gateway.complete('x' * 180001)
+            self.gateway.complete('x' * 320001)
 
     def test_native_event_validation_and_transport_bounds(self):
         from unittest.mock import Mock
@@ -129,7 +129,7 @@ class NativeGatewayTests(unittest.TestCase):
                        'model': 'gpt-6-sol', 'modelProvider': 'openai', 'instructionSources': []}),
                    (7, {'account': account}), (6, {'turn': {'id': 'fixture-turn'}})]
         attacks = [
-            {'method': 'item/started', 'params': {'item': {'type': 'userMessage', 'text': 'x' * 1000001}}},
+            {'method': 'item/started', 'params': {'item': {'type': 'userMessage', 'text': 'x' * 2000001}}},
             {'method': None, 'params': {}},
             {'method': 'turn/completed', 'params': []},
             {'method': 'turn/completed', 'params': {'threadId': 'fixture-thread', 'turn': 'invalid'}},
@@ -162,7 +162,7 @@ class NativeGatewayTests(unittest.TestCase):
         completed = {'method': 'turn/completed', 'params': {
             'threadId': 'fixture-thread', 'turn': {'id': 'fixture-turn',
             'status': 'completed', 'items': [{'type': 'agentMessage', 'text': 'done'}]}}}
-        for count, accepted in ((20, True), (401, False)):
+        for count, accepted in ((20, True), (801, False)):
             with self.subTest(echo_frames=count):
                 frames = ([{'id': key, 'result': value} for key, value in results]
                           + [echo] * count + [completed])
@@ -172,7 +172,7 @@ class NativeGatewayTests(unittest.TestCase):
                 with patch.object(self.gateway, 'check', return_value={'auth': 'chatgpt'}), \
                      patch('scripts.chamber_gateway.subprocess.Popen', return_value=process):
                     if accepted:
-                        self.assertEqual(self.gateway.complete('x' * 180000)[0], 'done')
+                        self.assertEqual(self.gateway.complete('x' * 320000)[0], 'done')
                     else:
                         with self.assertRaisesRegex(GatewayError, 'output limit exceeded'):
                             self.gateway.complete('SYNTHETIC oversized echo test')

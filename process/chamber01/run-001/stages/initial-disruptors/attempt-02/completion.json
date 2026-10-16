@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: In 2027, large U.S. firms likely keep recruiting earlier while testing AI fluency, not uniformly cutting junior intake. This is a conditional view, not a count. Recruiting in 2027 may fill later summer cohorts; associates starting in 2027 reflect earlier decisions (R01 pp.1–2; R13 survey overview; R03 pp.1–3).\\nMechanism: Keep direct summer outreach and return-offer pathways; add short, supervised work samples testing source checking, confidentiality and correction, with non-AI alternatives. Reassess offers by practice demand and verification cost; onboard hires with tool training, mentoring and accountable review (R08 pp.10–11; R09 abstract; R10 abstract). Recruit laterals, counsel, partners and technical/operations staff selectively for client needs and implementation; their 2027 mix is not in source. Avoid locking entrants into one vendor; test portable skills and usable exit (disruptors-C101/C105, designed recommendations).\\nStrongest objection: Automation could shrink junior tasks; conversely demand, attrition and replacement may sustain hiring (R04 Who’s actually doing the rowing; R02 pp.1–3; R14 announcement). Early screens can entrench privileged access. Audit access and outcomes; covered NYC automated selection has specific requirements, not a nationwide rule (R11 agency overview).\\nEvidence limits: R01 measures earlier offers, not AI effects; R03 measures starts. Adoption is uneven and ROI seldom measured in a mixed survey (R05 pp.2–6,23); confidence is not competence (R15 release). No 2027 headcount, screening prevalence or net savings is in source. Compare offers, starts, replacement, practice mix and review costs before attributing change to AI.\\nMethods: Initial round 1; adopted disruptors v0.1, common evidence v0.1; supplied question/card/ledger/sources and R01–R15 only. No peers, tools or clerk notes seen; momentum assumed without rate. Human verification pending; no isolation claim.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 217399,
+    "transportLimitBytes": 8000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

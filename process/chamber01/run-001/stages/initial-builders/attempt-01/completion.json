@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Initial view: in 2027, large U.S. firms likely recruit earlier and test practical AI-assisted work, but neither a hiring count nor net junior cuts follows from continued investment. Recruiting in 2027 differs from associates starting then: recruiting for summer 2027 was surveyed in 2026 (R13, overview); summer offers already moved earlier (R01, pp.1–2). Mechanism: Recommend structured interviews and supervised work samples testing source checking, confidentiality and judgment, not mere prompt speed. Keep summer places and train hires on review and escalation; compare performance and access before changing intake. Consider laterals, counsel, partners and technical/operations hires for practice-specific demand, implementation and supervision. These are proposals, not observed sector-wide selection practices (not in source). R08 (pp.10–11) supports training and oversight, not an AI-interview mandate; R11 (agency overview) concerns only covered NYC hiring tools. Strongest objection: Automation could erode junior tasks and formation while savings accrue to partners rather than clients. Conversely, associate demand (R04, Who’s actually doing the rowing) and lateral growth (R02, pp.1–3) could reflect workload, practice mix and replacement, not AI. Evidence limits: R03 (pp.1–3) measures earlier starts, not 2027 decisions; R05 (p.23) is mixed-population self-report. Net verification costs, client access gains and 2027 budgets are not in source. Methods: builders adopted v0.1, chamber01 initial round 1; supplied packet v0.1 and question only; no peer outputs or tools. Scenario assumes continued investment, not fixed productivity. Test offer dates, starts, net versus replacement hires, review costs and client outcomes. No deviations; human verification pending.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 201947,
+    "transportLimitBytes": 8000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

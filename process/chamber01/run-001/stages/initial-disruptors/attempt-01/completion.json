@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: In large U.S. firms, continued legal-AI investment could change how candidates are assessed and trained in 2027 without establishing fewer hires. Protect entry and portable skills rather than make proprietary-tool fluency a gate. Recruiting conducted in 2027, summer 2027 jobs recruited in 2026, and associates starting in 2027 are different cohorts (R13, survey overview; R03, pp.1–3).\\nMechanism: Earlier direct summer recruiting already dominates (R01, pp.1–2). For 2027 recruiting, propose published timelines, accessible work samples testing legal reasoning and checked AI use, human review and an appeal path; do not assume automated screening is prevalent (R11, agency overview). Condition offers on practice demand, not presumed AI savings. Onboard summer and new associates with supervised verification, confidentiality training and portable skills; review lateral, counsel, partner and technical/operations needs separately (R08, pp.10–11; R12, firm recap).\\nStrongest objection: Automation may reduce junior tasks and formation opportunities; open entry without supervision can shift risk to clients. Conversely, practice demand, replacement hiring and laterals can sustain hiring (R04, Who's actually doing the rowing; R14, announcement; R02, pp.1–3). Test both against net headcount, practice mix and review costs.\\nEvidence limits: No supplied source establishes 2027 counts, AI-caused cuts, screening prevalence or technical-role growth. Adoption and confidence do not measure productivity (R05, p.23; R15, release methodology).\\nMethods: Initial round 1; adopted disruptors v0.1; common evidence v0.1 and supplied identity texts only; no peers or tools. Scenario assumes continued investment, not a numeric rate. No clerk notes seen; human verification pending.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 205370,
+    "transportLimitBytes": 8000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

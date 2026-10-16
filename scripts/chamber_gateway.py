@@ -191,9 +191,9 @@ class CodexOAuthGateway:
     """Fresh native ChatGPT OAuth thread with a pinned text-only catalog."""
 
     # Native events echo frozen input several times; final-text bounds are separate.
-    _PROMPT_LIMIT = 180_000
-    _FRAME_LIMIT = 1_000_000
-    _TRANSPORT_LIMIT = 8_000_000
+    _PROMPT_LIMIT = 320_000
+    _FRAME_LIMIT = 2_000_000
+    _TRANSPORT_LIMIT = 16_000_000
     _CATALOG_HASH = "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14"
     _CATALOG = (Path(__file__).resolve().parents[1] /
                 "process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json")
@@ -440,5 +440,5 @@ class CodexOAuthGateway:
 
     def complete(self, prompt):
         if not isinstance(prompt, str) or not prompt.strip() or len(prompt) > self._PROMPT_LIMIT:
-            raise GatewayError("nonempty text prompt of at most 180000 characters required")
+            raise GatewayError("nonempty text prompt of at most 320000 characters required")
         return self._session(prompt)

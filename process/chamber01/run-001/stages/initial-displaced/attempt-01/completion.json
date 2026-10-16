@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, 2027 likely brings earlier, more direct recruiting and selective redesign, not a demonstrated collapse in junior hiring. In 2025, early employer-sponsored summer offers were already prevalent (R01, pp.1–2). Recruiting in 2027 for later summers is not the same as associates starting in 2027; the 2026 survey concerns summer 2027 recruiting (R13, overview). No 2027 count is in source.\\nMechanism: Under the assumed investment momentum, firms may test supervised research, verification and client-facing work samples, then make offers conditional on demonstrated judgment rather than tool fluency alone. Protect paid junior training and give candidates and staff a voice in task redesign. Onboarding could pair AI instruction with review practice and mentors (R08, pp.10–11; R09, abstract; R12, firm recap). Budget by practice and client demand; consider lateral, counsel, partner and technical/operations needs separately. Replacement after attrition and senior retention can sustain hiring (R14, announcement; R07, narrative). Use of AI to screen applicants is distinct: audit applicable tools and provide human review and accessible alternatives (R11, agency overview); universal screening use is not in source.\\nStrongest objection: Protected training costs clients money and can exclude new entrants. Permit redesign where measured quality, access, worker choice and durable skills improve. Rising associate demand and lateral hiring also challenge a cuts-only account (R04, demand sections; R02, pp.1–3).\\nEvidence limits: Investment is not adoption or savings (R05, pp.2–6, 23; R15, release). Demand, billing, attrition and practice mix rival substitution; actual 2027 outcomes and net verification costs are not in source.\\nMethods: Initial independent displaced v0.1 ballot; chamber01 round 1, common evidence v0.1 and supplied card/ledger only; no peers or tools. Scenario rate unspecified. Human verification pending.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 215472,
+    "transportLimitBytes": 8000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

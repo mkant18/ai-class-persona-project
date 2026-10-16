@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect earlier, more direct recruiting in 2027, with AI fluency assessed alongside legal judgment—not a demonstrated cut in hires. Recruiting for summer 2027 largely occurred in 2026; associates starting in 2027 reflect earlier decisions (R13 survey overview; R03 pp.1–3). This is an initial conditional view, not a count.\\nMechanism: R01 pp.1–2 documents early offers before this scenario; continued investment could add supervised drafting and verification work samples to interviews. Recommend accessible alternatives and human review of selection. Where covered, NYC automated-selection rules warrant separate assessment (R11 agency overview). Set offers by practice demand and replacement needs, not assumed AI savings (R04 Who’s actually doing the rowing; R14 announcement). Onboard summers and new associates with tool training, source checking, client-data safeguards and mentor review (R08 pp.10–11; R09 abstract; R12 recap). Test task-level energy, water and displaced-work comparisons before scaling tools: designed ecological priority, not a hiring forecast (environmental-critics-A001 §§3.1–3.3; A002 methodology/results).\\nStrongest objection: Growing demand and lateral replacement could increase hiring despite automation (R02 pp.1–3; R14 announcement); resource scrutiny could also block beneficial uses (A003 executive summary).\\nEvidence limits: No 2027 headcount, screening prevalence, firm-specific ecological footprint or causal AI staffing effect is in source. Starts differ from offers; vendor surveys are not large-firm forecasts (R05 p.23).\\nMethods: chamber01 initial/round 1; adopted composite v0.1, packet v0.1. Supplied texts only; no tools or peer outputs. Scenario assumes continued unspecified investment; later clerk evidence and human verification pending.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 202916,
+    "transportLimitBytes": 8000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

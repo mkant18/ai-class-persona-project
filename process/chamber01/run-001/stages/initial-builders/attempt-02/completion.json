@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect earlier, more direct 2027 recruiting and selective AI-related changes to assessment and training—not a defensible prediction of fewer hires. Recruiting in 2027 for later summer cohorts differs from associates starting in 2027; recruiting for summer 2027 was already underway in 2026 (R01 pp.1–2; R13 overview). This is an initial conditional judgment, not an observed outcome.\\nMechanism: Recommend practice-specific work samples testing research, AI-output checking and client judgment, with human review and accessible alternatives. Keep summer and entry pipelines for supervised skill formation; consider lateral/counsel/partner and technical/operations hiring where demand or implementation warrants it. Set offers by practice demand and replacement needs, not assumed AI savings; onboard with tool training, verification and mentorship (R08 pp.10–11; R12 recap). These are designs, not established sector practices.\\nStrongest objection: Automation could shrink junior task demand while accelerated offers favor candidates with access to tools. Yet lateral growth, associate demand and attrition offer rival demand/replacement explanations (R02 pp.1–3; R04 demand sections; R14 announcement). Audit any hiring-screening AI separately from legal-work AI; NYC rules may apply to covered tools (R11 agency overview).\\nEvidence limits: R03 pp.1–3 concerns prior starts, not 2027 decisions; R05 pp.23 and R15 release do not show investment causes productivity or hiring. No source establishes 2027 counts, screening prevalence or net verification savings. Track offers, starts, retention, practice mix, error costs and candidate access; revise if measured client outcomes or access worsen.\\nMethods: chamber01/builders, adopted card v0.1, initial round 1; common packet v0.1 and coordinator question only. Scenario: continued momentum, unspecified rate. No clerk or peer outputs seen; no tools used. Not human-verified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 209993,
+    "transportLimitBytes": 8000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}
