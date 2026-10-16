@@ -1,0 +1,209 @@
+{
+  "read_scope": "Coordinator AI retrieval/checks only; human verification pending. Full common R01-R15 packet available to everyone, not only mapped items.",
+  "requests": [
+    {
+      "actor": "builders-support",
+      "query": "2027 large U.S. law firm AI rollout junior associate hiring summer associate offers staffing hours practice group internal records",
+      "shared_sources": [
+        "R04",
+        "R05",
+        "R15"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "builders-challenge",
+      "query": "2025 2026 large US law firm associate hiring NALP recruiting demand AI adoption productivity hiring plans",
+      "shared_sources": [
+        "R04",
+        "R05",
+        "R15"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "displaced-support",
+      "query": "2027 large US law firm first-year associate hiring AI document review staffing training recruiting NALP employer survey",
+      "shared_sources": [
+        "R01",
+        "R03",
+        "R09",
+        "R14"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "displaced-challenge",
+      "query": "2025 2026 2027 large US law firms associate hiring NALP recruiting AI adoption client demand practice area",
+      "shared_sources": [
+        "R01",
+        "R03",
+        "R09",
+        "R14"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "disruptors-support",
+      "query": "2026 2027 large US law firms legal AI adoption entry-level associate hiring summer associate class size recruiting NALP firm disclosures",
+      "shared_sources": [
+        "R01",
+        "R04",
+        "R13"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "disruptors-challenge",
+      "query": "2027 large US law firm associate hiring AI adoption NALP recruiting survey entry-level openings demand",
+      "shared_sources": [
+        "R01",
+        "R04",
+        "R13"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "environmental-critics-support",
+      "query": "2027 large US law firms legal AI procurement energy water disclosure costs hiring AI governance sustainability roles staffing plans",
+      "shared_sources": [
+        "R04",
+        "R05"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "environmental-critics-challenge",
+      "query": "2025 2026 large U.S. law firms associate hiring NALP recruiting demand profitability AI adoption staffing",
+      "shared_sources": [
+        "R04",
+        "R05"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "geopolitical-hawks-support",
+      "query": "2027 large US law firm AI security data residency vendor procurement hiring cybersecurity legal technology roles associate recruiting",
+      "shared_sources": [
+        "R08",
+        "R11"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "geopolitical-hawks-challenge",
+      "query": "site:nalp.org 2027 large law firm hiring associate starts recruiting demand AI",
+      "shared_sources": [
+        "R08",
+        "R11"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "humanists-support",
+      "query": "2027 large U.S. law firms associate hiring AI adoption junior training unassisted assessment recruiting cohort interviews",
+      "shared_sources": [
+        "R08",
+        "R09",
+        "R12",
+        "R15"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "humanists-challenge",
+      "query": "2027 large U.S. law firms associate hiring AI adoption practice-group demand NALP survey hiring plans",
+      "shared_sources": [
+        "R08",
+        "R09",
+        "R12",
+        "R15"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "power-critics-support",
+      "query": "2027 large U.S. law firms legal AI vendor contracts switching costs associate hiring recruiting plans",
+      "shared_sources": [
+        "R01",
+        "R06",
+        "R07",
+        "R11"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "power-critics-challenge",
+      "query": "2027 large U.S. law firm associate hiring AI adoption NALP recruiting employer hiring plans demand",
+      "shared_sources": [
+        "R01",
+        "R06",
+        "R07",
+        "R11"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "safety-community-support",
+      "query": "2027 large US law firms legal AI deployment associate hiring recruiting oversight review staffing NALP firm hiring plans",
+      "shared_sources": [
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "safety-community-challenge",
+      "query": "2027 large US law firm hiring AI adoption associate recruiting demand NALP firm-level hiring plans",
+      "shared_sources": [
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "truth-defenders-support",
+      "query": "2027 large U.S. law firms legal AI adoption junior associate hiring recruiting workflow verification review entry-level NALP firm survey",
+      "shared_sources": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R13"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    },
+    {
+      "actor": "truth-defenders-challenge",
+      "query": "2027 large US law firms associate hiring recruiting AI adoption client demand NALP survey firm hiring plans",
+      "shared_sources": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R13"
+      ],
+      "disposition": "Query executed; shared opened-source packet returned to all participants. No private substantive evidence.",
+      "unresolved": "No matched large-firm longitudinal causal estimate or signed 2027 staffing plans. Lens-specific private costs/contracts/resource effects remain not in source where applicable."
+    }
+  ]
+}

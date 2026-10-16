@@ -1,0 +1,8 @@
+{
+  "query": "2027 large US law firm hiring AI adoption associate recruiting demand NALP firm-level hiring plans",
+  "question": "Could changes in client demand, fees, or the economic cycle explain 2027 hiring decisions better than AI adoption, even if legal-AI investment continues?",
+  "source_type": "Primary, dated firm-level recruiting plans and hiring records, paired with the firms’ contemporaneous statements on demand and AI deployment; distinguish 2027 starts from recruiting conducted in 2027.",
+  "support_test": "An AI-driven mechanism would gain support if firms document deployed AI changing staffing needs and subsequently revise comparable hiring plans for affected work, while demand and other stated drivers do not explain the revisions.",
+  "defeat_test": "It would be weakened if hiring changes track demand, fees, or economic conditions across firms regardless of AI deployment, or if firms reporting substantial deployment retain comparable hiring plans and attribute changes to other causes.",
+  "methods": "chamber01; safety-community composite card v0.1; research-planning challenge. Used intake and supplied identity resources only; no tools, searches, or peer drafts. Firm-level 2027 plans, deployment records, and comparable demand data are not in source. No deviations. Coordinator alone retrieves evidence and files the exact prompt/output in Notion and GitBook."
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"query\":\"2027 large U.S. law firms associate hiring AI adoption junior training unassisted assessment recruiting cohort interviews\",\"question\":\"Does greater legal-AI use in large U.S. firms change 2027 entry-level hiring by reducing junior practice work, or by changing which applicants firms hire and how they train them?\",\"source_type\":\"Firm-level primary records: dated 2026–27 recruiting plans, associate offer and start counts by cohort, AI rollout dates, junior work-allocation records, and training and assessment protocols; compare firms with different adoption timing.\",\"support_test\":\"After AI rollout, firms with greater documented use assign less routine junior work and reduce entry-level offers or starts relative to comparable firms, without replacing that practice with assessed unassisted training. A hiring change alone would not establish the mechanism.\",\"defeat_test\":\"Comparable firms show no adoption-linked decline in junior work or entry-level hiring, or maintain hiring while documented training and unassisted assessments preserve junior practice. Changes explained by demand or recruiting decisions made before rollout would also weaken the mechanism.\",\"methods\":\"chamber01; humanists-support; adopted exact card v0.1, historical proposed text retained. Planning only; intake and own identity resources supplied. No tools, searches, peer drafts or destination access. Legal-firm hiring evidence is not in source; humanists-A002 (main results/limitations) concerns one school, and A003 (worker-learning section) concerns customer service, not lawyers. No deviations. Coordinator retrieves common evidence and alone files exact prompt/output in Notion and GitBook.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 157203,
+    "transportLimitBytes": 2000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "query": "2027 large U.S. law firm associate hiring AI adoption NALP recruiting employer hiring plans demand",
+  "question": "Could changes in client demand and the timing of recruiting decisions, rather than AI adoption, explain any change in large U.S. firms’ 2027 associate starts or recruiting for later cohorts?",
+  "source_type": "Primary, firm-level recruiting and hiring records showing offer dates, accepted offers, start dates, practice area and documented reasons for staffing decisions, paired with dated AI rollout records.",
+  "support_test": "An AI-driven explanation gains support if firms document AI implementation before changing hiring plans, identify tasks displaced or reorganized, and show corresponding changes in affected practices or roles beyond changes explained by demand and earlier recruiting commitments.",
+  "defeat_test": "It is weakened if the hiring changes were committed before AI rollout, track practice-area demand or client work instead, or appear similarly in firms without comparable AI implementation.",
+  "methods": "chamber01; power-critics-challenge; adopted composite card v0.1; research-planning stage. Used intake and own identity resources only; no tools, searches or peer drafts. Firm-level 2027 outcomes, rollout timing and demand evidence are not in source. Historical source limits remain; no speaker endorsement or justice position inferred. No deviations. Coordinator handles retrieval and exact prompt/output filing in Notion and GitBook."
+}

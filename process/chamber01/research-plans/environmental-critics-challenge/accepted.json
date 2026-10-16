@@ -1,0 +1,8 @@
+{
+  "query": "2025 2026 large U.S. law firms associate hiring NALP recruiting demand profitability AI adoption staffing",
+  "question": "Could changes in client demand and firm profitability, rather than legal AI, explain any shift in large U.S. firms’ 2027 associate hiring? The strongest rival is a demand-driven adjustment that coincides with continued AI investment.",
+  "source_type": "Firm-level recruiting and staffing records, paired with contemporaneous matter volume, revenue and profitability records; use NALP recruiting data to check cohort timing and coverage.",
+  "support_test": "An AI mechanism would gain support if comparable firms or practice groups with greater documented AI deployment reduced or redesigned hiring more than less-exposed peers, after accounting for demand, profitability and the lag between recruiting and associate starts. Evidence should identify AI-related changes in work allocation, not just AI spending.",
+  "defeat_test": "The AI explanation would weaken if hiring changes track matter volume, revenue or profitability across firms regardless of AI deployment, or if purported 2027 changes reflect offers made in earlier recruiting cycles. Stable staffing and work allocation despite documented deployment would also count against it.",
+  "methods": "chamber01; environmental-critics challenge; adopted composite card v0.1, planning stage. Used intake and own identity resources only; no tools, browsing or peer drafts. No 2027 hiring observations or firm-level causal evidence supplied: result not in source. No deviation. Coordinator to retrieve and check sources, then file exact prompt/output in Notion and GitBook; no destination access claimed."
+}

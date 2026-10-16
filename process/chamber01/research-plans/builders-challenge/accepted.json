@@ -1,0 +1,8 @@
+{
+  "query": "2025 2026 large US law firm associate hiring NALP recruiting demand AI adoption productivity hiring plans",
+  "question": "Strongest rival explanation: changes in client demand and the timing of recruiting decisions, rather than AI productivity, drive any change in 2027 associate starts. Do firms with comparable AI adoption but different demand or prior recruiting commitments change hiring differently?",
+  "source_type": "Primary firm-level recruiting and staffing records linked to practice-level workload, revenue, AI rollout dates and the dates offers were made; a consistently defined large-U.S.-firm survey is a fallback.",
+  "support_test": "Among comparable practices, higher AI adoption precedes reduced recruiting for later cohorts or fewer replacement hires despite stable or rising workload, with documented changes to staffing plans attributing the shift to AI-enabled capacity.",
+  "defeat_test": "Hiring changes track workload, revenue or offers committed before AI rollout; similarly situated low-adoption practices show the same pattern, or high-adoption practices maintain hiring once demand and recruiting lead times are accounted for.",
+  "methods": "chamber01; builders; adopted composite card v0.1; challenge research-planning stage. Used intake and supplied identity resources only; no tools, searches or peer drafts. Firm-level 2027 hiring, demand and AI-rollout evidence is not in source. No deviations. Coordinator retrieves/checks evidence and files the exact prompt/output in Notion and GitBook; no destination access claimed."
+}

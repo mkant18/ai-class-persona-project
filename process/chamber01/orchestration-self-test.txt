@@ -1,0 +1,12 @@
+{"stage": "initial", "completed": 9, "calls": 9, "phase": "initial", "round": 1}
+{"stage": "clerks", "completed": 18, "calls": 27, "phase": "initial", "round": 1}
+{"stage": "memoranda", "completed": 9, "calls": 36, "phase": "memorandum", "round": 1}
+{"stage": "argument-1", "completed": 9, "calls": 45, "phase": "argument", "round": 1}
+{"stage": "argument-2", "completed": 9, "calls": 54, "phase": "argument", "round": 2}
+{"stage": "final-candidates", "completed": 9, "calls": 63, "phase": "argument", "round": 3}
+{"stage": "argument-3", "completed": 9, "calls": 72, "phase": "argument", "round": 3}
+{"stage": "jury-review", "completed": 9, "calls": 81, "phase": "ballot", "round": 3}
+{"stage": "sealed-ballots", "completed": 9, "calls": 90, "phase": "ballot", "round": 3}
+{"stage": "winning", "completed": 1, "calls": 91, "phase": "briefs", "round": 3}
+{"stage": "separate-concurrence", "completed": 8, "calls": 99, "phase": "closed", "round": 3}
+Software orchestration self-test passed; no model or isolation evidence.

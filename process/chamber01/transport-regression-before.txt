@@ -1,0 +1,15 @@
+======================================================================
+ERROR: test_native_event_validation_and_transport_bounds (tests.test_chamber_gateway.NativeGatewayTests.test_native_event_validation_and_transport_bounds) (echo_frames=20)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_gateway.py", line 175, in test_native_event_validation_and_transport_bounds
+    self.assertEqual(self.gateway.complete('x' * 180000)[0], 'done')
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_gateway.py", line 438, in complete
+    raise GatewayError("nonempty text prompt of at most 30000 characters required")
+scripts.chamber_gateway.GatewayError: nonempty text prompt of at most 30000 characters required
+
+----------------------------------------------------------------------
+Ran 1 test in 1.092s
+
+FAILED (errors=1)

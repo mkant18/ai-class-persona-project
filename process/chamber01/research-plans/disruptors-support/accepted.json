@@ -1,0 +1,8 @@
+{
+  "query": "2026 2027 large US law firms legal AI adoption entry-level associate hiring summer associate class size recruiting NALP firm disclosures",
+  "question": "Does adoption of portable legal-AI tools let large U.S. firms complete junior-associate tasks with fewer new associates, changing their 2027 recruiting decisions?",
+  "source_type": "Firm-level recruiting and staffing records: dated 2027 summer-associate offers and entry-level hiring plans, paired with documented legal-AI rollout dates, usage by practice group, and junior-task allocation.",
+  "support_test": "Among comparable large-firm practice groups, those with documented AI use on junior tasks reduce subsequent entry-level recruiting or planned starts relative to less-exposed groups, while task records show work shifting to AI-supported staff. Separate 2027 starts from recruiting in 2027 for later cohorts; check demand and lateral hiring.",
+  "defeat_test": "Recruiting remains comparable or rises after adoption, or reductions precede rollout, track weaker demand across practice groups, or occur without any documented change in junior-task allocation. That would defeat this displacement mechanism, not every possible AI effect.",
+  "methods": "chamber01; disruptors-support; adopted v0.1 card; planning stage. Used intake and own identity resources only; no tools, searches, peer drafts or destination access. Hiring, rollout and task-allocation evidence: not in source. Mechanism is a testable inference, not a documented result or justice position (disruptors-C103; disruptors-P002, developer rationale; power-critics-A001, indexed material analysis). No deviations. Coordinator handles source retrieval and exact prompt/output filing in Notion and GitBook."
+}

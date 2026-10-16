@@ -1,0 +1,8 @@
+{
+  "query": "2027 large U.S. law firms legal AI vendor contracts switching costs associate hiring recruiting plans",
+  "question": "Does dependence on a legal-AI vendor make large U.S. firms less likely to replace junior-associate hiring with AI-enabled work in 2027 because switching, audit and review requirements preserve human staffing needs?",
+  "source_type": "Contemporaneous firm-level hiring plans and actual 2027 recruiting outcomes, paired with procurement contracts, implementation records and documented review requirements; obtain comparable records from firms with differing vendor dependence.",
+  "support_test": "At comparable firms facing similar demand, greater documented vendor dependence and harder switching coincide with retained or increased junior hiring specifically for AI review, verification or client-accountability work, relative to prior plans and less-dependent firms.",
+  "defeat_test": "Comparable highly dependent firms reduce junior hiring at least as much as less-dependent firms, without compensating review roles; or records show hiring differences track demand, fees or earlier recruiting commitments rather than vendor dependence.",
+  "methods": "chamber01/power-critics-support; adopted composite card v0.1; research-planning stage. Used intake and own identity resources only; no tools, searches or peer drafts. This is a proposed test, not a finding. Firm-level contracts, hiring outcomes and causal comparisons are not in source; cited identity materials establish possible dependency risks, not law-firm hiring effects. No deviations. Coordinator retrieves evidence and files exact prompt/output in Notion and GitBook."
+}

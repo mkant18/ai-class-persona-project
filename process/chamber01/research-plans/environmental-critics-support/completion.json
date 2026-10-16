@@ -1,0 +1,23 @@
+{
+  "text": "{\"query\":\"2027 large US law firms legal AI procurement energy water disclosure costs hiring AI governance sustainability roles staffing plans\",\"question\":\"Does continued legal-AI expansion cause large U.S. firms to add dedicated procurement, sustainability, or AI-governance staff in 2027 because they must assess vendors’ energy, water, and lifecycle impacts, rather than simply reallocating existing staff?\",\"source_type\":\"Dated primary firm hiring plans, approved requisitions, and procurement policies, ideally linked by firm and role to legal-AI vendor assessments; compare with the same firms’ 2026 records.\",\"support_test\":\"New 2027 positions or approved requisitions explicitly cite legal-AI vendor resource assessment, with procurement records showing that this work grew and was not merely relabeled. Compare timing and staffing with firms whose legal-AI use grew less.\",\"defeat_test\":\"Legal-AI use grows, but records show no added positions or requisitions attributable to resource assessment; existing teams absorb the work, or staffing changes track broader compliance or client demand instead.\",\"methods\":\"chamber01; environmental-critics-support; adopted exact card v0.1; planning stage. Used intake and own identity resources only; no tools or peer drafts. The hiring link is a hypothesis, not in source; no 2027 firm records or measured hiring effects supplied. No deviations. Coordinator retrieves and verifies evidence, then files the exact prompt/output in Notion and GitBook.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 147921,
+    "transportLimitBytes": 2000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

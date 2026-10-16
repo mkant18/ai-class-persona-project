@@ -191,7 +191,9 @@ class CodexOAuthGateway:
     """Fresh native ChatGPT OAuth thread with a pinned text-only catalog."""
 
     # Native events echo frozen input several times; final-text bounds are separate.
-    _TRANSPORT_LIMIT = 2_000_000
+    _PROMPT_LIMIT = 180_000
+    _FRAME_LIMIT = 1_000_000
+    _TRANSPORT_LIMIT = 8_000_000
     _CATALOG_HASH = "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14"
     _CATALOG = (Path(__file__).resolve().parents[1] /
                 "process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json")
@@ -285,7 +287,7 @@ class CodexOAuthGateway:
             def read_output():
                 try:
                     while True:
-                        line = process.stdout.readline(250001)
+                        line = process.stdout.readline(self._FRAME_LIMIT + 1)
                         incoming.put(line or None, timeout=1)
                         if not line:
                             return
@@ -308,7 +310,10 @@ class CodexOAuthGateway:
                         raise GatewayError("native gateway timed out") from None
                     if line is None:
                         raise GatewayError("native app-server exited")
-                    bytes_read += len(line.encode("utf-8"))
+                    frame_bytes = len(line.encode("utf-8"))
+                    if frame_bytes > self._FRAME_LIMIT:
+                        raise GatewayError("native gateway frame limit exceeded")
+                    bytes_read += frame_bytes
                     if bytes_read > self._TRANSPORT_LIMIT:
                         raise GatewayError("native gateway output limit exceeded")
                     try:
@@ -434,6 +439,6 @@ class CodexOAuthGateway:
         return self._session()
 
     def complete(self, prompt):
-        if not isinstance(prompt, str) or not prompt.strip() or len(prompt) > 30000:
-            raise GatewayError("nonempty text prompt of at most 30000 characters required")
+        if not isinstance(prompt, str) or not prompt.strip() or len(prompt) > self._PROMPT_LIMIT:
+            raise GatewayError("nonempty text prompt of at most 180000 characters required")
         return self._session(prompt)

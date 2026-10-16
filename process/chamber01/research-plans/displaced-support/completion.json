@@ -1,0 +1,23 @@
+{
+  "text": "{\"query\":\"2027 large US law firm first-year associate hiring AI document review staffing training recruiting NALP employer survey\",\"question\":\"Does legal-AI adoption reduce large U.S. firms’ 2027 entry-level hiring by replacing junior associates’ routine work, or does it change their tasks while preserving training capacity? Distinguish 2027 starts from recruiting conducted in 2027 for later cohorts.\",\"source_type\":\"Primary, firm-level recruiting and staffing records: dated offers and accepted starts by cohort, junior-associate headcounts, matter-level task assignments and training hours, paired with documented legal-AI rollout dates. Seek comparable large firms or practice groups with different rollout timing.\",\"support_test\":\"Relative to comparable groups with later or less adoption, groups deploying legal AI shift routine junior tasks to AI and subsequently reduce entry-level offers or starts, without offsetting supervised junior work or training. Check demand, fees and practice mix as competing explanations.\",\"defeat_test\":\"Despite documented AI use on routine work, comparable adopting groups maintain or increase entry-level offers, starts and supervised training—or hiring declines precede adoption or track demand rather than AI deployment. Either pattern weakens the proposed substitution-to-hiring mechanism.\",\"methods\":\"chamber01; displaced-support; adopted card v0.1; research planning only. Used intake and own identity resources; no tools, searches, peer drafts or external evidence. The supplied sources do not establish legal training outcomes or 2027 hiring (displaced-C104/C106; displaced-A005/A003/A001). No result inferred; no deviations. Coordinator retrieves and checks evidence, then files the exact prompt/output and verifies destinations.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 162202,
+    "transportLimitBytes": 2000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

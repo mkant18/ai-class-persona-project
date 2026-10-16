@@ -1,0 +1,8 @@
+{
+  "query": "2027 large US law firms legal AI deployment associate hiring recruiting oversight review staffing NALP firm hiring plans",
+  "question": "Do large U.S. firms deploying legal AI in 2027 change entry-level hiring because supervising and correcting AI-assisted work requires more lawyer review, or because automation reduces junior work?",
+  "source_type": "Contemporaneous firm-level hiring plans and staffing records, paired with internal legal-AI deployment, review-protocol and workload records; compare adopting practice groups with similar less-exposed groups.",
+  "support_test": "Among otherwise comparable groups, greater AI deployment coincides with documented review or correction workload and hiring plans that retain or add associates for that work. Separate 2027 starts from recruiting for later cohorts; check demand and practice mix.",
+  "defeat_test": "Greater deployment brings no measurable review workload or staffing response, or junior hiring falls with documented reductions in junior work after accounting for demand and practice mix. Either pattern weakens the proposed oversight-driven hiring mechanism.",
+  "methods": "chamber01; safety-community composite card v0.1, adopted for this exercise though historical card says proposed. Research planning only; used intake and own identity resources. No tools, searches or peer drafts. Firm-level 2027 deployment, workload and hiring evidence is not in source; safety-community-C103 supplies only a conditional control rationale, not a legal-hiring finding. No deviations. Coordinator alone retrieves evidence and files exact prompt/output in Notion and GitBook."
+}

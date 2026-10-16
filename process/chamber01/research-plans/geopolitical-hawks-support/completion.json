@@ -1,0 +1,23 @@
+{
+  "text": "{\"query\":\"2027 large US law firm AI security data residency vendor procurement hiring cybersecurity legal technology roles associate recruiting\",\"question\":\"Does continued legal-AI adoption cause large U.S. firms to hire more AI-security, data-governance, and legal-technology specialists while changing entry-level associate recruiting, rather than simply reducing total hiring?\",\"source_type\":\"Dated 2026–2027 firm recruiting plans, approved job requisitions, and hiring records, linked to AI procurement and deployment records; compare roles and associate cohorts within the same firms.\",\"support_test\":\"Firms documenting expanded legal-AI deployment and related security or vendor-control requirements subsequently approve and fill more relevant specialist roles, with recruiting plans explicitly linking those roles to deployment. Track 2027 starts separately from 2027 recruiting for later cohorts.\",\"defeat_test\":\"Comparable firms expand legal-AI deployment without increased specialist requisitions or hires, or the increases precede deployment and are explained by unrelated cybersecurity or demand changes. A shift appearing only in 2027 associate starts, recruited earlier, would not establish a 2027 recruiting response.\",\"methods\":\"chamber01; geopolitical-hawks-support; adopted card v0.1; planning stage. Used intake and supplied identity resources only; no tools, searches, or peer drafts. This is a proposed test, not a finding. Firm-level hiring and deployment records are not in source; the card’s strategic-dependency mechanism is an analogy, not evidence about law-firm hiring. No deviations. Coordinator alone handles retrieval and exact prompt/output filing in Notion and GitBook.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 155565,
+    "transportLimitBytes": 2000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

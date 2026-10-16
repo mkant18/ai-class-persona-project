@@ -1,0 +1,23 @@
+{
+  "text": "{\"query\":\"2025 2026 2027 large US law firms associate hiring NALP recruiting AI adoption client demand practice area\",\"question\":\"Could weaker client demand or a shift in practice mix, rather than AI substitution, explain any decline in 2027 hiring at large U.S. firms?\",\"source_type\":\"Primary firm-level recruiting and staffing records, paired with matter volume, practice-area revenue and documented AI rollout dates; request comparable pre-2027 cohorts.\",\"support_test\":\"The AI-substitution mechanism gains support if firms or practices with earlier, documented AI adoption reduce comparable junior hiring or training opportunities more than otherwise similar units, while demand and practice mix remain comparable. Distinguish 2027 starts from recruiting in 2027 for later cohorts.\",\"defeat_test\":\"The mechanism is weakened if hiring changes track falling matter volume or practice-mix shifts across both AI-adopting and non-adopting units, or if AI-adopting units maintain junior hiring and training as output rises. An association alone would not establish causation.\",\"methods\":\"chamber01; displaced; adopted card v0.1, with historical proposed wording retained. Research-planning stage. Used intake and supplied identity resources only; no tools, searches or peer drafts. Firm-level 2027 outcomes, AI adoption, demand and training records are not in source. Supplied platform-loss, exposure and customer-support studies do not establish large-firm hiring effects (displaced-A005, earlier working-paper pp.3–7; displaced-A003, brief pp.1–3, 6–7; displaced-A001, manuscript §§2.3, 3.1–3.3). No deviations; coordinator handles retrieval and exact-record filing.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 166645,
+    "transportLimitBytes": 2000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

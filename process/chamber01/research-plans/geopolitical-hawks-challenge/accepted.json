@@ -1,0 +1,8 @@
+{
+  "query": "site:nalp.org 2027 large law firm hiring associate starts recruiting demand AI",
+  "question": "Could changes in large U.S. firms’ 2027 hiring reflect client demand, revenue expectations, or previously set recruiting plans rather than legal-AI adoption? The strategic-capacity lens does not establish a firm-hiring effect.",
+  "source_type": "Primary, firm-level recruiting records showing offer dates, planned and actual starts, and role categories, paired with contemporaneous management explanations and AI-deployment records; seek comparable large U.S. firms.",
+  "support_test": "An AI mechanism would gain support if firms with documented AI deployment changed role-specific hiring plans after deployment, while comparable firms facing similar demand did not, and contemporaneous records linked the changes to altered work or staffing needs.",
+  "defeat_test": "The AI explanation would weaken if hiring changes preceded deployment, tracked demand or revenue changes across firms regardless of AI use, or chiefly reflected offers made for earlier recruiting cohorts. A strategic-security explanation would also weaken absent documented security or capacity considerations in hiring decisions.",
+  "methods": "chamber01; geopolitical-hawks challenge, adopted card v0.1; research-planning stage. Used intake and supplied identity resources only; no tools, browsing, peer drafts or results. Firm-level hiring, demand and deployment evidence is missing; no deviation. Coordinator to retrieve and check sources, freeze a common packet, and file the exact prompt/output in Notion and GitBook."
+}

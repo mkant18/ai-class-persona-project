@@ -1,0 +1,23 @@
+{
+  "text": "{\"query\":\"2027 large US law firm associate hiring AI adoption NALP recruiting survey entry-level openings demand\",\"question\":\"Could weaker client demand or a cyclical correction, rather than AI substitution, explain any decline in large U.S. firms’ 2027 entry-level hiring despite continued legal-AI investment?\",\"source_type\":\"Primary, firm-level NALP recruiting survey data comparing 2027 offers and openings with earlier cohorts, ideally linked to firms’ practice demand, revenues and documented AI deployment.\",\"support_test\":\"The rival explanation gains support if firms with falling entry-level offers also report weaker practice demand or reduced budgets, while comparable firms with substantial AI deployment but stable demand do not cut offers. Separate 2027 starts from recruiting in 2027 for later cohorts.\",\"defeat_test\":\"It weakens if entry-level openings fall disproportionately at firms or practices deploying AI, relative to comparable firms with similar demand and budgets, alongside documented reductions in junior-work staffing attributable to AI.\",\"methods\":\"chamber01; disruptors, adopted card v0.1; research-planning stage. Used intake and supplied identity resources only. Actual tools: none; peer drafts seen: none. No search or result claimed. Firm-level 2027 hiring, demand and deployment evidence is missing; the supplied source cards do not establish this hiring effect. Deviations: none. Coordinator alone retrieves and checks sources and files the exact prompt/output in Notion and GitBook.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 150830,
+    "transportLimitBytes": 2000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

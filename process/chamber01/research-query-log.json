@@ -1,0 +1,216 @@
+{
+  "cutoff": "2026-10-15 America/New_York",
+  "planning": "18 independent clerk questions; exact queries executed in six batches of three",
+  "batches": [
+    {
+      "queries": [
+        {
+          "actor": "builders-support",
+          "query": "2027 large U.S. law firm AI rollout junior associate hiring summer associate offers staffing hours practice group internal records"
+        },
+        {
+          "actor": "builders-challenge",
+          "query": "2025 2026 large US law firm associate hiring NALP recruiting demand AI adoption productivity hiring plans"
+        },
+        {
+          "actor": "displaced-support",
+          "query": "2027 large US law firm first-year associate hiring AI document review staffing training recruiting NALP employer survey"
+        }
+      ],
+      "urls": [
+        "https://www.nalp.org/0526research",
+        "https://www.nalp.org/uploads/PressReleases/2026NALPLateraland3LHiringPressRel_4_22_2026.pdf",
+        "https://www.nalpfoundation.org/news/the-nalp-foundation-releases-latest-update-on-associate-attrition-and-hiring-%28cy-25%29",
+        "https://www.nalp.org/current",
+        "https://www.nalp.org/entry-lateral",
+        "https://www.nalp.org/2025_recruiting_survey",
+        "https://sartoriglobal.com/insights/candidates/biglaw-recruiting-oci-collapse-2026/",
+        "https://www.lsac.org/blog/nalp-accelerating-recruiting-trends-amidst-market-slowdown",
+        "https://www.nalpfoundation.org/product-page/stay-study-final-report-2027",
+        "https://chambers.com/chambers-content/report-ai-is-everywhere-associate-confidence-isnt",
+        "https://www.nalp.org/uploads/2025_US_Law_School_Career_Services_Offices_Survey_Report_final.pdf",
+        "https://www.jonesday.com/en/careers/positions/law-students-and-entry-level-lawyers",
+        "https://surepoint.com/wp-content/uploads/2026/03/SurePoints-2025-State-of-the-Legal-Industry-Report.pdf",
+        "https://sartoriglobal.com/insights/market/law-firm-associate-attrition-2026/",
+        "https://sartoriglobal.com/insights/market/legal-job-market-2026-outlook/",
+        "https://www.axios.com/2026/05/02/ai-lawyers-law-firms-artificial-intelligence"
+      ],
+      "read_scope": "Search results discovery only; only separately opened sources enter common packet"
+    },
+    {
+      "queries": [
+        {
+          "actor": "displaced-challenge",
+          "query": "2025 2026 2027 large US law firms associate hiring NALP recruiting AI adoption client demand practice area"
+        },
+        {
+          "actor": "disruptors-support",
+          "query": "2026 2027 large US law firms legal AI adoption entry-level associate hiring summer associate class size recruiting NALP firm disclosures"
+        },
+        {
+          "actor": "disruptors-challenge",
+          "query": "2027 large US law firm associate hiring AI adoption NALP recruiting survey entry-level openings demand"
+        }
+      ],
+      "urls": [
+        "https://www.nalp.org/0526research",
+        "https://www.nalp.org/uploads/PressReleases/2026NALPLateraland3LHiringPressRel_4_22_2026.pdf",
+        "https://www.nalpfoundation.org/news/the-nalp-foundation-releases-latest-update-on-associate-attrition-and-hiring-%28cy-25%29",
+        "https://www.nalp.org/2026-survey-on-summer-program-recruiting",
+        "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+        "https://www.nalp.org/entry-lateral",
+        "https://chambers.com/chambers-content/report-ai-is-everywhere-associate-confidence-isnt",
+        "https://surepoint.com/wp-content/uploads/2026/03/SurePoints-2025-State-of-the-Legal-Industry-Report.pdf",
+        "https://jobs.cobar.org/career-resources/finding-talent-4/what-attorneys-want-in-a-job-survey-2026-133",
+        "https://www.bcgsearch.com/sp/bcg-reports/legal-market-growth/2026-bcg-attorney-search-legal-talent-movement-report.php",
+        "https://www.nalp.org/current",
+        "https://www.nalp.org/research",
+        "https://sartoriglobal.com/insights/market/law-firm-associate-attrition-2026/",
+        "https://jobs.cobar.org/career-resources/finding-talent-4/attorney-job-outlook-hiring-demand-2026-129",
+        "https://www.axios.com/2026/05/02/ai-lawyers-law-firms-artificial-intelligence",
+        "https://www.itpro.com/business/careers-and-training/are-we-facing-an-ai-fueled-talent-pipeline-time-bomb"
+      ],
+      "read_scope": "Search results discovery only; only separately opened sources enter common packet"
+    },
+    {
+      "queries": [
+        {
+          "actor": "environmental-critics-support",
+          "query": "2027 large US law firms legal AI procurement energy water disclosure costs hiring AI governance sustainability roles staffing plans"
+        },
+        {
+          "actor": "environmental-critics-challenge",
+          "query": "2025 2026 large U.S. law firms associate hiring NALP recruiting demand profitability AI adoption staffing"
+        },
+        {
+          "actor": "geopolitical-hawks-support",
+          "query": "2027 large US law firm AI security data residency vendor procurement hiring cybersecurity legal technology roles associate recruiting"
+        }
+      ],
+      "urls": [
+        "https://www.nalp.org/0526research",
+        "https://www.nalpfoundation.org/news/the-nalp-foundation-releases-latest-update-on-associate-attrition-and-hiring-%28cy-25%29",
+        "https://www.nalp.org/uploads/PressReleases/2026NALPLateraland3LHiringPressRel_4_22_2026.pdf",
+        "https://www.nalp.org/current",
+        "https://www.nalp.org/entry-lateral",
+        "https://www.nalp.org/uploads/_bulletin_article_uploads/2025SeptBulletinClassof2024AchievesRecordEmployment.pdf",
+        "https://www.lsac.org/blog/nalp-accelerating-recruiting-trends-amidst-market-slowdown",
+        "https://sartoriglobal.com/insights/market/law-firm-associate-attrition-2026/",
+        "https://www.larsonmaddox.com/en-us/job/ai-risk-compliance-counsel-pr607050_1787343133",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/Associate-Counsel--Privacy---AI_REF087768W",
+        "https://careers-milbank.icims.com/jobs/1637/ai-security-specialist/job?in_iframe=1",
+        "https://surepoint.com/resources/blog/q2-2026-legal-jobs-report/",
+        "https://ecbstar.com/news-insights/at-nalp-the-legal-talent-market-revealed-its-next-chapter/",
+        "https://assets.alm.com/c7/4c/0e62361a43b2a49d8969b12165d9/nylj042326a.pdf",
+        "https://www.axios.com/2026/05/02/ai-lawyers-law-firms-artificial-intelligence"
+      ],
+      "read_scope": "Search results discovery only; only separately opened sources enter common packet"
+    },
+    {
+      "queries": [
+        {
+          "actor": "geopolitical-hawks-challenge",
+          "query": "site:nalp.org 2027 large law firm hiring associate starts recruiting demand AI"
+        },
+        {
+          "actor": "humanists-support",
+          "query": "2027 large U.S. law firms associate hiring AI adoption junior training unassisted assessment recruiting cohort interviews"
+        },
+        {
+          "actor": "humanists-challenge",
+          "query": "2027 large U.S. law firms associate hiring AI adoption practice-group demand NALP survey hiring plans"
+        }
+      ],
+      "urls": [
+        "https://www.nalpfoundation.org/product-page/stay-study-final-report-2027",
+        "https://www.nalp.org/0526research",
+        "https://www.nalp.org/uploads/PressReleases/2026NALPLateraland3LHiringPressRel_4_22_2026.pdf",
+        "https://www.nalpfoundation.org/news/the-nalp-foundation-releases-latest-update-on-associate-attrition-and-hiring-%28cy-25%29",
+        "https://chambers.com/chambers-content/report-ai-is-everywhere-associate-confidence-isnt",
+        "https://surepoint.com/wp-content/uploads/2026/03/SurePoints-2025-State-of-the-Legal-Industry-Report.pdf",
+        "https://www.nalp.org/current",
+        "https://law360-687022171.us-east-1.elb.amazonaws.com/pulse/articles/2422148",
+        "https://www.nalp.org/entry-lateral",
+        "https://assets.alm.com/a9/f1/27d70bc648edb01a5a720c284fcd/nylj101725a.pdf",
+        "https://www.nalpfoundation.org/news/the-nalp-foundation-and-nalp-release-joint-study-of-law-school-alumni-employment-and-satisfaction-for-the-class-of-2022",
+        "https://www.nalp.org/research",
+        "https://primaryresearch.com/insights/ai-demand-new-law-firm-associates",
+        "https://www.estrinreport.com/who-trains-the-associates-we-hire-law-firm-recruitings-next-big-question/",
+        "https://connect.nalp.org/discussion/nalps-summer-program-recruiting-survey-deadline-extended-to-aug-28",
+        "https://assets.alm.com/c7/4c/0e62361a43b2a49d8969b12165d9/nylj042326a.pdf",
+        "https://www.axios.com/2026/05/02/ai-lawyers-law-firms-artificial-intelligence"
+      ],
+      "read_scope": "Search results discovery only; only separately opened sources enter common packet"
+    },
+    {
+      "queries": [
+        {
+          "actor": "power-critics-support",
+          "query": "2027 large U.S. law firms legal AI vendor contracts switching costs associate hiring recruiting plans"
+        },
+        {
+          "actor": "power-critics-challenge",
+          "query": "2027 large U.S. law firm associate hiring AI adoption NALP recruiting employer hiring plans demand"
+        },
+        {
+          "actor": "safety-community-support",
+          "query": "2027 large US law firms legal AI deployment associate hiring recruiting oversight review staffing NALP firm hiring plans"
+        }
+      ],
+      "urls": [
+        "https://www.nalp.org/0526research",
+        "https://www.nalp.org/2026-survey-on-summer-program-recruiting",
+        "https://www.nalp.org/uploads/PressReleases/2026NALPLateraland3LHiringPressRel_4_22_2026.pdf",
+        "https://www.opm.gov/news/news-releases/opm-issues-governmentwide-guidance-on-annual-staffing-plans/",
+        "https://surepoint.com/wp-content/uploads/2026/03/SurePoints-2025-State-of-the-Legal-Industry-Report.pdf",
+        "https://www.bcgsearch.com/sp/bcg-reports/legal-market-growth/2026-bcg-attorney-search-legal-talent-movement-report.php",
+        "https://www.nalp.org/current",
+        "https://www.nalp.org/entry-lateral",
+        "https://www.thomsonreuters.com/en/institute/articles/ai-hiring-myth",
+        "https://www.bestlawfirms.com/articles/harvey-am-law-200-lawyers-ai-company-hiring/8553",
+        "https://assets.alm.com/a9/f1/27d70bc648edb01a5a720c284fcd/nylj101725a.pdf",
+        "https://jobs.cobar.org/career-resources/finding-talent-4/attorney-job-outlook-hiring-demand-2026-129",
+        "https://sartoriglobal.com/insights/market/law-firm-associate-attrition-2026/",
+        "https://news.bloomberglaw.com/business-and-practice/big-law-leader-says-ai-threatens-rivals-associates-not-his/",
+        "https://www.axios.com/2026/05/02/ai-lawyers-law-firms-artificial-intelligence"
+      ],
+      "read_scope": "Search results discovery only; only separately opened sources enter common packet"
+    },
+    {
+      "queries": [
+        {
+          "actor": "safety-community-challenge",
+          "query": "2027 large US law firm hiring AI adoption associate recruiting demand NALP firm-level hiring plans"
+        },
+        {
+          "actor": "truth-defenders-support",
+          "query": "2027 large U.S. law firms legal AI adoption junior associate hiring recruiting workflow verification review entry-level NALP firm survey"
+        },
+        {
+          "actor": "truth-defenders-challenge",
+          "query": "2027 large US law firms associate hiring recruiting AI adoption client demand NALP survey firm hiring plans"
+        }
+      ],
+      "urls": [
+        "https://www.nalp.org/2026-survey-on-summer-program-recruiting",
+        "https://www.nalp.org/0526research",
+        "https://www.nalp.org/uploads/PressReleases/2026NALPLateraland3LHiringPressRel_4_22_2026.pdf",
+        "https://chambers.com/chambers-content/report-ai-is-everywhere-associate-confidence-isnt",
+        "https://www.estrinreport.com/who-trains-the-associates-we-hire-law-firm-recruitings-next-big-question/",
+        "https://chambers.com/thought-leadership/ai-in-law-firms-associate-perspectives",
+        "https://www.lsac.org/data-research/research/2025-1l-class-student-awareness-and-impact-of-accelerated-big-law-recruitment",
+        "https://chambers.com/press-release/ai-confidence-associates-us-law-firms-chambers-report",
+        "https://surepoint.com/wp-content/uploads/2026/03/SurePoints-2025-State-of-the-Legal-Industry-Report.pdf",
+        "https://www.nalp.org/0425research",
+        "https://www.nalp.org/current",
+        "https://connect.nalp.org/discussion/nalps-summer-program-recruiting-survey-deadline-extended-to-aug-28",
+        "https://news.bloomberglaw.com/legal-ethics/big-law-recruiting-push-negatively-affects-students-survey-says",
+        "https://www.nalp.org/entry-lateral",
+        "https://www.axios.com/2026/05/02/ai-lawyers-law-firms-artificial-intelligence",
+        "https://www.techradar.com/pro/the-risk-for-smbs-is-not-reckless-use-of-ai-but-invisible-workflow-change-legal-firms-are-falling-behind-when-it-comes-to-setting-rules-for-ai-use"
+      ],
+      "read_scope": "Search results discovery only; only separately opened sources enter common packet"
+    }
+  ],
+  "limits": "Discovery only. Search snippets, future-dated reports, paid full reports not read, and unattributed social posts are not substantive evidence. Only separately opened and registered sources admitted."
+}

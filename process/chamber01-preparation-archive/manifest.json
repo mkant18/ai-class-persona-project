@@ -1,0 +1,440 @@
+{
+  "format": "tar.gz/base64",
+  "files": {
+    "process/setup-2026-10-15-chamber01-preparation.md": {
+      "sha256": "29fb9422fbfbf4045fa48bf2c9c0fe0ff9f65538871ca11b7d594e82f07058f4",
+      "size": 6634
+    },
+    "process/chamber01/clerk_research_plans.py": {
+      "sha256": "845a687a0491ea20deeca49778cfcb3ca00ef9d71e78a0fbeb6e004698385a83",
+      "size": 4416
+    },
+    "process/chamber01/coordinator-search-strategy.md": {
+      "sha256": "d627867b81290dbc115cddfa67ffae1c429a59a2c71183bfed1e3cfa050e13cd",
+      "size": 2929
+    },
+    "process/chamber01/evidence-v0.1.md": {
+      "sha256": "1e8808b4094b4d2e824e835fe6d178ff20cc4186c03290e73e297f37a40d795d",
+      "size": 17002
+    },
+    "process/chamber01/frozen-personas/builders/card-v0.1.md": {
+      "sha256": "93321adbf5e68f816f13769f9ed3f3fab8251eee0cd71e3caa2a94a23f078078",
+      "size": 3832
+    },
+    "process/chamber01/frozen-personas/builders/claims-v0.1.md": {
+      "sha256": "916d4b44f902c44efc62094b43be062630a72bdcffc3018bdaf751fe62f84f12",
+      "size": 10108
+    },
+    "process/chamber01/frozen-personas/builders/sources-v0.1.md": {
+      "sha256": "cfc70c26d821cc6337e74600a45a512302fe726457fa296471b45d0842c08409",
+      "size": 6724
+    },
+    "process/chamber01/frozen-personas/displaced/card-v0.1.md": {
+      "sha256": "8a389d8f83ca2244b6f00205455c2aa83c1c62b7a28e579431af2e67cbab57c7",
+      "size": 3969
+    },
+    "process/chamber01/frozen-personas/displaced/claims-v0.1.md": {
+      "sha256": "fd99eb3e206b962e15d9ce500a12e8f418cf1f2e0be81dfcb42051c3351d6ae3",
+      "size": 10494
+    },
+    "process/chamber01/frozen-personas/displaced/sources-v0.1.md": {
+      "sha256": "d39b98b49213e667184a78a2dadcc99a4acd0c74fefe09d6352eb157adc03c9a",
+      "size": 7434
+    },
+    "process/chamber01/frozen-personas/disruptors/card-v0.1.md": {
+      "sha256": "f35fc8a94b67219b3db813561e3ecd0616a7ae059ae7c3933de2caba47ffdce4",
+      "size": 3966
+    },
+    "process/chamber01/frozen-personas/disruptors/claims-v0.1.md": {
+      "sha256": "6196568f4664a12bc59708b84cb2ff848defeed2af20b5f96406378c6068ec89",
+      "size": 10427
+    },
+    "process/chamber01/frozen-personas/disruptors/sources-v0.1.md": {
+      "sha256": "52d475338daa488596e77fea85a49a39547d2ba837e364810bb4156cd6407213",
+      "size": 7229
+    },
+    "process/chamber01/frozen-personas/environmental-critics/card-v0.1.md": {
+      "sha256": "ab87cec80b69931b0f9def4ae35f1c98d5fa72e24a85a2547ad03f45109972d2",
+      "size": 4096
+    },
+    "process/chamber01/frozen-personas/environmental-critics/claims-v0.1.md": {
+      "sha256": "53afd3f46838cb0bdd6124a9c60f423f32f9b0eab02f0ff0179dd0902ae0ae11",
+      "size": 10747
+    },
+    "process/chamber01/frozen-personas/environmental-critics/sources-v0.1.md": {
+      "sha256": "37086871f4d5aabbe3ea44657e28205551d70b0b00ab874c482a6d3591f9bae1",
+      "size": 5234
+    },
+    "process/chamber01/frozen-personas/geopolitical-hawks/card-v0.1.md": {
+      "sha256": "c67dac67152c2817137bd444218e5295d457bca4df280675f29fa2ae238c218a",
+      "size": 4010
+    },
+    "process/chamber01/frozen-personas/geopolitical-hawks/claims-v0.1.md": {
+      "sha256": "adea838da3896a87c04725a0d88263f8b83e5c381b135dd26ea2fb2d0d3ddf2f",
+      "size": 10682
+    },
+    "process/chamber01/frozen-personas/geopolitical-hawks/sources-v0.1.md": {
+      "sha256": "b948d4275609c6189540bd66ed98fa77d1110a0e7f95503211b24b8c98cb64e4",
+      "size": 5746
+    },
+    "process/chamber01/frozen-personas/humanists/card-v0.1.md": {
+      "sha256": "9a7afd4014529244081ee25c55aac2b3cabd21355a4b97e76422df1366957e3c",
+      "size": 3917
+    },
+    "process/chamber01/frozen-personas/humanists/claims-v0.1.md": {
+      "sha256": "e161d5f9537bf9f2fc90340c12a76f6410a51bd71ea3675b78818e12b0f38ce9",
+      "size": 10776
+    },
+    "process/chamber01/frozen-personas/humanists/sources-v0.1.md": {
+      "sha256": "5ae05417769b48dd27d6017ee4e8eac284461029bef035b1a1ceac4b9cff411f",
+      "size": 6745
+    },
+    "process/chamber01/frozen-personas/power-critics/card-v0.1.md": {
+      "sha256": "021b9ad9c8dd8e6899c0451ad89c5c241a90464c71b7bcd0ee6ee55c4739ab1b",
+      "size": 3941
+    },
+    "process/chamber01/frozen-personas/power-critics/claims-v0.1.md": {
+      "sha256": "acc39dfbe477381057170f9bd416567b5737c67437155a460f6d8cb775c3a5ef",
+      "size": 10652
+    },
+    "process/chamber01/frozen-personas/power-critics/sources-v0.1.md": {
+      "sha256": "034c727140d45ca39a67aa27072552b2e291fe298ee00032377e8df413237dd3",
+      "size": 7662
+    },
+    "process/chamber01/frozen-personas/safety-community/card-v0.1.md": {
+      "sha256": "4fcb8461d4ec80074f2e7231ad5f84031bd952493cad7672d5d5adf82e0a26f9",
+      "size": 4151
+    },
+    "process/chamber01/frozen-personas/safety-community/claims-v0.1.md": {
+      "sha256": "484bea00317f40f48df0adb69f28e7bb3c420ae3f3d90e4e9c7da693abb7efc4",
+      "size": 11121
+    },
+    "process/chamber01/frozen-personas/safety-community/sources-v0.1.md": {
+      "sha256": "5c321f69896b3f3f49f54de32dbf08f5f371b93570e137a43578c411d3066411",
+      "size": 5770
+    },
+    "process/chamber01/frozen-personas/truth-defenders/card-v0.1.md": {
+      "sha256": "2c7e369002e8ac3870c63b490a2661fba95d3ec7f756e02a1f00cb7a9a255700",
+      "size": 3965
+    },
+    "process/chamber01/frozen-personas/truth-defenders/claims-v0.1.md": {
+      "sha256": "45dda9fa8dccffaca7a3e50e556e4f9411bc5280625055b0f2cac779fb70f2ed",
+      "size": 10933
+    },
+    "process/chamber01/frozen-personas/truth-defenders/sources-v0.1.md": {
+      "sha256": "9a599ebcf64d86e3d7f28a7cc5f063525f9708f039b7d990dbe03cb313b6c852",
+      "size": 7339
+    },
+    "process/chamber01/intake.md": {
+      "sha256": "189a4c30c8abda53fdf684f8713bbb261d5733e69e95fb040de04f0a1c1bb4e3",
+      "size": 3028
+    },
+    "process/chamber01/orchestration-self-test-v0.2.txt": {
+      "sha256": "cdf96fb8769a5d30924163a66edd31df641735d17511aba28c6bc4761cbb9a9a",
+      "size": 2686
+    },
+    "process/chamber01/orchestration-self-test-v0.3.txt": {
+      "sha256": "cdf96fb8769a5d30924163a66edd31df641735d17511aba28c6bc4761cbb9a9a",
+      "size": 2686
+    },
+    "process/chamber01/orchestration-self-test.txt": {
+      "sha256": "906dd5f5883ab15d43304e76433527ce6c848b446e163f8a4a20deab158c29dc",
+      "size": 1033
+    },
+    "process/chamber01/research-dispositions.json": {
+      "sha256": "550291eb93a75e60e9b14d7d3bad73ef6fc55482f78e3ed1b4f1f11d1a872b8a",
+      "size": 10960
+    },
+    "process/chamber01/research-plans/builders-challenge/accepted.json": {
+      "sha256": "3d67140140ec5a3e5c4f17183979b93c8a2a409642cc5959d446a4d40161b2f7",
+      "size": 1575
+    },
+    "process/chamber01/research-plans/builders-challenge/completion.json": {
+      "sha256": "1c7c656ae0ec9da0e2bf08ad2693a496f933b2146d93e2c28fb004a92eef87a5",
+      "size": 2166
+    },
+    "process/chamber01/research-plans/builders-challenge/prompt.json": {
+      "sha256": "a4582d6d89971f9771d1504d0726c6944ebd07a944e902d013df5baa702754ad",
+      "size": 25551
+    },
+    "process/chamber01/research-plans/builders-support/accepted.json": {
+      "sha256": "27730d2b5e2c1ec67ad41e8cc210cf0f69ae9d8c6df7ae69f376ec012b02de89",
+      "size": 1979
+    },
+    "process/chamber01/research-plans/builders-support/completion.json": {
+      "sha256": "2a52b4638078b596998f368331462002aa0dabcc5b9412dbc4803053db30a5dd",
+      "size": 2570
+    },
+    "process/chamber01/research-plans/builders-support/prompt.json": {
+      "sha256": "a2c244ba4eae1dd255a3c56982389025c87526c06f2ca983a0cd5fd4b689c34c",
+      "size": 25550
+    },
+    "process/chamber01/research-plans/displaced-challenge/accepted.json": {
+      "sha256": "7ed2de54a8d5509c9f323c1075b09f19d8ba17250f3084b8056ab5668072169a",
+      "size": 1704
+    },
+    "process/chamber01/research-plans/displaced-challenge/completion.json": {
+      "sha256": "be6fe08e8904b602d673d6d096cd407b563d1ed2b4822aad6125d5148ef9786d",
+      "size": 2295
+    },
+    "process/chamber01/research-plans/displaced-challenge/prompt.json": {
+      "sha256": "ba585069b4463e84c8759cf324c5d679f5b55af38abc85841a0d795a02dd874c",
+      "size": 26786
+    },
+    "process/chamber01/research-plans/displaced-support/accepted.json": {
+      "sha256": "2a28f606ad71c911cd48c4901b253a5ec310f2fcadcad87debcdbe154b55f6d7",
+      "size": 1813
+    },
+    "process/chamber01/research-plans/displaced-support/completion.json": {
+      "sha256": "75b04daa9027dabf9c73b3a4c24d369846ad1ff4995490f4cb2283da967ecf89",
+      "size": 2404
+    },
+    "process/chamber01/research-plans/displaced-support/prompt.json": {
+      "sha256": "ad9ecfd8a335500f5796d1268c03f2dceffa6b465a1f77bc00a15dae42f3aea8",
+      "size": 26785
+    },
+    "process/chamber01/research-plans/disruptors-challenge/accepted.json": {
+      "sha256": "39f16979c32a96ee6cc695289ac437369dfa2f0fe83e903715540b930454e851",
+      "size": 1552
+    },
+    "process/chamber01/research-plans/disruptors-challenge/completion.json": {
+      "sha256": "e65b7a4004ca109dfc39737635e69a01f2ab4dc0e6d44121bdb125eeb22b5f44",
+      "size": 2143
+    },
+    "process/chamber01/research-plans/disruptors-challenge/prompt.json": {
+      "sha256": "956f8fd7723e9d46fbd4c048e5240b916878906233c3dceb3d7f97d471c61618",
+      "size": 26511
+    },
+    "process/chamber01/research-plans/disruptors-support/accepted.json": {
+      "sha256": "e2d0c6ea758260e2f18b89efc185e5b7a9d64577bfeb7923ff24f55edcef792e",
+      "size": 1749
+    },
+    "process/chamber01/research-plans/disruptors-support/completion.json": {
+      "sha256": "bd61542c4435bf2bc0a466e5b4a960a489901ac3651d2dd2ebaf936ae963d0fd",
+      "size": 2340
+    },
+    "process/chamber01/research-plans/disruptors-support/prompt.json": {
+      "sha256": "6b933f51cd77a2ded1140afca0410106abfa70c573203871bb3f02d761fc0eb1",
+      "size": 26510
+    },
+    "process/chamber01/research-plans/environmental-critics-challenge/accepted.json": {
+      "sha256": "f8da34f4682fc57af910346b339587ad3862b5055340c5b45a27dbd6df5e5ee6",
+      "size": 1702
+    },
+    "process/chamber01/research-plans/environmental-critics-challenge/completion.json": {
+      "sha256": "d646d6fc725f9012770acaa0d1581102e62d435a2b2a7c296ac22b7ccb893783",
+      "size": 2293
+    },
+    "process/chamber01/research-plans/environmental-critics-challenge/prompt.json": {
+      "sha256": "e8a3db3a8f5395dba43b0281858cfaf65affc30ab83d08acc1db67c2b55cd158",
+      "size": 24968
+    },
+    "process/chamber01/research-plans/environmental-critics-support/accepted.json": {
+      "sha256": "0499a8ea2e22ac403bbd6b55dfe54245fc73f72548768cd76c329d10133ebc2c",
+      "size": 1528
+    },
+    "process/chamber01/research-plans/environmental-critics-support/completion.json": {
+      "sha256": "eb0fd09fb8a50b13c9442a4243ff7437944784fc151402b2430aa5e2d67eae56",
+      "size": 2119
+    },
+    "process/chamber01/research-plans/environmental-critics-support/prompt.json": {
+      "sha256": "2c30a9abc512df1568bda4ea01b163333f128063cf2d976b0060f4b2f01fbfcb",
+      "size": 24967
+    },
+    "process/chamber01/research-plans/geopolitical-hawks-challenge/accepted.json": {
+      "sha256": "08ad027a0dfc2198032115f5b82ed62e302c4a13c21176f37ba6bc57795aa1d9",
+      "size": 1612
+    },
+    "process/chamber01/research-plans/geopolitical-hawks-challenge/completion.json": {
+      "sha256": "fc563bebb014a212ef93d5aa68b933ee5607ced0c1eae167112d28b7dc6536b0",
+      "size": 2203
+    },
+    "process/chamber01/research-plans/geopolitical-hawks-challenge/prompt.json": {
+      "sha256": "09a4c27728ebd84351e421adf6b91968f83aed19891403c85e0c68f53fa711aa",
+      "size": 25343
+    },
+    "process/chamber01/research-plans/geopolitical-hawks-support/accepted.json": {
+      "sha256": "8e23654734717460d35a1d397eddc358e6dbd8cf5c360902fd000920f3385835",
+      "size": 1734
+    },
+    "process/chamber01/research-plans/geopolitical-hawks-support/completion.json": {
+      "sha256": "7d75db9b4806c8ab45810c41a7f82446224bc2f660477e9ecc2a72e5805cef38",
+      "size": 2325
+    },
+    "process/chamber01/research-plans/geopolitical-hawks-support/prompt.json": {
+      "sha256": "82a0d8f79aed11f51447a85d0b0a04d12ff144bf43e6c8bbbad86127fb5eaf09",
+      "size": 25342
+    },
+    "process/chamber01/research-plans/humanists-challenge/accepted.json": {
+      "sha256": "b6407be1868587f2631fa8387bf52aeffcafc5b72de5a812b24ca9ef55179ca6",
+      "size": 1287
+    },
+    "process/chamber01/research-plans/humanists-challenge/completion.json": {
+      "sha256": "6474bd27a0280bffbdaa2bd913b65e2fc203fa59e4efb1409b157725033a29e6",
+      "size": 1878
+    },
+    "process/chamber01/research-plans/humanists-challenge/prompt.json": {
+      "sha256": "7091ea86fdd766317dbddb3dde20b6ab830e57a68e2bcd2270f73ccfabeaac6f",
+      "size": 26309
+    },
+    "process/chamber01/research-plans/humanists-support/accepted.json": {
+      "sha256": "8fd605d764d05700f7a79c6f6517f288cd7d0806077cd5b55e627925fcf63f93",
+      "size": 1720
+    },
+    "process/chamber01/research-plans/humanists-support/completion.json": {
+      "sha256": "3460740ba5f86ebb61d6c9ca70773c1922939263bf853d72017f39158eeb8ffb",
+      "size": 2311
+    },
+    "process/chamber01/research-plans/humanists-support/prompt.json": {
+      "sha256": "bb69623d41bcdfb587b92f573ecfaa99c7cdd60675de8dc502c629fc757f1454",
+      "size": 26308
+    },
+    "process/chamber01/research-plans/power-critics-challenge/accepted.json": {
+      "sha256": "d65bf4b03ddf0e6b4d3f58a62339dd8df09fb5e4edb8c5c023f91c4db989d697",
+      "size": 1506
+    },
+    "process/chamber01/research-plans/power-critics-challenge/completion.json": {
+      "sha256": "0e8a75c4e4cad3d97016e31f1a87e2d8703197a5b829a445ecdba2535aed6280",
+      "size": 2097
+    },
+    "process/chamber01/research-plans/power-critics-challenge/prompt.json": {
+      "sha256": "21c939f5e6f58f6ce949d599506a474894c21483785a126562cb6e4b4b660616",
+      "size": 27150
+    },
+    "process/chamber01/research-plans/power-critics-support/accepted.json": {
+      "sha256": "d7031af8f282218a2d0c37f62157b9645651c082bea5592554b9f005ece6c9f6",
+      "size": 1671
+    },
+    "process/chamber01/research-plans/power-critics-support/completion.json": {
+      "sha256": "8716bc981dc7a139e144f5afc576a7df04e8bcfe53ab932a26ca9acf9dc40795",
+      "size": 2262
+    },
+    "process/chamber01/research-plans/power-critics-support/prompt.json": {
+      "sha256": "f4f6c389c2f1be3f292910b4075a1e16a2f200c9d554fa7cdbe97ca9c8a71a71",
+      "size": 27149
+    },
+    "process/chamber01/research-plans/safety-community-challenge/accepted.json": {
+      "sha256": "4b4744a4c7c9fc8bfddc816671d858d3e014a7cf2f8c8e6146cd2a6d87175b46",
+      "size": 1399
+    },
+    "process/chamber01/research-plans/safety-community-challenge/completion.json": {
+      "sha256": "4eea88316f9a9bea476b5d68979fe796e685a7d391bde327fecc2728ea77cb7d",
+      "size": 1990
+    },
+    "process/chamber01/research-plans/safety-community-challenge/prompt.json": {
+      "sha256": "eeeeaefd5fb7bcd64fdf2752468debfa343c9c07aa991cb38e442aeeca1c2675",
+      "size": 25925
+    },
+    "process/chamber01/research-plans/safety-community-support/accepted.json": {
+      "sha256": "ef385a460e85c94bc82bceed6f9cff9e9be986af216f835039c78e73dbe85e79",
+      "size": 1649
+    },
+    "process/chamber01/research-plans/safety-community-support/completion.json": {
+      "sha256": "65773fe39acb27b8b83d44cc828eb524d0b87c8441ef9b700bd59d75cb09106a",
+      "size": 2240
+    },
+    "process/chamber01/research-plans/safety-community-support/prompt.json": {
+      "sha256": "ed868d1234457542248d3f709f7c3fd0933cac8d32e72d2e933ede0bd55fc595",
+      "size": 25924
+    },
+    "process/chamber01/research-plans/truth-defenders-challenge/accepted.json": {
+      "sha256": "21734d0b46726412826ee32ad0580910605149bf37e59e0cd4b480764826a700",
+      "size": 1467
+    },
+    "process/chamber01/research-plans/truth-defenders-challenge/completion.json": {
+      "sha256": "ffa7be716a4c422762e8202f4adad93f29cfc79c51ecb5422784a45aeef136ef",
+      "size": 2058
+    },
+    "process/chamber01/research-plans/truth-defenders-challenge/prompt.json": {
+      "sha256": "1b53f0b5afe7d0b471a50ef7cd5972b86752f4d380eb1076524d0a0da7ce58e6",
+      "size": 27138
+    },
+    "process/chamber01/research-plans/truth-defenders-support/accepted.json": {
+      "sha256": "da06cacb79768d5a46338ab90b4608b17e57562819efc63ee8e97eeef4aaeb16",
+      "size": 1827
+    },
+    "process/chamber01/research-plans/truth-defenders-support/completion.json": {
+      "sha256": "02027acfcf93b7d7b8a8982af8d1447ac2038fd5a9233cb7c8eddb1629f82ad7",
+      "size": 2418
+    },
+    "process/chamber01/research-plans/truth-defenders-support/prompt.json": {
+      "sha256": "acdca85cd8b2beef448e8c66684c2f8bf5e5d8b3809ff33a74c268bcc9243ab5",
+      "size": 27137
+    },
+    "process/chamber01/research-plans-console.txt": {
+      "sha256": "95f6052fe6b37094114f8bb7c1933b4769b7d32d538268ee71486f7ff40bb886",
+      "size": 1372
+    },
+    "process/chamber01/research-plans-exit.txt": {
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size": 3
+    },
+    "process/chamber01/research-plans.json": {
+      "sha256": "56cd176d3a34d63701a7a0b5759c0d21ec53fff9b4c707dc86ecacb7d43e551a",
+      "size": 31496
+    },
+    "process/chamber01/research-query-log.json": {
+      "sha256": "9ff890a65c66b52fe3f44c962a9333332c178d0350c27dd9e755968843699d1c",
+      "size": 13524
+    },
+    "process/chamber01/run_case.py": {
+      "sha256": "baa8f5d9cb07f12e4fa3437579f5084788a669c71200d55f57eea215ce995f4d",
+      "size": 18041
+    },
+    "process/chamber01/source-after/chamber_gateway.py": {
+      "sha256": "38dbc8a75721fecd71d02f2eb53b01a898e2e7520190e8f8d3e76420f7b65727",
+      "size": 24225
+    },
+    "process/chamber01/source-after/docs/chamber-operator.md": {
+      "sha256": "113ec3883bffc08c50f16a00fd1c94461852f336cedc7d4c500d6f742e604ed8",
+      "size": 10790
+    },
+    "process/chamber01/source-after/docs/README.md": {
+      "sha256": "6c55de17f24a3bd07edf7bb654b139f846ce5494f12ef64e091fc6c09b9550ba",
+      "size": 4332
+    },
+    "process/chamber01/source-after/test_chamber_gateway.py": {
+      "sha256": "90f3f3b29a19eab542dacdf600f3bb0bb3b97f21251b566239b216d5ebf81023",
+      "size": 10066
+    },
+    "process/chamber01/source-before/chamber_gateway.py": {
+      "sha256": "83132a91327c3ca169635256c05d435e62eb3147f277d41e9b1b6cb61bc58625",
+      "size": 23955
+    },
+    "process/chamber01/source-before/test_chamber_gateway.py": {
+      "sha256": "2eae0023fe6afb2065d7cc9579b6b560a8c70f4994e787bebd780599b6fd5cc5",
+      "size": 9879
+    },
+    "process/chamber01/tests-full.txt": {
+      "sha256": "6fd09e4708aca493541df47785012070ad98eaebb9066cf32dd9d66b7a712bce",
+      "size": 103
+    },
+    "process/chamber01/transport-regression-after.txt": {
+      "sha256": "81fcc1d3bc070b1fbf0f5967e3e94fdc044cc38ae024cd7f091485cd7ac91a8f",
+      "size": 102
+    },
+    "process/chamber01/transport-regression-before.txt": {
+      "sha256": "26937960d54f026155b5ab6d19d3e4ff1ca83a9c3c98448f7c3b62b423efc951",
+      "size": 1012
+    }
+  },
+  "gzipSha256": "9ccf0b549b1d421b767a5691ad82e0a4f4c23ee67f003e2cb3d9e12151f1c4cc",
+  "parts": [
+    "part-001.txt",
+    "part-002.txt",
+    "part-003.txt",
+    "part-004.txt",
+    "part-005.txt",
+    "part-006.txt",
+    "part-007.txt",
+    "part-008.txt",
+    "part-009.txt",
+    "part-010.txt",
+    "part-011.txt",
+    "part-012.txt",
+    "part-013.txt",
+    "part-014.txt",
+    "part-015.txt",
+    "part-016.txt"
+  ]
+}
