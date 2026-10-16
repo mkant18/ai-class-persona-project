@@ -95,5 +95,6 @@
 * [Proposed fictional question rehearsal](proposal-2026-10-15-question-rehearsal.md)
 * [Approved AI contract review rehearsal](rehearsal-2026-10-15-ai-contracts.md)
 * [Nine-persona activation and transport repair](rehearsal-2026-10-15-nine-personas.md)
+  * [Nine-persona filing receipt](rehearsal-2026-10-15-nine-personas-receipt.md)
   * [Rehearsal filing receipt](rehearsal-2026-10-15-ai-contracts-receipt.md)
   * [Launch test filing receipt](verification-2026-10-15-chatgpt-launch-receipt.md)
