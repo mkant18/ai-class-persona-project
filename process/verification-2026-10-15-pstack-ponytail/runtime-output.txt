@@ -1,0 +1,25 @@
+ISSUES — inspected base `8c6ae795709e69b10a25fe369e80a97b91bbccfc`.
+
+What this repo does: Coordinates staged chamber submissions, sealed ballots, author selection and durable archives. This review assumes one local operator, sequential chamber work and bounded concurrency.
+
+Must fix:
+
+1. **Null submission kind bypasses phase restrictions** (`scripts/chamber_forum.py:71–73`).
+   Trigger: reach ballot phase through normal submissions, then call `post(justice_credential, own_chamber, None, "off-phase")`. Reproduced: accepted event 10 during ballot phase.
+   Impact: broker accepts an unauthorized event type during ballot, briefs, closed or deadlocked phases because missing expected kind becomes `None`, matching supplied JSON `null`. This weakens the documented phase barrier; no cross-chamber disclosure demonstrated.
+   Minimal fix: require `expected is not None` before matching `kind`. Add regression covering null kinds in ballot and closed phases.
+
+Should fix:
+
+2. **Malformed ballot JSON bypasses retry handling** (`scripts/chamber_launch.py:85`, `:170–177`).
+   Trigger: valid JSON containing required analytical body, `"answer":[]` and `"nomination":"fixture-a"`. Reproduced: `TypeError: unhashable type: 'list'`.
+   Impact: `parse_output` raises `TypeError` instead of its schema `ValueError`; `stage` skips rejected-output receipt and fresh same-context retry, aborting the run. Existing artifacts remain retained; no data loss demonstrated.
+   Minimal fix: compare against tuple `('x', 'y')` or validate answer type before set membership. Add array/object ballot cases asserting `ValueError` and retry behavior.
+
+Checks: `python -B -m unittest tests.test_chamber_forum tests.test_chamber_runtime tests.test_chamber_launch tests.test_chamber_security_review` — 40 passed. Separate in-memory reproductions confirmed both findings. No source files changed.
+
+Files inspected: `scripts/chamber_runtime.py`, `scripts/chamber_forum.py`, `scripts/chamber_launch.py`, `scripts/chamber_verify.py`; corresponding forum/runtime/launch tests; relevant security-review tests; `docs/chambers.md`. Caller search covered `scripts/`.
+
+Verdict: Fix null-kind phase admission first. Existing tests miss both reproduced inputs. Documented secure-admission block remains intact and is not a new finding.
+
+Not checked: live providers, containers, real chambers, credential stores or live integration tests. Mocked launcher tests establish supervisor behavior only; they do not prove isolation.

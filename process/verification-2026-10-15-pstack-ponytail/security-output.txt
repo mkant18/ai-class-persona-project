@@ -1,0 +1,21 @@
+ISSUES — inspected base `8c6ae795709e69b10a25fe369e80a97b91bbccfc`.
+
+What this repo does: Coordinates staged legal research discussions using frozen inputs, a durable broker, restricted container relays and separate model gateways. Assumed one local operator, sequential chamber work and bounded concurrency.
+
+**Must fix**
+
+1. **Supervisor accepts packets that worker rejects** (`scripts/chamber_isolation.py:61`; `runtime/chamber-worker/worker.py:100`).
+   - **Problem:** Supervisor measures compact JSON; worker measures JSON with added spaces. Packet `{'a': ['x'] * 100000}` passes supervisor at 400,007 bytes, then worker rejects its 500,007-byte reserialization with `ValueError: Packet exceeds limit`.
+   - **Impact:** Valid frozen packets below advertised 500,000-byte bound fail after container launch, before generation.
+   - **Minimal fix:** Use compact separators in worker’s size check: `json.dumps(packet, ensure_ascii=False, separators=(",", ":"))`.
+   - **Verification:** Reproduced locally through real `DockerWorker` construction and worker `main()`, replacing syscall-filter installation and frame input with mocks. Add one regression covering this packet and genuine oversized rejection. No Docker or provider invoked.
+
+Files inspected: `scripts/chamber_gateway.py`, `scripts/chamber_isolation.py`, `runtime/chamber-worker/worker.py`, `scripts/chamber_worker.py`, relevant generation caller in `scripts/chamber_launch.py`; `tests/test_chamber_gateway.py`, `tests/test_chamber_isolation.py`, `tests/test_chamber_security_review.py`; security-boundary records in `docs/chamber-runtime.md` and `docs/chambers.md`.
+
+Checks: `python -B -m unittest tests.test_chamber_gateway tests.test_chamber_security_review` — 27 passed. Packet-boundary reproduction confirmed finding above. No repository files changed.
+
+Verdict: Fix inconsistent packet measurement. Secure-admission refusal, shared-workspace limitations and separate gateway/containment evidence are documented constraints, not new defects.
+
+Not checked: Live providers, credentials, Docker integration, actual syscall denial or secure admission. Passing mocked gateway tests supplies no live isolation evidence.
+
+Filing handoff: Coordinator saves this exact output alongside exact dispatch prompt under matching stable-ID process record, files both Notion and GitBook through repository Git Sync, verifies Notion read-back and repository publication separately, and records live GitBook rendering independently. This agent accessed neither destination.

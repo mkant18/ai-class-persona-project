@@ -1,0 +1,97 @@
+[
+  {
+    "path": "crosscut-output.txt",
+    "sha256": "512cfbbde684dc4a159225853211f25ff0b9ce33cac5600fc076b439a90afad3",
+    "bytes": 3265
+  },
+  {
+    "path": "crosscut-prompt.txt",
+    "sha256": "a340f442fc927aaba101b03c8926be123d04c03aecd348eb6d6a4d7a799f8703",
+    "bytes": 1677
+  },
+  {
+    "path": "dispatches.json",
+    "sha256": "17ef003f6f9f303da9cea8e35ff5342a5dcf4950c912843e4760962f2813b159",
+    "bytes": 2315
+  },
+  {
+    "path": "inspection-output.txt",
+    "sha256": "2bcb8cbc89ecf9649eef9185e572ae1333d5164b947a06c8be7f73a957ce79c9",
+    "bytes": 2513
+  },
+  {
+    "path": "installed-skills-01.json",
+    "sha256": "8e1a1e44d6ecc42357c5592d4d5d5fb1f00eadc6501bf0135bb1cd38ea27b0a5",
+    "bytes": 169951
+  },
+  {
+    "path": "installed-skills-02.json",
+    "sha256": "afc8631d681454ea27f6a0798ac7374b3a3d6adf7600318ef6d0df5cd0c63639",
+    "bytes": 133719
+  },
+  {
+    "path": "installed-skills-03.json",
+    "sha256": "52b6435be8ce03411adac620dca15db8d154144e4f0d711a253bed06a6dc3fd4",
+    "bytes": 156892
+  },
+  {
+    "path": "installed-skills-04.json",
+    "sha256": "051739b2da2dc39070fefc85ea645d556e0e433d37e04e88a8ac8126e0019b4e",
+    "bytes": 167772
+  },
+  {
+    "path": "installed-skills-05.json",
+    "sha256": "c5b26381824fcf73a7891c809d9678e7d69264a796ac31b9835a53ac6e5b45f8",
+    "bytes": 62835
+  },
+  {
+    "path": "ponytail-audit-skill.txt",
+    "sha256": "2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28",
+    "bytes": 5417
+  },
+  {
+    "path": "ponytail-skill.txt",
+    "sha256": "ba68ff26239c3c3b05b2a9a47ee0d9a6b93a69639a2555ec87a5d44bffaf2f0c",
+    "bytes": 3492
+  },
+  {
+    "path": "pstack-LICENSE.txt",
+    "sha256": "0b179de8c206d95074651dc54810d1278cbe3c7edef85f6d3eb09c7bd2c2f02f",
+    "bytes": 1088
+  },
+  {
+    "path": "runtime-output.txt",
+    "sha256": "02e78fa2e1a628d00df312384814f3d134640c23b99f10134e2de4435a77645b",
+    "bytes": 2496
+  },
+  {
+    "path": "runtime-prompt.txt",
+    "sha256": "3f70a8e005c729553c2a3b7a1bc26d0933385fa9f45085dd472f5c790857212c",
+    "bytes": 1342
+  },
+  {
+    "path": "security-output.txt",
+    "sha256": "bd138ff23373807e263dabc68e12248a40c68d4bcae676ba3b04228070a141fc",
+    "bytes": 2529
+  },
+  {
+    "path": "security-prompt.txt",
+    "sha256": "674e9d760ef46811a10f3b33264d75204cc979737d47cd12fd873b577b089f18",
+    "bytes": 1383
+  },
+  {
+    "path": "skillspector.json",
+    "sha256": "64fabb5c1bc6a8264b617e9406a8d106fe08410058fda7a76017c0423ac793f9",
+    "bytes": 99120
+  },
+  {
+    "path": "verification.txt",
+    "sha256": "3013af4649ab729026f25292fe45542597cfd5b2eb0670dad63647b475ef1205",
+    "bytes": 997
+  },
+  {
+    "path": "README.md",
+    "sha256": "e7a6e206ce9f57345ef699831fbee812eb2dba8d6d80e4d1014a892746af2789",
+    "bytes": 892
+  }
+]

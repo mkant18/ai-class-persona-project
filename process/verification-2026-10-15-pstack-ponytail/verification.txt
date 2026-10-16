@@ -1,0 +1,14 @@
+Coordinator command:
+python -c "import unittest; suite=unittest.TestSuite(unittest.defaultTestLoader.discover('tests',pattern=p) for p in ('test_chamber_forum.py','test_chamber_gateway.py','test_chamber_launch.py','test_chamber_runtime.py','test_chamber_security_review.py')); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(not result.wasSuccessful())"
+
+Exact summary excerpt from terminal output:
+Ran 48 tests in 3.713s
+
+OK
+
+Skill scan command:
+C:/Users/micha/.codex/tools/security/bin/skillspector.exe scan C:/Users/micha/.codex/tmp/pstack-review-20261015/skills --no-llm --format json --output C:/Users/micha/.codex/tmp/pstack-static-20261015.json
+
+Installation content check: 54 skills, 133 files, no non-newline content mismatches. Byte comparison first failed on CRLF/LF differences; normalized comparison passed.
+
+Web attempts to GitBook process/records and project/documentation returned inaccessible/internal errors. Live verification unavailable.

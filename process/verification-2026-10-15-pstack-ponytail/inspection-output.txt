@@ -1,0 +1,17 @@
+CAUTION — semantic source review of pstack 0.15.25, commit `6f131f137de64fdaf928278c0fd9ecec520ccbee`, at `C:/Users/micha/.codex/tmp/pstack-review-20261015`.
+
+No hidden credential collection, unexplained remote destination, obfuscated payload, startup hook, or automatic installer hook found in reviewed manifests and executable source. No target scripts executed; no files changed. Static scanner results belong to coordinator’s separate review line.
+
+Documented sensitive behavior requires boundaries:
+
+- `skills/poteto-mode/SKILL.md:83` authorizes MCP use and team chat/ticket actions without asking. Higher-priority explicit-message authorization and repository scope must prevail.
+- `skills/setup-pstack/SKILL.md` writes persistent global model settings (`~/.agents/pstack-models.md`, or Cursor always-applied rule). Setup is separate from installation and requires its prescribed user choices.
+- `skills/recall/SKILL.md` and poteto harness guidance inspect chat transcripts. Instructions limit these to active workspace; avoid invoking recall for this repository audit.
+- `skills/reflect/SKILL.md` requires approval for skill edits but instructs automatic backlog filing. Do not invoke external filing without task authorization.
+- `skills/poteto-mode/scripts/bootstrap.ts:35` automatically runs `bun install --frozen-lockfile` when bundled helpers lack matching dependencies. Lockfile contains versions/integrity hashes; package manifest uses `latest` for development dependencies. Avoid helper execution for this read-only review.
+- `skills/poteto-mode/playbooks/worktree-cleanup.md:7` documents forced worktree removal and recursive deletion of remaining artifacts. This is an explicit cleanup workflow, unnecessary for current audit.
+- Bundled `watch-pr` code queries GitHub through `gh`; orchestration code invokes Git/forge tools and writes a caller-selected local store. These match documented workflow purposes. `show-me-your-work/scripts/log.sh` appends sanitized TSV records; no network behavior.
+
+Install posture: acceptable to copy the pinned skills for explicitly invoked, repository-scoped use. Do not treat installation as authority to run setup, transcript mining, dependency bootstrap, external messages, automated shipping, cleanup, or skill mutation.
+
+Limits: source-level semantic triage, with targeted full reads of sensitive scripts and relevant workflow sections; not exhaustive line-by-line certification of every reference, dependency, or runtime path. No runtime safety claim.

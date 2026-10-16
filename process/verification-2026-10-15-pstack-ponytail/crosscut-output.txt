@@ -1,0 +1,23 @@
+ISSUES. Inspected base `8c6ae795709e69b10a25fe369e80a97b91bbccfc`.
+
+What this repo does: preserves legal-futures research and runs staged chamber simulations with durable broker records. Assumed one local operator with bounded chamber concurrency.
+
+1. **Broker client cannot read a valid large transcript.** `scripts/chamber_worker.py:18–20`; supporting limits in `scripts/chamber_forum.py:38–40`, response serialization in `scripts/chamber_runtime.py:305`.
+   
+   Trigger: accumulated visible events exceed 1,000,001 bytes. Individual submissions remain valid up to 200,000 characters; server sends the complete transcript without a matching response bound. Client reads only 1,000,001 bytes, finds no trailing newline, and raises `RuntimeError: Broker response incomplete`.
+
+   Reproduced using a temporary protocol store, one justice, one clerk and six permitted research-request posts of 190,000 ASCII characters. Direct broker read returned seven events containing 1,140,007 body characters; socket client read failed. No provider or container used.
+
+   Impact: documented local transport stops reading an otherwise valid case as evidence accumulates. Existing runtime tests miss this boundary. Smallest complete fix: define a shared response limit and enforce it at both ends, with an explicit oversize error; if complete transcripts beyond that bound remain supported, provide bounded chunk retrieval. Add one integration check covering accumulated transcript size.
+
+2. **Current entry-point documents contradict the supplied first-case record.** `README.md:17`, `docs/chambers.md:11,17,27`, `docs/README.md:21`, and opening status in `docs/chamber-operator.md:3`.
+
+   Trigger: coordinator reads current workflow documents. They state the first task remains unsupplied/deferred; `docs/README.md:19` and `process/setup-2026-10-15-chamber01-preparation.md:7` expressly record Michael supplying the large-U.S.-firm hiring question and authorizing its non-secure simulation. `docs/README.md` contradicts itself within two paragraphs.
+
+   Impact: future coordination can repeat intake or incorrectly block authorized work. Calling earlier records historical does not resolve unchanged assertions in current landing pages. Smallest fix: update current status statements to link the adopted intake/preparation and retain secure-admission, writer-role and manuscript-verification limits. Preserve historical process records unchanged.
+
+Checks: `python -B -m unittest tests.test_chamber_runtime tests.test_chamber_security_review -v` passed all 26 tests. Read runtime, client, scripted acceptance harness, their tests, README, current chamber workflow/operator documents, GitBook configuration and worker Dockerfile. No justified deletion finding.
+
+Not checked: providers, credentials, Docker execution, live chambers, Notion/GitBook rendering, unrelated untracked work, or full gateway/launcher implementation. No repository files changed.
+
+Methods/filing handoff: coordinator should archive this exact output with `crosscut-prompt.txt` under stable ID `verification-2026-10-15-pstack-ponytail`, then independently verify Notion read-back and GitBook repository publication. Shared-workspace implementation review; no persona-isolation or model-diversity claim.

@@ -1,0 +1,26 @@
+{
+  "inspection": {
+    "agent": "/root/inspect_pstack",
+    "fork_turns": "all",
+    "message": "Review downloaded pstack source at C:/Users/micha/.codex/tmp/pstack-review-20261015 (commit 6f131f137de64fdaf928278c0fd9ecec520ccbee) before installation. Ownership: security review only, no writes or target script execution. Read skill-inspector instructions already in conversation; inspect skill files and executable scripts/manifests for unexplained sensitive behavior, external transmission, persistence, destructive commands. Distinguish instructions describing authorized workflows from hidden behavior. Report APPROVE/CAUTION/REJECT and precise scope/limits. You are not alone; do not alter others' files. This is implementation collaboration, not blind persona research. Return exact report in final; coordinator archives it, you never access Notion/GitBook. No further delegation."
+  },
+  "runtime": {
+    "agent": "/root/runtime_audit",
+    "fork_turns": "all",
+    "message": "Execute the exact read-only audit assignment saved at process/verification-2026-10-15-pstack-ponytail/runtime-prompt.txt. Read that prompt first. Ownership and filing handoff are defined there. Return report, no changes."
+  },
+  "security": {
+    "agent": "/root/security_audit",
+    "fork_turns": "all",
+    "message": "Execute the exact read-only audit assignment saved at process/verification-2026-10-15-pstack-ponytail/security-prompt.txt. Read that prompt first. Ownership and filing handoff are defined there. Return report, no changes."
+  },
+  "pstack": {
+    "agent": "/root/pstack_audit",
+    "fork_turns": "all",
+    "message": "Execute exact read-only pstack and ponytail audit assignment saved at process/verification-2026-10-15-pstack-ponytail/crosscut-prompt.txt. Read prompt first; ownership and filing handoff defined there. Return report, no changes."
+  },
+  "followup": {
+    "target": "inspect_pstack",
+    "message": "Static report available C:/Users/micha/.codex/tmp/pstack-static-20261015.json; aggregate score 100, max HIGH. Please inspect HIGH/CRITICAL evidence and explain or reject. Prefer safe minimal install of standalone swarm + interrogate (and optionally how) for audit if broad bundle inappropriate. Need approve scope for chosen directories specifically. Do not execute bundled scripts."
+  }
+}
