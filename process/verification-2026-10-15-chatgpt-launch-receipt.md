@@ -1,0 +1,11 @@
+# ChatGPT launch test — filing receipt
+
+Stable record: verification-2026-10-15-chatgpt-launch. Checked 2026-10-15, America/New_York.
+
+Notion: verified. [Record](https://app.notion.com/p/3fb550ccf4a781bebbf8c70ab4489497) fetched after creation and checked for scope/results/limits. All seven exact archive parts fetched independently and their complete base64 strings matched local parts. [Manifest](https://app.notion.com/p/3fb550ccf4a781ddb241ecaac3020b62) fetched and checked for all 180 paths/hashes. Local tar decoding verified every member hash without extracting paths. Gzip SHA-256: c5d6990924ae83fae35f82677d9f10f44399c0cf7baed9c37cf6f5f73c213ed7. Destination part IDs/URLs and read-back receipts are retained in filing-receipts.json. Exact bundle preserves original bytes despite Git text normalization.
+
+GitBook repository publication: published. Commit 33fc686f02191750ba3a2b5d1f58513935bafd5e pushed to established origin/main. Remote branch returned same SHA; fresh fetch and affected-file diff passed. Staged whitespace check passed. Concurrent planning-document commits 38b1077 and 706ddd8 advanced the shared branch during this task; reviewed after publication, with no docs/scripts/runtime/AGENTS differences from test base. Frozen run keeps its original base and implementation hashes; no unrelated working files staged. Later-created unrelated output/docx/, tmp/ and writing/planning-document-2026-10-15-v0.2.md remained untouched alongside .reticle/ and .skillopt-sleep/.
+
+Live GitBook: unavailable via current web tool. Operator page before run and https://mk-hls.gitbook.io/mk-hls-docs/process/records/verification-2026-10-15-chatgpt-launch after publication returned inaccessible. This does not establish site outage, stale rendering or failed Sync. Recheck rendered record/navigation with authenticated browser access; no live synchronization claim.
+
+Launch result: PASS. Startup, fresh worker build/containment, 35 completed native ChatGPT OAuth generations, expected main/abstention/deadlock outcomes, three independent store recovery checks, no format retries/fallback, no remaining image workers, and expected secure admission refusal. Secure real-case admission remains blocked; native outbound tool JSON and server-side token caps remain unverified. No new real case or persona adoption.
