@@ -92,4 +92,5 @@
 * [ChatGPT gateway completion validation](revision-2026-10-15-chatgpt-workability.md)
   * [Filing receipt](revision-2026-10-15-chatgpt-workability-receipt.md)
 * [ChatGPT launcher acceptance test](verification-2026-10-15-chatgpt-launch.md)
+* [Proposed fictional question rehearsal](proposal-2026-10-15-question-rehearsal.md)
   * [Launch test filing receipt](verification-2026-10-15-chatgpt-launch-receipt.md)
