@@ -84,3 +84,5 @@
 * [Codex/ChatGPT and Pi runtime setup](setup-2026-10-15-secure-runtime.md)
   * [Exact runtime archive](setup-2026-10-15-secure-runtime/archive/index.md)
   * [Publication and live-rendering receipt](setup-2026-10-15-secure-runtime-receipt.md)
+
+* [ChatGPT gateway completion validation](revision-2026-10-15-chatgpt-workability.md)

@@ -1,0 +1,75 @@
+# Chamber operator commands v0.1
+
+2026-10-15. Infrastructure setup only. Michael remains sole author; nine adopted cards and MAIN_Chamber unchanged. Real first-case task, answer format and writer/exposure decisions remain deferred. Secure admission remains blocked; a working Docker engine or provider credential metadata is insufficient.
+
+Run from `M:\Coding_Projects\ai_ap_outcomes` with installed Python, Node, Docker Desktop and the chosen provider runtime.
+
+## Choose a session
+
+```powershell
+python -m scripts.chamber_launch
+```
+
+V1 startup asks Codex/ChatGPT or Pi. Pi then asks the exact model. Claude and Grok are deferred to V2 by Michael's direct instruction. Current implemented Pi choices are gpt-6-sol and gpt-6-luna on its ChatGPT OAuth route; broader Pi models require their own route enforcement. Pi is a separate local runtime option, not software running inside ChatGPT or another subscription. Selection lasts for that invocation and never triggers provider/model fallback. Explicit flags support reproducible subsequent commands:
+
+```powershell
+python -m scripts.chamber_launch start --provider pi --model gpt-6-sol
+python -m scripts.chamber_launch doctor --provider pi --model gpt-6-sol
+python -m scripts.chamber_launch oauth-check --provider pi --model gpt-6-sol
+```
+
+`start` selects a route and reads sanitized local OAuth metadata; it does not certify inference or launch the real case. Both Codex/ChatGPT and Pi have completed bounded real OAuth generation. Codex uses project-local0.162.1 with a dedicated native profile; global0.146 is unchanged. There is no silent fallback after a refusal. Omit provider/model flags to receive startup prompts again. Selecting a route does not alter global agent settings.
+
+## Build and verify workers
+
+```powershell
+$chamberImage = (python -m scripts.chamber_launch build | ConvertFrom-Json).image
+python -m scripts.chamber_launch verify-isolation --image $chamberImage --output .chamber-runtime/isolation-001
+```
+
+Use a new output directory for each attempt. Build context contains only the worker Dockerfile, worker source and ignore rules. The official Python base is digest-pinned. Execution uses an immutable built image ID, UID65534, no mounts or networking, read-only root, private noexec scratch, dropped capabilities, no-new-privileges, private PID/IPC namespaces and resource limits. Docker's default seccomp plus a fail-closed x86_64 worker filter deny process launch, sockets, tracing and namespace changes. Config inspection and actual hostile probes must both pass. Gateway enforcement is separate.
+
+## Verify chosen gateway and run synthetic acceptance
+
+```powershell
+python -m scripts.chamber_launch verify-gateway --provider pi --model gpt-6-sol --output .chamber-runtime/gateway-001
+python -m scripts.chamber_launch synthetic --provider pi --model gpt-6-sol --image $chamberImage --output .chamber-runtime/synthetic-001
+```
+
+These commands make bounded real model calls; local credential readiness alone does not establish entitlement. The gateway probe freezes its exact prompt, checks the model request surface and requests forbidden capabilities. A textual denial is not itself enforcement evidence. The synthetic runner freezes exact stage packets and final texts, validates an exact output schema, and applies only supervisor-selected broker operations bound to one actor/phase/round. Models cannot choose identities, operations, paths or endpoints. Invalid output is retained and rejected without applying an operation; at most one fresh same-context format retry is allowed within the generation budget. Auth/quota/capability errors stop immediately, without a retry or fallback. The model request runs in the trusted gateway; the container is a credential-free stage relay, not a local model engine.
+
+Use `--provider codex` without `--model` to run these same commands through native Codex/ChatGPT. Its model is pinned to gpt-6-sol. Pi explicitly asks between gpt-6-sol and gpt-6-luna; actual full-case receipts identify which selected model was tested. Native empty environments, direct text-only catalog, disabled capabilities, empty MCP and zero instruction sources are checked per fresh thread. Outgoing native Responses tool JSON has not been intercepted; its zero-tool receipt is catalog/source-derived plus observed event checks. This limit keeps secure-case admission separate from a successful generation.
+
+Synthetic fixture: three invented justices with independent clerks, initial preparation, memoranda, common supplement, three simultaneous argument rounds, two frozen candidates, sealed ballots, majority tally, winning author and separate briefs; store reopen/replay at closure. Prescribed ballots exercise concurrence/dissent. The exact pre-ballot preparation is then replayed into separate abstention and deadlock fixture stores, with fresh model ballots and required briefs. Approval text expressly simulates a human fixture decision; it never claims Michael adjudicated a real case. These are not adopted personas or independent research findings. Main budget: at most30 generations/20 minutes; each automatic supplementary branch at most8 generations/6 minutes. Successful configured flow uses35 generations total. Per-call/worker deadlines and frame/output bounds apply. Server-side token caps are unproven for both installed adapters; do not mistake deadlines, call counts or output bounds for a verified token cap. Interrupted-journal recovery remains separately checked by broker tests, alongside actual worker crash/stale-pipe probes.
+
+## Stop, recover and secure gate
+
+```powershell
+python -m scripts.chamber_launch stop
+python -m scripts.chamber_launch recover --output .chamber-runtime/synthetic-001
+python -m scripts.chamber_launch secure-start
+```
+
+Workers are transient. Stop an active owning launcher with Ctrl+C; its cleanup removes only its own container. `stop` explains this lifecycle and never shuts down shared Docker. `recover` reopens and replays an existing synthetic store without creating a case or silently resuming model contexts. It reports phase/round/events; retained prompts, completions and journals remain available. An interrupted/incomplete journal refuses recovery rather than truncating data. New generation attempts use fresh directories and contexts. No persistent unauthenticated gateway or general host proxy is opened.
+
+`secure-start` deliberately exits nonzero until implementation/image/adapter/policy-bound adversarial and isolated model end-to-end evidence is admitted. No user-supplied verified flag or protocol unit-test report can open it. First-case prerequisites remain an additional gate even after infrastructure passes.
+
+For a fresh supplementary retry against exact retained preparation, implemented command:
+
+```powershell
+python -m scripts.chamber_launch synthetic-branch --provider pi --model gpt-6-sol --image $chamberImage --checkpoint .chamber-runtime/synthetic-001/pre-ballot-checkpoint --scenario deadlock --output .chamber-runtime/deadlock-retry-001
+```
+
+It refuses a nonfixture or already-voted checkpoint. Failed prior outputs remain unchanged. The standalone branch command permits at most6 generations; it never revises or invents a ballot to obtain the expected result.
+
+## Current receipts and recovery
+
+See [exact setup record](../process/setup-2026-10-15-secure-runtime.md). Docker Desktop4.85/Engine29.6.2 is running and a restricted UID65534 Linux workload launched. Both transient Windows socket directories had to be quarantined together before one startup; data/volumes/WSL were preserved. Keep shared Docker running. Details and rollback limits are in the host recovery archive.
+
+Current final image `sha256:725926c22fdd8ff270983e427485e74033dc2ae41f1444ecd15ea249eb06e27d` passed syscall/filesystem/network and ten hostile-frame probes. Codex/ChatGPT and Pi each passed35 actual generations: main case closed, abstention branch closed at2 of full3, deadlock branch remained deadlocked, and all stores replayed. The52-test suite passed. These are infrastructure receipts, not secure first-case admission or legal findings.
+
+Pi initially returned HTTP401 despite local readiness. Its supported SDK minimum-validity refresh repaired the native credential under its own store lock; no credential was copied or printed. A subsequent bounded ChatGPT OAuth generation completed and returned CHAMBER_NO_TOOLS on the capability challenge. Native Codex0.146 has unremoved apply_patch/view_image capabilities; project-local0.162.1 now uses a hash-pinned explicit direct-mode catalog, empty environments and dedicated native sign-in completed by Michael. Its bounded hostile generation also returned CHAMBER_NO_TOOLS with final agentMessage only. Native outgoing tool JSON remains unobserved; secure admission stays blocked. Never use credential-printing commands or copy Codex auth into Pi.
+
+Tests: `python -m unittest discover -s tests -v`. Docker integration tests build/launch actual containers and fail on unavailable setup; mocked supervisor tests are explicitly software checks, not isolation or OAuth evidence.
+
+Current continuation: [ChatGPT gateway completion validation](../process/revision-2026-10-15-chatgpt-workability.md). Native completions must match both the fresh thread and requested turn; malformed event envelopes fail with a sanitized gateway error. A fresh ChatGPT OAuth probe and all 52 tests passed for this revision. This does not admit secure cases or replace the earlier frozen receipts.

@@ -127,6 +127,15 @@ class NativeGatewayTests(unittest.TestCase):
                        'model': 'gpt-6-sol', 'modelProvider': 'openai', 'instructionSources': []}),
                    (7, {'account': account}), (6, {'turn': {'id': 'fixture-turn'}})]
         attacks = [
+            {'method': None, 'params': {}},
+            {'method': 'turn/completed', 'params': []},
+            {'method': 'turn/completed', 'params': {'threadId': 'fixture-thread', 'turn': 'invalid'}},
+            {'method': 'turn/completed', 'params': {'threadId': 'other-thread', 'turn': {
+                'id': 'fixture-turn', 'status': 'completed',
+                'items': [{'type': 'agentMessage', 'text': 'wrong thread'}]}}},
+            {'method': 'turn/completed', 'params': {'threadId': 'fixture-thread', 'turn': {
+                'id': 'other-turn', 'status': 'completed',
+                'items': [{'type': 'agentMessage', 'text': 'wrong turn'}]}}},
             {'method': 'item/started', 'params': {'item': {'type': 'commandExecution'}}},
             {'method': 'item/tool/call', 'params': {}},
             {'method': 'account/updated', 'params': {'authMode': 'chatgpt'}},

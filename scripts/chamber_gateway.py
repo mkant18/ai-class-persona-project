@@ -317,6 +317,8 @@ class CodexOAuthGateway:
                         raise GatewayError("invalid native app-server frame")
                     if "method" in message:
                         method = message["method"]
+                        if not isinstance(method, str) or not isinstance(message.get("params", {}), dict):
+                            raise GatewayError("invalid native app-server event")
                         if method == 'account/updated' and not strict_auth_events:
                             if (message.get('params') or {}).get('authMode') != 'chatgpt':
                                 raise GatewayError('native OAuth mode changed during setup')
@@ -393,6 +395,10 @@ class CodexOAuthGateway:
                     raise GatewayError("native turn did not start")
                 completed = receive(None)
                 data = (completed.get("params") or {}).get("turn") or {}
+                if (not isinstance(data, dict) or
+                        completed["params"].get("threadId") != thread_id or
+                        data.get("id") != turn["turn"]["id"]):
+                    raise GatewayError("native completion thread/turn mismatch")
                 if data.get("status") != "completed":
                     raise GatewayError("native turn failed or was interrupted")
                 items = data.get("items") or []
