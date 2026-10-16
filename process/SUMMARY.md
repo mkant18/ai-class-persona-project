@@ -117,3 +117,4 @@
   * [Human claim and recommendation dispositions — pending](chamber01/claim-dispositions.md)
   * [Exact broker docket](chamber01/run-004/forum/README.md)
   * [Exact archive and reconstruction guide](chamber01-final-archive/README.md)
+  * [Verified filing and live-rendering receipt](chamber01-receipt.md)

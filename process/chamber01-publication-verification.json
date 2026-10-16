@@ -1,0 +1,32 @@
+{
+  "at": "2026-10-16T04:15:59.710556+00:00",
+  "publication": "f81d0f10feecd03a19b167c8993d860efcca01ad",
+  "remote_manifest_exact_entries": true,
+  "all_25_committed_payloads_exact_bytes": true,
+  "archiveSha256": "4db639790ee705108e99d7a99ca9f4eaf5ab5080cb1cfc87d2feb3d47ec8098b",
+  "member_count": 1013,
+  "gitbook_statuses": [
+    {
+      "context": "GitBook (./docs)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/es99fTzhYYrhRQqm3UV9/~/diff/~/revisions/1lLdUyibVAJU5SWZdDUo/"
+    },
+    {
+      "context": "GitBook (./docs) - mk-hls.gitbook.io/mk-hls-docs/process/",
+      "state": "success",
+      "target_url": "https://mk-hls.gitbook.io/mk-hls-docs/process/~/revisions/1lLdUyibVAJU5SWZdDUo/"
+    },
+    {
+      "context": "GitBook (./process)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/spYe5MomsY19s8rgebdP/~/diff/~/revisions/a1yTkIKhZja2QFQa81Z0/"
+    },
+    {
+      "context": "GitBook (./process) - mk-hls.gitbook.io/mk-hls-docs/process/records/",
+      "state": "success",
+      "target_url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/~/revisions/a1yTkIKhZja2QFQa81Z0/"
+    }
+  ],
+  "line_endings": "Git normalizes readable text/manifest to LF. All 25 base64 payload files retain exact bytes, reconstructing exact archived local artifact bytes. Remote manifest compared as parsed entries, not raw line endings.",
+  "whitespace": "Code/docs diff check passed. Exact red regression output retains its trailing space; historical exact snapshots retain final blank lines. No output bytes edited for whitespace."
+}

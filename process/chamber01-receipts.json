@@ -1,0 +1,343 @@
+{
+  "case": "chamber01",
+  "record": "process/chamber01.md",
+  "notion": {
+    "status": "verified",
+    "casePage": "https://app.notion.com/p/3fb550ccf4a781888ed7edfac3968693",
+    "exactParts": [
+      {
+        "id": "3fb550cc-f4a7-81e5-9ec3-ce0fec5a2151",
+        "url": "https://app.notion.com/p/3fb550ccf4a781e59ec3ce0fec5a2151?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 1 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8195-ada4-fdca3a57ef52",
+        "url": "https://app.notion.com/p/3fb550ccf4a78195ada4fdca3a57ef52?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 2 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8168-802e-d67f3b1b5ef4",
+        "url": "https://app.notion.com/p/3fb550ccf4a78168802ed67f3b1b5ef4?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 3 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81b7-8030-f8e5a64b2cbf",
+        "url": "https://app.notion.com/p/3fb550ccf4a781b78030f8e5a64b2cbf?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 4 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81f1-8240-f268d01d4d21",
+        "url": "https://app.notion.com/p/3fb550ccf4a781f18240f268d01d4d21?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 5 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8136-9001-ebffc06cb17d",
+        "url": "https://app.notion.com/p/3fb550ccf4a781369001ebffc06cb17d?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 6 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-813c-8a8a-d41dcb7301ac",
+        "url": "https://app.notion.com/p/3fb550ccf4a7813c8a8ad41dcb7301ac?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 7 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8108-8352-deb615b24e24",
+        "url": "https://app.notion.com/p/3fb550ccf4a781088352deb615b24e24?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 8 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81e0-b99f-f63a01006c70",
+        "url": "https://app.notion.com/p/3fb550ccf4a781e0b99ff63a01006c70?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 9 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81b7-bf5b-ee7bdee452e1",
+        "url": "https://app.notion.com/p/3fb550ccf4a781b7bf5bee7bdee452e1?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 10 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81b5-b313-c09141f30300",
+        "url": "https://app.notion.com/p/3fb550ccf4a781b5b313c09141f30300?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 11 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81ae-a9fe-fb441cb9fd77",
+        "url": "https://app.notion.com/p/3fb550ccf4a781aea9fefb441cb9fd77?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 12 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81eb-ae00-d2bf3870dfba",
+        "url": "https://app.notion.com/p/3fb550ccf4a781ebae00d2bf3870dfba?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 13 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8158-8cad-e762f435f3a0",
+        "url": "https://app.notion.com/p/3fb550ccf4a781588cade762f435f3a0?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 14 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81da-929a-c3b02ccfe0da",
+        "url": "https://app.notion.com/p/3fb550ccf4a781da929ac3b02ccfe0da?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 15 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81e3-ad38-e878e9dc3070",
+        "url": "https://app.notion.com/p/3fb550ccf4a781e3ad38e878e9dc3070?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 16 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8174-a69e-ed4ea84b2a47",
+        "url": "https://app.notion.com/p/3fb550ccf4a78174a69eed4ea84b2a47?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 17 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81dc-9099-d57643559ad5",
+        "url": "https://app.notion.com/p/3fb550ccf4a781dc9099d57643559ad5?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 18 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81f6-bf58-d1ae71cb6325",
+        "url": "https://app.notion.com/p/3fb550ccf4a781f6bf58d1ae71cb6325?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 19 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8136-ba4c-c351dd6331bb",
+        "url": "https://app.notion.com/p/3fb550ccf4a78136ba4cc351dd6331bb?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 20 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-818b-9e71-fdd2fb44e652",
+        "url": "https://app.notion.com/p/3fb550ccf4a7818b9e71fdd2fb44e652?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 21 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81dc-85ad-fc4207f52965",
+        "url": "https://app.notion.com/p/3fb550ccf4a781dc85adfc4207f52965?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 22 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-814f-8988-d5f26d32774d",
+        "url": "https://app.notion.com/p/3fb550ccf4a7814f8988d5f26d32774d?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 23 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8187-854b-d9452ec3794d",
+        "url": "https://app.notion.com/p/3fb550ccf4a78187854bd9452ec3794d?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 24 of 25"
+        },
+        "exactReadback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8102-8a30-e71cf93af0a4",
+        "url": "https://app.notion.com/p/3fb550ccf4a781028a30e71cf93af0a4?pvs=204",
+        "properties": {
+          "title": "Exact chamber01 final archive part 25 of 25"
+        },
+        "exactReadback": true
+      }
+    ],
+    "manifestAndReadablePages": [
+      {
+        "id": "3fb550cc-f4a7-812e-9d20-ed5c2bd4eacc",
+        "url": "https://app.notion.com/p/3fb550ccf4a7812e9d20ed5c2bd4eacc?pvs=204",
+        "properties": {
+          "title": "Exact final manifest entries 1–200"
+        },
+        "readback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8171-bace-ef5a8b76b7cd",
+        "url": "https://app.notion.com/p/3fb550ccf4a78171baceef5a8b76b7cd?pvs=204",
+        "properties": {
+          "title": "Exact final manifest entries 201–400"
+        },
+        "readback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-8175-bef0-c95fac286792",
+        "url": "https://app.notion.com/p/3fb550ccf4a78175bef0c95fac286792?pvs=204",
+        "properties": {
+          "title": "Exact final manifest entries 401–600"
+        },
+        "readback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81ca-9bba-c202daad48f9",
+        "url": "https://app.notion.com/p/3fb550ccf4a781ca9bbac202daad48f9?pvs=204",
+        "properties": {
+          "title": "Exact final manifest entries 601–800"
+        },
+        "readback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-816a-918f-fa9c5a2d1be5",
+        "url": "https://app.notion.com/p/3fb550ccf4a7816a918ffa9c5a2d1be5?pvs=204",
+        "properties": {
+          "title": "Exact final manifest entries 801–1000"
+        },
+        "readback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81ca-899c-c16d910a7262",
+        "url": "https://app.notion.com/p/3fb550ccf4a781ca899cc16d910a7262?pvs=204",
+        "properties": {
+          "title": "Exact final manifest entries 1001–1013"
+        },
+        "readback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-815b-80f3-d76a8cc3fdeb",
+        "url": "https://app.notion.com/p/3fb550ccf4a7815b80f3d76a8cc3fdeb?pvs=204",
+        "properties": {
+          "title": "Readable findings, ballots and launcher repair"
+        },
+        "readback": true
+      },
+      {
+        "id": "3fb550cc-f4a7-81f1-a096-d6dba591abd2",
+        "url": "https://app.notion.com/p/3fb550ccf4a781f1a096d6dba591abd2?pvs=204",
+        "properties": {
+          "title": "Exact archive reconstruction guide"
+        },
+        "readback": true
+      }
+    ],
+    "exactPartCount": 25,
+    "manifestEntryCount": 1013
+  },
+  "repository": {
+    "status": "published",
+    "branch": "origin/main",
+    "contentCommit": "f81d0f10feecd03a19b167c8993d860efcca01ad",
+    "archiveSha256": "4db639790ee705108e99d7a99ca9f4eaf5ab5080cb1cfc87d2feb3d47ec8098b",
+    "verification": {
+      "at": "2026-10-16T04:15:59.710556+00:00",
+      "publication": "f81d0f10feecd03a19b167c8993d860efcca01ad",
+      "remote_manifest_exact_entries": true,
+      "all_25_committed_payloads_exact_bytes": true,
+      "archiveSha256": "4db639790ee705108e99d7a99ca9f4eaf5ab5080cb1cfc87d2feb3d47ec8098b",
+      "member_count": 1013,
+      "gitbook_statuses": [
+        {
+          "context": "GitBook (./docs)",
+          "state": "success",
+          "target_url": "https://app.gitbook.com/s/es99fTzhYYrhRQqm3UV9/~/diff/~/revisions/1lLdUyibVAJU5SWZdDUo/"
+        },
+        {
+          "context": "GitBook (./docs) - mk-hls.gitbook.io/mk-hls-docs/process/",
+          "state": "success",
+          "target_url": "https://mk-hls.gitbook.io/mk-hls-docs/process/~/revisions/1lLdUyibVAJU5SWZdDUo/"
+        },
+        {
+          "context": "GitBook (./process)",
+          "state": "success",
+          "target_url": "https://app.gitbook.com/s/spYe5MomsY19s8rgebdP/~/diff/~/revisions/a1yTkIKhZja2QFQa81Z0/"
+        },
+        {
+          "context": "GitBook (./process) - mk-hls.gitbook.io/mk-hls-docs/process/records/",
+          "state": "success",
+          "target_url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/~/revisions/a1yTkIKhZja2QFQa81Z0/"
+        }
+      ],
+      "line_endings": "Git normalizes readable text/manifest to LF. All 25 base64 payload files retain exact bytes, reconstructing exact archived local artifact bytes. Remote manifest compared as parsed entries, not raw line endings.",
+      "whitespace": "Code/docs diff check passed. Exact red regression output retains its trailing space; historical exact snapshots retain final blank lines. No output bytes edited for whitespace."
+    }
+  },
+  "liveGitBook": {
+    "status": "verified for listed rendered pages",
+    "checked": "2026-10-16",
+    "pages": [
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/records/chamber01",
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/records/chamber01/report",
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/records/chamber01/deadlock-briefs",
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/records/chamber01/chamber01-final-archive"
+    ],
+    "checks": "Outcome and current test fields, navigation, nine brief headings, archive hash, 25 payload links, manifest link and representative code block observed. Earlier preparation/format/recovery records also rendered. GitBook docs/process commit statuses success. Not every external archive payload or canonical workflow page separately opened."
+  },
+  "outcome": {
+    "state": "deadlocked",
+    "votes": {
+      "humanists": 4,
+      "safetyCommunity": 2,
+      "displaced": 2,
+      "disruptors": 1
+    },
+    "majority": 5,
+    "winningAuthor": null,
+    "acceptedOutputs": 99,
+    "recordedCompletions": 110
+  },
+  "security": "Explicitly approved non-secure simulation. Secure admission remains blocked; no verified isolation or human claim/recommendation disposition.",
+  "pending": "Michael's synthesis, source/legal verification, recommendation dispositions and any future merged-candidate/revised-question decision. Separate writer study unresolved.",
+  "receiptScope": "Filing metadata outside frozen payload to avoid recursion."
+}
