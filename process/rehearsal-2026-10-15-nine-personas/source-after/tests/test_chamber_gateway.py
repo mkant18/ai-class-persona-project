@@ -1,0 +1,180 @@
+import json
+import io
+import os
+from pathlib import Path
+import tempfile
+from types import SimpleNamespace
+import unittest
+from unittest.mock import patch
+
+from scripts.chamber_gateway import CodexOAuthGateway, GatewayError, OAuthGateway
+
+
+class GatewayTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        package = Path(self.temp.name)
+        (package / "dist" / "core").mkdir(parents=True)
+        (package / "dist" / "core" / "model-runtime.js").touch()
+        self.gateway = OAuthGateway(package)
+
+    def test_rejects_unpinned_model_and_empty_prompt(self):
+        with self.assertRaises(GatewayError):
+            OAuthGateway(self.gateway.package_dir, model="arbitrary")
+        with self.assertRaises(GatewayError):
+            self.gateway.complete("  ")
+        with self.assertRaises(GatewayError):
+            self.gateway.complete("x" * 30001)
+
+    def test_child_environment_excludes_override_routes(self):
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "SECRET", "NODE_OPTIONS": "--inspect",
+                                     "PI_API_KEY": "SECRET", "PATH": "safe"}):
+            env = self.gateway._environment()
+        self.assertEqual(env["PATH"], "safe")
+        self.assertFalse({"OPENAI_API_KEY", "NODE_OPTIONS", "PI_API_KEY"} & env.keys())
+
+    @patch("scripts.chamber_gateway.subprocess.run")
+    def test_one_fresh_text_request_and_pinned_receipt(self, run):
+        receipt = {"provider": "openai-codex", "model": "gpt-6-sol", "auth": "oauth",
+                   "tools": 0, "api": "openai-codex-responses",
+                   "endpoint": "https://chatgpt.com/backend-api", "contextMessages": 1}
+        run.return_value.returncode = 0
+        run.return_value.stdout = json.dumps({"text": "OK", "receipt": receipt})
+        text, actual = self.gateway.complete("synthetic")
+        self.assertEqual((text, actual), ("OK", receipt))
+        args, kwargs = run.call_args
+        payload = json.loads(kwargs["input"])
+        self.assertEqual(payload["prompt"], "synthetic")
+        self.assertEqual((payload["action"], payload["model"]), ("complete", "gpt-6-sol"))
+        self.assertEqual(args[0][1:3], ["--input-type=module", "-e"])
+        self.assertEqual(kwargs["cwd"], self.gateway.package_dir)
+
+    @patch("scripts.chamber_gateway.subprocess.run")
+    def test_no_fallback_on_failure_or_receipt_mismatch(self, run):
+        run.return_value.returncode = 2
+        run.return_value.stdout = '{"failure":{"status":429}}'
+        with self.assertRaisesRegex(GatewayError, "quota"):
+            self.gateway.complete("synthetic")
+        run.return_value.returncode = 0
+        run.return_value.stdout = '{"receipt":{"provider":"other","model":"gpt-6-sol","auth":"oauth","tools":0}}'
+        with self.assertRaisesRegex(GatewayError, "receipt"):
+            self.gateway.check()
+        run.return_value.stdout = json.dumps({"receipt": {"provider": "openai-codex", "model": "gpt-6-sol",
+            "auth": "oauth", "tools": 0, "api": "openai-codex-responses",
+            "endpoint": "https://untrusted.invalid", "contextMessages": 1}})
+        with self.assertRaisesRegex(GatewayError, "receipt"):
+            self.gateway.check()
+        self.assertEqual(run.call_count, 3)
+
+
+class NativeGatewayTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        root = Path(self.temp.name)
+        cli = root / "codex.exe"
+        cli.touch()
+        home = root / ".chamber-runtime" / "codex-oauth-home"
+        home.mkdir(parents=True)
+        self.gateway = CodexOAuthGateway(cli, home)
+
+    @patch("scripts.chamber_gateway.subprocess.run")
+    def test_native_login_required_and_competing_environment_denied(self, run):
+        status = "Not logged in\n"
+        def command_result(args, **_kwargs):
+            if args[-1] == "--version":
+                return SimpleNamespace(returncode=0, stdout="codex-cli 0.162.1\n", stderr="")
+            return SimpleNamespace(returncode=0, stdout="", stderr=status)
+        run.side_effect = command_result
+        with self.assertRaisesRegex(GatewayError, "login required"):
+            self.gateway.check()
+        status = "Logged in using ChatGPT\n"
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "SECRET", "CODEX_HOME": "wrong",
+                                     "OPENAI_BASE_URL": "https://wrong.invalid"}):
+            receipt = self.gateway.check()
+        self.assertEqual(receipt["auth"], "chatgpt")
+        self.assertEqual(run.call_count, 4)
+        self.assertEqual(run.call_args.kwargs["env"]["CODEX_HOME"], str(self.gateway.codex_home))
+        self.assertNotIn("OPENAI_API_KEY", run.call_args.kwargs["env"])
+        self.assertNotIn("OPENAI_BASE_URL", run.call_args.kwargs["env"])
+
+    def test_native_args_pin_catalog_and_disable_capabilities(self):
+        args = self.gateway._args()
+        self.assertIn('model_provider="openai"', args)
+        self.assertIn('web_search="disabled"', args)
+        self.assertIn('tools.experimental_request_user_input.enabled=false', args)
+        self.assertIn('orchestrator.mcp.enabled=false', args)
+        self.assertIn('model_catalog_json="' + self.gateway._CATALOG.as_posix() + '"', args)
+        for name in ("shell_tool", "plugins", "apps", "hooks", "deferred_executor",
+                     "stable_environment_tools", "multi_agent", "code_mode"):
+            self.assertEqual(args[args.index(name) - 1], "--disable")
+
+    def test_native_rejects_unpinned_model_and_empty_prompt(self):
+        with self.assertRaises(GatewayError):
+            CodexOAuthGateway(self.gateway.cli, self.gateway.codex_home, model="other")
+        with self.assertRaises(GatewayError):
+            self.gateway.complete(" ")
+
+    def test_native_event_validation_and_transport_bounds(self):
+        from unittest.mock import Mock
+        config = dict(model_provider='openai', web_search='disabled', project_doc_max_bytes=0,
+                      chatgpt_base_url='https://chatgpt.com/backend-api/',
+                      features={name: False for name in self.gateway._DISABLED})
+        account = {'type': 'chatgpt', 'email': 'synthetic@example.invalid'}
+        results = [(1, {}), (2, {'account': account}), (3, {'data': [{'model': 'gpt-6-sol'}]}),
+                   (4, {'config': config}), (5, {'thread': {'id': 'fixture-thread'},
+                       'model': 'gpt-6-sol', 'modelProvider': 'openai', 'instructionSources': []}),
+                   (7, {'account': account}), (6, {'turn': {'id': 'fixture-turn'}})]
+        attacks = [
+            {'method': None, 'params': {}},
+            {'method': 'turn/completed', 'params': []},
+            {'method': 'turn/completed', 'params': {'threadId': 'fixture-thread', 'turn': 'invalid'}},
+            {'method': 'turn/completed', 'params': {'threadId': 'other-thread', 'turn': {
+                'id': 'fixture-turn', 'status': 'completed',
+                'items': [{'type': 'agentMessage', 'text': 'wrong thread'}]}}},
+            {'method': 'turn/completed', 'params': {'threadId': 'fixture-thread', 'turn': {
+                'id': 'other-turn', 'status': 'completed',
+                'items': [{'type': 'agentMessage', 'text': 'wrong turn'}]}}},
+            {'method': 'item/started', 'params': {'item': {'type': 'commandExecution'}}},
+            {'method': 'item/tool/call', 'params': {}},
+            {'method': 'account/updated', 'params': {'authMode': 'chatgpt'}},
+            {'method': 'model/rerouted', 'params': {}},
+            {'method': 'hook/started', 'params': {}},
+            {'id': 44, 'method': 'item/tool/call', 'params': {}},
+        ]
+        for attack in attacks:
+            with self.subTest(method=attack['method']):
+                frames = [{'id': key, 'result': value} for key, value in results] + [attack]
+                process = Mock(stdin=io.StringIO(), stdout=io.StringIO('\n'.join(json.dumps(f) for f in frames) + '\n'))
+                process.wait.return_value = 0
+                with patch.object(self.gateway, 'check', return_value={'auth': 'chatgpt'}), \
+                     patch('scripts.chamber_gateway.subprocess.Popen', return_value=process), \
+                     self.assertRaises(GatewayError):
+                    self.gateway.complete('SYNTHETIC parser test; no model call')
+                process.terminate.assert_called_once()
+
+        echo = {'method': 'item/started', 'params': {'item': {
+            'type': 'userMessage', 'text': 'x' * 20000}}}
+        completed = {'method': 'turn/completed', 'params': {
+            'threadId': 'fixture-thread', 'turn': {'id': 'fixture-turn',
+            'status': 'completed', 'items': [{'type': 'agentMessage', 'text': 'done'}]}}}
+        for count, accepted in ((20, True), (105, False)):
+            with self.subTest(echo_frames=count):
+                frames = ([{'id': key, 'result': value} for key, value in results]
+                          + [echo] * count + [completed])
+                process = Mock(stdin=io.StringIO(), stdout=io.StringIO(
+                    '\n'.join(json.dumps(f) for f in frames) + '\n'))
+                process.wait.return_value = 0
+                with patch.object(self.gateway, 'check', return_value={'auth': 'chatgpt'}), \
+                     patch('scripts.chamber_gateway.subprocess.Popen', return_value=process):
+                    if accepted:
+                        self.assertEqual(self.gateway.complete('SYNTHETIC large echo test')[0], 'done')
+                    else:
+                        with self.assertRaisesRegex(GatewayError, 'output limit exceeded'):
+                            self.gateway.complete('SYNTHETIC oversized echo test')
+                process.terminate.assert_called_once()
+
+
+if __name__ == "__main__":
+    unittest.main()

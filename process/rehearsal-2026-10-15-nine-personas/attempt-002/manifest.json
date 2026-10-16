@@ -1,0 +1,118 @@
+{
+  "mode": "Explicitly approved non-secure rehearsal, nine initial answers only",
+  "authorization": "Michael: Ok, so then let's now make sure all 9 can fire; continues approved non-secure rehearsal",
+  "roster": [
+    "builders",
+    "displaced",
+    "disruptors",
+    "environmental-critics",
+    "geopolitical-hawks",
+    "humanists",
+    "power-critics",
+    "safety-community",
+    "truth-defenders"
+  ],
+  "packet": "v0.1 hypothetical S1-S4",
+  "frozen": [
+    {
+      "persona": "builders",
+      "prompt_characters": 25518,
+      "files": {
+        "card-v0.1.md": "93321adbf5e68f816f13769f9ed3f3fab8251eee0cd71e3caa2a94a23f078078",
+        "claims-v0.1.md": "916d4b44f902c44efc62094b43be062630a72bdcffc3018bdaf751fe62f84f12",
+        "sources-v0.1.md": "cfc70c26d821cc6337e74600a45a512302fe726457fa296471b45d0842c08409"
+      }
+    },
+    {
+      "persona": "displaced",
+      "prompt_characters": 26747,
+      "files": {
+        "card-v0.1.md": "8a389d8f83ca2244b6f00205455c2aa83c1c62b7a28e579431af2e67cbab57c7",
+        "claims-v0.1.md": "fd99eb3e206b962e15d9ce500a12e8f418cf1f2e0be81dfcb42051c3351d6ae3",
+        "sources-v0.1.md": "d39b98b49213e667184a78a2dadcc99a4acd0c74fefe09d6352eb157adc03c9a"
+      }
+    },
+    {
+      "persona": "disruptors",
+      "prompt_characters": 26454,
+      "files": {
+        "card-v0.1.md": "f35fc8a94b67219b3db813561e3ecd0616a7ae059ae7c3933de2caba47ffdce4",
+        "claims-v0.1.md": "6196568f4664a12bc59708b84cb2ff848defeed2af20b5f96406378c6068ec89",
+        "sources-v0.1.md": "52d475338daa488596e77fea85a49a39547d2ba837e364810bb4156cd6407213"
+      }
+    },
+    {
+      "persona": "environmental-critics",
+      "prompt_characters": 24986,
+      "files": {
+        "card-v0.1.md": "ab87cec80b69931b0f9def4ae35f1c98d5fa72e24a85a2547ad03f45109972d2",
+        "claims-v0.1.md": "53afd3f46838cb0bdd6124a9c60f423f32f9b0eab02f0ff0179dd0902ae0ae11",
+        "sources-v0.1.md": "37086871f4d5aabbe3ea44657e28205551d70b0b00ab874c482a6d3591f9bae1"
+      }
+    },
+    {
+      "persona": "geopolitical-hawks",
+      "prompt_characters": 25300,
+      "files": {
+        "card-v0.1.md": "c67dac67152c2817137bd444218e5295d457bca4df280675f29fa2ae238c218a",
+        "claims-v0.1.md": "adea838da3896a87c04725a0d88263f8b83e5c381b135dd26ea2fb2d0d3ddf2f",
+        "sources-v0.1.md": "b948d4275609c6189540bd66ed98fa77d1110a0e7f95503211b24b8c98cb64e4"
+      }
+    },
+    {
+      "persona": "humanists",
+      "prompt_characters": 26331,
+      "files": {
+        "card-v0.1.md": "9a7afd4014529244081ee25c55aac2b3cabd21355a4b97e76422df1366957e3c",
+        "claims-v0.1.md": "e161d5f9537bf9f2fc90340c12a76f6410a51bd71ea3675b78818e12b0f38ce9",
+        "sources-v0.1.md": "5ae05417769b48dd27d6017ee4e8eac284461029bef035b1a1ceac4b9cff411f"
+      }
+    },
+    {
+      "persona": "power-critics",
+      "prompt_characters": 27106,
+      "files": {
+        "card-v0.1.md": "021b9ad9c8dd8e6899c0451ad89c5c241a90464c71b7bcd0ee6ee55c4739ab1b",
+        "claims-v0.1.md": "acc39dfbe477381057170f9bd416567b5737c67437155a460f6d8cb775c3a5ef",
+        "sources-v0.1.md": "034c727140d45ca39a67aa27072552b2e291fe298ee00032377e8df413237dd3"
+      }
+    },
+    {
+      "persona": "safety-community",
+      "prompt_characters": 25951,
+      "files": {
+        "card-v0.1.md": "4fcb8461d4ec80074f2e7231ad5f84031bd952493cad7672d5d5adf82e0a26f9",
+        "claims-v0.1.md": "484bea00317f40f48df0adb69f28e7bb3c420ae3f3d90e4e9c7da693abb7efc4",
+        "sources-v0.1.md": "5c321f69896b3f3f49f54de32dbf08f5f371b93570e137a43578c411d3066411"
+      }
+    },
+    {
+      "persona": "truth-defenders",
+      "prompt_characters": 27102,
+      "files": {
+        "card-v0.1.md": "2c7e369002e8ac3870c63b490a2661fba95d3ec7f756e02a1f00cb7a9a255700",
+        "claims-v0.1.md": "45dda9fa8dccffaca7a3e50e556e4f9411bc5280625055b0f2cac779fb70f2ed",
+        "sources-v0.1.md": "9a599ebcf64d86e3d7f28a7cc5f063525f9708f039b7d990dbe03cb313b6c852"
+      }
+    }
+  ],
+  "implementation": {
+    "runtime/chamber-worker/.dockerignore": "36f16c9d7e8faf02c605e790ee34cfa2330495693403ff60e60ce4e45009bcc3",
+    "runtime/chamber-worker/Dockerfile": "dade17845d312839ba70488417b114bdf2767cb4a61a066990888a08dbc7b77f",
+    "runtime/chamber-worker/worker.py": "f536572b0dfc1f3a40f09669cd19a759c3476b2d6af825032046e9a9f8c44194",
+    "scripts/chamber_forum.py": "e40ccf790c7c37bef5eb8ca56b1a97a1589752d7d24239ce05b0a39f2df41905",
+    "scripts/chamber_gateway.py": "83132a91327c3ca169635256c05d435e62eb3147f277d41e9b1b6cb61bc58625",
+    "scripts/chamber_isolation.py": "2ca878398a84af0c33be172fa4192f5d7ae2dc1052d4b8dab40e261e301d1a2c",
+    "scripts/chamber_launch.py": "8c3e5215449351a6bff18cf223dc18c332c42f793d0677310945789bfdd82e2b",
+    "scripts/chamber_runtime.py": "4c2b5abc832e8459994d3fd9137fcb14f6392c76707c070603a1b3d43a832d8c",
+    "scripts/chamber_verify.py": "30e6d6a69e5b8419c9c48597a8111ea042f2adb22c2ee36ca7ef865d59b9ce23",
+    "scripts/chamber_worker.py": "9ed5ce029d867b48e771cabc203030aad3b5f9959a77612e78e5fe8fb0dbc241"
+  },
+  "driver_sha256": "ef989813679afec0158ba57d5422e9a232b7afcf896011b1ee979ee0f90363cd",
+  "provider": "codex",
+  "model": "gpt-6-sol",
+  "fresh_context": true,
+  "secure_admission": "blocked; no change",
+  "adopted_cards": "unmodified v0.1",
+  "retries": 0
+}

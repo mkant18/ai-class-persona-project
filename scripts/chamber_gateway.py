@@ -190,6 +190,8 @@ class OAuthGateway:
 class CodexOAuthGateway:
     """Fresh native ChatGPT OAuth thread with a pinned text-only catalog."""
 
+    # Native events echo frozen input several times; final-text bounds are separate.
+    _TRANSPORT_LIMIT = 2_000_000
     _CATALOG_HASH = "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14"
     _CATALOG = (Path(__file__).resolve().parents[1] /
                 "process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json")
@@ -307,7 +309,7 @@ class CodexOAuthGateway:
                     if line is None:
                         raise GatewayError("native app-server exited")
                     bytes_read += len(line.encode("utf-8"))
-                    if bytes_read > 250000:
+                    if bytes_read > self._TRANSPORT_LIMIT:
                         raise GatewayError("native gateway output limit exceeded")
                     try:
                         message = json.loads(line)
@@ -409,6 +411,8 @@ class CodexOAuthGateway:
                 if len(texts) != 1 or not isinstance(texts[0], str) or not texts[0] or len(texts[0]) > 100000:
                     raise GatewayError("native final text missing or oversized")
                 receipt["completionStatus"] = "completed"
+                receipt["transportBytes"] = bytes_read
+                receipt["transportLimitBytes"] = self._TRANSPORT_LIMIT
                 receipt["itemTypes"] = sorted({item.get("type") for item in items})
                 return texts[0], receipt
             finally:

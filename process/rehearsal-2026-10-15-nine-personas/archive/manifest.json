@@ -1,0 +1,520 @@
+{
+  "format": "tar.gz/base64",
+  "files": {
+    "process/rehearsal-2026-10-15-nine-personas.md": {
+      "sha256": "fb3a3b7968d869de5ac35380e054d6d01c19bfe3a52f3b60da2ac462ab8791df",
+      "size": 6975
+    },
+    "process/rehearsal-2026-10-15-nine-personas/approved-question-packet.md": {
+      "sha256": "0e9604437a2c97eb1b7d826dac2e36baa84c16870ef82a172d5d26436e768382",
+      "size": 5635
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/approved-question-packet.md": {
+      "sha256": "0e9604437a2c97eb1b7d826dac2e36baa84c16870ef82a172d5d26436e768382",
+      "size": 5635
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/builders/accepted.json": {
+      "sha256": "c35b6c8caa92f6bad9ccb8227a3d9209f826656b536ff30add9af09154faa7ea",
+      "size": 4288
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/builders/card-v0.1.md": {
+      "sha256": "93321adbf5e68f816f13769f9ed3f3fab8251eee0cd71e3caa2a94a23f078078",
+      "size": 3832
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/builders/claims-v0.1.md": {
+      "sha256": "916d4b44f902c44efc62094b43be062630a72bdcffc3018bdaf751fe62f84f12",
+      "size": 10108
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/builders/completion.json": {
+      "sha256": "6557ef0af6e7dc0a072871a3828f7cb65fab2a862d03f5dd7d56fdff70cd6ab2",
+      "size": 4825
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/builders/dispatch.json": {
+      "sha256": "286c0f0718ddb003e2d1d90068114d5b693f6a3b0dcffe2bd631190bd99bc31c",
+      "size": 25943
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/builders/sources-v0.1.md": {
+      "sha256": "cfc70c26d821cc6337e74600a45a512302fe726457fa296471b45d0842c08409",
+      "size": 6724
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/displaced/accepted.json": {
+      "sha256": "74d226f5866c77f796d905ff23d992349114641eaae1aa822a7ba6b22561c646",
+      "size": 4996
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/displaced/card-v0.1.md": {
+      "sha256": "8a389d8f83ca2244b6f00205455c2aa83c1c62b7a28e579431af2e67cbab57c7",
+      "size": 3969
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/displaced/claims-v0.1.md": {
+      "sha256": "fd99eb3e206b962e15d9ce500a12e8f418cf1f2e0be81dfcb42051c3351d6ae3",
+      "size": 10494
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/displaced/completion.json": {
+      "sha256": "1c406099a21417166c74d20d8a682afd0531ee151d62852d97b2ce49f3610b54",
+      "size": 5532
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/displaced/dispatch.json": {
+      "sha256": "6e59a073236c59774fc2e3a9155c37612a130d5b473752f150eab1ebba126821",
+      "size": 27178
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/displaced/sources-v0.1.md": {
+      "sha256": "d39b98b49213e667184a78a2dadcc99a4acd0c74fefe09d6352eb157adc03c9a",
+      "size": 7434
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/disruptors/accepted.json": {
+      "sha256": "a171ada145b585494e4900dc6011a705bf2109fadc3312e6c07967404514c2a4",
+      "size": 5132
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/disruptors/card-v0.1.md": {
+      "sha256": "f35fc8a94b67219b3db813561e3ecd0616a7ae059ae7c3933de2caba47ffdce4",
+      "size": 3966
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/disruptors/claims-v0.1.md": {
+      "sha256": "6196568f4664a12bc59708b84cb2ff848defeed2af20b5f96406378c6068ec89",
+      "size": 10427
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/disruptors/completion.json": {
+      "sha256": "7087328a1c382ca66aae928483446ecffc4438121463f0249311c47c811494cd",
+      "size": 5667
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/disruptors/dispatch.json": {
+      "sha256": "2ddfd4885ecfe9e8e879104ba6b181c172b2aaaa6c4f82947b3ca1996c1ca75c",
+      "size": 26905
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/disruptors/sources-v0.1.md": {
+      "sha256": "52d475338daa488596e77fea85a49a39547d2ba837e364810bb4156cd6407213",
+      "size": 7229
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/environmental-critics/accepted.json": {
+      "sha256": "c928f6d54aabb1b65fba81f625944609ee316407d5ef092e3edb75801f49ca05",
+      "size": 4869
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/environmental-critics/card-v0.1.md": {
+      "sha256": "ab87cec80b69931b0f9def4ae35f1c98d5fa72e24a85a2547ad03f45109972d2",
+      "size": 4096
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/environmental-critics/claims-v0.1.md": {
+      "sha256": "53afd3f46838cb0bdd6124a9c60f423f32f9b0eab02f0ff0179dd0902ae0ae11",
+      "size": 10747
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/environmental-critics/completion.json": {
+      "sha256": "2e175434a9c6eeb6a50967993896f7f9eea200a89f64a284f924ac4e93ba75ac",
+      "size": 5393
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/environmental-critics/dispatch.json": {
+      "sha256": "967c340c14f93c8c1aebad9b70e65e62dfa0eb2007b8f75cb758c84e13ed2734",
+      "size": 25382
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/environmental-critics/sources-v0.1.md": {
+      "sha256": "37086871f4d5aabbe3ea44657e28205551d70b0b00ab874c482a6d3591f9bae1",
+      "size": 5234
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/geopolitical-hawks/accepted.json": {
+      "sha256": "6d660a09cdfb065e08f8c7cc49c28c9eba5a2f6a4d507e3391e81bb1afadccf7",
+      "size": 5269
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/geopolitical-hawks/card-v0.1.md": {
+      "sha256": "c67dac67152c2817137bd444218e5295d457bca4df280675f29fa2ae238c218a",
+      "size": 4010
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/geopolitical-hawks/claims-v0.1.md": {
+      "sha256": "adea838da3896a87c04725a0d88263f8b83e5c381b135dd26ea2fb2d0d3ddf2f",
+      "size": 10682
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/geopolitical-hawks/completion.json": {
+      "sha256": "f3c03c80628208fa857c514d608438917f769b92d2336c647ea56fb9347eea60",
+      "size": 5796
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/geopolitical-hawks/dispatch.json": {
+      "sha256": "44d79513ca25a3626a5102baa127c1393db875bfd80b94c6dd7090921eb09fd2",
+      "size": 25737
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/geopolitical-hawks/sources-v0.1.md": {
+      "sha256": "b948d4275609c6189540bd66ed98fa77d1110a0e7f95503211b24b8c98cb64e4",
+      "size": 5746
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/humanists/accepted.json": {
+      "sha256": "b89e9a45e2e640e65e3c2b1d53032f4bbd17722a5c26e3c12d08b955ed9c6ff5",
+      "size": 4436
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/humanists/card-v0.1.md": {
+      "sha256": "9a7afd4014529244081ee25c55aac2b3cabd21355a4b97e76422df1366957e3c",
+      "size": 3917
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/humanists/claims-v0.1.md": {
+      "sha256": "e161d5f9537bf9f2fc90340c12a76f6410a51bd71ea3675b78818e12b0f38ce9",
+      "size": 10776
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/humanists/completion.json": {
+      "sha256": "0e1930f5577e990e5c1ce533b855794253caa4ecdbf989d166bc89d9e277ff1c",
+      "size": 4972
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/humanists/dispatch.json": {
+      "sha256": "840eefd61c9b5aca2e094229257ab0ca1165d2e787cd6a485b85c10d54c3441d",
+      "size": 26719
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/humanists/sources-v0.1.md": {
+      "sha256": "5ae05417769b48dd27d6017ee4e8eac284461029bef035b1a1ceac4b9cff411f",
+      "size": 6745
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/power-critics/accepted.json": {
+      "sha256": "4999f905e9cbd2e3350d1df0b7277af2f404609a89bf1357a7729ca2bcb730bb",
+      "size": 4945
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/power-critics/card-v0.1.md": {
+      "sha256": "021b9ad9c8dd8e6899c0451ad89c5c241a90464c71b7bcd0ee6ee55c4739ab1b",
+      "size": 3941
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/power-critics/claims-v0.1.md": {
+      "sha256": "acc39dfbe477381057170f9bd416567b5737c67437155a460f6d8cb775c3a5ef",
+      "size": 10652
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/power-critics/completion.json": {
+      "sha256": "744c8c4ca524b5ab57f5471ee952b75a0f98779e5b766f3ae46f9f73a32e4cd2",
+      "size": 5477
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/power-critics/dispatch.json": {
+      "sha256": "edd64124c6ab030cb820b5b9968662f47062af14d4ac9ecf5ab743bd9452a1f6",
+      "size": 27544
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/power-critics/sources-v0.1.md": {
+      "sha256": "034c727140d45ca39a67aa27072552b2e291fe298ee00032377e8df413237dd3",
+      "size": 7662
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/safety-community/accepted.json": {
+      "sha256": "dd5262240657ed7d76605c5134080f62a527cda1df5b00232c63cf6d4ba3e346",
+      "size": 5212
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/safety-community/card-v0.1.md": {
+      "sha256": "4fcb8461d4ec80074f2e7231ad5f84031bd952493cad7672d5d5adf82e0a26f9",
+      "size": 4151
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/safety-community/claims-v0.1.md": {
+      "sha256": "484bea00317f40f48df0adb69f28e7bb3c420ae3f3d90e4e9c7da693abb7efc4",
+      "size": 11121
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/safety-community/completion.json": {
+      "sha256": "0fe38b81b3716b6ad629b4d8900e834ec64565acf6b0dfb6125c1c86f561b4de",
+      "size": 5741
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/safety-community/dispatch.json": {
+      "sha256": "6a358c741ca3490442674400c9a11d43bf190622ebc4a38615ee5fc8f0553844",
+      "size": 26337
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/safety-community/sources-v0.1.md": {
+      "sha256": "5c321f69896b3f3f49f54de32dbf08f5f371b93570e137a43578c411d3066411",
+      "size": 5770
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/truth-defenders/accepted.json": {
+      "sha256": "a8e8c7f14b526ca323057b09f4bf3d1d1719346ec9b2d1ebbb050ec83aac0420",
+      "size": 5372
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/truth-defenders/card-v0.1.md": {
+      "sha256": "2c7e369002e8ac3870c63b490a2661fba95d3ec7f756e02a1f00cb7a9a255700",
+      "size": 3965
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/truth-defenders/claims-v0.1.md": {
+      "sha256": "45dda9fa8dccffaca7a3e50e556e4f9411bc5280625055b0f2cac779fb70f2ed",
+      "size": 10933
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/truth-defenders/completion.json": {
+      "sha256": "67568a9e8409530fcb9bfad1cbdd9b05eae545027b39504ca920de2e979de6d5",
+      "size": 5902
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/truth-defenders/dispatch.json": {
+      "sha256": "f1fb88c0eaecd10aff32c5ed9f906d251e1920af7739090fd4480b2fecd550e8",
+      "size": 27530
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/frozen/truth-defenders/sources-v0.1.md": {
+      "sha256": "9a599ebcf64d86e3d7f28a7cc5f063525f9708f039b7d990dbe03cb313b6c852",
+      "size": 7339
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/manifest.json": {
+      "sha256": "f0c2e12aa960da3f19d075d23952d7387fc96074f11583b34549116af2aad15b",
+      "size": 5268
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002/result.json": {
+      "sha256": "2b1d98c86904c02e26d65d253592065535fad6ab069a35bdeed8266b2f3ab408",
+      "size": 1013
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002-console.txt": {
+      "sha256": "964c955e95b8122ed93806edd87b5b5b06270a65fa0e56110555e262c8230a2d",
+      "size": 659
+    },
+    "process/rehearsal-2026-10-15-nine-personas/attempt-002-exit-code.txt": {
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size": 3
+    },
+    "process/rehearsal-2026-10-15-nine-personas/check-result.json": {
+      "sha256": "de5433f173c976d367122051d746431c3e73c195c8bbacd204c494c5f59b27f9",
+      "size": 1509
+    },
+    "process/rehearsal-2026-10-15-nine-personas/check.py": {
+      "sha256": "3b57573f6b7dcff5693416dd56b1645b93916d5344e182419a99e77c1c9c34c4",
+      "size": 2776
+    },
+    "process/rehearsal-2026-10-15-nine-personas/console.txt": {
+      "sha256": "317998c2420127c4881e6e965739c944b64ac9b1b4c5cd05888f33505297ee0f",
+      "size": 677
+    },
+    "process/rehearsal-2026-10-15-nine-personas/diagnostic-builders-dispatch.json": {
+      "sha256": "cd4f46b3ac811507ff8112542a41728ecc352333a147a71d4db1541823d0774e",
+      "size": 25946
+    },
+    "process/rehearsal-2026-10-15-nine-personas/diagnostic-builders-result.json": {
+      "sha256": "c4bcc43a22af7fe91a1cf3ab57e4359a951e642d2a7f150f69392dcea5f01e95",
+      "size": 92
+    },
+    "process/rehearsal-2026-10-15-nine-personas/exit-code.txt": {
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size": 3
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/builders/card-v0.1.md": {
+      "sha256": "93321adbf5e68f816f13769f9ed3f3fab8251eee0cd71e3caa2a94a23f078078",
+      "size": 3832
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/builders/claims-v0.1.md": {
+      "sha256": "916d4b44f902c44efc62094b43be062630a72bdcffc3018bdaf751fe62f84f12",
+      "size": 10108
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/builders/dispatch.json": {
+      "sha256": "286c0f0718ddb003e2d1d90068114d5b693f6a3b0dcffe2bd631190bd99bc31c",
+      "size": 25943
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/builders/failure.json": {
+      "sha256": "a47d7db5ac45b8522c6d74601635ca9237f1ee8ce527cef447b4e939207d273a",
+      "size": 144
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/builders/sources-v0.1.md": {
+      "sha256": "cfc70c26d821cc6337e74600a45a512302fe726457fa296471b45d0842c08409",
+      "size": 6724
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/displaced/card-v0.1.md": {
+      "sha256": "8a389d8f83ca2244b6f00205455c2aa83c1c62b7a28e579431af2e67cbab57c7",
+      "size": 3969
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/displaced/claims-v0.1.md": {
+      "sha256": "fd99eb3e206b962e15d9ce500a12e8f418cf1f2e0be81dfcb42051c3351d6ae3",
+      "size": 10494
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/displaced/dispatch.json": {
+      "sha256": "6e59a073236c59774fc2e3a9155c37612a130d5b473752f150eab1ebba126821",
+      "size": 27178
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/displaced/failure.json": {
+      "sha256": "b3633c2380ede9a11610a66b45d862e5f344342ffb305c91d42a9d97dae8ecd2",
+      "size": 145
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/displaced/sources-v0.1.md": {
+      "sha256": "d39b98b49213e667184a78a2dadcc99a4acd0c74fefe09d6352eb157adc03c9a",
+      "size": 7434
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/disruptors/card-v0.1.md": {
+      "sha256": "f35fc8a94b67219b3db813561e3ecd0616a7ae059ae7c3933de2caba47ffdce4",
+      "size": 3966
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/disruptors/claims-v0.1.md": {
+      "sha256": "6196568f4664a12bc59708b84cb2ff848defeed2af20b5f96406378c6068ec89",
+      "size": 10427
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/disruptors/dispatch.json": {
+      "sha256": "2ddfd4885ecfe9e8e879104ba6b181c172b2aaaa6c4f82947b3ca1996c1ca75c",
+      "size": 26905
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/disruptors/failure.json": {
+      "sha256": "016ade8da62346784db6192fb5fd8a76863b58eef85689cca90acf890b6f8a28",
+      "size": 146
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/disruptors/sources-v0.1.md": {
+      "sha256": "52d475338daa488596e77fea85a49a39547d2ba837e364810bb4156cd6407213",
+      "size": 7229
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/environmental-critics/card-v0.1.md": {
+      "sha256": "ab87cec80b69931b0f9def4ae35f1c98d5fa72e24a85a2547ad03f45109972d2",
+      "size": 4096
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/environmental-critics/claims-v0.1.md": {
+      "sha256": "53afd3f46838cb0bdd6124a9c60f423f32f9b0eab02f0ff0179dd0902ae0ae11",
+      "size": 10747
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/environmental-critics/dispatch.json": {
+      "sha256": "967c340c14f93c8c1aebad9b70e65e62dfa0eb2007b8f75cb758c84e13ed2734",
+      "size": 25382
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/environmental-critics/failure.json": {
+      "sha256": "e0730ea015668b32ffc16d8bf763a01e19546fa99a7a8d7b19335d85207ed6bd",
+      "size": 157
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/environmental-critics/sources-v0.1.md": {
+      "sha256": "37086871f4d5aabbe3ea44657e28205551d70b0b00ab874c482a6d3591f9bae1",
+      "size": 5234
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/geopolitical-hawks/card-v0.1.md": {
+      "sha256": "c67dac67152c2817137bd444218e5295d457bca4df280675f29fa2ae238c218a",
+      "size": 4010
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/geopolitical-hawks/claims-v0.1.md": {
+      "sha256": "adea838da3896a87c04725a0d88263f8b83e5c381b135dd26ea2fb2d0d3ddf2f",
+      "size": 10682
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/geopolitical-hawks/dispatch.json": {
+      "sha256": "44d79513ca25a3626a5102baa127c1393db875bfd80b94c6dd7090921eb09fd2",
+      "size": 25737
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/geopolitical-hawks/failure.json": {
+      "sha256": "d6d5165951aaaf7c28284edbebde87e8e5b3eb772da85949b2106839c3453b21",
+      "size": 154
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/geopolitical-hawks/sources-v0.1.md": {
+      "sha256": "b948d4275609c6189540bd66ed98fa77d1110a0e7f95503211b24b8c98cb64e4",
+      "size": 5746
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/humanists/card-v0.1.md": {
+      "sha256": "9a7afd4014529244081ee25c55aac2b3cabd21355a4b97e76422df1366957e3c",
+      "size": 3917
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/humanists/claims-v0.1.md": {
+      "sha256": "e161d5f9537bf9f2fc90340c12a76f6410a51bd71ea3675b78818e12b0f38ce9",
+      "size": 10776
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/humanists/dispatch.json": {
+      "sha256": "840eefd61c9b5aca2e094229257ab0ca1165d2e787cd6a485b85c10d54c3441d",
+      "size": 26719
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/humanists/failure.json": {
+      "sha256": "e82d187e1c7c64dc6ecc858f5dcb28c55e2a37bc6a09dbcf3cd31ab307cd50a1",
+      "size": 145
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/humanists/sources-v0.1.md": {
+      "sha256": "5ae05417769b48dd27d6017ee4e8eac284461029bef035b1a1ceac4b9cff411f",
+      "size": 6745
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/power-critics/card-v0.1.md": {
+      "sha256": "021b9ad9c8dd8e6899c0451ad89c5c241a90464c71b7bcd0ee6ee55c4739ab1b",
+      "size": 3941
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/power-critics/claims-v0.1.md": {
+      "sha256": "acc39dfbe477381057170f9bd416567b5737c67437155a460f6d8cb775c3a5ef",
+      "size": 10652
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/power-critics/dispatch.json": {
+      "sha256": "edd64124c6ab030cb820b5b9968662f47062af14d4ac9ecf5ab743bd9452a1f6",
+      "size": 27544
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/power-critics/failure.json": {
+      "sha256": "c4b4e58d75bf7260a93853ae363f42f29ebf0fb4c97a9544e8292c05ec4601c3",
+      "size": 149
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/power-critics/sources-v0.1.md": {
+      "sha256": "034c727140d45ca39a67aa27072552b2e291fe298ee00032377e8df413237dd3",
+      "size": 7662
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/safety-community/card-v0.1.md": {
+      "sha256": "4fcb8461d4ec80074f2e7231ad5f84031bd952493cad7672d5d5adf82e0a26f9",
+      "size": 4151
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/safety-community/claims-v0.1.md": {
+      "sha256": "484bea00317f40f48df0adb69f28e7bb3c420ae3f3d90e4e9c7da693abb7efc4",
+      "size": 11121
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/safety-community/dispatch.json": {
+      "sha256": "6a358c741ca3490442674400c9a11d43bf190622ebc4a38615ee5fc8f0553844",
+      "size": 26337
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/safety-community/failure.json": {
+      "sha256": "880d49064fbfa5a897a58cff75894d50474009fbcbc7a6270885eaf4ef72cdaa",
+      "size": 152
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/safety-community/sources-v0.1.md": {
+      "sha256": "5c321f69896b3f3f49f54de32dbf08f5f371b93570e137a43578c411d3066411",
+      "size": 5770
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/truth-defenders/card-v0.1.md": {
+      "sha256": "2c7e369002e8ac3870c63b490a2661fba95d3ec7f756e02a1f00cb7a9a255700",
+      "size": 3965
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/truth-defenders/claims-v0.1.md": {
+      "sha256": "45dda9fa8dccffaca7a3e50e556e4f9411bc5280625055b0f2cac779fb70f2ed",
+      "size": 10933
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/truth-defenders/dispatch.json": {
+      "sha256": "f1fb88c0eaecd10aff32c5ed9f906d251e1920af7739090fd4480b2fecd550e8",
+      "size": 27530
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/truth-defenders/failure.json": {
+      "sha256": "0df32dadd81624c85f457c93721bccfa140f09c00c200caa93be4d4f55199163",
+      "size": 151
+    },
+    "process/rehearsal-2026-10-15-nine-personas/frozen/truth-defenders/sources-v0.1.md": {
+      "sha256": "9a599ebcf64d86e3d7f28a7cc5f063525f9708f039b7d990dbe03cb313b6c852",
+      "size": 7339
+    },
+    "process/rehearsal-2026-10-15-nine-personas/manifest.json": {
+      "sha256": "0270a96d23827adee070f9d31835bb19ecceb607c788765b086f38f52c745122",
+      "size": 5268
+    },
+    "process/rehearsal-2026-10-15-nine-personas/regression-after.txt": {
+      "sha256": "27ac61ee8b6a97284035bb4b44b8bfac2394bd3f5f50303d8da6a2dc14beec20",
+      "size": 102
+    },
+    "process/rehearsal-2026-10-15-nine-personas/regression-before.txt": {
+      "sha256": "009b0c8f9ecc63f9ef6cc90d40c1a292014a77bd43c9db25d39c7265e2905a7d",
+      "size": 1286
+    },
+    "process/rehearsal-2026-10-15-nine-personas/result.json": {
+      "sha256": "43e75ca70bc4934c81bf88553011aa04b4a9f29b6ca324433ea3e3691af29f38",
+      "size": 1031
+    },
+    "process/rehearsal-2026-10-15-nine-personas/results.md": {
+      "sha256": "b927b3f7913cc45a733109ec400754c42c4b00e69bbe56f19d4ef9986d3bd890",
+      "size": 44617
+    },
+    "process/rehearsal-2026-10-15-nine-personas/retry-v0.2.py": {
+      "sha256": "b3404eeb84aebcc7e1075b3401f9a18c292692103da54a4a00d9516c25ef13e4",
+      "size": 451
+    },
+    "process/rehearsal-2026-10-15-nine-personas/run.py": {
+      "sha256": "ef989813679afec0158ba57d5422e9a232b7afcf896011b1ee979ee0f90363cd",
+      "size": 6405
+    },
+    "process/rehearsal-2026-10-15-nine-personas/source-after/docs/chamber-operator.md": {
+      "sha256": "d51ccc927e5333fa8727f4113c5403616c6f8e3da6662a6a3b02d058bb0f7171",
+      "size": 10083
+    },
+    "process/rehearsal-2026-10-15-nine-personas/source-after/scripts/chamber_gateway.py": {
+      "sha256": "83132a91327c3ca169635256c05d435e62eb3147f277d41e9b1b6cb61bc58625",
+      "size": 23955
+    },
+    "process/rehearsal-2026-10-15-nine-personas/source-after/tests/test_chamber_gateway.py": {
+      "sha256": "2eae0023fe6afb2065d7cc9579b6b560a8c70f4994e787bebd780599b6fd5cc5",
+      "size": 9879
+    },
+    "process/rehearsal-2026-10-15-nine-personas/source-before/chamber_gateway.py": {
+      "sha256": "34a9e139de1470efcc6795335d0c08ba4ffc3bae7154f8f04cbba8f2febb8607",
+      "size": 23696
+    },
+    "process/rehearsal-2026-10-15-nine-personas/tests-full.txt": {
+      "sha256": "899e34f9d06e496e3427799e50f2caf0a66bac9b63024b4778cdc4fb72ef67f5",
+      "size": 103
+    }
+  },
+  "gzipSha256": "89432cc6b1665b27fafba69d6577a47637030e1e68fbafda66dd70e557c63c31",
+  "parts": [
+    "part-001.txt",
+    "part-002.txt",
+    "part-003.txt",
+    "part-004.txt",
+    "part-005.txt",
+    "part-006.txt",
+    "part-007.txt",
+    "part-008.txt",
+    "part-009.txt",
+    "part-010.txt",
+    "part-011.txt",
+    "part-012.txt",
+    "part-013.txt",
+    "part-014.txt",
+    "part-015.txt",
+    "part-016.txt"
+  ]
+}

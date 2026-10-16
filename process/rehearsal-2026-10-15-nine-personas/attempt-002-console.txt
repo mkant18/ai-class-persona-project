@@ -1,0 +1,9 @@
+{"persona": "builders", "status": "completed", "characters": 4169}
+{"persona": "displaced", "status": "completed", "characters": 4871}
+{"persona": "disruptors", "status": "completed", "characters": 5023}
+{"persona": "environmental-critics", "status": "completed", "characters": 4742}
+{"persona": "geopolitical-hawks", "status": "completed", "characters": 5109}
+{"persona": "humanists", "status": "completed", "characters": 4326}
+{"persona": "power-critics", "status": "completed", "characters": 4845}
+{"persona": "safety-community", "status": "completed", "characters": 5094}
+{"persona": "truth-defenders", "status": "completed", "characters": 5223}

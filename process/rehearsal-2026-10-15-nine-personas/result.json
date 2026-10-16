@@ -1,0 +1,53 @@
+{
+  "requested": 9,
+  "completed": 0,
+  "results": [
+    {
+      "persona": "builders",
+      "status": "failed",
+      "error": "GatewayError"
+    },
+    {
+      "persona": "displaced",
+      "status": "failed",
+      "error": "GatewayError"
+    },
+    {
+      "persona": "disruptors",
+      "status": "failed",
+      "error": "GatewayError"
+    },
+    {
+      "persona": "environmental-critics",
+      "status": "failed",
+      "error": "GatewayError"
+    },
+    {
+      "persona": "geopolitical-hawks",
+      "status": "failed",
+      "error": "GatewayError"
+    },
+    {
+      "persona": "humanists",
+      "status": "failed",
+      "error": "GatewayError"
+    },
+    {
+      "persona": "power-critics",
+      "status": "failed",
+      "error": "GatewayError"
+    },
+    {
+      "persona": "safety-community",
+      "status": "failed",
+      "error": "GatewayError"
+    },
+    {
+      "persona": "truth-defenders",
+      "status": "failed",
+      "error": "GatewayError"
+    }
+  ],
+  "full_hearing": false,
+  "secure": false
+}

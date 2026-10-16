@@ -116,7 +116,7 @@ class NativeGatewayTests(unittest.TestCase):
         with self.assertRaises(GatewayError):
             self.gateway.complete(" ")
 
-    def test_native_rejects_tool_route_auth_and_hook_events(self):
+    def test_native_event_validation_and_transport_bounds(self):
         from unittest.mock import Mock
         config = dict(model_provider='openai', web_search='disabled', project_doc_max_bytes=0,
                       chatgpt_base_url='https://chatgpt.com/backend-api/',
@@ -152,6 +152,27 @@ class NativeGatewayTests(unittest.TestCase):
                      patch('scripts.chamber_gateway.subprocess.Popen', return_value=process), \
                      self.assertRaises(GatewayError):
                     self.gateway.complete('SYNTHETIC parser test; no model call')
+                process.terminate.assert_called_once()
+
+        echo = {'method': 'item/started', 'params': {'item': {
+            'type': 'userMessage', 'text': 'x' * 20000}}}
+        completed = {'method': 'turn/completed', 'params': {
+            'threadId': 'fixture-thread', 'turn': {'id': 'fixture-turn',
+            'status': 'completed', 'items': [{'type': 'agentMessage', 'text': 'done'}]}}}
+        for count, accepted in ((20, True), (105, False)):
+            with self.subTest(echo_frames=count):
+                frames = ([{'id': key, 'result': value} for key, value in results]
+                          + [echo] * count + [completed])
+                process = Mock(stdin=io.StringIO(), stdout=io.StringIO(
+                    '\n'.join(json.dumps(f) for f in frames) + '\n'))
+                process.wait.return_value = 0
+                with patch.object(self.gateway, 'check', return_value={'auth': 'chatgpt'}), \
+                     patch('scripts.chamber_gateway.subprocess.Popen', return_value=process):
+                    if accepted:
+                        self.assertEqual(self.gateway.complete('SYNTHETIC large echo test')[0], 'done')
+                    else:
+                        with self.assertRaisesRegex(GatewayError, 'output limit exceeded'):
+                            self.gateway.complete('SYNTHETIC oversized echo test')
                 process.terminate.assert_called_once()
 
 

@@ -1,0 +1,20 @@
+======================================================================
+ERROR: test_native_event_validation_and_transport_bounds (tests.test_chamber_gateway.NativeGatewayTests.test_native_event_validation_and_transport_bounds) (echo_frames=20)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_gateway.py", line 172, in test_native_event_validation_and_transport_bounds
+    self.assertEqual(self.gateway.complete('SYNTHETIC large echo test')[0], 'done')
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_gateway.py", line 435, in complete
+    return self._session(prompt)
+           ~~~~~~~~~~~~~^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_gateway.py", line 396, in _session
+    completed = receive(None)
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_gateway.py", line 311, in receive
+    raise GatewayError("native gateway output limit exceeded")
+scripts.chamber_gateway.GatewayError: native gateway output limit exceeded
+
+----------------------------------------------------------------------
+Ran 1 test in 1.044s
+
+FAILED (errors=1)

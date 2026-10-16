@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "completed": 9,
+  "results": [
+    {
+      "persona": "builders",
+      "status": "completed",
+      "transport_bytes": 296940,
+      "body_characters": 4169
+    },
+    {
+      "persona": "displaced",
+      "status": "completed",
+      "transport_bytes": 338426,
+      "body_characters": 4871
+    },
+    {
+      "persona": "disruptors",
+      "status": "completed",
+      "transport_bytes": 342301,
+      "body_characters": 5023
+    },
+    {
+      "persona": "environmental-critics",
+      "status": "completed",
+      "transport_bytes": 322345,
+      "body_characters": 4742
+    },
+    {
+      "persona": "geopolitical-hawks",
+      "status": "completed",
+      "transport_bytes": 354398,
+      "body_characters": 5109
+    },
+    {
+      "persona": "humanists",
+      "status": "completed",
+      "transport_bytes": 301190,
+      "body_characters": 4326
+    },
+    {
+      "persona": "power-critics",
+      "status": "completed",
+      "transport_bytes": 335220,
+      "body_characters": 4845
+    },
+    {
+      "persona": "safety-community",
+      "status": "completed",
+      "transport_bytes": 335104,
+      "body_characters": 5094
+    },
+    {
+      "persona": "truth-defenders",
+      "status": "completed",
+      "transport_bytes": 363824,
+      "body_characters": 5223
+    }
+  ],
+  "scope": "Nine initial answers in sequential fresh contexts; no hearing, ballots or representative consensus",
+  "secure": false
+}

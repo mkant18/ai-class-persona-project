@@ -1,0 +1,4 @@
+{
+  "error": "GatewayError",
+  "sanitized_reason": "native gateway output limit exceeded"
+}
