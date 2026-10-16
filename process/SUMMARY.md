@@ -86,3 +86,4 @@
   * [Publication and live-rendering receipt](setup-2026-10-15-secure-runtime-receipt.md)
 
 * [ChatGPT gateway completion validation](revision-2026-10-15-chatgpt-workability.md)
+  * [Filing receipt](revision-2026-10-15-chatgpt-workability-receipt.md)
