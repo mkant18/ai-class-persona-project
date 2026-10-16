@@ -1,0 +1,26 @@
+{
+  "mode": "explicitly approved NON-SECURE rehearsal",
+  "approval": "Michael: Yes",
+  "question": "A fictional 100-lawyer corporate firm is choosing how to introduce AI-assisted review of routine commercial contracts. Should it run a 90-day pilot in one practice group (candidate x), or roll it out across all practice groups immediately with the same mandatory lawyer review (candidate y)? Choose one, explain the strongest case for the alternative, and identify what evidence would change the recommendation.",
+  "evidence": "All following conditions are invented assumptions for this exercise, not observed facts, legal authorities, predictions or claims about any product or firm.\n\n**S1 — workload and cost assumption:** The firm reviews 1,000 eligible contracts per month at an average of four lawyer hours each. A proposed AI workflow takes one hour of initial processing and two hours of mandatory lawyer verification per contract. No quality-adjusted benefit or actual cost saving has been established. Subscription and setup costs are unspecified.\n\n**S2 — performance assumption:** In an invented internal sample of 100 contracts, the system flagged 90 of 100 known material issues and missed 10. That measures recall for these seeded issues only; false positives, external validity and the fraction of AI misses subsequently caught by lawyers are unknown. Sample size alone does not establish a reliable deployment error rate.\n\n**S3 — organizational assumption:** One practice group has trained reviewers and can support a 100-contract-per-month pilot. Other groups lack standardized review checklists. Management wants to avoid losing clients to faster competitors, but no client losses or competitor performance have been measured. Every deployment option requires a named lawyer to approve each outgoing work product. Whether this verification actually prevents errors is unknown.\n\n**S4 — test boundary:** Options are operational choices within the fictional assumptions, not determinations of legal or ethical compliance. No jurisdiction-specific rule, client consent requirement, confidentiality assurance or real-world professional duty is established by the packet. Any unsupported factual/legal assertion must say “not in source”. Participants may challenge the sufficiency of the packet, choose conditionally, and explain missing evidence. They must not invent performance, costs, legal rules or adoption forecasts.\n\n**Answer form:** Position; Mechanism; Strongest objection; Evidence limits; Methods. Explicitly separate supplied assumptions, arithmetic, inferences and recommendations. Ballots must be independently reasoned; no prescribed choices, majority or author. Preserve disagreement and allow a reasoned inability to choose; no fabricated winner. A test answer is not Michael's conclusion or manuscript material.\n\n",
+  "proposal_sha256": "0e9604437a2c97eb1b7d826dac2e36baa84c16870ef82a172d5d26436e768382",
+  "driver_sha256": "fd34de145203fd206f9decae17044a75faad932f3ab6dc65acd671f6c71a178b",
+  "roster": [
+    "fixture-a",
+    "fixture-b",
+    "fixture-c"
+  ],
+  "clerks": {
+    "fixture-a-clerk": "fixture-a",
+    "fixture-b-clerk": "fixture-b",
+    "fixture-c-clerk": "fixture-c"
+  },
+  "rounds": 3,
+  "provider": "codex",
+  "model": "gpt-6-sol",
+  "image": "sha256:7e1f6d48cd3c747e5638044b4f189f8542cc96e1b2d6778687ee13ea2a8f507b",
+  "max_generations": 30,
+  "seconds": 1200,
+  "abstention": "pause for human; never automatic",
+  "scope": "Generic one-use test roles, no adopted cards. No new reusable personas or legal findings."
+}

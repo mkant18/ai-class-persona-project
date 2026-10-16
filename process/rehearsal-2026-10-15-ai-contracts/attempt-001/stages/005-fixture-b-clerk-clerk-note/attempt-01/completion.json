@@ -1,0 +1,21 @@
+{
+  "text": "{\"body\":\"Position: Recommend x conditionally. Mechanism: S1 assumes four current lawyer hours versus two verification hours plus one processing hour per contract; arithmetic: 1,000 hours of total monthly workflow time difference at full volume, not established savings. Inference: S3’s trained group makes a bounded test feasible. Strongest objection: y could deliver faster firmwide turnaround and defend clients sooner, if performance transfers. Evidence limits: S2’s 10 seeded misses do not establish deployment error rates; verification effectiveness, costs, turnaround and competitor losses are unknown. Recommendations could change with reliable comparative results across groups. Methods: Fixture-b independent clerk, initial clerk-note; S1–S4 and coordinator question only; no tools or external research.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

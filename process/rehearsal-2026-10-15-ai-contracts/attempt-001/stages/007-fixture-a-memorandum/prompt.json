@@ -1,0 +1,57 @@
+{
+  "label": "SYNTHETIC infrastructure fixture, not an adopted persona or Michael conclusion",
+  "question": "A fictional 100-lawyer corporate firm is choosing how to introduce AI-assisted review of routine commercial contracts. Should it run a 90-day pilot in one practice group (candidate x), or roll it out across all practice groups immediately with the same mandatory lawyer review (candidate y)? Choose one, explain the strongest case for the alternative, and identify what evidence would change the recommendation.",
+  "evidence": "All following conditions are invented assumptions for this exercise, not observed facts, legal authorities, predictions or claims about any product or firm.\n\n**S1 — workload and cost assumption:** The firm reviews 1,000 eligible contracts per month at an average of four lawyer hours each. A proposed AI workflow takes one hour of initial processing and two hours of mandatory lawyer verification per contract. No quality-adjusted benefit or actual cost saving has been established. Subscription and setup costs are unspecified.\n\n**S2 — performance assumption:** In an invented internal sample of 100 contracts, the system flagged 90 of 100 known material issues and missed 10. That measures recall for these seeded issues only; false positives, external validity and the fraction of AI misses subsequently caught by lawyers are unknown. Sample size alone does not establish a reliable deployment error rate.\n\n**S3 — organizational assumption:** One practice group has trained reviewers and can support a 100-contract-per-month pilot. Other groups lack standardized review checklists. Management wants to avoid losing clients to faster competitors, but no client losses or competitor performance have been measured. Every deployment option requires a named lawyer to approve each outgoing work product. Whether this verification actually prevents errors is unknown.\n\n**S4 — test boundary:** Options are operational choices within the fictional assumptions, not determinations of legal or ethical compliance. No jurisdiction-specific rule, client consent requirement, confidentiality assurance or real-world professional duty is established by the packet. Any unsupported factual/legal assertion must say “not in source”. Participants may challenge the sufficiency of the packet, choose conditionally, and explain missing evidence. They must not invent performance, costs, legal rules or adoption forecasts.\n\n**Answer form:** Position; Mechanism; Strongest objection; Evidence limits; Methods. Explicitly separate supplied assumptions, arithmetic, inferences and recommendations. Ballots must be independently reasoned; no prescribed choices, majority or author. Preserve disagreement and allow a reasoned inability to choose; no fabricated winner. A test answer is not Michael's conclusion or manuscript material.\n\n",
+  "actor": "fixture-a",
+  "role": "fixture justice",
+  "owner": "fixture-a",
+  "phase": "memorandum",
+  "round": 1,
+  "stage": "memorandum",
+  "visible": [
+    {
+      "id": 1,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "initial",
+      "round": 1,
+      "kind": "question",
+      "body": "A fictional 100-lawyer corporate firm is choosing how to introduce AI-assisted review of routine commercial contracts. Should it run a 90-day pilot in one practice group (candidate x), or roll it out across all practice groups immediately with the same mandatory lawyer review (candidate y)? Choose one, explain the strongest case for the alternative, and identify what evidence would change the recommendation."
+    },
+    {
+      "id": 2,
+      "actor": "fixture-a",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "Position: Recommend x, conditionally. Mechanism: Supplied S1 implies 4,000 current versus 3,000 proposed monthly hours, including processing; savings after costs and quality adjustment are unestablished. S3 supplies trained pilot reviewers, not standardized checklists elsewhere. Inference: a bounded pilot can test verification before expansion. Strongest objection: y could deliver speed across groups sooner (inference), addressing S3’s competitive concern. Evidence limits: S2’s seeded-issue recall is not deployment reliability; S4 establishes no compliance finding. Measured errors, lawyer catches, costs, and client outcomes could change my recommendation. Methods: fixture-a, initial; S1–S4 and question only; no tools or external research."
+    },
+    {
+      "id": 5,
+      "actor": "fixture-a-clerk",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "Position: Recommend x conditionally. Mechanism: Supplied S3 supports 100 contracts/month with trained reviewers; arithmetic: a 90-day pilot covers roughly 300 contracts, while S1 implies one fewer lawyer hour per contract if verification replaces existing review. Inference: x tests quality before expansion. Strongest objection: y could deliver faster service across groups and respond sooner to competitive pressure. Evidence limits: S2’s 90/100 seeded-issue recall does not establish deployment safety; costs, lawyer catch rates and competitor effects are unknown. Methods: Independent fixture-a clerk, initial clerk-note; S1–S4 and coordinator question only; no tools or external research."
+    },
+    {
+      "id": 8,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "phase",
+      "body": "memorandum"
+    }
+  ],
+  "assignment": "Assess own initial view and own clerk note. Explain any revision, strongest rival mechanism and what evidence would change your view. No required conclusion.",
+  "allow_abstention": false,
+  "output": "Single JSON object; body is at most 90 words, a string with Position, Mechanism, Strongest objection, Evidence limits, Methods. Only key: body.",
+  "exact_output_keys": [
+    "body"
+  ],
+  "output_limits": "Do not add actor, phase, round, tools, operation or other JSON keys. Put all Methods metadata inside the body string. No Markdown fences.",
+  "methods": "Name supplied S1, own fixture role, stage, visible inputs and limitations. No tools, peer messaging, files, archives or external research. Return complete artifact to trusted coordinator for exact Notion/GitBook filing. Never claim model self-report proves isolation."
+}

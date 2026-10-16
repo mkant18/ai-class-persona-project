@@ -1,0 +1,21 @@
+{
+  "text": "{\"body\":\"Position: State candidate y: immediate firmwide deployment with mandatory named-lawyer approval; this is not my vote. Mechanism: Supplied S1 implies 4,000 current lawyer-hours versus 2,000 verification hours plus 1,000 processing hours monthly; faster turnaround is an inference, not established savings. Strongest objection: S3 supplies trained reviewers only in one group; unstandardized reviews elsewhere could amplify errors. Evidence limits: S2 seeded recall cannot establish deployment quality; lawyer catches, costs and compliance are unknown. Recommendation: require representative cross-group evidence before endorsing y. Methods: fixture-b, argument candidate; visible S1–S4, question, initial posts, clerk notes and memoranda; no tools, peers, files or research; isolation unproven.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "text": "{\"body\":\"Position: Retain conditional x; no revision from my initial view or clerk note. Mechanism: Supplied S1 implies 4,000 current lawyer-hours monthly versus 2,000 verification hours; adding 1,000 AI-processing hours gives 3,000 total, not proven savings. S3 supplies trained pilot reviewers. Strongest objection: y could accelerate firmwide learning and competitive response despite unmeasured benefits. Evidence limits: S2 seeded recall does not establish deployed quality; costs and verification effectiveness remain unknown. Representative outcomes, turnaround and costs favoring y would change my recommendation. Methods: fixture-c, memorandum; visible question, S1–S4, initial view and clerk note only; no tools or external research.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

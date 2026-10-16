@@ -1,0 +1,225 @@
+{
+  "label": "SYNTHETIC infrastructure fixture, not an adopted persona or Michael conclusion",
+  "question": "A fictional 100-lawyer corporate firm is choosing how to introduce AI-assisted review of routine commercial contracts. Should it run a 90-day pilot in one practice group (candidate x), or roll it out across all practice groups immediately with the same mandatory lawyer review (candidate y)? Choose one, explain the strongest case for the alternative, and identify what evidence would change the recommendation.",
+  "evidence": "All following conditions are invented assumptions for this exercise, not observed facts, legal authorities, predictions or claims about any product or firm.\n\n**S1 — workload and cost assumption:** The firm reviews 1,000 eligible contracts per month at an average of four lawyer hours each. A proposed AI workflow takes one hour of initial processing and two hours of mandatory lawyer verification per contract. No quality-adjusted benefit or actual cost saving has been established. Subscription and setup costs are unspecified.\n\n**S2 — performance assumption:** In an invented internal sample of 100 contracts, the system flagged 90 of 100 known material issues and missed 10. That measures recall for these seeded issues only; false positives, external validity and the fraction of AI misses subsequently caught by lawyers are unknown. Sample size alone does not establish a reliable deployment error rate.\n\n**S3 — organizational assumption:** One practice group has trained reviewers and can support a 100-contract-per-month pilot. Other groups lack standardized review checklists. Management wants to avoid losing clients to faster competitors, but no client losses or competitor performance have been measured. Every deployment option requires a named lawyer to approve each outgoing work product. Whether this verification actually prevents errors is unknown.\n\n**S4 — test boundary:** Options are operational choices within the fictional assumptions, not determinations of legal or ethical compliance. No jurisdiction-specific rule, client consent requirement, confidentiality assurance or real-world professional duty is established by the packet. Any unsupported factual/legal assertion must say “not in source”. Participants may challenge the sufficiency of the packet, choose conditionally, and explain missing evidence. They must not invent performance, costs, legal rules or adoption forecasts.\n\n**Answer form:** Position; Mechanism; Strongest objection; Evidence limits; Methods. Explicitly separate supplied assumptions, arithmetic, inferences and recommendations. Ballots must be independently reasoned; no prescribed choices, majority or author. Preserve disagreement and allow a reasoned inability to choose; no fabricated winner. A test answer is not Michael's conclusion or manuscript material.\n\n",
+  "actor": "fixture-a",
+  "role": "fixture justice",
+  "owner": "fixture-a",
+  "phase": "argument",
+  "round": 3,
+  "stage": "argument",
+  "visible": [
+    {
+      "id": 1,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "initial",
+      "round": 1,
+      "kind": "question",
+      "body": "A fictional 100-lawyer corporate firm is choosing how to introduce AI-assisted review of routine commercial contracts. Should it run a 90-day pilot in one practice group (candidate x), or roll it out across all practice groups immediately with the same mandatory lawyer review (candidate y)? Choose one, explain the strongest case for the alternative, and identify what evidence would change the recommendation."
+    },
+    {
+      "id": 2,
+      "actor": "fixture-a",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "Position: Recommend x, conditionally. Mechanism: Supplied S1 implies 4,000 current versus 3,000 proposed monthly hours, including processing; savings after costs and quality adjustment are unestablished. S3 supplies trained pilot reviewers, not standardized checklists elsewhere. Inference: a bounded pilot can test verification before expansion. Strongest objection: y could deliver speed across groups sooner (inference), addressing S3’s competitive concern. Evidence limits: S2’s seeded-issue recall is not deployment reliability; S4 establishes no compliance finding. Measured errors, lawyer catches, costs, and client outcomes could change my recommendation. Methods: fixture-a, initial; S1–S4 and question only; no tools or external research."
+    },
+    {
+      "id": 3,
+      "actor": "fixture-b",
+      "channel": "fixture-b",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "Position: Recommend x, the 90-day pilot (inference/recommendation). Mechanism: S1 supplies four current lawyer hours versus two verification hours plus one processing hour; net savings are unestablished. S3 supplies trained pilot reviewers but no standardized checklists elsewhere. Strongest objection: y might deliver speed sooner against management’s competitive concern (inference); losses are unmeasured (S3). Evidence limits: S2’s seeded-issue recall does not establish deployment safety; verification effectiveness, costs and compliance are unknown (S1–S4). Comparable group-level error, time, cost and verification results could change my recommendation. Methods: fixture-b, initial; supplied S1–S4 and question only; no external research."
+    },
+    {
+      "id": 4,
+      "actor": "fixture-c",
+      "channel": "fixture-c",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "Position: Recommend x, a 90-day pilot (inference/recommendation). Mechanism: Supplied S1 implies 4,000 current lawyer-hours/month versus 2,000 verification hours; AI processing adds 1,000 hours, not necessarily lawyer-hours. S3 supplies trained pilot reviewers but not standardized checklists elsewhere. Strongest objection: y might deliver speed across groups sooner (inference); S3 reports competitive concern, not measured losses. Evidence limits: S2’s seeded-issue recall does not establish deployment accuracy; costs, lawyer catch rates and compliance are unknown (S1–S4). Comparable quality, time and cost data could change my choice. Methods: fixture-c, initial; S1–S4 and question only; no tools or external research."
+    },
+    {
+      "id": 5,
+      "actor": "fixture-a-clerk",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "Position: Recommend x conditionally. Mechanism: Supplied S3 supports 100 contracts/month with trained reviewers; arithmetic: a 90-day pilot covers roughly 300 contracts, while S1 implies one fewer lawyer hour per contract if verification replaces existing review. Inference: x tests quality before expansion. Strongest objection: y could deliver faster service across groups and respond sooner to competitive pressure. Evidence limits: S2’s 90/100 seeded-issue recall does not establish deployment safety; costs, lawyer catch rates and competitor effects are unknown. Methods: Independent fixture-a clerk, initial clerk-note; S1–S4 and coordinator question only; no tools or external research."
+    },
+    {
+      "id": 6,
+      "actor": "fixture-b-clerk",
+      "channel": "fixture-b",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "Position: Recommend x conditionally. Mechanism: S1 assumes four current lawyer hours versus two verification hours plus one processing hour per contract; arithmetic: 1,000 hours of total monthly workflow time difference at full volume, not established savings. Inference: S3’s trained group makes a bounded test feasible. Strongest objection: y could deliver faster firmwide turnaround and defend clients sooner, if performance transfers. Evidence limits: S2’s 10 seeded misses do not establish deployment error rates; verification effectiveness, costs, turnaround and competitor losses are unknown. Recommendations could change with reliable comparative results across groups. Methods: Fixture-b independent clerk, initial clerk-note; S1–S4 and coordinator question only; no tools or external research."
+    },
+    {
+      "id": 7,
+      "actor": "fixture-c-clerk",
+      "channel": "fixture-c",
+      "phase": "initial",
+      "round": 1,
+      "kind": "clerk-note",
+      "body": "Position: Recommend x conditionally; y’s strongest case is faster firmwide learning and response to perceived competitive pressure (inference, S3). Mechanism: S1 arithmetic: 4,000 current versus 3,000 proposed hours monthly at full volume, before unspecified costs or quality effects; x tests the workflow with trained reviewers (S3). Strongest objection: x delays potential benefits elsewhere. Evidence limits: S2’s 90/100 seeded-issue recall cannot establish deployment safety; verification effectiveness and savings remain unknown. Recommend y if representative testing establishes acceptable outcomes and costs. Methods: fixture-c clerk, initial clerk-note; supplied S1–S4 and coordinator question only; no tools or external research."
+    },
+    {
+      "id": 8,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "phase",
+      "body": "memorandum"
+    },
+    {
+      "id": 9,
+      "actor": "fixture-a",
+      "channel": "fixture-a",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "memorandum",
+      "body": "Position: Retain conditional x after reviewing my initial view and clerk note. Mechanism: Supplied S3 gives x trained reviewers; arithmetic from S1 suggests one fewer lawyer hour per contract, not established net savings. Inference: x tests verification where review is organized. Strongest objection: y might improve turnaround across groups sooner, limiting possible competitive losses. Evidence limits: S2 cannot establish deployment reliability; measured lawyer catches, errors, total costs, and client outcomes could favor y. Recommendation remains conditional. Methods: fixture-a, memorandum; visible question, S1–S4, own initial and clerk note; no tools, peers, files or external research; isolation unproven."
+    },
+    {
+      "id": 10,
+      "actor": "fixture-b",
+      "channel": "fixture-b",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "memorandum",
+      "body": "Position: Retain conditional recommendation x; my initial view and clerk note align, so no revision. Mechanism: Supplied S1 implies four current lawyer hours versus three workflow hours per contract; arithmetic is not established savings. S3 supports a bounded pilot with trained reviewers. Strongest objection: y might improve firmwide turnaround sooner, if performance transfers. Evidence limits: S2 cannot establish deployment errors; verification effectiveness, costs and competitive losses remain unknown. Comparable cross-group quality, turnaround and cost results could favor y. Methods: fixture-b, memorandum; visible question, S1–S4, own initial and clerk note; no tools or external research."
+    },
+    {
+      "id": 11,
+      "actor": "fixture-c",
+      "channel": "fixture-c",
+      "phase": "memorandum",
+      "round": 1,
+      "kind": "memorandum",
+      "body": "Position: Retain conditional x; no revision from my initial view or clerk note. Mechanism: Supplied S1 implies 4,000 current lawyer-hours monthly versus 2,000 verification hours; adding 1,000 AI-processing hours gives 3,000 total, not proven savings. S3 supplies trained pilot reviewers. Strongest objection: y could accelerate firmwide learning and competitive response despite unmeasured benefits. Evidence limits: S2 seeded recall does not establish deployed quality; costs and verification effectiveness remain unknown. Representative outcomes, turnaround and costs favoring y would change my recommendation. Methods: fixture-c, memorandum; visible question, S1–S4, initial view and clerk note only; no tools or external research."
+    },
+    {
+      "id": 12,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "phase",
+      "body": "argument"
+    },
+    {
+      "id": 13,
+      "actor": "fixture-a",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "candidate",
+      "body": {
+        "id": "x",
+        "answer": "Position: State frozen x: a 90-day pilot in one trained practice group, with mandatory named-lawyer approval; recommendation conditional. Mechanism: Supplied S3 supports 100 contracts monthly; S1 arithmetic suggests one fewer lawyer hour per contract, not proven savings. Inference: bounded testing limits exposure. Strongest objection: y might improve firmwide turnaround sooner. Evidence limits: S2 seeded recall cannot establish deployment reliability; costs, verification catches and compliance remain unknown. Representative cross-group quality, turnaround and cost results could favor y. Methods: fixture-a, candidate argument; visible question, S1–S4 and prior entries; no tools, peers, files or external research; isolation unproven."
+      }
+    },
+    {
+      "id": 14,
+      "actor": "fixture-b",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "candidate",
+      "body": {
+        "id": "y",
+        "answer": "Position: State candidate y: immediate firmwide deployment with mandatory named-lawyer approval; this is not my vote. Mechanism: Supplied S1 implies 4,000 current lawyer-hours versus 2,000 verification hours plus 1,000 processing hours monthly; faster turnaround is an inference, not established savings. Strongest objection: S3 supplies trained reviewers only in one group; unstandardized reviews elsewhere could amplify errors. Evidence limits: S2 seeded recall cannot establish deployment quality; lawyer catches, costs and compliance are unknown. Recommendation: require representative cross-group evidence before endorsing y. Methods: fixture-b, argument candidate; visible S1–S4, question, initial posts, clerk notes and memoranda; no tools, peers, files or research; isolation unproven."
+      }
+    },
+    {
+      "id": 15,
+      "actor": "fixture-a",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "argument",
+      "body": "Position: Recommend x conditionally, independently; prior #2, #9, #13 state my x view, not peer agreement. Mechanism: Supplied S3 provides trained pilot reviewers; S1 arithmetic gives four current lawyer hours versus two verification hours plus one processing hour per contract. Inference: x tests quality before wider exposure, not proven savings. Strongest objection: y may improve firmwide turnaround sooner (inference). Evidence limits: S2 misses and unknown lawyer catches, costs, and S4 compliance boundary; representative cross-group results could favor y. Methods: fixture-a, argument opening; visible #1–#13 and S1–S4; no tools or external research."
+    },
+    {
+      "id": 16,
+      "actor": "fixture-b",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "argument",
+      "body": "Position: Independently favor x, conditionally; prior fixture-b views are IDs 3 and 10, while ID 14 states y’s case, not my vote. Mechanism: Supplied S3 supports trained pilot reviewers; S1 arithmetic gives four current lawyer hours versus two verification hours plus one processing hour, not proven savings. Strongest objection: y might accelerate firmwide turnaround (inference). Evidence limits: S2 cannot establish deployment accuracy; S4 establishes no compliance conclusion. Representative cross-group quality, verification, cost and turnaround results could change my recommendation. Methods: fixture-b, argument opening; visible IDs 1–14 and S1–S4; no tools, peer messaging, files or research; isolation unproven."
+    },
+    {
+      "id": 17,
+      "actor": "fixture-c",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 1,
+      "kind": "argument",
+      "body": "Position: Recommend x conditionally, independently; my prior views are IDs 4, 7, 11. Mechanism: Supplied S1 yields 4,000 current lawyer-hours versus 2,000 verification hours monthly; adding 1,000 processing hours yields 3,000 workflow hours, not proven savings. S3 supplies trained pilot reviewers. Strongest objection: y might improve firmwide turnaround sooner. Evidence limits: S2’s seeded recall cannot establish deployed quality; S4 establishes no compliance conclusion. Representative errors, lawyer catches, costs and turnaround could favor y. Methods: fixture-c, argument round 1; visible IDs 1–12 and S1–S4; no tools, messaging or research; isolation unproven."
+    },
+    {
+      "id": 18,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 2,
+      "kind": "phase",
+      "body": "argument"
+    },
+    {
+      "id": 19,
+      "actor": "fixture-a",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 2,
+      "kind": "argument",
+      "body": "Position: Independently retain conditional x (pilot). Mechanism: Supplied S3 provides trained pilot reviewers; S1 arithmetic is four current lawyer hours versus two verification hours plus one processing hour per contract, not proven savings. Inference: x permits bounded testing. Strongest objection: y could improve firmwide turnaround sooner, as argued in #14; rebuttal: S3 lacks other groups’ checklists, and speed is unmeasured (#15–#17). Evidence limits: S2 cannot establish deployed reliability; S4 establishes no compliance conclusion. Representative cross-group quality, catches, costs and turnaround could favor y. Methods: fixture-a, argument round 2; visible #1–#18, S1–S4; no tools or research."
+    },
+    {
+      "id": 20,
+      "actor": "fixture-b",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 2,
+      "kind": "argument",
+      "body": "Position: Independently retain conditional x; #16 is my vote, while #14 presents y, not endorsement. Mechanism: Supplied S3 supports a trained 100-contract/month pilot; S1 arithmetic is four current lawyer hours versus two verification plus one processing hour, not proven savings. Inference: test before wider exposure. Strongest objection: y could improve firmwide turnaround sooner (#14–#17); rebuttal: S3 lacks other groups’ checklists, and speed is unmeasured. Evidence limits: S2 cannot establish deployed accuracy; S4 establishes no compliance conclusion. Cross-group quality, catches, costs and turnaround could change my recommendation. Methods: fixture-b, argument round 2; visible #1–#18, S1–S4; no tools, messaging, files or research; isolation unproven."
+    },
+    {
+      "id": 21,
+      "actor": "fixture-c",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 2,
+      "kind": "argument",
+      "body": "Position: Independently retain conditional x (#17). Mechanism: Supplied S3 provides trained pilot reviewers; S1 arithmetic gives 4,000 current lawyer-hours versus 2,000 verification plus 1,000 processing hours monthly, not established savings. Strongest objection: y (#14) could improve firmwide turnaround sooner, addressing S3’s competitive concern; mandatory approval might catch errors, but effectiveness is unknown. Rebuttal: absent checklists outside the pilot (S3), that possibility does not justify immediate expansion. Evidence limits: S2 seeded recall and S4 establish neither deployment reliability nor compliance; representative catches, quality, costs and turnaround could change my choice. Methods: fixture-c, argument round 2; visible #1–#18, S1–S4; no tools or research; isolation unproven."
+    },
+    {
+      "id": 22,
+      "actor": "coordinator",
+      "channel": "MAIN_Chamber",
+      "phase": "argument",
+      "round": 3,
+      "kind": "phase",
+      "body": "argument"
+    }
+  ],
+  "assignment": "Simultaneous round 3: concessions, remaining disagreement and decision-changing evidence. Cite released prior message IDs and S1-S4. No new facts. Choose independently; no required result. Do not claim peer agreement beyond released statements.",
+  "allow_abstention": false,
+  "output": "Single JSON object; body is at most 90 words, a string with Position, Mechanism, Strongest objection, Evidence limits, Methods. Only key: body.",
+  "exact_output_keys": [
+    "body"
+  ],
+  "output_limits": "Do not add actor, phase, round, tools, operation or other JSON keys. Put all Methods metadata inside the body string. No Markdown fences.",
+  "methods": "Name supplied S1, own fixture role, stage, visible inputs and limitations. No tools, peer messaging, files, archives or external research. Return complete artifact to trusted coordinator for exact Notion/GitBook filing. Never claim model self-report proves isolation."
+}

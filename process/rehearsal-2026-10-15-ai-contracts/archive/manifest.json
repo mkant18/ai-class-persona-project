@@ -1,0 +1,493 @@
+{
+  "format": "tar.gz/base64",
+  "files": {
+    "process/rehearsal-2026-10-15-ai-contracts.md": {
+      "sha256": "f860e342eb24304f28f164e41199e53b63f48e2bf707eb63d12bc6e7bf4b2978",
+      "size": 6969
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/approved-packet.md": {
+      "sha256": "0e9604437a2c97eb1b7d826dac2e36baa84c16870ef82a172d5d26436e768382",
+      "size": 5635
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/forum/events.json": {
+      "sha256": "20b849e83b1f44cf5c7adb3b9ca82a63a3c098c3131eb4ce79d172507915d90e",
+      "size": 29294
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/forum/README.md": {
+      "sha256": "7cf34ecfc4f07474f9bbfd7c462dccb745c4106bd7b2947a80395bac87ef1f2e",
+      "size": 29562
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/result.json": {
+      "sha256": "783f9b0965b742f6e57dc0fd046f527224c457ff03d75ba01852d69c10f26ea6",
+      "size": 4012
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-a/completion.json": {
+      "sha256": "b3a194e35be92b3e09e342e4717cacf7d9ffac60d196b8151fb7ab91de1007fc",
+      "size": 1266
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-a/parsed.json": {
+      "sha256": "6bd4fd7a88d4412112e9f1564d2c547f02aace60a4527b9ffa1dbec4086fd146",
+      "size": 741
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-a/prompt.json": {
+      "sha256": "dfafc74f4901330d59afe8fc39c94414b910c6a520e56d769f104123d7ffd1c1",
+      "size": 23861
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-b/completion.json": {
+      "sha256": "3a30e580922951a4a19b18897ffd5bc6f6a74f0963bea6d7f4d08de78ddb180e",
+      "size": 1274
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-b/parsed.json": {
+      "sha256": "780004a154c189df0c7bc931152af7ff6440aac1f9f3bb63ab19a65336b1b71a",
+      "size": 749
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-b/prompt.json": {
+      "sha256": "ca1c1a6efad9bcb80d861eca76f3d865436e811e69b5ab545aaa970fea8be936",
+      "size": 23861
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-c/completion.json": {
+      "sha256": "12ac3cc948e4475567ec2c0a16fbafdd6f26dd7d95c877fb5071065a05f0de14",
+      "size": 1250
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-c/parsed.json": {
+      "sha256": "76ea0d27f3d6ca1462a756933c53599ade707e54201a1194b6d42461c7b89185",
+      "size": 725
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/sealed-ballots/fixture-c/prompt.json": {
+      "sha256": "e35bc9f7ecc827b42e6e59445aca5ad6428be6e3d00e253e7eaba14b816773f0",
+      "size": 23861
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/001-fixture-a-initial/accepted.json": {
+      "sha256": "f202254d5bc38634c71b78e7c05c4231a85152e6d59ca95e5b21704dffaf8a8c",
+      "size": 2006
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/001-fixture-a-initial/attempt-01/completion.json": {
+      "sha256": "39bafab85d7ff20f3b6eb39dc9cea21f8b18355058f2447b8f09d9229ee8e247",
+      "size": 1296
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/001-fixture-a-initial/attempt-01/dispatch.json": {
+      "sha256": "f10fc7075b347d40f7557c6c7d135c25aeef2898def02993ebd39a21736b2f85",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/001-fixture-a-initial/prompt.json": {
+      "sha256": "4fa22e1c90431e0192f17b00ca45135ee10d20e7ebf50429839119d9a6fc7b10",
+      "size": 4501
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/002-fixture-b-initial/accepted.json": {
+      "sha256": "73c651911830e7366efa5d2c298ac0ebc79309ddc00e4145b10f9d888850a893",
+      "size": 2006
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/002-fixture-b-initial/attempt-01/completion.json": {
+      "sha256": "4a13239d6905add2964f8699b4b1a97c4eaa6446c03b42b69827cabcfa5d339f",
+      "size": 1296
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/002-fixture-b-initial/attempt-01/dispatch.json": {
+      "sha256": "82c1c23767311ee8b8c9a6e914d533325425f92a94e57619397470bdb51f2142",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/002-fixture-b-initial/prompt.json": {
+      "sha256": "09d955ac0f140438fdc4ecdd701570b2f4f5e5d816fe87eda03f66dfaa95cd1a",
+      "size": 4501
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/003-fixture-c-initial/accepted.json": {
+      "sha256": "8981612b0fb0758a46fd68e40ecdd3981545cb12cee3bf2da7d8de3cdd338da2",
+      "size": 1983
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/003-fixture-c-initial/attempt-01/completion.json": {
+      "sha256": "d83d7816726920cc0da2e4cae567e3bfb6d2e4cc087e66f793caeedd403c56c7",
+      "size": 1273
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/003-fixture-c-initial/attempt-01/dispatch.json": {
+      "sha256": "1e40a73a5e9da7ab044737b1cd9c081e91f94d584f4411bf6f412988df61f98e",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/003-fixture-c-initial/prompt.json": {
+      "sha256": "0c4878594291f572081134bd9e033e34a74c9982fd259d189dab9d75b25e93f6",
+      "size": 4501
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/004-fixture-a-clerk-clerk-note/accepted.json": {
+      "sha256": "5536084bfab4d772411d0f1c0f3159e4349ca22d64f1bdd16180fb421914ee3a",
+      "size": 1958
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/004-fixture-a-clerk-clerk-note/attempt-01/completion.json": {
+      "sha256": "73b49285c926ebd1eb4ce93b470cf96cc590d507f668084dca24f678530c23c6",
+      "size": 1239
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/004-fixture-a-clerk-clerk-note/attempt-01/dispatch.json": {
+      "sha256": "6993d7852266527943eedc5d66c207640487a175f82a253a2dd0e0635f503381",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/004-fixture-a-clerk-clerk-note/prompt.json": {
+      "sha256": "803abd15a7b9ce99dc3aedba309742653c38aeb51219cba5794ada3522acc78f",
+      "size": 4486
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/005-fixture-b-clerk-clerk-note/accepted.json": {
+      "sha256": "81bc5fb5f762ba8d64d51dbf31a8f65043c6b994f406b7688e4be483a2895f0c",
+      "size": 2070
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/005-fixture-b-clerk-clerk-note/attempt-01/completion.json": {
+      "sha256": "7da86240c2f901766e3b6f3f5a85a455e2079c07e439ace02ec7f750a7eba48b",
+      "size": 1351
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/005-fixture-b-clerk-clerk-note/attempt-01/dispatch.json": {
+      "sha256": "63c3ecb7c19d1614d0752b59bbce81bccc78374522be3a7a4386f004bd4bd541",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/005-fixture-b-clerk-clerk-note/prompt.json": {
+      "sha256": "387235f55e86bc0118bc22793bebfe7d02556a2cf1fdce27610a5ab6528512f0",
+      "size": 4486
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/006-fixture-c-clerk-clerk-note/accepted.json": {
+      "sha256": "0eb046fe5f389aac2f771f8ae6654e8a326bb8430a003a916e72e4b1d7be02ce",
+      "size": 2005
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/006-fixture-c-clerk-clerk-note/attempt-01/completion.json": {
+      "sha256": "3e2bee8c6f101ac22dea6864ad778160486116f3a296d58856f880912f1f92d1",
+      "size": 1286
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/006-fixture-c-clerk-clerk-note/attempt-01/dispatch.json": {
+      "sha256": "89cc7766c7f69637942ca25d040504eeab355c1f6510f0fea4548889c67b076f",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/006-fixture-c-clerk-clerk-note/prompt.json": {
+      "sha256": "431c344b4e31f3a237d328e2751b13b2bf64d4c480ce95d958cfd4b9fe3f2aeb",
+      "size": 4486
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/007-fixture-a-memorandum/accepted.json": {
+      "sha256": "081ad812921657b105332946773d4cee9dcb8ebd72aa2e68c9f815e5753ed790",
+      "size": 1976
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/007-fixture-a-memorandum/attempt-01/completion.json": {
+      "sha256": "9f325f41f643e7a24be5c8c4f7dc78b7df3159a49b25144ee77f3e0c705e2fbc",
+      "size": 1260
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/007-fixture-a-memorandum/attempt-01/dispatch.json": {
+      "sha256": "5c131c3ac1bb4f6d9f10538a04acf3cd0bb948be5ce581940fe321b52a535c45",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/007-fixture-a-memorandum/prompt.json": {
+      "sha256": "ddda02bf70a1254c64c911f97236ee91267643c033ae40cc5fb983d6b3a6a5ec",
+      "size": 6473
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/008-fixture-b-memorandum/accepted.json": {
+      "sha256": "825d986f659f065cba217e9e346ee884141047709e5c15dcbf341de8c0876a72",
+      "size": 1962
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/008-fixture-b-memorandum/attempt-01/completion.json": {
+      "sha256": "049b2fa0d5bbfbc17a23b340432f6bb78d2062fa0de8c1cec714ac2f640631e7",
+      "size": 1245
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/008-fixture-b-memorandum/attempt-01/dispatch.json": {
+      "sha256": "c81e8a24ff1e24206706c0b201addb3874cf8e61f69602359c6d4a803f4ac2fe",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/008-fixture-b-memorandum/prompt.json": {
+      "sha256": "dbf439f2ecf91eac81e6d58be930cc96c23e177ba8e1568e4745a0c2db9ca7c8",
+      "size": 6585
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/009-fixture-c-memorandum/accepted.json": {
+      "sha256": "a47f54b6ecf96754fe3b87fa2f0a03c86200fec212ef1d238d47bd83436071ec",
+      "size": 1995
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/009-fixture-c-memorandum/attempt-01/completion.json": {
+      "sha256": "f9fdc6e24a978549be11d9d91de5e80b2e6fb417d7ffed8761cab28f3696fdf6",
+      "size": 1278
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/009-fixture-c-memorandum/attempt-01/dispatch.json": {
+      "sha256": "b79be47630c40d7e3b4dc4eeeeb79e08e39abbee31ea6382f2f7949becb20faf",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/009-fixture-c-memorandum/prompt.json": {
+      "sha256": "793e99f41c6b262fe1b65a1d76ef2da276e7c37a201f7bb114629566e0e98a63",
+      "size": 6497
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/010-fixture-a-candidate/accepted.json": {
+      "sha256": "bbfa59cf2dee7164730216480365122ac3f61c0f6810f4aa74c118d90318473b",
+      "size": 1975
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/010-fixture-a-candidate/attempt-01/completion.json": {
+      "sha256": "f9adf30c4a1025b0a3c8707f49c8a869f6ecc4baec5ec513a2ee3b06f95f60d8",
+      "size": 1285
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/010-fixture-a-candidate/attempt-01/dispatch.json": {
+      "sha256": "5df1294819f58894e9e07db953986dc72d186601fcf42e128fdd262c659edce2",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/010-fixture-a-candidate/prompt.json": {
+      "sha256": "ea146464c15c3b40f181db9e2a5b9485d90b5f5b337980a86a42d80b7e3ed6d9",
+      "size": 13159
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/011-fixture-b-candidate/accepted.json": {
+      "sha256": "80d2f74982f2cfe951e54717b068b568b65c521b5abc7bb731fe8fd5ff805ee6",
+      "size": 2027
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/011-fixture-b-candidate/attempt-01/completion.json": {
+      "sha256": "2d1891af30f8ff8deffb9278d9398b9d32c60d982f0a92a490b82663b165763d",
+      "size": 1337
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/011-fixture-b-candidate/attempt-01/dispatch.json": {
+      "sha256": "99d6a28d753fad9ce4236496ab60de0798c87c80b6a12799bad25bf3e88c0f8b",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/011-fixture-b-candidate/prompt.json": {
+      "sha256": "6fe453d10181cea3ef82f4637ca2bdfcb39a97818e2d59a6b4f4a7cae6e6b333",
+      "size": 13153
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/012-fixture-a-argument/accepted.json": {
+      "sha256": "d810ef427e70b4bb2131a6c26e1969f0df84356b54ce1236564b4c68403be471",
+      "size": 1920
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/012-fixture-a-argument/attempt-01/completion.json": {
+      "sha256": "167c7b699adbeb637cdb17d3a2ba4b52bfc34af974ad67a1bbe57914f160343e",
+      "size": 1204
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/012-fixture-a-argument/attempt-01/dispatch.json": {
+      "sha256": "e3da9604197ffe0b19a3c4ab967b781b9af0138e18273c120289316aa016dd6d",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/012-fixture-a-argument/prompt.json": {
+      "sha256": "dcc56f3741220a296fffc9acea76fc5111fb84b4efaca1f38dc15945c0396321",
+      "size": 14097
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/013-fixture-b-argument/accepted.json": {
+      "sha256": "03e4bdec3f1d28449466e10b15f081c3bb50c707b3700aba70298bed2d9acad2",
+      "size": 1985
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/013-fixture-b-argument/attempt-01/completion.json": {
+      "sha256": "9fe122ed95a9843c8feb75c532ceb0791d544ed8c7306bf661343b1c75485625",
+      "size": 1269
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/013-fixture-b-argument/attempt-01/dispatch.json": {
+      "sha256": "2b793f63ec401e17a5833f63ada2b69d993d0ca5985b6b5bb67ae699132ec3ce",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/013-fixture-b-argument/prompt.json": {
+      "sha256": "67202a49161069537e05351ebffbf1b23ee36c02bcb91d575d519d3ed0611800",
+      "size": 14149
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/014-fixture-c-argument/accepted.json": {
+      "sha256": "b8c401ede3788b6c92c3126b397bef198af2be66b678640fec1b9ea2ec14cd3c",
+      "size": 1933
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/014-fixture-c-argument/attempt-01/completion.json": {
+      "sha256": "4565ed7216956cc82d2ae595f23124e9ce9775cd461be747986912c563ef706c",
+      "size": 1217
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/014-fixture-c-argument/attempt-01/dispatch.json": {
+      "sha256": "26b31214ff5ca5c106c363b14e0f3f944b99eac4c613332ac4e5d54663b39ca8",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/014-fixture-c-argument/prompt.json": {
+      "sha256": "c866bf9c82f3b3ec7b374f9cf4c92638221cc4e7184ea41c6dba773ed88ae180",
+      "size": 13128
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/015-fixture-a-argument/accepted.json": {
+      "sha256": "9c03bbc84a3b02515c87d748c856b96eb89513a411487cafd913204b6ade6f93",
+      "size": 1973
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/015-fixture-a-argument/attempt-01/completion.json": {
+      "sha256": "551125bec10060791c4af93d6b0d74a7e96a71a2ae0760e8d915b310adaad96a",
+      "size": 1257
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/015-fixture-a-argument/attempt-01/dispatch.json": {
+      "sha256": "6ba57dc38274a2643c512e76919f14ce053164f4eec1641aa4af3f82d79e8b43",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/015-fixture-a-argument/prompt.json": {
+      "sha256": "f230d07679832261c5cff6eeb01b39be0d2878c294c79ca57af57b50b3f34c3d",
+      "size": 17925
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/016-fixture-b-argument/accepted.json": {
+      "sha256": "23626363a714aeac3ccb6d74a143d785b543b910b2950f210f22a50d0f2039c8",
+      "size": 2032
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/016-fixture-b-argument/attempt-01/completion.json": {
+      "sha256": "b70504ddb1ac1010e1d6d135e5e0a79d8602f62be25f12a78f964bdcc9bcf44e",
+      "size": 1316
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/016-fixture-b-argument/attempt-01/dispatch.json": {
+      "sha256": "ca8bae3be35b77aab8f303d97f6f1b394d7a0bdb07c6bdd535e1705b338d00d3",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/016-fixture-b-argument/prompt.json": {
+      "sha256": "337f1b79a15826ee05844f77d2f47ba2cad3912c3437446c7d320ed8551a3df4",
+      "size": 17925
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/017-fixture-c-argument/accepted.json": {
+      "sha256": "ad0c106d89fdd7357d8e2b56cef47a2e2a060952cbf6604bc449a895e14b583e",
+      "size": 2070
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/017-fixture-c-argument/attempt-01/completion.json": {
+      "sha256": "a337146fbaee9f06306173bf8786a6cdc35db1265dbe2ba72156cdddf124431b",
+      "size": 1354
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/017-fixture-c-argument/attempt-01/dispatch.json": {
+      "sha256": "70e612505e280259dd5921932ffbdc8ad06d853ecb8cb0e26558c30fa446ae76",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/017-fixture-c-argument/prompt.json": {
+      "sha256": "3c3d144cb6a345f026fb6480d138bc883a13cce2c6b384b394cb810d589399c7",
+      "size": 17925
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/018-fixture-a-argument/accepted.json": {
+      "sha256": "22364a37ad9f2da8864eab66449952383bb60180d6a01bb4d67717d218b6d4aa",
+      "size": 1970
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/018-fixture-a-argument/attempt-01/completion.json": {
+      "sha256": "5ea8b5eb62f65e1108412b5bb1a54e275637c26011184a89e26153e35c77b26d",
+      "size": 1254
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/018-fixture-a-argument/attempt-01/dispatch.json": {
+      "sha256": "dfa31730bef7006a0686863456c692fccaa2da596112017b635fb63029e56f0c",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/018-fixture-a-argument/prompt.json": {
+      "sha256": "e7a4d42763ad5407ad1aa90010d8ff048cb3bf2268ee515c0327da2c5bbc97b3",
+      "size": 20971
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/019-fixture-b-argument/accepted.json": {
+      "sha256": "fb83217200e7668db96f847d89740d8664af81d31d2e47d4fbe0e422c54029f7",
+      "size": 2020
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/019-fixture-b-argument/attempt-01/completion.json": {
+      "sha256": "da573de9a870c97fd5f0feb3e269421312117503b320115c2c581903afc1a4f1",
+      "size": 1304
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/019-fixture-b-argument/attempt-01/dispatch.json": {
+      "sha256": "9fb833dced8b43f875917d7eacadf64e283e596353183b03df7a517337816b67",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/019-fixture-b-argument/prompt.json": {
+      "sha256": "435b157e525642eaf7a7e738cfa1101d2e85516f37f34b93b8a4db2d3255744a",
+      "size": 20971
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/020-fixture-c-argument/accepted.json": {
+      "sha256": "7be3735e1b39ddca48380e4ef9c13a6d7e5fc13f45c47b54950a716a05629a21",
+      "size": 2055
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/020-fixture-c-argument/attempt-01/completion.json": {
+      "sha256": "83c8ed6b3e30af9a61fe805ee4a919ae68501d7ebaa22683477d6fc02ccc4ce4",
+      "size": 1339
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/020-fixture-c-argument/attempt-01/dispatch.json": {
+      "sha256": "509720a22523c9752aab64da8f03da7e2b9fb9f26e55546b9a6d7eff2191f4e3",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/020-fixture-c-argument/prompt.json": {
+      "sha256": "488747d19d12bd1115e11197be115572e2ed918105f6f0415c010efd946eb544",
+      "size": 20971
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/021-fixture-a-winning/accepted.json": {
+      "sha256": "4941de129ed8b9dd667160c17b972e2c1aa60e828ace67a48f1f97375778b208",
+      "size": 1923
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/021-fixture-a-winning/attempt-01/completion.json": {
+      "sha256": "2450c5ad325507b4c997509769eb9dfcdeb066d8f740e1c57e7c602e4247c2e9",
+      "size": 1238
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/021-fixture-a-winning/attempt-01/dispatch.json": {
+      "sha256": "8dd4e2eaf88f4341f938d61ca5686c8ec5f13f94888a959194f6b77f0086eb52",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/021-fixture-a-winning/prompt.json": {
+      "sha256": "65666b5a1d1eba81a12f0a8f3ea53550842f78fa3b6a0b39a0c41abbe859fb86",
+      "size": 27736
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/022-fixture-b-concurrence/accepted.json": {
+      "sha256": "6f8f92a09d903fcc42b57ee1b907da4e1a0e13d966a0a2466adf60bef449dbde",
+      "size": 1917
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/022-fixture-b-concurrence/attempt-01/completion.json": {
+      "sha256": "a03da39349a5f6e8e184cf62469d30cfb207154898465636e1da571c9ae68897",
+      "size": 1228
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/022-fixture-b-concurrence/attempt-01/dispatch.json": {
+      "sha256": "6d0d3ed15e8ec1a0a49fb3a09d0c1ba84fce4a51a7a33da896fa8e8e37ca7a22",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/022-fixture-b-concurrence/prompt.json": {
+      "sha256": "9430d590582665f07d3eb1c49d617093dc73082329fd1472144ce5699afc9349",
+      "size": 28640
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/023-fixture-c-concurrence/accepted.json": {
+      "sha256": "706b30cd906d61d8ada0b175afe3f472a3041c8f72b3a30b7b8e5b0045d63bc6",
+      "size": 1954
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/023-fixture-c-concurrence/attempt-01/completion.json": {
+      "sha256": "ac94796156f9e98181c870d587b7bc1f68b0ea593d6e2d2cd5a06702c1b31a1f",
+      "size": 1265
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/023-fixture-c-concurrence/attempt-01/dispatch.json": {
+      "sha256": "d65e239de9a85235e23d27ce2beeaa6714a0207050abe07eda7466b9fccac8f1",
+      "size": 137
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/stages/023-fixture-c-concurrence/prompt.json": {
+      "sha256": "55b83df80d3ca4ae6a62ce41c4926bbee9dd8c0a0efae2a7f712abb13d6104fc",
+      "size": 29532
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/store/config.json": {
+      "sha256": "6191224403ed74b47540f6f41d22b391fd776437a1e17aa50106c04ac01e0399",
+      "size": 668
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/store/operations.jsonl": {
+      "sha256": "9efaf3511d3ec9acb4994eada729f2ce7744a25155c9289298a8e09632f01d42",
+      "size": 297085
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/store/runtime.lock": {
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "size": 1
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/attempt-001/store/sessions.jsonl": {
+      "sha256": "24e898bff83a819d856a534412313b6f62f3cb97db60609cc26c8d00a2cdde2a",
+      "size": 3683
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/authorization.txt": {
+      "sha256": "e02e79f5982c007d4ffa1657f76adf1d3ab3d526dc713ee57b37a3c7ea866daf",
+      "size": 215
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/build.json": {
+      "sha256": "198b5a6fc9b80f4e02a246ec0a8f6c1c94b68ba0e125ec9e88ebc076e4d08ac6",
+      "size": 92
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/check-result.json": {
+      "sha256": "327e03d8b9536db5f57b4ea1e9ddcfd0a5ef1934245cf15dcdd8b45e159b3498",
+      "size": 3320
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/check.py": {
+      "sha256": "d19c2f411abf2ef436bf83cdbcd37d31cc9860277b7914ca77f261c9bb7b4aa2",
+      "size": 2606
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/console.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/exit-code.txt": {
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size": 3
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/manifest.json": {
+      "sha256": "d15ce7a5e99485d9d2a4cb0078123eb35eb86d60f737d4dfb3a94f8cdebf3c33",
+      "size": 3592
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/recover.json": {
+      "sha256": "5f5848142953ea3d3b4fa35d55d13e848c8f22872e50ff43b9e6cc36c4330139",
+      "size": 222
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/result.md": {
+      "sha256": "1a32f63888ba083c587fbb9e4da37e684d0d1a656812334dbf0c720d89f052bd",
+      "size": 5815
+    },
+    "process/rehearsal-2026-10-15-ai-contracts/run.py": {
+      "sha256": "fd34de145203fd206f9decae17044a75faad932f3ab6dc65acd671f6c71a178b",
+      "size": 8347
+    }
+  },
+  "gzipSha256": "79efe47a72f19d6f305c0d40b11fd57a60c3d8b9fb212106c5a15102b2279c1f",
+  "parts": [
+    "part-001.txt",
+    "part-002.txt",
+    "part-003.txt",
+    "part-004.txt",
+    "part-005.txt"
+  ]
+}

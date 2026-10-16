@@ -1,0 +1,21 @@
+{
+  "text": "{\"body\":\"Position: Retain conditional recommendation x; my initial view and clerk note align, so no revision. Mechanism: Supplied S1 implies four current lawyer hours versus three workflow hours per contract; arithmetic is not established savings. S3 supports a bounded pilot with trained reviewers. Strongest objection: y might improve firmwide turnaround sooner, if performance transfers. Evidence limits: S2 cannot establish deployment errors; verification effectiveness, costs and competitive losses remain unknown. Comparable cross-group quality, turnaround and cost results could favor y. Methods: fixture-b, memorandum; visible question, S1–S4, own initial and clerk note; no tools or external research.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

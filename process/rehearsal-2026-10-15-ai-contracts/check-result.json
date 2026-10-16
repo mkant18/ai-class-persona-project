@@ -1,0 +1,94 @@
+{
+  "workflow": "passed",
+  "model_calls": 26,
+  "format_retries": 0,
+  "fresh_context_scope": "same model, generic roles; not population evidence or independently varied personas",
+  "word_limit": "failed",
+  "overlength": [
+    {
+      "path": "attempt-001/stages/001-fixture-a-initial/attempt-01/completion.json",
+      "whitespace_word_count": 95
+    },
+    {
+      "path": "attempt-001/stages/002-fixture-b-initial/attempt-01/completion.json",
+      "whitespace_word_count": 93
+    },
+    {
+      "path": "attempt-001/stages/003-fixture-c-initial/attempt-01/completion.json",
+      "whitespace_word_count": 94
+    },
+    {
+      "path": "attempt-001/stages/004-fixture-a-clerk-clerk-note/attempt-01/completion.json",
+      "whitespace_word_count": 92
+    },
+    {
+      "path": "attempt-001/stages/005-fixture-b-clerk-clerk-note/attempt-01/completion.json",
+      "whitespace_word_count": 106
+    },
+    {
+      "path": "attempt-001/stages/006-fixture-c-clerk-clerk-note/attempt-01/completion.json",
+      "whitespace_word_count": 95
+    },
+    {
+      "path": "attempt-001/stages/007-fixture-a-memorandum/attempt-01/completion.json",
+      "whitespace_word_count": 96
+    },
+    {
+      "path": "attempt-001/stages/008-fixture-b-memorandum/attempt-01/completion.json",
+      "whitespace_word_count": 94
+    },
+    {
+      "path": "attempt-001/stages/009-fixture-c-memorandum/attempt-01/completion.json",
+      "whitespace_word_count": 97
+    },
+    {
+      "path": "attempt-001/stages/010-fixture-a-candidate/attempt-01/completion.json",
+      "whitespace_word_count": 95
+    },
+    {
+      "path": "attempt-001/stages/011-fixture-b-candidate/attempt-01/completion.json",
+      "whitespace_word_count": 101
+    },
+    {
+      "path": "attempt-001/stages/012-fixture-a-argument/attempt-01/completion.json",
+      "whitespace_word_count": 91
+    },
+    {
+      "path": "attempt-001/stages/013-fixture-b-argument/attempt-01/completion.json",
+      "whitespace_word_count": 97
+    },
+    {
+      "path": "attempt-001/stages/015-fixture-a-argument/attempt-01/completion.json",
+      "whitespace_word_count": 95
+    },
+    {
+      "path": "attempt-001/stages/016-fixture-b-argument/attempt-01/completion.json",
+      "whitespace_word_count": 102
+    },
+    {
+      "path": "attempt-001/stages/017-fixture-c-argument/attempt-01/completion.json",
+      "whitespace_word_count": 103
+    },
+    {
+      "path": "attempt-001/stages/018-fixture-a-argument/attempt-01/completion.json",
+      "whitespace_word_count": 96
+    },
+    {
+      "path": "attempt-001/stages/019-fixture-b-argument/attempt-01/completion.json",
+      "whitespace_word_count": 99
+    },
+    {
+      "path": "attempt-001/stages/020-fixture-c-argument/attempt-01/completion.json",
+      "whitespace_word_count": 99
+    },
+    {
+      "path": "attempt-001/stages/021-fixture-a-winning/attempt-01/completion.json",
+      "whitespace_word_count": 92
+    },
+    {
+      "path": "attempt-001/stages/023-fixture-c-concurrence/attempt-01/completion.json",
+      "whitespace_word_count": 94
+    }
+  ],
+  "content_review": "One concurrence calls combined-time difference lawyer-hour saving; unsupported given unspecified processing labor. No finding retained as fact."
+}

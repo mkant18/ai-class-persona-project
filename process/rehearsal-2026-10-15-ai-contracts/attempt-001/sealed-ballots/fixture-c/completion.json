@@ -1,0 +1,21 @@
+{
+  "text": "{\"body\":\"Position: Recommend x, a conditional 90-day pilot. Mechanism: S3 assumes trained pilot reviewers but no checklists elsewhere; inference: test before expanding. S1 arithmetic gives 4,000 current lawyer-hours versus 2,000 verification plus 1,000 processing hours monthly, not proven savings. Strongest objection: y might improve firmwide turnaround sooner (inference). Evidence limits: S2’s seeded recall does not establish deployed quality; costs, lawyer catches and turnaround are unknown. Cross-group results favoring y could change my choice; S4 establishes no compliance finding. Methods: Supplied S1–S4 and released transcript only; no tools or research.\",\"answer\":\"x\",\"nomination\":\"fixture-a\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

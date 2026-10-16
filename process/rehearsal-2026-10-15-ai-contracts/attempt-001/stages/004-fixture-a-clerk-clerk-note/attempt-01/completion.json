@@ -1,0 +1,21 @@
+{
+  "text": "{\"body\":\"Position: Recommend x conditionally. Mechanism: Supplied S3 supports 100 contracts/month with trained reviewers; arithmetic: a 90-day pilot covers roughly 300 contracts, while S1 implies one fewer lawyer hour per contract if verification replaces existing review. Inference: x tests quality before expansion. Strongest objection: y could deliver faster service across groups and respond sooner to competitive pressure. Evidence limits: S2’s 90/100 seeded-issue recall does not establish deployment safety; costs, lawyer catch rates and competitor effects are unknown. Methods: Independent fixture-a clerk, initial clerk-note; S1–S4 and coordinator question only; no tools or external research.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}
