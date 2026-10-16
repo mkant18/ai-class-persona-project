@@ -1,0 +1,69 @@
+{
+  "stable_id": "revision-2026-10-16-official-cursor-pstack",
+  "date": "2026-10-16",
+  "source": "https://github.com/cursor/plugins/tree/main/pstack",
+  "source_commit": "f713f14203cd6420cec13cd7c55c32d598dbab68",
+  "installed_skills": 54,
+  "installed_files": 132,
+  "byte_mismatches": 0,
+  "mirror_backup": "C:/Users/micha/.codex/tmp/pstack-mirror-backup-20261016",
+  "notion": {
+    "status": "verified",
+    "page": "https://app.notion.com/p/3fb550ccf4a7810dba5cc897d1b9426c",
+    "attachments": [
+      {
+        "file": "official-skills-01.json",
+        "file_upload_id": "3fb550cc-f4a7-81e4-bc58-00b23b859d85",
+        "exact": true
+      },
+      {
+        "file": "official-skills-02.json",
+        "file_upload_id": "3fb550cc-f4a7-811d-87ec-00b2064c3510",
+        "exact": true
+      },
+      {
+        "file": "official-skills-03.json",
+        "file_upload_id": "3fb550cc-f4a7-8129-ab2b-00b23ead8061",
+        "exact": true
+      },
+      {
+        "file": "official-skills-04.json",
+        "file_upload_id": "3fb550cc-f4a7-81a4-8aef-00b20de1dcb2",
+        "exact": true
+      },
+      {
+        "file": "official-skills-05.json",
+        "file_upload_id": "3fb550cc-f4a7-81ba-a73b-00b2ed346161",
+        "exact": true
+      },
+      {
+        "file": "skillspector.json",
+        "file_upload_id": "3fb550cc-f4a7-8168-b865-00b2da9964a4",
+        "exact": true
+      },
+      {
+        "file": "official-cursor-pstack-exact.json",
+        "file_upload_id": "3fb550cc-f4a7-8153-bdef-00b2cd467fd7",
+        "exact": true
+      }
+    ]
+  },
+  "gitbook_repository": {
+    "status": "published",
+    "commit": "4d20537b03708944a923d7d4807fca5275348ad1",
+    "branch": "origin/main",
+    "remote_head_matches": true
+  },
+  "gitbook_live": {
+    "status": "unverified",
+    "reason": "Rendered destination not successfully accessed in this session."
+  },
+  "checks": {
+    "staged_diff_check": "passed",
+    "source_files_changed": false,
+    "audit_subagents": 2,
+    "audit_result": "four reproduced code defects, one jointly raised; source fixes not applied",
+    "runtime_adaptation": "Official Cursor instructions executed through Codex local agents; no Cursor Task/cloud or Claude/Grok runtime"
+  },
+  "preserved": "Unrelated SUMMARY.md rearrangements and chamber01/audit_case.py edits excluded from publication."
+}
