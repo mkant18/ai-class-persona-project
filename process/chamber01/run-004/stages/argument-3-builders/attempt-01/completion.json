@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, early, direct recruiting may remain the 2027 baseline; AI-aware assessment is plausible, not an established hiring trend. Recruiting in 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 are distinct (R01, pp.1–2; R13, overview).\\n\\nMechanism: I would test supervised work samples for legal judgment and AI-output verification, then provide mentored onboarding. These are recommendations, not observed sector-wide practices (R08, pp.10–11; R12, recap). Set junior, lateral and technical openings by practice demand; assess applicant-screening AI separately from legal-work AI (R11, agency overview).\\n\\nStrongest objection: I concede that automation could remove junior learning work without preserving openings. I also concede that lower task costs could expand matter capacity. The remaining disagreement is whether substitution or expanded demand dominates in particular practices; Q2 2026 associate demand and 2025 lateral growth settle neither question (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3).\\n\\nEvidence limits: Matched, dated records of deployment, matters, junior hours, review costs, offers, starts and replacement hires would change my view. Cuts after deployment under comparable demand would favor substitution; sustained openings tied to expanded matters would favor capacity offset. Those linked 2027 results are not in source.\\n\\nMethods: chamber01; builders/v0.1; argument/3; supplied packet v0.1/transcript and released prior messages; R01–R02,R04,R08,R11–R13; investment assumed, rate unspecified; linked records missing; no tools or sealed peers; no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 457313,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

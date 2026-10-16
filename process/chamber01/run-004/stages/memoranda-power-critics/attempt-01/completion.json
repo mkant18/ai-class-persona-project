@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: I retain my initial view: for large U.S. firms, 2027 recruiting may remain early and direct, but the supplied evidence cannot establish an AI-caused hiring count or cut. Recruiting conducted in 2027, summer 2027 positions and associates starting in 2027 are different cohorts (R01, release pp.1–2; R13, survey overview). The stipulated investment momentum is an assumption, not a measured hiring effect.\\n\\nMechanism: Firms could use supervised AI work samples to assess verification and client judgment, then train hires to check outputs. These are conditional possibilities, not documented 2027 practices. I recommend disclosed criteria, human review and a way to challenge screening decisions; NYC requirements concern covered hiring tools, not all legal-work AI or all U.S. firms (R11, agency overview). ABA guidance supports competence and supervision, not a recruiting mandate (R08, printed pp.10–11). Training can fit a summer pipeline, but its effect on hiring is unknown (R09, abstract; R12, firm recap). Assess entry, lateral/counsel/partner and technical/operations budgets separately; the 2027 role mix is not in source.\\n\\nStrongest objection: I revise my initial emphasis on vendor dependence: the support clerk found no contracts or paired hiring outcomes establishing that lock-in preserves junior jobs. Review could require fewer hires than displaced work. The challenge clerk strengthens the alternative of prior offers and practice demand: 85% of summer-2026 offers preceded July 2025, while 2025 lateral hiring and Q2 2026 associate demand rose (R01, pp.1–2; R02, pp.1–3; R04, ‘Who’s actually doing the rowing’). Neither trend guarantees 2027 growth.\\n\\nEvidence limits: I retain review, mentorship and contestable procurement as design recommendations, not forecasts. The class-of-2025 decline at 501-plus-lawyer firms does not identify AI causation (R03, pp.1–3). Linked firm-level offers, rollout dates, task displacement, demand, vendor switching costs, verification budgets and 2027 outcomes are not in source. Test affected practices against comparable firms and earlier commitments before attributing changes to AI.\\n\\nMethods: chamber01; power-critics/adopted v0.1; memorandum/round 1; supplied v0.1 packet and authorized transcript, initial view and own-chamber clerk notes 41–42; R01–R04,R08–R09,R11–R13; stipulated momentum and gaps above; no tools or other-chamber drafts; no deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 273695,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

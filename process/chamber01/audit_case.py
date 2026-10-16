@@ -12,10 +12,10 @@ def read(path):
 
 
 def audit():
-    run = ROOT / 'run-003'
+    run = ROOT / 'run-004'
     manifest = read(run / 'manifest.json')
     roster, clerks = manifest['roster'], manifest['clerks']
-    counts, threads, public_rounds, transport, lengths = Counter(), [], {}, [], []
+    counts, public_rounds, transport, lengths = Counter(), {}, [], []
     attempts = rejected = 0
     for path in sorted((run / 'stages').iterdir()):
         packet_record = read(path / 'prompt.json')
@@ -37,8 +37,10 @@ def audit():
         elif stage == 'memorandum':
             assert all(m['channel'] in ('MAIN_Chamber', owner) for m in context)
         if stage in ('argument', 'candidate'):
-            assert all(m['round'] < packet['round'] for m in context if m['kind'] in ('argument', 'candidate'))
-            public = [m for m in context if m['kind'] != 'research-request']
+            assert all(m['round'] < packet['round'] or (m['kind'] == 'candidate' and m['actor'] == actor)
+                       for m in context if m['kind'] in ('argument', 'candidate'))
+            public = [m for m in context if m['kind'] != 'research-request'
+                      and not (m['kind'] == 'candidate' and m['round'] == packet['round'])]
             key = (stage, packet['round'])
             assert key not in public_rounds or public_rounds[key] == public
             public_rounds[key] = public
@@ -77,8 +79,16 @@ def audit():
         assert counts['winning'] == 1 and counts['concurrence'] + counts['dissent'] == 8
     else:
         assert result['phase'] == 'deadlocked' and counts['deadlock-brief'] == 9
+    copied = 0
+    for stage in (ROOT / 'run-003' / 'stages').iterdir():
+        if (stage / 'accepted.json').is_file():
+            copied += 1
+            for path in stage.rglob('*'):
+                if path.is_file():
+                    assert path.read_bytes() == (run / 'stages' / stage.name / path.relative_to(stage)).read_bytes()
+    assert copied == 63
     report = dict(status='passed',stage_counts=dict(counts),actual_generations=attempts,
-                  rejected_format_attempts=rejected,max_prompt_characters=max(lengths),
+                  copied_stages_verified=copied,rejected_format_attempts=rejected,max_prompt_characters=max(lengths),
                   max_transport_bytes=max(transport),replay=result['replay'],
                   limits='Artifact/config/event checks only; no outgoing native tool-array interception, verified isolation, human factual/legal verification or forecast calibration.')
     (ROOT / 'audit-result.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')

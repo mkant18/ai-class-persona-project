@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: My ballot was for answer-safety-community (85), not for a selected common answer. It offers a conditional account of large U.S. firms’ 2027 process without claiming an AI-caused hiring cut or specialist surge. The tally was humanists 4, displaced 2, safety-community 2, disruptors 1: no candidate reached the required 5/9 majority (transcript 106). Early direct offers predate the scenario (R01, pp.1–2). Recruiting during 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 must remain distinct (R13, overview).\\n\\nMechanism: I favored safety-community’s separate treatment of entry, lateral and technical hiring, tied to practice demand and budgets. Its supervised verification work samples and correction-focused onboarding are recommendations, not observed 2027 practices; professional guidance supports supervision, not additional hires (R08, pp.10–11; R12, recap). Secure deployment might require vendor-oversight or data-governance work, but additional posts are not in source. Applicant-selection AI differs from legal-work AI; NYC requirements concern covered uses (R11, agency overview).\\n\\nStrongest objection: The four votes for humanists reflect a strong opposing case: accessible assessments should test independent reasoning as well as assisted output, and hiring should preserve meaningful junior formation without making unaided work an access barrier (candidate 83; ballots in transcript 106). Automation could remove junior learning tasks faster than review replaces them. Conversely, demand and replacement could sustain openings; Q2 2026 associate demand and 2025 lateral hiring rose, but neither predicts 2027 (R04, “Who’s actually doing the rowing”; R02, pp.1–3). The candidates largely shared that uncertainty; votes divided over which process safeguard and causal test deserved emphasis, rather than establishing incompatible hiring counts.\\n\\nEvidence limits: Linked 2027 deployment, junior-task, correction-cost, training, requisition, offer and start records are not in source. A revised question separating the best process recommendations from the empirical direction of net hiring might permit a common answer. Matched practices with dated rollouts, comparable demand and cohort-specific offers and starts could distinguish substitution from retained intake; measured independent competence would test the humanists’ concern. None presently establishes a winner on the merits.\\n\\nMethods: chamber01; geopolitical-hawks/adopted v0.1; deadlock-brief/3; supplied packet v0.1/transcript, R01–R04,R08,R11–R13 and tally 106; nine candidates and ballots seen; investment rate unspecified, linked records missing; no tools or external peers, no deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 625038,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

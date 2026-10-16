@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: My ballot was for answer-humanists. No candidate reached the required 5/9 majority: answer-humanists received four votes, answer-displaced and answer-safety-community two each, and answer-disruptors one (tally 106). There is no selected common answer or winning author. For large U.S. firms, I favor a conditional 2027 process answer: early, direct recruiting may continue, and AI-aware assessment may develop, but an AI-caused hiring cut is not established. Early offers predate this scenario (R01, release pp.1–2). Recruiting conducted in 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 must be kept distinct (R13, survey overview).\\n\\nMechanism: My ballot favored preserving junior formation while testing accessible work samples for assisted verification and independent reasoning, followed by mentored onboarding. Those are recommendations, not observed 2027 norms; professional guidance addresses supervision, and one firm reports summer AI training (R08, printed pp.10–11; R12, firm recap). Entry intake, lateral hiring and technical roles should be evaluated separately against practice demand and budgets. Applicant-selection AI is distinct from legal-work AI; NYC requirements concern covered uses (R11, agency overview).\\n\\nStrongest objection: Answer-displaced makes the strongest opposing case for funding mentoring and involving juniors in task redesign; answer-safety-community more explicitly tests whether correction work offsets displaced tasks. Protected training could raise costs or impede access, while AI could remove junior learning work faster than review replaces it. Demand and replacement hiring could also sustain intake or explain cuts without AI (R04, ‘Who’s actually doing the rowing’; R14, announcement). The candidates largely share the cautious forecast but differ over which process safeguard and causal test deserves emphasis; the ballots did not resolve that choice.\\n\\nEvidence limits: Linked 2027 firm-level deployment, junior tasks, supervised hours, correction costs, offers and starts are not in source. An earlier large-firm graduate-hire decline identifies no AI cause (R03, release pp.1–3). A narrower question—whether documented rollout reduces junior practice and entry offers under comparable demand, or preserves hiring and assessed independent competence through training—could be tested with dated practice-level records. Post-rollout cuts with documented task substitution would strengthen displacement; maintained practice and competence would strengthen augmentation.\\n\\nMethods: chamber01; humanists/adopted v0.1; deadlock-brief/3; supplied common evidence v0.1 and transcript, including candidates, ballots and tally; R01,R03–R04,R08,R11–R14; investment assumed at unspecified rate, linked records missing; no tools or external peers, no deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 627249,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

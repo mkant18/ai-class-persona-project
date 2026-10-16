@@ -1,0 +1,30 @@
+test_native_login_status_allows_diagnostic_lines_not_false_statuses (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_status_allows_diagnostic_lines_not_false_statuses) ... 
+  test_native_login_status_allows_diagnostic_lines_not_false_statuses (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_status_allows_diagnostic_lines_not_false_statuses) (code=0, stdout='', stderr='diagnostic\nLogged in using ChatGPT\n') ... ERROR
+  test_native_login_status_allows_diagnostic_lines_not_false_statuses (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_status_allows_diagnostic_lines_not_false_statuses) (code=0, stdout='Logged in using ChatGPT\ndiagnostic\n', stderr='') ... ERROR
+
+======================================================================
+ERROR: test_native_login_status_allows_diagnostic_lines_not_false_statuses (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_status_allows_diagnostic_lines_not_false_statuses) (code=0, stdout='', stderr='diagnostic\nLogged in using ChatGPT\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_gateway.py", line 126, in test_native_login_status_allows_diagnostic_lines_not_false_statuses
+    self.assertEqual(self.gateway.check()["auth"], "chatgpt")
+                     ~~~~~~~~~~~~~~~~~~^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_gateway.py", line 261, in check
+    raise GatewayError("dedicated native ChatGPT OAuth login required")
+scripts.chamber_gateway.GatewayError: dedicated native ChatGPT OAuth login required
+
+======================================================================
+ERROR: test_native_login_status_allows_diagnostic_lines_not_false_statuses (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_status_allows_diagnostic_lines_not_false_statuses) (code=0, stdout='Logged in using ChatGPT\ndiagnostic\n', stderr='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_gateway.py", line 126, in test_native_login_status_allows_diagnostic_lines_not_false_statuses
+    self.assertEqual(self.gateway.check()["auth"], "chatgpt")
+                     ~~~~~~~~~~~~~~~~~~^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_gateway.py", line 261, in check
+    raise GatewayError("dedicated native ChatGPT OAuth login required")
+scripts.chamber_gateway.GatewayError: dedicated native ChatGPT OAuth login required
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+FAILED (errors=2)

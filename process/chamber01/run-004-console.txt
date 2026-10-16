@@ -1,0 +1,4 @@
+{"stage": "argument-3", "completed": 9, "calls": 83, "phase": "argument", "round": 3}
+{"stage": "jury-review", "completed": 9, "calls": 92, "phase": "ballot", "round": 3}
+{"stage": "sealed-ballots", "completed": 9, "calls": 101, "phase": "ballot", "round": 3}
+{"stage": "deadlock-briefs", "completed": 9, "calls": 110, "phase": "deadlocked", "round": 3}

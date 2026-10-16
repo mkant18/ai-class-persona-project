@@ -110,6 +110,24 @@ class NativeGatewayTests(unittest.TestCase):
                      "stable_environment_tools", "multi_agent", "code_mode"):
             self.assertEqual(args[args.index(name) - 1], "--disable")
 
+    @patch("scripts.chamber_gateway.subprocess.run")
+    def test_native_login_status_allows_diagnostic_lines_not_false_statuses(self, run):
+        cases = ((0, "", "diagnostic\nLogged in using ChatGPT\n", True),
+                 (0, "Logged in using ChatGPT\ndiagnostic\n", "", True),
+                 (1, "", "Logged in using ChatGPT\n", False),
+                 (0, "", "Not logged in\n", False),
+                 (0, "", "Logged in using an API key\n", False),
+                 (0, "", "diagnostic: Logged in using ChatGPT\n", False))
+        for code, stdout, stderr, allowed in cases:
+            with self.subTest(code=code, stdout=stdout, stderr=stderr):
+                run.side_effect = [SimpleNamespace(returncode=0, stdout="codex-cli 0.162.1\n", stderr=""),
+                                   SimpleNamespace(returncode=code, stdout=stdout, stderr=stderr)]
+                if allowed:
+                    self.assertEqual(self.gateway.check()["auth"], "chatgpt")
+                else:
+                    with self.assertRaisesRegex(GatewayError, "login required"):
+                        self.gateway.check()
+
     def test_native_rejects_unpinned_model_and_empty_prompt(self):
         with self.assertRaises(GatewayError):
             CodexOAuthGateway(self.gateway.cli, self.gateway.codex_home, model="other")

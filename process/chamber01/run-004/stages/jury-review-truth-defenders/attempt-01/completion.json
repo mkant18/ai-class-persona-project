@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Separate ballot recommendation: retain answer-displaced and answer-safety-community as arguments; revise answer-builders, answer-disruptors, answer-humanists, answer-power-critics, answer-geopolitical-hawks, answer-environmental-critics and answer-truth-defenders. Reject none. This is not a 2027 hiring forecast or an operative ballot.\\n\\nMechanism: Retain the two candidates for distinguishing 2027 recruiting from earlier summer recruiting and associate starts, and for treating work samples and onboarding as proposals rather than observed practices (R01, pp.1–2; R13, overview; R08, pp.10–11). Displaced most clearly tests junior formation and access against redesign costs; safety-community clearly separates review work from additional headcount. Revise builders to keep its capacity offset explicitly conditional on expanded matters, not inferred from current demand (R04, ‘Who’s actually doing the rowing’). Revise disruptors to clarify evidence needed for portable-tool task transfer. Humanists should specify how independent-reasoning assessments remain accessible; power-critics should distinguish proposed appeal routes from NYC’s covered-tool requirements (R11, agency overview). Geopolitical-hawks and environmental-critics should subordinate speculative specialist posts to documented requisitions; truth-defenders should specify review hours against displaced junior hours. Those role-level effects are not in source.\\n\\nStrongest objection: All nine largely converge, so retaining two risks rewarding emphasis over substantive difference. Each acknowledges both substitution and demand or replacement as explanations; 2025 lateral growth and Q2 2026 associate demand cannot settle 2027 intake (R02, pp.1–3; R04, cited section).\\n\\nEvidence limits: No candidate establishes net verification savings, 2027 plans or an AI-caused hiring change. An earlier graduate-hire decline cannot supply one (R03, pp.1–3). Linked rollout, practice demand, tasks, offers and starts: not in source.\\n\\nMethods: chamber01; truth-defenders/adopted v0.1; ballot/3; supplied packet v0.1/transcript; R01–R04,R08,R11,R13; candidates 78–86 and released arguments seen, no peer reviews; investment assumed, linked records missing; no tools or deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 563865,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

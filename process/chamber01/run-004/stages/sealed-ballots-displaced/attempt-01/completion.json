@@ -1,0 +1,23 @@
+{
+  "text": "{\"answer\":\"answer-humanists\",\"body\":\"Position: I select answer-humanists and nominate humanists. After considering all nine frozen candidates, I favor its account of an early, direct pipeline with possible AI-aware assessment, without claiming an AI-caused hiring cut. Early offers predate the scenario (R01, pp.1–2); recruiting in 2027, summer-2027 positions recruited in 2026, and 2027 associate starts are distinct (R13, overview; R03, pp.1–3).\\n\\nMechanism: Its decisive advantage is pairing accessible assessments of assisted verification *and independent reasoning* with mentored junior practice, while setting entry, lateral and technical hiring by different constraints. These are recommendations, not observed 2027 norms. ABA guidance addresses supervision, not hiring quotas (R08, pp.10–11); one firm’s summer training is an example, not a sector estimate (R12, recap).\\n\\nStrongest objection: Protecting formation may raise costs or turn unaided assessment into an access barrier. AI could also eliminate junior work faster than review replaces it. Humanists acknowledges both; demand and replacement could independently explain staffing changes (R04, ‘Who’s actually doing the rowing’; R14, announcement).\\n\\nEvidence limits: I initially retained both displaced and humanists. Displaced more explicitly funds worker voice, but humanists better specifies how to test durable competence without freezing old tasks. Builders’ capacity offset and disruptors’ substitution pathway remain live; neither is established. Investment rate, linked 2027 hiring outcomes and net verification costs are not in source. A matched rollout-and-demand comparison could change this choice.\\n\\nMethods: chamber01; displaced/adopted v0.1; ballot/3; supplied packet v0.1/transcript and nine frozen candidates; R01,R03–R04,R08,R12–R14; assumed momentum, missing linked records; no tools or external peers, no deviations; coordinator files; isolation unverified.\",\"nomination\":\"humanists\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 591442,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

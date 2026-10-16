@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: I retain my initial view: for large U.S. firms, continued legal-AI investment may change assessment, supervision and training faster than total hiring. Neither clerk supports a fixed 2027 cut. I now give demand and replacement hiring more weight as rival explanations, rather than treating oversight work as a likely offset. Recruiting in 2027, summer-2027 positions recruited in 2026, and 2027 associate starts are distinct (R13, overview; R03, pp.1–3).\\n\\nMechanism: Earlier, direct summer recruiting is an observed baseline, not an AI effect (R01, pp.1–2). Firms might add supervised work samples testing verification and judgment, and train new hires to check outputs; these are proposals, not observed 2027 practices. ABA guidance addresses supervision and training, not hiring levels (R08, printed pp.10–11). Lateral, counsel, partner and technical/operations decisions would also depend on practice demand, attrition and implementation budgets. Legal-work AI must not be conflated with applicant-screening AI; NYC’s AEDT rules apply conditionally (R11, agency overview).\\n\\nStrongest objection: Automation could remove junior tasks with little compensating review work. The support clerk sharpened this defeat test; the challenge clerk showed why demand may instead dominate. Q2 2026 associate demand, 2025 lateral growth and departures complicate a displacement story (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3; R14, announcement). Fewer class-of-2025 graduates entered 501+-lawyer firms, but AI causation is not established (R03, pp.1–3).\\n\\nEvidence limits: Paired firm-level deployment, correction hours, demand, dated 2027 plans, offer-to-start conversion and screening prevalence are not in source. Investment is not measured productivity (R05, printed pp.2–6, 23). Compare exposed and less-exposed practice groups, separating replacement from net hires; revise toward oversight-preserved intake only if documented review workload and comparable hiring plans support it, or toward substitution if reduced junior work explains falling intake.\\n\\nMethods: chamber01; safety-community/v0.1; memorandum/1; packet v0.1 and authorized transcript; R01–R05,R08,R11,R13–R14; own initial and two own-chamber clerk notes seen, no other-chamber submissions; momentum assumed without rate; gaps above; no tools or peer drafts; no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 265701,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

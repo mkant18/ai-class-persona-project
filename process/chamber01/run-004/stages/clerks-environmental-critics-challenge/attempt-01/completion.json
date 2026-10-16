@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, the strongest alternative to an AI-driven 2027 hiring change is shifting client demand and profitability, compounded by replacement hiring and recruiting lags. Continued AI investment alone does not establish fewer hires. The 2027 summer pipeline may reflect recruiting conducted in 2026, while associates starting in 2027 may reflect still earlier decisions (R13, survey overview; R01, pp.1–2).\\n\\nMechanism: Firms could adjust entry-level offers by practice demand and budget while hiring laterals to replace departures or meet immediate needs. In 2025, lateral hiring rose in both large-firm size groups reported by NALP; a separate sample records substantial associate departures (R02, pp.1–3; R14, public announcement). Q2 2026 associate demand rose even as technology spending grew—compatible with coexistence, not proof that AI has no effect (R04, ‘Who’s actually doing the rowing,’ ‘Below deck’). Conditionally, 2027 screening might emphasize work samples and supervised AI-use judgment; prevalence of such screening is not in source. Training remains relevant to supervision, without determining headcount (R08, pp.10–11; R12, firm recap).\\n\\nStrongest objection: AI could still change junior work allocation before net hiring falls. Compare otherwise similar firms or practices with documented deployment, controlling for matter volume, profitability, attrition and offer dates; inspect tasks and verification costs. Greater exposure followed by distinct hiring or task changes would strengthen the AI case. Hiring that tracks demand regardless of deployment, or unchanged work allocation, would weaken it. Neither result is established here.\\n\\nEvidence limits: The class-of-2025 drop of approximately 540 graduates hired by 501+ lawyer firms is a cohort snapshot, not an AI effect or 2027 forecast (R03, pp.1–3). Investment is not deployment or productivity: survey populations differ from large U.S. firms, and associate confidence was not strongly correlated with spend (R05, pp.2–6, 23; R15, release methodology). Firm-level paired hiring, demand, profitability and AI-task records requested: unavailable; cohort timing and descriptive recruiting trends: partly answered (R01–R04, R13). Energy/water effects on hiring: not in source.\\n\\nMethods: chamber01; environmental-critics adopted v0.1; clerk-note/round 1; supplied common packet v0.1 and authorized transcript only; R01–R05, R08, R12–R15; scenario assumes continued but unquantified growth; no tools, peer outputs or deviations; isolation unverified; coordinator handles filing.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 257574,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

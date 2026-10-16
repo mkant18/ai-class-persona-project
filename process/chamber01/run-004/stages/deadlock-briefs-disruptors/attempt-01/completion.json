@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: My ballot was for answer-disruptors. No candidate reached the required 5/9 majority: answer-humanists received four votes, answer-displaced and answer-safety-community two each, and answer-disruptors one (tally 106). There is no selected common answer or winning author. For large U.S. firms, I would describe 2027 recruiting as potentially more AI-aware, not forecast an AI-driven hiring cut. Early direct offers preceded this scenario (R01, pp.1–2); recruiting conducted in 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 are distinct (R13, survey overview).\\n\\nMechanism: I favored answer-disruptors because it makes junior-task transfer by portable tools a falsifiable possibility while recommending accessible, vendor-neutral work samples and mentored onboarding—not claiming these are observed 2027 practices (disruptors-C103, designed inference; R08, pp.10–11; R12, firm recap). Legal-work AI and automated applicant selection are separate; NYC requirements concern covered screening uses (R11, agency overview).\\n\\nStrongest objection: The four-vote humanists case better foregrounds independent reasoning, accessible assessment and professional formation. Those matter if AI removes junior learning tasks. But cheaper work could expand matters, while demand and replacement hiring could sustain intake or explain cuts without AI. Q2 2026 associate demand and 2025 lateral hiring rose; neither forecasts 2027 (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3). The ballots favored different emphases among closely aligned conditional answers, rather than establishing a contrary staffing fact (tally 106).\\n\\nEvidence limits: Linked firm-level 2027 rollout, junior-task, review-cost, practice-demand, offer and start records are not in source. Compare exposed and less-exposed practices with similar demand, separating net from replacement hires. Cuts after documented task transfer under stable demand would strengthen displacement; sustained intake alongside expanded work would strengthen the offset. Alternatively, revise the question to ask which accessible assessment and training design to test, rather than demand a headcount forecast.\\n\\nMethods: chamber01; disruptors/adopted v0.1; deadlock-brief/round 3; supplied common evidence v0.1 and transcript, including candidates, ballots and tally; R01–R02,R04,R08,R11–R13; continued investment assumed at an unspecified rate, linked evidence missing; no tools or external inputs, no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 617399,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, continued AI investment could change task allocation and recruiting criteria without necessarily reducing 2027 entry-level openings. That is a conditional capacity-offset argument, not a hiring forecast (builders-C103/C106; R04, Who’s actually doing the rowing). Separate associates starting in 2027 from recruiting during 2027 for later cohorts (R13, survey overview).\\n\\nMechanism: If AI lowers routine-task costs and firms win or serve more matters, expanded capacity could sustain junior openings while increasing demand for AI-capable reviewers, training and supervision. Current associate demand and productivity gains make offset plausible, but do not attribute them to AI (R04, Who’s actually doing the rowing; Below deck). A plausible process is earlier direct summer recruiting, work samples assessing checked AI-assisted analysis, supervised onboarding and selective lateral or technical hiring—not documented 2027 practice (R01, pp.1–2; R08, pp.10–11; R12, firm recap). Candidate-screening AI is separate; covered NYC uses have specific requirements (R11, agency overview).\\n\\nStrongest objection: Owners may capture savings while junior hours, formation and access shrink. Defeat the offset account if comparable rollout groups show falling junior hours and openings despite stable or rising matters, no capacity gain, or hiring shifts preceding rollout or tracking demand instead (builders-C103/C106; R06, talent/implementation; R10, abstract).\\n\\nEvidence limits: The requested linked practice-group rollout, usage, matters, hours, offers and hires panel is unavailable; R04 partly answers current demand, not AI causation. R03’s approximately 540 fewer 501+-firm graduate hires concerns an earlier cohort (pp.1–3); R02’s lateral growth counters universal contraction (pp.1–3). Neither establishes 2027 outcomes. Net verification costs, screening prevalence and client access gains are not in source.\\n\\nMethods: chamber01; builders-support adopted v0.1; clerk-note/round 1; common packet v0.1 and supplied transcript; R01–R04,R06,R08,R10–R13; scenario assumes unspecified continued momentum; own request partly answered, primary panel unavailable; tools none, peer notes none, deviations none; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 238154,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

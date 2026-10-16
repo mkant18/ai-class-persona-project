@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The strongest rival to AI-driven hiring cuts is demand, practice mix and replacement hiring. For large U.S. firms in 2027, expect differentiated recruiting rather than a defensible sector-wide reduction forecast. Continuing AI investment is the question’s assumption, not a measured hiring effect.\\n\\nMechanism: If client work and fees support associate capacity, firms may maintain junior intake while changing training and supervision; turnover may sustain lateral hiring even where net growth slows. In 2025, lateral hiring rose among firms with 251–1,000 and 1,001+ lawyers (R02, release pp.1–3); Q2 2026 associate demand rose (R04, ‘Who’s actually doing the rowing’). Earlier employer-led summer recruiting and high return offers predate demonstrated AI causation (R01, release pp.1–2). Recruiting conducted in 2027 for later cohorts is not the same as associates starting in 2027 (R13, survey overview). Conditionally, firms could assess task judgment in work samples, train summer associates in AI use, and retain human review; the sector-wide prevalence of such screening is not in source. A firm example of summer AI training is R12 (news recap); supervisory guidance is R08 (printed pp.10–11). AI used to screen applicants raises separate, locally contingent obligations (R11, agency overview).\\n\\nStrongest objection: Approximately 540 fewer graduates entered 501+ lawyer firms from the class of 2025 than from the larger class of 2024 (R03, release pp.1–3). AI could reduce demand for particular junior tasks despite buoyant aggregate work. But that cohort difference does not identify its cause; continued investment need not mean effective deployment. Surveyed associates’ AI confidence was not strongly correlated with financial spend (R15, release narrative/methodology). AI tools might also affect lateral retention preferences (R06, talent/methodology; R07, subgroup comparison), not observed departures.\\n\\nEvidence limits: My requested firm-level 2027 plans, comparable AI-use measures and controlled demand/fee comparisons are unavailable; the demand rival is partly answered by R02–R04 and R14 (public announcement), not causally resolved. Test task-specific hiring and verification costs against comparable firms, distinguishing new positions from replacements. Hiring totals, AI-caused cuts and recruiting-AI prevalence in 2027 are not in source.\\n\\nMethods: chamber01; truth-defenders-challenge/adopted v0.1; clerk-note/round 1; supplied common packet v0.1 and transcript; R01–R04, R06–R08, R11–R15; scenario assumption and stated gaps; no tools or peer drafts seen, no deviations; coordinator files exact output; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 266690,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

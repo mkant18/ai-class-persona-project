@@ -257,7 +257,7 @@ class CodexOAuthGateway:
         except (OSError, subprocess.TimeoutExpired):
             raise GatewayError("native Codex login check unavailable") from None
         if result.returncode or "Logged in using ChatGPT" not in (
-                result.stdout.strip(), result.stderr.strip()):
+                result.stdout.splitlines() + result.stderr.splitlines()):
             raise GatewayError("dedicated native ChatGPT OAuth login required")
         return {"provider": "openai", "model": self.model, "auth": "chatgpt",
                 "endpoint": "https://chatgpt.com/backend-api/", "catalogSha256": self._CATALOG_HASH}

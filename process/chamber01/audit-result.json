@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "stage_counts": {
+    "argument": 27,
+    "clerk-note": 18,
+    "deadlock-brief": 9,
+    "candidate": 9,
+    "initial": 9,
+    "review": 9,
+    "memorandum": 9,
+    "ballot": 9
+  },
+  "actual_generations": 110,
+  "copied_stages_verified": 63,
+  "rejected_format_attempts": 11,
+  "max_prompt_characters": 225681,
+  "max_transport_bytes": 633779,
+  "replay": "passed",
+  "limits": "Artifact/config/event checks only; no outgoing native tool-array interception, verified isolation, human factual/legal verification or forecast calibration."
+}

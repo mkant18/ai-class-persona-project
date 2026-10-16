@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect earlier, direct recruiting in 2027, but no defensible AI-driven hiring count. Recruiting in 2027 for later cohorts differs from associates starting in 2027; recruiting for summer 2027 was already underway in 2026 (R01, release pp.1–2; R13, survey overview). This is an initial scenario judgment, not a forecast.\\n\\nMechanism: Conditionally, firms may add supervised AI work samples and interviews testing verification, client judgment and collaboration; disclose criteria, offer human review and an appeal route rather than letting opaque screening decide access. Audit covered hiring tools where applicable, not every legal-work AI tool (R11, agency overview). Align offers with practice demand and replacement needs; onboard summer, entry and lateral hires with tool training, output review and mentorship (R08, opinion pp.10–11; R09, abstract; R12, firm recap). Assess counsel, partners and technical/operations roles separately; their 2027 mix is not in source. Fund contestability and viable vendor switching: designed recommendation, not established law.\\n\\nStrongest objection: Demand, billing economics and attrition can sustain associate and lateral hiring despite automation (R02, release pp.1–3; R04, Who’s actually doing the rowing; R14, announcement). Extra screening may favor well-resourced applicants; compliance may entrench incumbents.\\n\\nEvidence limits: Earlier offers predate this scenario; fewer class-of-2025 large-firm starts do not establish AI causation (R01, pp.1–2; R03, pp.1–3). Investment is not measured productivity; confidence is not competence (R05, printed pp.23; R15, methodology). Net verification cost and 2027 plans: not in source.\\n\\nMethods: chamber01; power-critics/v0.1; initial/1; supplied v0.1 packet/question; R01–R15 and card; no peers/tools; constant-momentum assumption, gaps above; no deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 222622,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

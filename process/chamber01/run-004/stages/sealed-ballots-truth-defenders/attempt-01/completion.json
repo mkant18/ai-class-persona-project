@@ -1,0 +1,23 @@
+{
+  "text": "{\"answer\":\"answer-displaced\",\"body\":\"Position: Select answer-displaced; nominate displaced as winning author. After considering all nine frozen candidates, I retain the preference in my rubric review. The candidates largely agree, but displaced most clearly connects the proposed hiring process to junior professional formation without treating existing tasks as untouchable.\\n\\nMechanism: Its distinction between recruiting during 2027, summer-2027 positions recruited in 2026, and 2027 associate starts avoids a false one-year causal story (R01, pp.1–2; R13, overview). It treats accessible work samples, mentored onboarding and worker input as recommendations, not observed sector practice (R08, pp.10–11; R12, recap). It also separates applicant-selection AI from legal-work AI (R11, agency overview).\\n\\nStrongest objection: Safety-community is comparably careful and more explicit that review work does not imply additional hires. Displaced’s training protections could raise costs or impede useful redesign. Its express concession on that point, coupled with attention to demand and replacement hiring, makes it the stronger choice (R04, ‘Who’s actually doing the rowing’; R14, announcement).\\n\\nEvidence limits: My initial view was already conditional; the clerk notes and comparison changed its emphasis toward practice-level demand, rollout timing and supervised hours, not its direction. Neither candidate can establish a 2027 count or AI-caused cut. Linked deployment, tasks, verification costs, offers and starts are not in source; the earlier graduate-hire decline cannot identify AI causation (R03, pp.1–3).\\n\\nMethods: chamber01; truth-defenders/adopted v0.1; ballot/3; supplied packet v0.1/transcript; R01,R03–R04,R08,R11–R14; all nine frozen candidates, own rubric and released arguments considered; investment assumed, linked records missing; no tools or external peers, no deviations; coordinator filing pending; isolation unverified.\",\"nomination\":\"displaced\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 592245,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

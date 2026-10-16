@@ -1,0 +1,134 @@
+{
+  "record": "3fb550cc-f4a7-81ff-8d11-d150b7ef7a63",
+  "parts": [
+    {
+      "id": "3fb550cc-f4a7-814e-bf3d-e227c0d750cc",
+      "url": "https://app.notion.com/p/3fb550ccf4a7814ebf3de227c0d750cc?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 1 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-814b-af5d-e130dd62f3aa",
+      "url": "https://app.notion.com/p/3fb550ccf4a7814baf5de130dd62f3aa?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 2 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-8190-892a-d2fe53e40be8",
+      "url": "https://app.notion.com/p/3fb550ccf4a78190892ad2fe53e40be8?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 3 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-81d1-b71c-c34e6047ea8f",
+      "url": "https://app.notion.com/p/3fb550ccf4a781d1b71cc34e6047ea8f?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 4 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-815c-9a37-f74d15caceb6",
+      "url": "https://app.notion.com/p/3fb550ccf4a7815c9a37f74d15caceb6?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 5 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-8108-bd30-deee75d4fc5c",
+      "url": "https://app.notion.com/p/3fb550ccf4a78108bd30deee75d4fc5c?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 6 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-81c3-8234-d17118ca88c5",
+      "url": "https://app.notion.com/p/3fb550ccf4a781c38234d17118ca88c5?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 7 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-81b7-9302-fb20cbc982de",
+      "url": "https://app.notion.com/p/3fb550ccf4a781b79302fb20cbc982de?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 8 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-8112-81ca-ce094a73f8b3",
+      "url": "https://app.notion.com/p/3fb550ccf4a7811281cace094a73f8b3?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 9 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-8100-80de-ccaa76b5d6d0",
+      "url": "https://app.notion.com/p/3fb550ccf4a7810080deccaa76b5d6d0?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 10 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-81de-8887-dc3024705cc5",
+      "url": "https://app.notion.com/p/3fb550ccf4a781de8887dc3024705cc5?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 11 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-8131-9761-e0cd0bacd985",
+      "url": "https://app.notion.com/p/3fb550ccf4a781319761e0cd0bacd985?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 12 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-81be-ad7e-e75a58378c7a",
+      "url": "https://app.notion.com/p/3fb550ccf4a781bead7ee75a58378c7a?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 13 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-817e-bd73-d0468053b9a9",
+      "url": "https://app.notion.com/p/3fb550ccf4a7817ebd73d0468053b9a9?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive part 14 of 14"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-810c-8232-e650c2b2b8c9",
+      "url": "https://app.notion.com/p/3fb550ccf4a7810c8232e650c2b2b8c9?pvs=204",
+      "properties": {
+        "title": "Exact recovery archive manifest"
+      },
+      "exactReadback": true
+    }
+  ],
+  "archiveSha256": "6c4cb93360dbb350129be60edaeb87065e0f662eba0441d91cd2553a10309ce0",
+  "notionReadback": "verified",
+  "publication": "28790c367ff18270dd75346d4c1bf6df56b9457f",
+  "liveGitBook": {
+    "status": "verified",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/revision-2026-10-16-chamber01-recovery",
+    "checked": "2026-10-16",
+    "scope": "Rendered record body and navigation observed in in-app browser; archive pages not separately rendered."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Initial view for large U.S. firms: continued legal-AI investment could change selection and training faster than it changes headcount. Recruiting conducted in 2027, summer 2027 positions recruited in 2026, and associates starting in 2027 are different cohorts (R13, survey overview; R03, release pp.1–3). No 2027 count or cut percentage is in source.\\n\\nMechanism: Expect earlier direct summer outreach to remain plausible: 2025 recruiting was already early, without evidence that AI caused it (R01, release pp.1–2). Firms could test supervised, task-specific work samples and interview for verification and client judgment, rather than screen on AI fluency alone. For lateral partners, counsel and associates, assess practice demand, replacement needs and tool-supported supervision; consider technical and operations hires where implementation budgets justify them. These are proposals, not observed 2027 practices. Give offers clear tool-use expectations; onboard with access controls, checked outputs, mentoring and correction drills. ABA guidance supports training and supervision, not a hiring mandate (R08, printed pp.10–11). If AI selects candidates, review fairness and applicable local rules separately; NYC’s AEDT requirements are conditional, not nationwide (R11, agency overview).\\n\\nStrongest objection: Demand and turnover may sustain associate and lateral hiring despite automation; 2025 lateral growth and Q2 2026 associate demand challenge a simple displacement story (R02, release pp.1–3; R04, demand and methodology; R14, announcement). Practice mix, clients and billing budgets may dominate selection.\\n\\nEvidence limits: Investment does not establish productivity or savings: adoption and ROI reporting vary (R05, printed pp.2–6, 23); student training results do not establish firm staffing effects (R09, abstract). Net verification cost, 2027 plans and screening prevalence are not in source. Track offers versus starts, practice cohorts, replacement hires, correction costs and candidate access; revise if those measures diverge.\\n\\nMethods: chamber01; safety-community/v0.1; initial/1; supplied common evidence v0.1 and question transcript; R01–R05, R08–R09, R11, R13–R14; no clerk or peer outputs seen; momentum assumed without rate; gaps above; no tools; no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 236068,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, the strongest rival to an AI-driven 2027 hiring shift is changing client demand combined with recruiting lead times. Treat continued legal-tech and legal-AI investment as a scenario assumption, not a measured productivity gain. A 2027 process may retain early summer recruiting while adjusting practice-specific intake, lateral hiring and replacement hires to workload and budgets; its eventual headcount is not in source.\\n\\nMechanism: Summer 2026 offers were mostly made before July 2025, and recruiting in 2026 feeds summer 2027 rather than necessarily 2027 associate starts (R01, release pp.1–2; R13, survey overview/definitions). Prior offers can therefore constrain near-term changes. Demand and turnover can sustain hiring even where tools improve capacity: Q2 2026 associate demand rose, 2025 lateral hiring grew, and departures created replacement needs (R04, “Who’s actually doing the rowing”; R02, release pp.1–3; R14, announcement). Firms might add AI work samples, training and supervised review, but sector-wide adoption of those screening steps is not in source (R08, pp.10–11; R12, firm recap; R11, agency overview).\\n\\nStrongest objection: AI could reduce later-cohort recruiting despite stable workload. Test comparable practices using dated AI rollouts, offer commitments, workload, revenue and staffing plans. A persistent reduction following adoption, with documented AI-enabled capacity, favors substitution; parallel changes in low-adoption practices or hiring sustained after demand controls favor the rival. Those linked records are not in source.\\n\\nEvidence limits: Class-of-2025 graduates entering 501+ lawyer firms fell by about 540 versus the larger prior class, but this does not identify AI causation (R03, release pp.1–3). Spending does not establish competence or savings (R15, release narrative/methodology); verification costs and current task-level performance remain unmeasured (R10, abstract). Screening fairness and junior professional formation warrant monitoring, not assumed outcomes (R11, agency overview; R06, talent/implementation portions).\\n\\nMethods: chamber01; builders-challenge/adopted v0.1; clerk-note/round 1; common packet v0.1 and supplied transcript only; R01–R04, R06, R08, R10–R15; no peer output, tools or deviations; investment continuity assumed, causal panel unavailable; own request partly answered by aggregate demand, timing and hiring evidence, while linked firm-level test unavailable; coordinator files, isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 253360,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

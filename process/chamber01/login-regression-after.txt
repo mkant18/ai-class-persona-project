@@ -1,0 +1,14 @@
+test_child_environment_excludes_override_routes (tests.test_chamber_gateway.GatewayTests.test_child_environment_excludes_override_routes) ... ok
+test_no_fallback_on_failure_or_receipt_mismatch (tests.test_chamber_gateway.GatewayTests.test_no_fallback_on_failure_or_receipt_mismatch) ... ok
+test_one_fresh_text_request_and_pinned_receipt (tests.test_chamber_gateway.GatewayTests.test_one_fresh_text_request_and_pinned_receipt) ... ok
+test_rejects_unpinned_model_and_empty_prompt (tests.test_chamber_gateway.GatewayTests.test_rejects_unpinned_model_and_empty_prompt) ... ok
+test_native_args_pin_catalog_and_disable_capabilities (tests.test_chamber_gateway.NativeGatewayTests.test_native_args_pin_catalog_and_disable_capabilities) ... ok
+test_native_event_validation_and_transport_bounds (tests.test_chamber_gateway.NativeGatewayTests.test_native_event_validation_and_transport_bounds) ... ok
+test_native_login_required_and_competing_environment_denied (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_required_and_competing_environment_denied) ... ok
+test_native_login_status_allows_diagnostic_lines_not_false_statuses (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_status_allows_diagnostic_lines_not_false_statuses) ... ok
+test_native_rejects_unpinned_model_and_empty_prompt (tests.test_chamber_gateway.NativeGatewayTests.test_native_rejects_unpinned_model_and_empty_prompt) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.125s
+
+OK

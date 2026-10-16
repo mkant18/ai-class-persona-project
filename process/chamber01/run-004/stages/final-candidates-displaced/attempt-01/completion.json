@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect an already-early, direct summer recruiting pipeline in 2027, with AI-aware assessment plausible—not a demonstrated AI-driven cut in hiring. Early offers predate this scenario (R01, pp.1–2). Recruiting conducted in 2027 concerns later cohorts; summer-2027 positions were recruited for in 2026, while associates starting in 2027 reflect earlier decisions (R13, overview).\\n\\nMechanism: With continued investment of unspecified rate, firms may add accessible, supervised work samples testing legal judgment, AI-output verification and independent reasoning. Preserve summer and entry routes; specify tool-use expectations in offers and fund mentored onboarding and worker input into task redesign. These are recommendations, not observed 2027 practices (R08, pp.10–11; R12, recap). Set entry intake by practice demand and measured work; assess lateral associates, counsel, partners and technical/operations posts separately against replacement needs and implementation budgets. Separate legal-work AI from applicant-selection AI; covered NYC screening tools raise local requirements, not a nationwide mandate (R11, agency overview).\\n\\nStrongest objection: Automation may remove junior learning work faster than review creates it, shrinking later-cohort openings. Protecting every old task could instead restrict entry and affordable service. Demand, practice mix and turnover could sustain hiring or explain cuts independently of AI: Q2 2026 associate demand and 2025 lateral hiring rose, without forecasting 2027 (R04, “Who’s actually doing the rowing”; R02, pp.1–3; R14, announcement).\\n\\nEvidence limits: A decline in an earlier large-firm graduate cohort does not identify AI causation (R03, pp.1–3). Compare dated rollout, tasks, supervised hours, practice demand, offers, starts, replacement versus net hires and verification costs across comparable groups. Linked 2027 plans and causal staffing effects: not in source.\\n\\nMethods: chamber01; displaced/v0.1; candidate/3; supplied packet v0.1/transcript and released rounds 1–2; R01–R04,R08,R11–R14; continued investment assumed, linked records missing; no tools or outside peers, no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 481267,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

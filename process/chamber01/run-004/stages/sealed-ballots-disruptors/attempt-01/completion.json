@@ -1,0 +1,23 @@
+{
+  "text": "{\"answer\":\"answer-disruptors\",\"body\":\"Position: I select answer-disruptors and nominate disruptors. Across the nine frozen candidates, it most clearly combines a conditional 2027 process account with a falsifiable junior-displacement mechanism and accessible, vendor-neutral entry routes. Early direct offers predate the scenario (R01, pp.1–2); recruiting in 2027, summer-2027 positions recruited in 2026, and 2027 associate starts are distinct (R13, survey overview).\\n\\nMechanism: Portable tools could shift junior tasks and reduce openings, but that is an inference, not an observed effect (disruptors-C103). The candidate proposes supervised work samples, clear offer expectations and mentored onboarding without presenting them as prevailing practice. Supervision guidance and one firm’s summer training example support considering those steps, not a hiring forecast (R08, pp.10–11; R12, recap). Applicant-selection AI remains separate from legal-work AI (R11, agency overview).\\n\\nStrongest objection: Demand, budgets and replacement hiring could sustain intake or explain cuts without AI; Q2 2026 associate demand and 2025 lateral hiring rose, but neither predicts 2027 (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3). Builders’ capacity offset and displaced’s concern for supervised learning are serious alternatives. My initial preference for answer-disruptors is unchanged, but reviewing all candidates makes training outcomes and demand controls more important to its test.\\n\\nEvidence limits: No supplied linked 2027 rollout, task, review-cost and hiring records establish which pathway dominates: not in source. The winner’s accessible, vendor-neutral assessments are recommendations, not demonstrated outcomes. Cuts after documented task transfer under comparable demand would strengthen displacement; cuts preceding rollout would weaken it.\\n\\nMethods: chamber01; disruptors/adopted v0.1; ballot/3; supplied packet v0.1, transcript, nine candidates and own review; R01–R02,R04,R08,R11–R13; investment assumed, causal records missing; no tools or external inputs; no deviations; coordinator files; isolation unverified.\",\"nomination\":\"disruptors\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 600553,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

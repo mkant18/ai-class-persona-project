@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, continued legal-AI investment may make 2027 recruiting more AI-conscious, but does not establish fewer hires. Early direct offers predate this scenario (R01, pp.1–2). Recruiting in 2027 differs from summer-2027 positions recruited in 2026 and associates starting in 2027 (R13, overview).\\n\\nMechanism: Firms could use supervised work samples testing legal judgment and verification, then train hires to check outputs. These are recommendations, not observed 2027 practices. Assess junior, lateral and technical openings separately against practice demand. Keep AI used in legal work distinct from applicant-selection tools; covered NYC screening has local requirements (R08, pp.10–11; R11, agency overview).\\n\\nStrongest objection: AI could remove junior tasks faster than review creates work. Alternatively, demand and replacement hiring could sustain intake: Q2 2026 associate demand and 2025 lateral hiring rose (R04, “Who’s actually doing the rowing”; R02, pp.1–3). Neither establishes a 2027 outcome.\\n\\nEvidence limits: The earlier large-firm graduate-hire decline does not identify AI causation (R03, pp.1–3). Linked deployment, task, review-cost and 2027 hiring records: not in source.\\n\\nMethods: chamber01; truth-defenders/v0.1; argument/1; supplied packet v0.1/transcript, R01–R04,R08,R11,R13; released prior messages seen, same-round peers unseen; investment assumed, rate unknown; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 378467,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

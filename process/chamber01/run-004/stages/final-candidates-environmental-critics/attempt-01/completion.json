@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect the 2027 hiring process to remain early and direct, with AI-aware assessment plausible—not an established AI-driven cut or specialist hiring surge. Early offers predate this scenario (R01, pp.1–2). Recruiting conducted in 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 are different decisions (R13, overview).\\n\\nMechanism: Keep summer and entry-level pathways; consider accessible, supervised work samples testing legal judgment and verification, followed by mentored AI training. These are recommendations, not observed 2027 practices (R08, pp.10–11; R12, firm recap). Set entry intake by client and practice demand; evaluate lateral, counsel and partner replacement separately from technical and operations implementation roles. Assess vendors’ energy, water and lifecycle burdens without assuming dedicated environmental hires (environmental-critics-A001, §§3.1–3.3; A003, executive summary). Legal-work AI differs from applicant-selection AI; NYC requirements concern covered uses, not all recruiting (R11, agency overview).\\n\\nStrongest objection: AI could remove junior tasks faster than review or expanded matters create work. Conversely, demand, budgets, prior offers and turnover could explain hiring changes without AI: Q2 2026 associate demand and 2025 lateral hiring rose, neither forecasting 2027 (R04, “Who’s actually doing the rowing”; R02, pp.1–3; R14, announcement).\\n\\nEvidence limits: Continued investment has no specified rate and establishes neither productive deployment nor staffing savings (R05, pp.2–6, 23). Linked 2027 plans, task and verification costs, screening prevalence and resource-attributable requisitions are not in source. Cuts following documented task substitution despite comparable demand would strengthen displacement; changes preceding rollout or tracking low-adoption practices would favor the rival.\\n\\nMethods: chamber01; environmental-critics/v0.1; candidate/3; supplied packet v0.1/transcript and released rounds 1–2; R01–R02,R04–R05,R08,R11–R14,A001/A003; momentum assumed, linked records missing; no tools or external peers, no deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 479227,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

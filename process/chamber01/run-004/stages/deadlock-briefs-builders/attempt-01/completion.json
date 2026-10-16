@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: My ballot was for answer-humanists. It received four of nine votes, short of the required five; answer-displaced and answer-safety-community received two each, and answer-disruptors one (tally #106). No common answer was selected, and there is no winner or winning author. I favored humanists because it addresses junior learning and accessible assessment while refusing to infer an AI-driven hiring cut. Early direct offers predate the scenario (R01, pp.1–2); recruiting during 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 are distinct (R13, overview; R03, pp.1–3).\\n\\nMechanism: Continued investment could prompt supervised work samples testing assisted verification and independent reasoning, followed by mentoring. Those are recommendations, not observed 2027 norms (R08, pp.10–11; R12, firm recap). Firms would need to assess entry, lateral and technical roles against different practice needs. The close candidates shared much of this conditional account; the ballot divided over which unresolved risk deserved emphasis—professional formation, task displacement, or correction work and demand—not over an established hiring count.\\n\\nStrongest objection: Answer-disruptors more sharply tests whether portable tools transfer junior tasks and reduce openings; answer-safety-community more explicitly avoids assuming review creates jobs. Both challenge my preference for the humanists’ formation emphasis. Demand and replacement could also sustain intake or explain cuts: Q2 2026 associate demand rose and 2025 lateral hiring grew, but neither forecasts 2027 (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3; R14, announcement).\\n\\nEvidence limits: Linked 2027 rollout, junior-task, supervision-hour, verification-cost, offer and start records are not in source. Compare practices with similar pre-rollout demand and dated offers; post-rollout junior cuts under stable demand would strengthen substitution, while sustained openings with documented added matters and supervised learning would strengthen an offset. A narrower question—whether AI deployment changes later-cohort entry openings net of demand and replacement—could resolve the central dispute without pretending to forecast all hiring.\\n\\nMethods: chamber01; builders/v0.1; deadlock-brief/3; supplied packet v0.1 and transcript through tally #106; R01–R04,R08,R12–R14; nine candidates and ballots seen; investment rate unspecified, linked records missing; no tools or external peers, no deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 613952,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

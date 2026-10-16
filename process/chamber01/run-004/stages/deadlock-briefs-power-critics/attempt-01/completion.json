@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: My ballot was for answer-displaced. It best connected an early, direct recruiting baseline to accessible entry routes, mentored junior practice and worker input, without claiming an AI-driven hiring cut. The tally was humanists 4, displaced 2, safety-community 2 and disruptors 1; none reached the required 5/9 majority (tally 106). No common answer or author was selected. Recruiting conducted in 2027, summer-2027 positions recruited in 2026 and associates starting in 2027 must remain distinct (R01, pp.1–2; R13, overview).\\n\\nMechanism: Continued investment could prompt supervised work samples assessing judgment and AI-output verification, followed by mentored onboarding. Those are recommendations, not observed 2027 practices (R08, pp.10–11; R12, recap). Displaced’s attention to who funds training and who has a voice in redesign explains my ballot. Applicant-selection AI is separate from legal-work AI; NYC requirements concern covered uses (R11, agency overview).\\n\\nStrongest objection: The four-vote humanists candidate more explicitly tests independent reasoning and warns against making unaided assessment an access barrier. Safety-community more clearly tests whether correction work preserves intake; disruptors specifies a junior-task substitution pathway. These are substantive differences in emphasis, although the candidates largely share a conditional process account. Protecting formation could raise costs or impede useful redesign. AI could remove junior work faster than review replaces it, while demand and replacement hiring could sustain openings or explain cuts independently (R04, ‘Who’s actually doing the rowing’; R14, announcement).\\n\\nEvidence limits: The supplied evidence cannot decide which mechanism dominates. Obtain comparable, dated practice-level records of AI rollout, junior tasks and supervised hours, matters and demand, verification costs, offers, starts and replacement versus net hires. Post-rollout cuts under stable demand would strengthen substitution; maintained intake with documented training or expanded matters would strengthen alternatives. Those linked 2027 outcomes are not in source. A revised question separating 2027 recruiting decisions from 2027 starts, and asking separately about headcount and professional formation, could narrow the choice without manufacturing agreement.\\n\\nMethods: chamber01; power-critics/adopted v0.1; deadlock-brief/3; supplied common evidence v0.1 and transcript, including candidates, ballots and tally; R01,R04,R08,R11–R14; continued investment assumed at unspecified rate, linked records missing; no tools or external peers, no deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 617712,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

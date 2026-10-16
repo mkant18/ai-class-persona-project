@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Independent rubric recommendation, not an operative ballot: retain answer-humanists and answer-displaced as arguments; revise answer-builders and answer-disruptors; reject none. The candidates largely respect the distinction between recruiting in 2027, summer-2027 positions recruited in 2026, and 2027 associate starts (R13, overview; R01, pp.1–2). No peer reviews are visible.\\n\\nMechanism: Retain answer-humanists for linking accessible assisted and independent-reasoning assessments to supervised junior formation without presenting them as observed practice (R08, pp.10–11; R12, recap). Retain answer-displaced for addressing who bears mentoring costs and conceding that preserving every old task could restrict access. Revise answer-builders to give junior learning and distributional costs as much weight as its unobserved capacity offset; revise answer-disruptors to specify how vendor-neutral assessment would be accessible in practice. Neither capacity expansion nor task-transfer effects on hiring are in source.\\n\\nStrongest objection: Retaining two formation-focused arguments could underweight cheaper service and practice-specific demand. All four acknowledge that automation might remove junior work while demand or replacement hiring sustains openings; Q2 2026 associate demand and 2025 lateral growth do not resolve that contest (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3; R14, announcement).\\n\\nEvidence limits: These are judgments about arguments, not verified 2027 outcomes or legal applicability. Linked rollout, junior-work, training, verification-cost and hiring records are not in source. NYC screening requirements concern covered uses, not all legal-work AI (R11, agency overview).\\n\\nMethods: chamber01; humanists/v0.1; ballot/3; supplied packet v0.1, identity materials and transcript; R01–R04,R08,R11–R14; candidates 78–86 and released arguments seen, peer reviews none; investment assumed, rate unspecified; no tools or deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 545648,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

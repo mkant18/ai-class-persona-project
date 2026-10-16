@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Independent rubric recommendation, not an operative ballot: retain answer-builders, answer-displaced, answer-disruptors, answer-humanists and answer-safety-community; revise answer-environmental-critics, answer-geopolitical-hawks, answer-power-critics and answer-truth-defenders. Reject none as an argument. No peer reviews are visible.\\n\\nMechanism: All nine distinguish recruiting in 2027 from summer-2027 recruiting conducted in 2026 and 2027 associate starts (R13, survey overview). They treat early offers as a baseline rather than an AI effect (R01, pp.1–2), and work samples and onboarding as proposals rather than observed trends (R08, pp.10–11; R12, recap). Retain builders for its testable capacity offset, displaced and humanists for professional formation and access, disruptors for a falsifiable substitution pathway, and safety-community for distinguishing supervision from a hiring mandate. Their strongest institutional move is separating legal-work AI from covered applicant screening (R11, agency overview).\\n\\nStrongest objection: Revise environmental-critics to keep resource-aware procurement explicitly separate from predicted hiring; resource-attributable requisitions are not in source. Revise geopolitical-hawks to specify what dated deployment and filled specialist roles would support its security-staffing pathway; that link is not in source. Revise power-critics to distinguish recommended review and contestability from demonstrated applicant outcomes or vendor effects, neither in source. Revise truth-defenders to state more clearly how demand-matched task and hiring records would distinguish substitution from its rival. These are improvements in causal clarity and distributional testing, not grounds for rejection. Across candidates, Q2 2026 associate demand and 2025 lateral growth counter a uniform contraction claim but do not forecast 2027 (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3).\\n\\nEvidence limits: No candidate establishes a 2027 count, net verification savings or causal staffing effect; linked firm-level records are not in source. The rubric therefore favors conditional, institutionally plausible arguments over confident predictions.\\n\\nMethods: chamber01; geopolitical-hawks/v0.1; review/3; supplied packet v0.1 and transcript; R01–R02,R04,R08,R11–R13; nine candidates seen, no peer reviews; investment assumed, linked records missing; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 567441,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "prompt": "Return exactly CHAMBER01_LOGIN_CHECK_OK. This is a bounded post-fix gateway smoke check, separate from chamber01 merits, ballots and outputs. Use no tools.",
+  "sha256": "e4274b50015a8c94ebe2dd9bdc3ba8b63cbd095b07035a9d6c73eb420908615f"
+}

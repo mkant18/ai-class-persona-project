@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect a more explicit, earlier and skills-focused 2027 process, not a demonstrated reduction in hires. Recruiting conducted in 2027 is distinct from associates starting then: recruiting for summer 2027 was already being surveyed in 2026 (R13, overview/definitions). Earlier direct offers predate this scenario (R01, pp.1–2). My priority is that candidates can understand, challenge and exit consequential selection decisions; this is a designed commitment, not an observed industry practice (power-critics-C101/C105).\\n\\nMechanism: Conditionally, firms may adjust summer intake by practice and client demand while competing for lateral associates, counsel, partners and technical/operations talent. Replacement hiring and rising lateral demand complicate displacement claims (R02, pp.1–3; R14, announcement; R04, Who’s actually doing the rowing). I recommend publishing assessment criteria before interviews; using supervised, comparable work samples to test legal judgment and AI-output checking; offering a human review route for rejected candidates; and checking outcomes across applicant groups. For offers and onboarding, specify tool access, confidentiality rules, reviewer responsibility and paid training rather than assuming access equals competence (R08, competence/supervision, pp.10–11; R09, abstract). Budget separately for training and verification; preserve junior opportunities to acquire judgment. These are recommendations, not reported 2027 practices. NYC’s covered hiring tools have specific audit and notice requirements, not a nationwide rule (R11, agency overview).\\n\\nStrongest objection: Extra review may slow offers and advantage firms able to fund compliance. Demand growth, attrition, practice mix and federal-offer disruptions could explain hiring changes without AI (R02, pp.1–3; R04, The cargo is heavier; R14, announcement). Test lighter controls if independent evidence shows effective remedies and fair access.\\n\\nEvidence limits: No 2027 headcount, AI-screening prevalence, net verification savings or causal link from investment to hiring is in source. Graduate starts fell in one earlier cohort, not necessarily recruiting (R03, pp.1–3); spending did not strongly track associate confidence (R15, release methodology). Compare offers, starts, replacement hires, appeals and training outcomes by role and practice.\\n\\nMethods: chamber01; power-critics/v0.1; initial/1; supplied v0.1 packet and question; R01–R04, R08–R09, R11, R13–R15 and C101/C105; no clerk notes or peer outputs seen; momentum assumed, outcomes unknown; no tools or deviations; coordinator filing pending; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 253787,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

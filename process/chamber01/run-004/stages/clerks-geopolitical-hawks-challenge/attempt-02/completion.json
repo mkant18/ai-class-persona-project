@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The strongest rival to an AI-driven 2027 hiring shift is changing client demand, turnover and recruiting commitments already made. Continuing AI investment is an assumption, not a measured hiring effect. No fixed headcount forecast follows.\\nMechanism: Demand and practice mix can sustain associate hiring despite automation (R04, “Who’s actually doing the rowing”; R02, pp.1–3). Departures can generate replacement and lateral openings (R14, public announcement). Recruiting in 2027, summer 2027 positions recruited in 2026, and associates starting in 2027 are different cohorts (R13, survey overview; R01, pp.1–2). Conditional scenario: earlier direct applications, selective work samples and supervised AI training, with offers and onboarding shaped by practice budgets; their 2027 prevalence is not in source. Keep legal-work AI separate from candidate-screening AI (R11, agency overview).\\nStrongest objection: AI could change junior task demand or attract AI-skilled laterals. Reported tool preferences and a summer training example make those mechanisms plausible, not observed hiring effects (R06, talent/methodology; R12, firm recap). Test post-deployment role-specific plan changes against comparable firms’ demand and earlier offers.\\nEvidence limits: R03 (pp.1–3) records fewer large-firm graduate hires for one cohort, without AI attribution; R15 (release methodology) cautions that spending does not establish readiness. Firm-level matched plans, deployment, verification costs and security-budget explanations are not in source. The request’s cohort/demand question is partly answered; its firm-level causal test is unavailable.\\nMethods: chamber01; geopolitical-hawks challenge/adopted v0.1; clerk-note/round 1; supplied transcript and packet v0.1, R01–R15; scenario assumption and gaps above; no tools or peer outputs, no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 217099,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

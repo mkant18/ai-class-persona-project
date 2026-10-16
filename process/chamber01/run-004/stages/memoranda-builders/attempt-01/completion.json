@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: I retain my initial view: for large U.S. firms, 2027 recruiting may become more direct and AI-aware, but continued investment alone does not establish fewer hires. The clerk notes sharpen rather than reverse it. Recruiting conducted in 2027, summer 2027 jobs recruited for in 2026, and associates starting in 2027 are different cohorts (R01, release pp.1–2; R13, survey overview).\\n\\nMechanism: I would test supervised AI-assisted work samples and train entrants to check outputs; these are recommendations, not documented sector-wide 2027 practices. A firm’s summer-program AI training is one bounded example (R12, firm recap); professional guidance supports checking and supervision, not a hiring quota (R08, printed pp.10–11). The support clerk adds a capacity-offset possibility: cheaper routine work might permit more matters without fewer openings. The challenge clerk adds a timing constraint: earlier offers and replacement needs may delay any staffing response (R01, pp.1–2; R14, announcement). Neither mechanism is established as AI-caused. AI in legal work is distinct from applicant-screening AI; covered NYC screening uses raise separate requirements (R11, agency overview).\\n\\nStrongest objection: Firms could capture productivity gains while cutting junior learning opportunities and later-cohort intake. Conversely, demand, practice mix and turnover could explain maintained hiring without an AI capacity offset (R04, demand/methodology sections; R02, release pp.1–3; R14, announcement). Compare matched practices’ dated rollout, workload, junior hours, offers and starts. Falling openings after adoption despite stable demand would favor substitution; changes preceding rollout or shared by low-adoption practices would favor the rival.\\n\\nEvidence limits: The earlier graduate-hire decline is not an AI effect or 2027 forecast (R03, release pp.1–3). Linked rollout-to-hiring records, net verification costs, screening prevalence and client access gains are not in source. Continued momentum specifies no rate.\\n\\nMethods: chamber01; builders/adopted v0.1; memorandum/round 1; supplied common packet v0.1 and transcript; R01–R04,R08,R11–R14; own initial and both own-chamber clerk notes seen, no other drafts; conditional scenario, gaps above; tools none, deviations none; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 257399,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}
