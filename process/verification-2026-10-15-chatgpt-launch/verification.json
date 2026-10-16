@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "image": "sha256:bc8ed4eb684de1eafa9b16a06b5f72a4fba078923b074f3e8764754f13431da5",
+  "generations": 35,
+  "format_retries": 0,
+  "branches": [
+    {
+      "branch": "main",
+      "phase": "closed",
+      "generations": 26,
+      "replay": "passed",
+      "denominator": 3
+    },
+    {
+      "branch": "abstention",
+      "phase": "closed",
+      "generations": 6,
+      "replay": "passed",
+      "denominator": 3
+    },
+    {
+      "branch": "deadlock",
+      "phase": "deadlocked",
+      "generations": 3,
+      "replay": "passed",
+      "denominator": 3
+    }
+  ]
+}

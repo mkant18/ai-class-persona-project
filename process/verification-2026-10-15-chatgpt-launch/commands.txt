@@ -1,0 +1,14 @@
+Request: Ok, please run a launch test
+Base: 5228a9ff27a2d3915785a272af9c4f8e363802e7
+Working directory: M:/Coding_Projects/ai_ap_outcomes
+Startup stdin: 1
+python -m scripts.chamber_launch
+python -m scripts.chamber_launch build
+python -m scripts.chamber_launch synthetic --provider codex --image sha256:bc8ed4eb684de1eafa9b16a06b5f72a4fba078923b074f3e8764754f13431da5 --output process/verification-2026-10-15-chatgpt-launch/synthetic-001
+python -m scripts.chamber_launch recover --output process/verification-2026-10-15-chatgpt-launch/synthetic-001
+python -m scripts.chamber_launch recover --output process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention
+python -m scripts.chamber_launch recover --output process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock
+python -m scripts.chamber_launch secure-start
+docker ps --filter ancestor=sha256:bc8ed4eb684de1eafa9b16a06b5f72a4fba078923b074f3e8764754f13431da5 --format {{.ID}}
+python process/verification-2026-10-15-chatgpt-launch/verify.py
+Outputs captured in named sibling files; synthetic-stage exact dispatches and outputs in synthetic-001/stages and branch stages. Startup/build/recover successful; synthetic exit 0; secure gate exit 1 expected; docker ps empty.

@@ -1,0 +1,1 @@
+{"status": "blocked", "error": "RuntimeError", "reason": "Secure admission blocked: isolated end-to-end and gateway evidence not yet admitted; real task and writer/exposure prerequisites deferred"}

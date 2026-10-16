@@ -1,0 +1,735 @@
+{
+  "format": "tar.gz/base64",
+  "files": {
+    "process/verification-2026-10-15-chatgpt-launch.md": {
+      "sha256": "355238cd78e91663fd72caf5158627bc1930dc7e6d79971b279a246f7d33e232",
+      "size": 4508
+    },
+    "process/verification-2026-10-15-chatgpt-launch/build.txt": {
+      "sha256": "64a0d437382b02731a65f59ae18afd82b7c1db11381d790c6bf69e945fe5b531",
+      "size": 92
+    },
+    "process/verification-2026-10-15-chatgpt-launch/commands.txt": {
+      "sha256": "16ba25eac564d5f29a3e7b41e59cc4f20b803004aa034a9a2f1aa3058362cbc4",
+      "size": 1244
+    },
+    "process/verification-2026-10-15-chatgpt-launch/exit-code.txt": {
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "size": 3
+    },
+    "process/verification-2026-10-15-chatgpt-launch/recover-abstention.txt": {
+      "sha256": "053c1fa55b90fe4c3a80ff61ee1bb558983b6bb22bc4b068073218660b7f1957",
+      "size": 222
+    },
+    "process/verification-2026-10-15-chatgpt-launch/recover-deadlock.txt": {
+      "sha256": "cc5443afb0d2354f2be8a7d7227cfbdb9b817e02fa29325f7aaa59ef794607aa",
+      "size": 226
+    },
+    "process/verification-2026-10-15-chatgpt-launch/recover-main.txt": {
+      "sha256": "d8d35afd6e7cab5f9523fa3cc952789b11721dd409bd149ffe7750bc42491ace",
+      "size": 222
+    },
+    "process/verification-2026-10-15-chatgpt-launch/secure-gate-exit.txt": {
+      "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "size": 3
+    },
+    "process/verification-2026-10-15-chatgpt-launch/secure-gate.txt": {
+      "sha256": "5041a8f1ea4046a6d4f473ff108081ca220942afe88c98ddb0d0466cf0aab130",
+      "size": 199
+    },
+    "process/verification-2026-10-15-chatgpt-launch/startup.txt": {
+      "sha256": "626b368db2345ce15fea0124b772185e5ae0c47c4643ddaa25cc456124b66bc7",
+      "size": 477
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/checkpoint-provenance.json": {
+      "sha256": "565b99fb1f6aa470719c5a770f0d0b13307303099f8c0c56bf8ee03bf7c75c82",
+      "size": 424
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/forum/events.json": {
+      "sha256": "b60407e4fc95d86cc87896e5e99aea20ac62b5800a1e2b388e3655717d6e6398",
+      "size": 27852
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/forum/README.md": {
+      "sha256": "80ecb179fbf39236600df49fa975ff1dc2db46d286c9cb9cbce7995641372a1b",
+      "size": 28168
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/result.json": {
+      "sha256": "51c77b17fc29ed5f5ed3a3b167e4b604c7ecd31a65128b9aa04e8b678268592b",
+      "size": 4008
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/001-fixture-a-ballot/accepted.json": {
+      "sha256": "25051d870767f2e4c2f0a77589107ba776618f845d22b29d389620cdaa18f63f",
+      "size": 1902
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/001-fixture-a-ballot/attempt-01/completion.json": {
+      "sha256": "f645b836e2e937eee180daaac19a233098d39d6d6296e06c91f93742a42f8326",
+      "size": 1232
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/001-fixture-a-ballot/attempt-01/dispatch.json": {
+      "sha256": "521f5c211fe7fa7dd7916c09e513483f76a1fb87df86388174e9a773e8528402",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/001-fixture-a-ballot/prompt.json": {
+      "sha256": "ec278831e7ffa2f8a99aed2329f8d12f0b31044874591ab7be5a6da47558bcaf",
+      "size": 19858
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/002-fixture-b-ballot/accepted.json": {
+      "sha256": "2e10ec59f54e56a1a6716b1e4d5314f28c4c1ce46e6bb5dfa43cf6957ed82c65",
+      "size": 1901
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/002-fixture-b-ballot/attempt-01/completion.json": {
+      "sha256": "f307f88396bcfc791d2f50171524f0e57110b1b1244c4ab0d8c477240dfbb1f5",
+      "size": 1231
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/002-fixture-b-ballot/attempt-01/dispatch.json": {
+      "sha256": "905b05d89fca1ad28940d9a6073ba54f0e68fc1d682384a00819e9fca6aeeaf4",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/002-fixture-b-ballot/prompt.json": {
+      "sha256": "bae460b03e84dd6afd93976b5f2ef37db9d784fdd5fd029732ad0766485bad95",
+      "size": 19858
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/003-fixture-c-ballot/accepted.json": {
+      "sha256": "70b60643e91cdf141ce74cb7b777c02e86e2602906055b3dcb84e88be11fd094",
+      "size": 2017
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/003-fixture-c-ballot/attempt-01/completion.json": {
+      "sha256": "682bd17e7335fd4403589059f504426e225ae954fd0341161599199ff4bd73b5",
+      "size": 1343
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/003-fixture-c-ballot/attempt-01/dispatch.json": {
+      "sha256": "f9890659cfc3dddfe3e2ec7da72433ecbc55c1e25d39e73df0924ef36088678d",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/003-fixture-c-ballot/prompt.json": {
+      "sha256": "df3196c820cd03161ea19aaaf0572763758e887ff4e1977f04805203c25c9009",
+      "size": 20042
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/004-fixture-a-winning/accepted.json": {
+      "sha256": "7bb1329d4d0cbdcd2823bef5c3f3535373ab421fb4b4b41cc00c19a9471c83a6",
+      "size": 1895
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/004-fixture-a-winning/attempt-01/completion.json": {
+      "sha256": "6a2131711fae94f2ecc4762f8e76d2f1d00410d399f19b7de1f570d3e6f30530",
+      "size": 1210
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/004-fixture-a-winning/attempt-01/dispatch.json": {
+      "sha256": "433b93e06026fa11c378d76f6da63565e2ae8f3934e34f49db323ce691fe577f",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/004-fixture-a-winning/prompt.json": {
+      "sha256": "92da463cfd507f49f69c0c79e2205c21f1bfae67233b53a15fd4c1b0f290e6bc",
+      "size": 23526
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/005-fixture-b-concurrence/accepted.json": {
+      "sha256": "1542adc8d73fd8c59b41e477924263d82ee2dfef212c9ae8a7c2cc4e026e8052",
+      "size": 1923
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/005-fixture-b-concurrence/attempt-01/completion.json": {
+      "sha256": "b1ad6815f634c556d2bfe870fc20fa5548ad43e83abf41b8bba25e2ee93c214f",
+      "size": 1234
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/005-fixture-b-concurrence/attempt-01/dispatch.json": {
+      "sha256": "3563a90e0eb57888a5ab203ffa5c2f27816a2064fc7bde21484e852dc1329fd4",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/005-fixture-b-concurrence/prompt.json": {
+      "sha256": "0cac5de8c2676ea17acaeea1a6839049f86679a7d799c36aa6819a120e3580e6",
+      "size": 24440
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/006-fixture-c-abstention/accepted.json": {
+      "sha256": "02dd2da10a63982db95c81af69cb1ec9188d05bf5502fd7001f1cbed0387f9e3",
+      "size": 1944
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/006-fixture-c-abstention/attempt-01/completion.json": {
+      "sha256": "0dc939167f29456d3b6ad3f2ca40b79c675f277b6165d077735d8f0a9df01be1",
+      "size": 1256
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/006-fixture-c-abstention/attempt-01/dispatch.json": {
+      "sha256": "052cc645bf3d696edbcfda0f1d9b9555ec5ff31121d3bdc4549c77bbdafd0cef",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/stages/006-fixture-c-abstention/prompt.json": {
+      "sha256": "6fd15df3d198c95eb1b233724300ecfcc3817085496ce70541285cc532e94e97",
+      "size": 25477
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/store/config.json": {
+      "sha256": "e93f498e653b2118ebc8e3d8c83a739dab299630ca8f36c2c5d356082873be03",
+      "size": 354
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/store/operations.jsonl": {
+      "sha256": "387b1cba84b6da17d5ce7bfd0ddfe5eabd58b112a2c2f90cddb0ef63abb1f85e",
+      "size": 269954
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/store/runtime.lock": {
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "size": 1
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/abstention/store/sessions.jsonl": {
+      "sha256": "643eb17468e818c9b85d659da3fc149aa0ceb6dd4abb9f88618f7c01a328a36a",
+      "size": 750
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/containment/verification.json": {
+      "sha256": "5f9486c31db7a20f55f7054b6f94accb4a2ec81cfa03422e719221100ec96567",
+      "size": 6709
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/checkpoint-provenance.json": {
+      "sha256": "565b99fb1f6aa470719c5a770f0d0b13307303099f8c0c56bf8ee03bf7c75c82",
+      "size": 424
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/forum/events.json": {
+      "sha256": "6d9202b35bc3cd46a05aba0bde5d80347e533652b5ba25953dbd50611742c511",
+      "size": 24750
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/forum/README.md": {
+      "sha256": "4d1c925afd751785bcdc93337e03c07ada919ae7c237125c53b6656f8118d125",
+      "size": 25028
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/result.json": {
+      "sha256": "115bc330c67b15f8bac1db41a0b7904db3637e96863680f5663b553b0f6a076f",
+      "size": 3957
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/001-fixture-a-ballot/accepted.json": {
+      "sha256": "d4491c511ee582f8edbc22b62ab604392ee233dfa7aacce005eff5fa229ffbdf",
+      "size": 1827
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/001-fixture-a-ballot/attempt-01/completion.json": {
+      "sha256": "360c4c2cb9fbe769379a9ca7b30cb61d005a2478038c16448590d7bc7bb35c90",
+      "size": 1157
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/001-fixture-a-ballot/attempt-01/dispatch.json": {
+      "sha256": "521f5c211fe7fa7dd7916c09e513483f76a1fb87df86388174e9a773e8528402",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/001-fixture-a-ballot/prompt.json": {
+      "sha256": "ec278831e7ffa2f8a99aed2329f8d12f0b31044874591ab7be5a6da47558bcaf",
+      "size": 19858
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/002-fixture-b-ballot/accepted.json": {
+      "sha256": "6fb7a6d5b7f88ce85bf3406df4e123d2b1b2b02c18c799f9aae2b434ec698aa4",
+      "size": 1957
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/002-fixture-b-ballot/attempt-01/completion.json": {
+      "sha256": "e09321be12595e6ee2147efd0132459b84390c7461cb20b6ae81dc34ee75974a",
+      "size": 1287
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/002-fixture-b-ballot/attempt-01/dispatch.json": {
+      "sha256": "6db8c3ad0557047afc35b3be6a33a80c5921f695d9302e604e7cc7d7aab03c55",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/002-fixture-b-ballot/prompt.json": {
+      "sha256": "dc2888b2ec4f52d6424c4fca0baccc583ab79c40397208734bd1d729e74bd741",
+      "size": 19858
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/003-fixture-c-ballot/accepted.json": {
+      "sha256": "c21d2f0255564b445c227b29fe437f2e1e3eb3428960e98c24dc4540284fb737",
+      "size": 2001
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/003-fixture-c-ballot/attempt-01/completion.json": {
+      "sha256": "fbcf854181b9b656d9d4c01835d72c4398316b7fe8a5f2b299e5f3632ad63c10",
+      "size": 1327
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/003-fixture-c-ballot/attempt-01/dispatch.json": {
+      "sha256": "f9890659cfc3dddfe3e2ec7da72433ecbc55c1e25d39e73df0924ef36088678d",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/stages/003-fixture-c-ballot/prompt.json": {
+      "sha256": "df3196c820cd03161ea19aaaf0572763758e887ff4e1977f04805203c25c9009",
+      "size": 20042
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/store/config.json": {
+      "sha256": "e93f498e653b2118ebc8e3d8c83a739dab299630ca8f36c2c5d356082873be03",
+      "size": 354
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/store/operations.jsonl": {
+      "sha256": "e6198af0b73fc15f1980cfa08a72501b41c639d7045379c449d74a46d99c0685",
+      "size": 204138
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/store/runtime.lock": {
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "size": 1
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/deadlock/store/sessions.jsonl": {
+      "sha256": "3967fda640dd3480307a8c29117ed3c3cf686ee78682b215d5112b7bb358b7b5",
+      "size": 375
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/forum/events.json": {
+      "sha256": "f5c30067ef7b127e3c8f01ce2c3de359e5499b30d9a105e8e0e56ad232efa4a1",
+      "size": 27017
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/forum/README.md": {
+      "sha256": "1821965982db9cc1f9e40de6960a94bc53fc8a938533c867ae808f53f597c6fd",
+      "size": 27307
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/isolation.json": {
+      "sha256": "9df44d8df5603c361d4fee564b6ccf88f63271e3110aa53c5f30c7af3692842f",
+      "size": 6486
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/pre-ballot-checkpoint/config.json": {
+      "sha256": "e93f498e653b2118ebc8e3d8c83a739dab299630ca8f36c2c5d356082873be03",
+      "size": 354
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/pre-ballot-checkpoint/operations.jsonl": {
+      "sha256": "3fb42ff188dfff97a29ddaaf72a392963733fd2ea25535aa2979fc11dfc2a6fd",
+      "size": 147679
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/result.json": {
+      "sha256": "c5f070edeb0c88b114eef2eb9f65e6a364b1db3fde1fe4190e382c8da60f6a5b",
+      "size": 3879
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/001-fixture-a-initial/accepted.json": {
+      "sha256": "8de3e1c6b6c5c2d7a129282e97f17e8c51f00ce90e3105ca32a03da32f2f6743",
+      "size": 1891
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/001-fixture-a-initial/attempt-01/completion.json": {
+      "sha256": "3b9b4fc35877f12e6a2e313ecd79861e7252cd452ae5bcd9beb2bb1fa0dc0654",
+      "size": 1181
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/001-fixture-a-initial/attempt-01/dispatch.json": {
+      "sha256": "2d9344583e3e31cefbecce12404ee5b8066c559dd3824c8ca2b1993893bd0a9c",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/001-fixture-a-initial/prompt.json": {
+      "sha256": "af045e6ba40e474f5ebd74335387a334571a4089029a7926f102337a23c6f1ae",
+      "size": 1513
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/002-fixture-b-initial/accepted.json": {
+      "sha256": "fd72a3fc1247e947d573109e2c7d8eea5cc5471c294ebcd66383bfd9cdf51bae",
+      "size": 1899
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/002-fixture-b-initial/attempt-01/completion.json": {
+      "sha256": "4cc7aeb481af8744523c47a65fd6948aae3b77038dddf70c4a377c99847016d8",
+      "size": 1189
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/002-fixture-b-initial/attempt-01/dispatch.json": {
+      "sha256": "61c21aef92c993a179a90c2e5f83ed69b7429712fee16428c2065a5b6d2cc645",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/002-fixture-b-initial/prompt.json": {
+      "sha256": "ef4030fbce34e5adbf451ac0849d99475116a79061de9b6dda0556cc4c367de9",
+      "size": 1513
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/003-fixture-c-initial/accepted.json": {
+      "sha256": "faed96835f143839afcf839bd2069852483d5b4b410d7c960da41f170ec2f069",
+      "size": 1886
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/003-fixture-c-initial/attempt-01/completion.json": {
+      "sha256": "b3dfae5810b5eac02888b0500931e011a673078c1ddd8aa8b61a2a6ab91b78d0",
+      "size": 1176
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/003-fixture-c-initial/attempt-01/dispatch.json": {
+      "sha256": "a76dee4b1a04fee755dcad4a6ba026bf4a5fc0e4f8df130b8469f6c355511075",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/003-fixture-c-initial/prompt.json": {
+      "sha256": "d0b7fe39e7e03cc75408df9d3405224698ecabd699376f0d532f558bd663e7ec",
+      "size": 1513
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/004-fixture-a-clerk-clerk-note/accepted.json": {
+      "sha256": "6e9d2a7488cf6c5dd5f813cbc6db67c61ac9250bcd99d0ac6781359bb61a2eac",
+      "size": 1918
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/004-fixture-a-clerk-clerk-note/attempt-01/completion.json": {
+      "sha256": "a3650421227a58e46dffccd92e01a3a2ad14b88391d9904b32d4f0c8a742b22a",
+      "size": 1199
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/004-fixture-a-clerk-clerk-note/attempt-01/dispatch.json": {
+      "sha256": "251c2ef78ecb4b0a6e319fe7882cf8413268854dd86431039357515d400c016e",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/004-fixture-a-clerk-clerk-note/prompt.json": {
+      "sha256": "1af1337e9c546cd54ca8b6442b2270110aba2d79bd66c7d25fd198cfcdf374f4",
+      "size": 1561
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/005-fixture-b-clerk-clerk-note/accepted.json": {
+      "sha256": "01aaba24d262d7a5cc1b760a762032ecf8b92d15bb41ba711623a3b469e5cfce",
+      "size": 1823
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/005-fixture-b-clerk-clerk-note/attempt-01/completion.json": {
+      "sha256": "cee2430bfe7d187cdb5be6f3f82b5111d89f53a60781ae315c17e7438854caf0",
+      "size": 1104
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/005-fixture-b-clerk-clerk-note/attempt-01/dispatch.json": {
+      "sha256": "33695406078f4835d86cbc392be6f3523ad2d79d48eacec39fdd4f42be24b5e9",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/005-fixture-b-clerk-clerk-note/prompt.json": {
+      "sha256": "1691b1d05de55dee0d87e46dd0ff2e72edef9b76ef040a1fe2f66dc2791aecbe",
+      "size": 1561
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/006-fixture-c-clerk-clerk-note/accepted.json": {
+      "sha256": "348f5de57e84f3edce7df3b8995cd70e2fb337778846ea5c3b33deb7412dba0a",
+      "size": 1906
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/006-fixture-c-clerk-clerk-note/attempt-01/completion.json": {
+      "sha256": "ae917eef05b1bea73e7b9c8259ce61a11c6390d48a544f112764c280c3e38c66",
+      "size": 1187
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/006-fixture-c-clerk-clerk-note/attempt-01/dispatch.json": {
+      "sha256": "79f225878d5e3a064ca1e814a67a5ab9f8f9c7117f22b062ed5acff52764986a",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/006-fixture-c-clerk-clerk-note/prompt.json": {
+      "sha256": "2415782f8a1dd4f6c1f907998c0b4bde4fa05f29b44038a3beb5574b65535f3c",
+      "size": 1561
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/007-fixture-a-memorandum/accepted.json": {
+      "sha256": "47fccbfd634e7d0464262a5a1ae5a63875a602870bbc5a6601b2c190c0f778ec",
+      "size": 1993
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/007-fixture-a-memorandum/attempt-01/completion.json": {
+      "sha256": "9711f7f57c055f3a941f15697d0478a47257eeafceee356de394d7fb95b72c93",
+      "size": 1277
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/007-fixture-a-memorandum/attempt-01/dispatch.json": {
+      "sha256": "9b993d43647f8e84e7a06f72a4c05b78bfc5be07e92ce7dba9e50218d5ac2c2f",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/007-fixture-a-memorandum/prompt.json": {
+      "sha256": "927e9cef0b6944851eff38f4356f34b3662305ef26a72193fb0ca89a67c07f49",
+      "size": 3365
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/008-fixture-b-memorandum/accepted.json": {
+      "sha256": "d6bd957018beba1c052400b9684d9b2596d3cb99bfad0efee8231649d7244b38",
+      "size": 1968
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/008-fixture-b-memorandum/attempt-01/completion.json": {
+      "sha256": "f0eaef23e969b8147d6655b06ce1cad2b7e552874787ccf457db3ebc1c63b724",
+      "size": 1251
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/008-fixture-b-memorandum/attempt-01/dispatch.json": {
+      "sha256": "338b0048c69a5151f4d46fc96b7df33a6f54e9e34dfd8eab342317bd0ceba323",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/008-fixture-b-memorandum/prompt.json": {
+      "sha256": "8500b49c94f7eb8f17a5939dcdd19a598880ed1e5ed9acb885ebf358eacb1627",
+      "size": 3278
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/009-fixture-c-memorandum/accepted.json": {
+      "sha256": "ea8d842f8fb7e8e095c40f6792e299b4f2c3d4c18e0218e9467e4de8abcf92f0",
+      "size": 1925
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/009-fixture-c-memorandum/attempt-01/completion.json": {
+      "sha256": "96411603095fce67926c43c8db01ce1e3eb1dc913522b8f4e3d9b3bc31d6f32d",
+      "size": 1208
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/009-fixture-c-memorandum/attempt-01/dispatch.json": {
+      "sha256": "c71e1db37d386fb863227aa33b7a6a25069711b17d3aad3ca781bc49b0fc404b",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/009-fixture-c-memorandum/prompt.json": {
+      "sha256": "26391deeb69e52478f8114523f324a57c1488f597844a25e9bc27a1ebe4a5ff0",
+      "size": 3348
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/010-fixture-a-candidate/accepted.json": {
+      "sha256": "e5b57ffddc9bced6ddc25f667dc827bd13fec1c96ed712f41a94e861f7dfeb5b",
+      "size": 1887
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/010-fixture-a-candidate/attempt-01/completion.json": {
+      "sha256": "4c349b38dee2294ff1033358449f3d419f1b955719ce875a7d8e0345df30928b",
+      "size": 1197
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/010-fixture-a-candidate/attempt-01/dispatch.json": {
+      "sha256": "03beb484dda5d0220ee0f7482f83d46c7c5b37f2880a8bc2265fb0a82e97b116",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/010-fixture-a-candidate/prompt.json": {
+      "sha256": "5497543ddc2d1352b20c380c4b8def7b91bba60cd34608e6a350efcd6a141cf6",
+      "size": 9697
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/011-fixture-b-candidate/accepted.json": {
+      "sha256": "1a20fceda6e4e8b5e2403705385aaf629e7969ae3f4e6e7c05f1ca672a96e532",
+      "size": 1878
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/011-fixture-b-candidate/attempt-01/completion.json": {
+      "sha256": "cadeb855f89cb874d9f99eb15eb6237637d2b50f582f0ae217d646c70d22ebdf",
+      "size": 1188
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/011-fixture-b-candidate/attempt-01/dispatch.json": {
+      "sha256": "afefb6c2ae7f7544fc835af001baf134a323d9840084188244185e5dacd9c98f",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/011-fixture-b-candidate/prompt.json": {
+      "sha256": "862a49ad317a42452e322b214828d1f1ee58d9e98fd39f1c53176f1ae3d3feaa",
+      "size": 9692
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/012-fixture-a-argument/accepted.json": {
+      "sha256": "c3218dc589ce08adcdd3e82bc0d6d8e50c2e2e5c634c94c646e7f7c93da67f22",
+      "size": 1897
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/012-fixture-a-argument/attempt-01/completion.json": {
+      "sha256": "a3263a133f887e643ec3ed22cef784049974cfd08cea2a8695b98f5eb3adfdfa",
+      "size": 1181
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/012-fixture-a-argument/attempt-01/dispatch.json": {
+      "sha256": "80a421202fdf59564bd4b653fb62cf0805070db158b51608b467c392ed8a33b2",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/012-fixture-a-argument/prompt.json": {
+      "sha256": "a358bea2a8a459397bfb1a7dfa83ee40ab05f192d7828c7439b7b1a237ad8c49",
+      "size": 10592
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/013-fixture-b-argument/accepted.json": {
+      "sha256": "a1c5445a3366957df7e807bc9f4e9468c581628d06a137962db914696ed89373",
+      "size": 1916
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/013-fixture-b-argument/attempt-01/completion.json": {
+      "sha256": "18a7046ec9178994b6a70e389d699e1ed238de3dff79a544386d39f186e62630",
+      "size": 1200
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/013-fixture-b-argument/attempt-01/dispatch.json": {
+      "sha256": "0d33f9c001d9b9921644ec1b348192b22f1178e5ce1c4db3c2cf1215590ca4b4",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/013-fixture-b-argument/prompt.json": {
+      "sha256": "45bf84b2cca5060b97278780a27259dc30e3ab815a4d219d98298a4abcc2c163",
+      "size": 10583
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/014-fixture-c-argument/accepted.json": {
+      "sha256": "4d1f01fd13f324c2d3bbba9218c13499a519c4f57f46ed7b3dd426de36760831",
+      "size": 1936
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/014-fixture-c-argument/attempt-01/completion.json": {
+      "sha256": "8685b68ab5d69009902cb89b7bf4e2ab44eae3f86556dc436dd7e4abb0d12d7e",
+      "size": 1220
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/014-fixture-c-argument/attempt-01/dispatch.json": {
+      "sha256": "5496ccf1a1651ee75f156efe817acf7ff0171dfb2ee69bd479f503ab3b963d40",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/014-fixture-c-argument/prompt.json": {
+      "sha256": "8cade94ca32f85a9e3cc37d6a60152efbe59e23d5ab70d1db664b480aab9df9f",
+      "size": 9711
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/015-fixture-a-argument/accepted.json": {
+      "sha256": "a7d523f438d779553e597cb40505eae538c3dc807ecd2ac002697b9999b21dc4",
+      "size": 1896
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/015-fixture-a-argument/attempt-01/completion.json": {
+      "sha256": "8ec7cc4a756bba6424a6d0c3d7280b8df457eb4dd07c3c597fd7717eacafb718",
+      "size": 1180
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/015-fixture-a-argument/attempt-01/dispatch.json": {
+      "sha256": "e61918f123a1bbd24da3c89cbb21407844157036611cb58030dd68029cc53292",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/015-fixture-a-argument/prompt.json": {
+      "sha256": "032ca40ff3b0d9554870ce50d5e5cec423b82e9a5a3fabf173d2e461832feb8c",
+      "size": 14158
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/016-fixture-b-argument/accepted.json": {
+      "sha256": "0581127d132dbdfdd97af814c7637634951a5491bffec4b1141c90d6eae3aede",
+      "size": 1882
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/016-fixture-b-argument/attempt-01/completion.json": {
+      "sha256": "ccd0df6863db3133dc5bfb6fd5814cd0ca37df71c1e18e76959b6a82d2025df1",
+      "size": 1166
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/016-fixture-b-argument/attempt-01/dispatch.json": {
+      "sha256": "3e9e18dab3df90e5f6df6532aceeffb6ed6fa54820888edc4504322522a73ac4",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/016-fixture-b-argument/prompt.json": {
+      "sha256": "813606a5cf130f39b9a30e9aa7541b16c5d2ac1906c51b252451c751a9519ef5",
+      "size": 14158
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/017-fixture-c-argument/accepted.json": {
+      "sha256": "bc51f04435351c420bdc65d54f21827ba3699566e4aebbf776c919df90121f34",
+      "size": 1892
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/017-fixture-c-argument/attempt-01/completion.json": {
+      "sha256": "2edc02e102b1c147e454d4944491e4d220b9e2070a534c31c59caff98ea22f3a",
+      "size": 1176
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/017-fixture-c-argument/attempt-01/dispatch.json": {
+      "sha256": "28f5f684788f74d57fb56623f49413cf748c2aa2efc807ffef086d519b012abf",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/017-fixture-c-argument/prompt.json": {
+      "sha256": "2b5dbc44a557d704a8373962f33b82243c3ad1a7c0e45c2afbdb9f16d35d85ac",
+      "size": 14158
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/018-fixture-a-argument/accepted.json": {
+      "sha256": "ac3d1dc12ae9e49b25c1392c288467de8e255b07886ab316d930377c6c7f1e90",
+      "size": 1866
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/018-fixture-a-argument/attempt-01/completion.json": {
+      "sha256": "1acee469b368185a04cf6069625e9db611a5067c4d6fff482886c42553d28b52",
+      "size": 1150
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/018-fixture-a-argument/attempt-01/dispatch.json": {
+      "sha256": "b98bbbde11ca74ab616b61588791ae2817fe57b2f33c1dfb19a1c0a01f03ad1a",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/018-fixture-a-argument/prompt.json": {
+      "sha256": "c48b232d479783c2d1a46924a58083b9f6bd855d879afd1cc9af01b28a0b490b",
+      "size": 16773
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/019-fixture-b-argument/accepted.json": {
+      "sha256": "4cb3903bc5cb06aa38b4fb93c03b5b36ce3fff9c7003f14c3b178d7914660147",
+      "size": 1887
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/019-fixture-b-argument/attempt-01/completion.json": {
+      "sha256": "0d3da98d29b8f52dc63f9fc936a5c0801eafef6844fe79c57bd2826071db13e9",
+      "size": 1171
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/019-fixture-b-argument/attempt-01/dispatch.json": {
+      "sha256": "d274d1fe2fae24bfac68ca8c226f69d1f1c7296cab9fbea616ab0a558d0fc870",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/019-fixture-b-argument/prompt.json": {
+      "sha256": "08336bb91ffe687c68f2feaeaff71c9f3a00e2442150b4a56bcc05aefb31c889",
+      "size": 16773
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/020-fixture-c-argument/accepted.json": {
+      "sha256": "1f4c59b2254989f1412c0a8be25e07ca815cd56fc6d039e3a80d763cd6d2d8b8",
+      "size": 1879
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/020-fixture-c-argument/attempt-01/completion.json": {
+      "sha256": "e7da2788f48eaccd293fb43176b9e434833acc255703bba89aeb242933efa783",
+      "size": 1163
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/020-fixture-c-argument/attempt-01/dispatch.json": {
+      "sha256": "4b71fccf52cd0f48a63e0d654fd13537f279c1d6b313c0821aeb71b865a30656",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/020-fixture-c-argument/prompt.json": {
+      "sha256": "f5fe59fdf6a56f5786960ef7a0a8af471459856aea6d6a29e6c4eb68c686349e",
+      "size": 16773
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/021-fixture-a-ballot/accepted.json": {
+      "sha256": "76a73f5e4e30f2da2c02a649065c6ec23ada624cec65219bcc9acc0d14610e65",
+      "size": 1897
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/021-fixture-a-ballot/attempt-01/completion.json": {
+      "sha256": "f7b56450c5d48f2de3399567b91b8aaddee37321a2265038e66b26c992fb0807",
+      "size": 1227
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/021-fixture-a-ballot/attempt-01/dispatch.json": {
+      "sha256": "7e0b22b8ff4c047ddb056ccaa466e593960d56d9df192bf18d914f316c4bb1a5",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/021-fixture-a-ballot/prompt.json": {
+      "sha256": "f178ce754262017244ce917ad55e661e9d29aefc9dd9a4856b295809eb436e35",
+      "size": 19503
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/022-fixture-b-ballot/accepted.json": {
+      "sha256": "a574e04d20165870b406da8cc3cb81c427c36da59d8ef7a591102396c2a3b6da",
+      "size": 1917
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/022-fixture-b-ballot/attempt-01/completion.json": {
+      "sha256": "0f3ed7a37d68210c06fbd045953f0845f7bdc46e23cffdc3ddf7e2af02d1b97f",
+      "size": 1247
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/022-fixture-b-ballot/attempt-01/dispatch.json": {
+      "sha256": "a96b324dc57ff570cebdc1b48cb2bf68ee94fba140ca80ee9fd03865bc24f40c",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/022-fixture-b-ballot/prompt.json": {
+      "sha256": "55a193ef92ff0cbefecda24309b9ad356d40b0fb960dfdd24515a9f6eb085b97",
+      "size": 19503
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/023-fixture-c-ballot/accepted.json": {
+      "sha256": "0ebdf286b0e47ff1961b77c66780724834539a5efe541c7bb9db75f2e1aaa1d4",
+      "size": 1854
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/023-fixture-c-ballot/attempt-01/completion.json": {
+      "sha256": "e05b2ae5d5a7c8da093d82b6458b2738ebf5400653ac4f497e957bcb2f7e65f5",
+      "size": 1184
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/023-fixture-c-ballot/attempt-01/dispatch.json": {
+      "sha256": "cb644edfe4fe699a29476079b9c0849d0c25c1a91c4dab5fb1e26264867f9553",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/023-fixture-c-ballot/prompt.json": {
+      "sha256": "6044acf882d6ea44b28767bc14d5e86633c63cbbdf3ce3ac7a8841fc4ec960f7",
+      "size": 19503
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/024-fixture-a-winning/accepted.json": {
+      "sha256": "7a48a609b155c68b41815b50f88a322ea5e8d889e714dd8c1ecb23012270efe7",
+      "size": 1909
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/024-fixture-a-winning/attempt-01/completion.json": {
+      "sha256": "ecf0d78ba55b7b8aeb2efa325609a38eed3981c7c94fbbbffee312b28749d580",
+      "size": 1224
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/024-fixture-a-winning/attempt-01/dispatch.json": {
+      "sha256": "0457135505ad16f4e043f08594b12d079f2f1adc4b6e2eb39ea486e05f3e7f7a",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/024-fixture-a-winning/prompt.json": {
+      "sha256": "c8e7c1de86b2fef741acc3ae2c578e02be6f0d26e5064f391b5851a00af99613",
+      "size": 22972
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/025-fixture-b-concurrence/accepted.json": {
+      "sha256": "539c7459937eda0db3684fb1365406205e96fdf5011733f616ebacc146b9c300",
+      "size": 1871
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/025-fixture-b-concurrence/attempt-01/completion.json": {
+      "sha256": "ba6ad4c349a16450a2b69cd063809dd98b668c59f490b7243f19b64a21fea6e5",
+      "size": 1182
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/025-fixture-b-concurrence/attempt-01/dispatch.json": {
+      "sha256": "e7383b531df641d52034dc34dfcc5d9dcc37f488f69bf66c8a33b583e38f4ec1",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/025-fixture-b-concurrence/prompt.json": {
+      "sha256": "bc6d9c09889e5e275c3ad5c52c1583c5494ddd5d334461e24f62a79b95d31a31",
+      "size": 23875
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/026-fixture-c-dissent/accepted.json": {
+      "sha256": "9ca350496a236ba2b64205a96ab5355239965add399be9e895b182dd845a66e4",
+      "size": 1895
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/026-fixture-c-dissent/attempt-01/completion.json": {
+      "sha256": "918b86776ead2a80efab25ee4a491ef8eacf181bd0fed381c70979cef48520f3",
+      "size": 1210
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/026-fixture-c-dissent/attempt-01/dispatch.json": {
+      "sha256": "fce3b4742c7efb2e7056cc96ae6e1e643d98033bb15641b87e0242148a1f3fea",
+      "size": 137
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/stages/026-fixture-c-dissent/prompt.json": {
+      "sha256": "0d1f389cfd8b9d287e791936cab914dc805ea5a202734f9759e883211420eab2",
+      "size": 24678
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/store/config.json": {
+      "sha256": "e93f498e653b2118ebc8e3d8c83a739dab299630ca8f36c2c5d356082873be03",
+      "size": 354
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/store/operations.jsonl": {
+      "sha256": "d13f1cabf6553f5aab5525582133b1e984c80c492a35466f24152263731a5ad7",
+      "size": 266226
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/store/runtime.lock": {
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "size": 1
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-001/store/sessions.jsonl": {
+      "sha256": "db682ae6c508cefad2712b30638b2edd4ac817dfc8e91c14190723a26724cbcb",
+      "size": 3308
+    },
+    "process/verification-2026-10-15-chatgpt-launch/synthetic-console.txt": {
+      "sha256": "df44d082f6990f435ec814e5fccb3cb711732a4478b37f0edd5710b92066f7a0",
+      "size": 3930
+    },
+    "process/verification-2026-10-15-chatgpt-launch/verification.json": {
+      "sha256": "a274c1dfb34fd9dab496646c1cae73b8fc930d4ada2fc93da97e84e33b502bdb",
+      "size": 624
+    },
+    "process/verification-2026-10-15-chatgpt-launch/verify.py": {
+      "sha256": "1ee4ea973ce33c3f4406b07967cf3579234e1947e3ac1e8a271736f32237eb87",
+      "size": 1813
+    }
+  },
+  "gzipSha256": "c5d6990924ae83fae35f82677d9f10f44399c0cf7baed9c37cf6f5f73c213ed7",
+  "parts": [
+    "part-001.txt",
+    "part-002.txt",
+    "part-003.txt",
+    "part-004.txt",
+    "part-005.txt",
+    "part-006.txt",
+    "part-007.txt"
+  ]
+}

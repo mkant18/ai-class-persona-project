@@ -1,0 +1,7 @@
+{
+  "phase": "closed",
+  "round": 3,
+  "events": 36,
+  "replay": "passed",
+  "resume": "Inspect retained prompts/completions. New model attempts require fresh output directory; never reuse stale worker sessions."
+}

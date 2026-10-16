@@ -1,0 +1,6 @@
+{"actor":"fixture-a","digest":"6e924fccbe6f56101b74b4d1ddce4eb514e5819363211cb88703e63d0ef820cb","phase":"ballot","round":3}
+{"actor":"fixture-b","digest":"2a1edcf49cd30106eb8e762d843ef080e2368ea95612e5f068cce64b481a19b1","phase":"ballot","round":3}
+{"actor":"fixture-c","digest":"e198d0f03723772931f11e0397d34274132cc28a0294f432f9d81d777862b88e","phase":"ballot","round":3}
+{"actor":"fixture-a","digest":"0b912a8400e910c8ca6cb37a53fed87e66a1f10c822a20527cb26e53dd1be714","phase":"briefs","round":3}
+{"actor":"fixture-b","digest":"e7053d1658c073cd9c35d37fffff5c5ec22cfa18897d9ee0268b2be9eafd5804","phase":"briefs","round":3}
+{"actor":"fixture-c","digest":"ba6308f9be12ded7ce1c47ddc39c7b070e391d44df516e4f834b77739a253ad4","phase":"briefs","round":3}

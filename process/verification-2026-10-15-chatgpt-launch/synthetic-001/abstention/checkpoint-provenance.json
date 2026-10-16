@@ -1,0 +1,8 @@
+{
+  "source": "M:\\Coding_Projects\\ai_ap_outcomes\\process\\verification-2026-10-15-chatgpt-launch\\synthetic-001\\pre-ballot-checkpoint",
+  "files": {
+    "config.json": "e93f498e653b2118ebc8e3d8c83a739dab299630ca8f36c2c5d356082873be03",
+    "operations.jsonl": "3fb42ff188dfff97a29ddaaf72a392963733fd2ea25535aa2979fc11dfc2a6fd"
+  },
+  "scope": "Exact existing synthetic preparation, no inherited worker/model sessions"
+}

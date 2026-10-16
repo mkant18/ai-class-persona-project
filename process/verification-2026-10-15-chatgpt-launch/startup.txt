@@ -1,0 +1,16 @@
+Session provider: 1 Codex/ChatGPT, 2 Pi: {
+  "session": {
+    "provider": "codex",
+    "model": null
+  },
+  "oauth": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14"
+  },
+  "status": "selected; synthetic and security admission still required",
+  "fallback": false,
+  "real_case": "deferred"
+}
