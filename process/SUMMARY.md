@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Word planning document and Zotero import](revision-2026-10-15-planning-word-zotero.md)
+
 * [AI Outcomes planning document v0.1](revision-2026-10-15-planning-document.md)
 
 * [Process records](README.md)
@@ -90,3 +92,4 @@
 * [ChatGPT gateway completion validation](revision-2026-10-15-chatgpt-workability.md)
   * [Filing receipt](revision-2026-10-15-chatgpt-workability-receipt.md)
 * [ChatGPT launcher acceptance test](verification-2026-10-15-chatgpt-launch.md)
+  * [Launch test filing receipt](verification-2026-10-15-chatgpt-launch-receipt.md)
