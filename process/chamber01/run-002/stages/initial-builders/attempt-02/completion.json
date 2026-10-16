@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Initial Builders view: if legal-tech and legal-AI investment momentum continues, large U.S. firms’ 2027 hiring process likely becomes more direct, earlier and more explicit about tool-assisted work, but neither a hiring cut nor an increase follows from investment alone. Recommend hiring for demonstrable legal judgment plus teachable AI competence, while testing whether efficiency creates affordable services rather than only higher margins (builders-C101–C103, designed commitments). No numerical investment rate or 2027 hiring count is in source.\\n\\nMechanism: For recruiting conducted in 2027, plan summer outreach early, use direct applications and publish decision dates; 85% of offers for summer 2026 preceded July 2025 (R01, release pp.1–2). Recruiting in 2026 for summer 2027 is a separate cohort (R13, overview); associates starting in 2027 largely reflect earlier decisions, not necessarily 2027 recruiting. Keep entry-level places tied to supervised learning and practice demand, not presumed AI displacement. Run distinct lateral/counsel/partner searches for client relationships and review capacity, and technical/operations searches for implementation and evaluation; those role shifts are proposals, not observed counts. Lateral growth and turnover can generate replacement hiring (R02, release pp.1–3; R14, announcement). For screening, use structured interviews and paid, comparable work samples testing source checking, client communication and correction of a flawed AI draft; provide an equivalent non-AI route. Do not silently substitute an AI ranking tool for an assessment of AI-assisted legal work. Give offers clear supervision and training commitments; onboard with supervised exercises, confidentiality rules and measured error/fallback pathways (R08, summary and pp.10–11; R09, abstract; R12, firm recap). Trial these changes by practice and client budget before scaling; demand rose in Q2 2026 despite technology spending (R04, ‘Who’s actually doing the rowing’ and ‘Below deck’).\\n\\nStrongest objection: AI could shrink billable junior tasks faster than new client demand develops, leaving fewer training opportunities and gains concentrated in firm owners. Conversely, busy practices, replacement hiring, billing choices and client restrictions can sustain or increase hiring without AI-driven access gains (R02, pp.1–3; R04, ‘The cargo is heavier’; R14, announcement). Preserve real junior review work and track client outcomes and access, not merely throughput. Reverse expansion if independent comparisons show worse outcomes, no access improvement or persistent disparities (builders-C105–C106, designed test).\\n\\nEvidence limits: R03 (selected-findings release pp.1–3) measures class-of-2025 employment, not 2027 recruiting; its large-firm decline does not identify AI causation. R05 (printed pp.2–6, 16–17, 23) mixes professions and countries; R06 and R07 share a survey family and measure preferences, not departures. R15 (release methodology) links training and confidence observationally, not competence. R10 (abstract) tests 2024 tools, not current error rates. NYC’s covered hiring-tool rules are local and fact-dependent (R11, agency overview); applicability needs human legal review. Task-level savings net of checking, practice budgets, screening prevalence and 2027 outcomes are not in source.\\n\\nMethods: chamber01/builders, adopted composite card v0.1, initial round 1; common evidence v0.1 and supplied card/ledger/source register only. No clerk notes or peer outputs seen; no tools used. Conditional scenario, not a forecast or real-person endorsement. Supplied summaries and limited reads require designated human verification before manuscript use; no deviations.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 306252,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

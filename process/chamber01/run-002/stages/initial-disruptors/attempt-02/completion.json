@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Initial view, large U.S. firms only: if legal-tech and legal-AI investment momentum continues, expect a more direct, earlier and skills-conscious 2027 hiring process—not a defensible prediction of fewer hires. This is a conditional judgment, not a measured forecast. Recruiting conducted in 2027 for later summer cohorts differs from associates starting in 2027; NALP’s survey covers recruiting in 2026 for summer 2027, not its results (R13, overview/definitions). Earlier employer-sponsored recruiting already dominated summer-2026 offers (R01, pp.1–2). Entry starts showed a decline at firms of 501+ lawyers for the class of 2025, but that snapshot cannot establish an AI trend (R03, pp.1–3).\\n\\nMechanism: Firms may move summer outreach and decisions earlier, but should preserve accessible application routes and disclose assessment criteria rather than turn a fast pipeline into an insider gate. Test supervised, job-relevant research, drafting and verification work samples; assess judgment without tools as well as responsible tool use. This selection design is a recommendation, not an observed 2027 practice (not in source). For laterals, counsel and partners, examine practice demand, client relationships and ability to supervise AI-assisted work; for technical and operations hires, test implementation and review skills rather than assume every firm adds such roles (not in source). AI-tool availability may affect lateral retention, but stated preferences are not actual departures (R06, talent/methodology; R07, subgroup comparison). Make offers explicit about approved tools, training and supervision; onboard summer associates and new hires with checked outputs, feedback and mentorship. One firm reports a summer AI hackathon, not a sector-wide result (R12, firm news recap). Training helped students on a bounded task; transfer to firm productivity is untested (R09, abstract). Review and confidentiality remain constraints (R08, competence/supervision, pp.10–11). Keep AI used for legal work distinct from AI used to screen applicants; assess any covered hiring tool against applicable local requirements and actual access outcomes (R11, agency overview).\\n\\nStrongest objection: Faster, tool-heavy selection can advantage applicants with privileged access, narrow professional formation and replace one gatekeeper with a platform. Conversely, cutting junior intake may remove the people firms need to train as future supervisors. Rising associate and non-equity-partner demand, lateral growth and turnover offer rival explanations for vacancies and budgets; practice mix, client demand and replacement may outweigh substitution (R04, demand/methodology; R02, pp.1–3; R14, public announcement). Compare by practice and cohort, not one firm-wide AI narrative.\\n\\nEvidence limits: Continued investment specifies no rate or productivity gain (H1). Spending does not reliably predict associate confidence (R15, release methodology); mixed-population adoption is not large-U.S.-firm deployment (R05, pp.2–6, 23). Current-tool error rates, verification costs, 2027 headcount plans and screening prevalence are not in source. Reconsider this view if task-level net savings, offer acceptance, supervised work quality or cohort-level hiring diverge; no count or probability is warranted.\\n\\nMethods: chamber01/disruptors, adopted composite v0.1, initial round 1; common evidence v0.1 and supplied card/ledger/register only. No clerk notes or peer outputs seen; no tools used. Scenario assumption H1; gaps above. This is a designed perspective, not named authors’ endorsement. Human verification/disposition required before manuscript use; no isolation or destination verification claimed.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 303540,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

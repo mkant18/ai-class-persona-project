@@ -97,6 +97,7 @@
 * [Nine-persona activation and transport repair](rehearsal-2026-10-15-nine-personas.md)
 * [2027 hiring simulation preparation](setup-2026-10-15-chamber01-preparation.md)
   * [Full-answer format revision](revision-2026-10-15-chamber01-format.md)
+  * [Practical output-budget revision](revision-2026-10-15-chamber01-format-v0.3.md)
   * [Nine-persona filing receipt](rehearsal-2026-10-15-nine-personas-receipt.md)
   * [Rehearsal filing receipt](rehearsal-2026-10-15-ai-contracts-receipt.md)
   * [Launch test filing receipt](verification-2026-10-15-chatgpt-launch-receipt.md)

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect a more selective, earlier and more training-intensive 2027 process, not a demonstrated collapse in junior hiring. This is a conditional judgment under continued investment, not a forecast count. Recruiting conducted in 2027 for future summer classes differs from associates starting in 2027; the survey of 2026 recruiting concerns summer 2027, not their eventual associate starts (R13, overview/definitions). Earlier direct offers already predominated for summer 2026, before any 2027 effect can be identified (R01, pp.1–2). Firms should publish decision dates and preserve accessible application routes rather than make ever-earlier commitments the sole route in.\\n\\nMechanism: If tools reduce some junior drafting or research time, firms may narrow particular work samples or redistribute tasks; actual net savings after checking are not in source. Use supervised, paid samples testing issue spotting, verification and explanation—not access to a particular vendor's product. Give candidates notice of criteria and a human review/appeal route; assess accessibility and disparate outcomes before using automated selection. AI used to select applicants is distinct from AI used in practice; NYC's covered-tool requirements are fact-specific, not a nationwide mandate (R11, agency overview). Make offers contingent on ordinary practice demand rather than presumed AI savings; fund summer and first-year supervised client work, verification training and protected feedback time. ABA guidance supports competence and supervision, not a staffing quota (R08, summary and pp.10–11). A student experiment supports testing training, not transferring its performance results to associates (R09, abstract). Include laterals, counsel, partners and technical/operations hires where practice demand, implementation or replacement warrants; do not assume each category grows. Give affected juniors and staff a voice in task redesign and employer-funded transition training: shared gains and professional formation are designed priorities, not findings (displaced-C101/C105; displaced-P001, pp.1–6). Client budgets, practice mix and verification costs determine whether efficiency frees capacity, increases service or reduces intake.\\n\\nStrongest objection: Protection can preserve costly tasks, hinder entrants and raise client costs. Conversely, busy practices and turnover can sustain hiring despite automation: Q2 2026 associate demand rose (R04, ‘Who's actually doing the rowing’); 2025 lateral hiring rose across reported firm-size groups (R02, pp.1–3); attrition creates replacement needs (R14, announcement). Those observations do not guarantee 2027 demand. Permit faster redesign if measured client access, worker choice, durable income and skill formation improve; tighten safeguards if training routes or bargaining power deteriorate.\\n\\nEvidence limits: Class-of-2025 graduate starts at 501+ lawyer firms fell relative to the larger prior class; that is neither 2027 recruiting nor AI causation (R03, pp.1–3). Mixed-population adoption and stated tool preferences do not measure large-firm productivity or departures (R05, pp.23, 2–6; R06, methodology/talent; R07, subgroup comparison). Associate confidence is not competence (R15, release methodology). No linked task-level AI investment, checking-cost and signed-headcount panel, or reliable 2027 selection-tool prevalence is in source. Track offers versus starts, net versus replacement hires, practice/role cohorts, sample outcomes, verification time, retention and trainee access; compare high- and low-adoption practices before crediting AI.\\n\\nMethods: chamber01/displaced, adopted card v0.1, initial round 1; common packet v0.1 and supplied question only, no clerk notes or peer outputs seen. Scenario assumes momentum without a specified rate. No tools or external checks used; no isolation or human verification claimed. Source limits above remain; Michael/designated human must verify claims and local law before manuscript use. No deviations.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 317137,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

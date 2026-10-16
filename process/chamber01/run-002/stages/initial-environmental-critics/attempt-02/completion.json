@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Initial view, before clerk notes: for large U.S. firms, continuing legal-tech and legal-AI investment is more likely to change hiring criteria and training than to dictate a uniform headcount cut. This is a conditional judgment, not a forecast count. The investment rate and its base period are unspecified (H1). Recruiting conducted in 2027, associates starting in 2027, and summer 2027 positions recruited for in 2026 are distinct: R13 (survey overview/definitions). Earlier direct recruiting and conservative intake already preceded this scenario: R01 (release pp.1–2). R03 (release pp.1–3) concerns class-of-2025 starts, not 2027 decisions.\\n\\nMechanism: In 2027, firms could keep early, direct summer recruiting but add supervised research, verification and client-judgment work samples; disclose permissible tool use and assess reasoning rather than AI fluency alone. Use structured interviews and check whether screening excludes candidates without paid-tool access. These are recommendations, not documented sector practice. If automating junior tasks reduces billable training opportunities, protect supervised assignments and review work before offers become starts; pilot summer AI training, then measure competence and retention. R08 (opinion pp.10–11) supports supervision and training, not an AI hiring mandate; R09 (abstract) is a bounded student-task experiment; R12 (firm recap) is one summer-training example. Lateral associate, counsel and partner choices may turn on practice demand, replacement needs and usable tools; technical/operations roles may support implementation, but their 2027 growth is not in source. R02 (release pp.1–3) reports 2025 lateral growth; R14 (announcement) distinguishes departures from net hiring. Compare client demand, practice mix, billing and verification cost before changing offer volumes: R04 (Who’s actually doing the rowing; Below deck). Onboarding should teach confidentiality, checking and escalation, with human supervision. If AI screens applicants, assess accessibility, disparate effects and applicable local rules separately from AI used for legal work; NYC’s covered-tool requirements are jurisdiction- and fact-dependent: R11 (agency overview).\\n\\nStrongest objection: Growing demand or replacement hiring could sustain junior intake despite automation (R02, release pp.1–3; R04, Who’s actually doing the rowing; R14, announcement). Conversely, productivity gains could reduce some task demand without reducing total matters. Neither direction is established for 2027. Resource scrutiny could also obstruct genuinely beneficial uses: the designed environmental-critics commitment asks for lifecycle and local-burden comparisons, not a presumption against deployment (C101, C105; A003, executive summary).\\n\\nEvidence limits: R05 (printed pp.2–6, 16–17, 23) mixes countries and professions; investment is not measured productivity. R06 (talent/methodology) reports preferences, not departures, and shares a survey family with R07 (subgroup comparison). R15 (release methodology) associates training with confidence, not competence. Current task-specific savings, 2027 plans, screening prevalence and large-firm AI resource budgets are not in source. Data-center totals are not AI-only impacts (A001, §§3.1–3.3; A002, methodology/results; A004, executive summary). Ask vendors for workload-specific energy/water boundaries and displaced-work comparisons; do not invent a per-hire footprint or ecological benefit.\\n\\nMethods: chamber01, environmental-critics adopted composite v0.1, initial round 1; common evidence v0.1 and supplied card/claims/sources only. Sources cited: R01–R09, R11–R15, C101/C105, A001–A004. No peer outputs seen; no tools used. Scenario assumes continued investment, not fixed adoption or labor demand. Gaps above; human verification required before manuscript use. Non-secure simulation; isolation not claimed.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 319416,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

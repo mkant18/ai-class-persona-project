@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, my initial 2027 scenario is earlier, more direct recruiting and more explicit assessment of AI-assisted legal work—not a defensible forecast of fewer hires. Continuing investment is the question’s assumption, not a measured growth rate. Recruiting conducted in 2027 for later summer cohorts differs from associates starting in 2027; NALP’s survey concerns recruiting in 2026 for summer 2027, not its outcomes (R13, survey overview/definitions). In 2025 recruiting, most summer-2026 offers preceded July and employer-sponsored channels predominated; those changes predate any demonstrated AI hiring effect (R01, pp.1–2).\\n\\nMechanism: Conditional on reliable tools and client demand, firms could recruit earlier through direct channels, then use interviews and supervised work samples to assess source checking, confidentiality judgment, correction of AI output and conventional analysis. That is a recommendation, not a documented sector-wide selection practice. Keep candidate-selection AI distinct from legal-work AI; review applicable local rules and test for disparate effects before deployment (R11, agency overview). Maintain summer and entry pipelines while adjusting offers by practice and client budget; separately recruit laterals, counsel, partners and technical/operations staff where implementation and review capacity are needed. Growth in any such category is not in source. Give new hires supervised AI exercises, feedback and non-AI foundational work rather than assuming tool access replaces apprenticeship (R08, competence/supervision, pp.10–11; R12, firm news recap). Measure client outcomes, verification time, affordable-service reach and junior development before expanding: access gains require delivery design, not merely software spend (builders-C101/C103/C105; builders-A001, §§2.3, 3.1–3.3; builders-A002, abstract/intro).\\n\\nStrongest objection: Automation may remove routine junior assignments while owners retain savings and trainees lose the work that builds expertise; access may not improve. Conversely, demand, practice mix and attrition can sustain hiring despite automation: Q2 2026 associate demand rose (R04, Who’s actually doing the rowing); 2025 lateral hiring rose in distinct size cohorts (R02, pp.1–3); replacement demand is not net growth (R14, announcement). The roughly 540 fewer class-of-2025 graduates hired by 501+-lawyer firms are starts, not proof of AI-caused recruiting cuts (R03, pp.1–3). Reverse an expansion that worsens client outcomes or access or yields persistent uncorrectable disparities (builders-C106).\\n\\nEvidence limits: Spending does not establish competence or savings: associate confidence was not strongly correlated with spend (R15, release methodology); an experiment on 164 students concerns a bounded issue-spotting task (R09, abstract), and 2024 tool errors are not 2027 error rates (R10, abstract). Stated tool preferences are not departures (R06, talent/methodology; R07, subgroup comparison). No task-level large-firm headcount panel, 2027 offer totals, screening prevalence or calibrated hiring probability is in source. Compare signed offers, starts, replacements, practice demand and audited correction costs before attributing change to AI.\\n\\nMethods: chamber01/builders, adopted composite card v0.1; initial round 1, common evidence v0.1 and supplied identity cards only. No clerk or peer output seen; no tools used. Conditional scenario and normative proposals are labeled; no independent verification or enforced isolation claimed. Human verification remains required.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 298003,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

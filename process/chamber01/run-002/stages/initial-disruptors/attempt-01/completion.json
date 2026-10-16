@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Under the assumed continuation of legal-tech and legal-AI investment, my initial view is a faster, more skills-specific 2027 hiring process at large U.S. firms, not a defensible forecast of fewer hires. Preserve routes into the profession and candidate choice rather than letting proprietary tools become new gates. This is the adopted composite’s designed priority, not a named author’s endorsement (disruptors-C101–C105; disruptors-P001, Startups/Problem; disruptors-P002, developer rationale; disruptors-P003, Open/platform power).\\n\\nMechanism: Recruiting conducted in 2027 may begin early and directly through firms, while associates starting in 2027 largely reflect earlier decisions; summer 2027 recruiting was surveyed in 2026 (R01, pp.1–2; R13, overview). For summer and entry-level candidates, I would publish timelines and assessment criteria, retain multiple application routes, and use supervised work samples testing research verification, client judgment and appropriate AI use—not access to a particular vendor. Interviewers should assess reasoning without tools as well as tool-assisted correction. For laterals, counsel and partners, test practice expertise, supervision and client demand; recruit technical and operations staff where implementation and security work actually warrants it. AI-tool availability may matter to lateral retention, but stated preferences are not departures (R06, talent/methodology; R07, subgroup comparison). Make offers on documented practice budgets and onboarding capacity; give incoming lawyers supervised assignments, feedback and tool training rather than assuming automation replaces formation (R08, competence/supervision, pp.10–11; R09, abstract; R12, firm recap). These are recommendations, not observed universal practices.\\n\\nStrongest objection: Verification may consume junior time while clients resist paying for it, so firms could shrink entry cohorts. Conversely, growing matters, practice mix and replacement demand could sustain hiring: 2025 lateral hiring rose, Q2 2026 associate demand rose, and attrition creates vacancies (R02, pp.1–3; R04, Who’s actually doing the rowing; R14, announcement). Tool spending alone does not settle either mechanism (R15, release methodology). Test net headcount against departures, matters, budget, and measured correction costs.\\n\\nEvidence limits: R01’s early offers concern summer 2026; R03’s roughly 540 fewer 501+-firm class-of-2025 graduate hires are starts, not 2027 recruiting or an AI effect (R03, pp.1–3). R05’s adoption figures pool professions and countries (pp.2–6, 23). Automated candidate screening is distinct from AI legal work: audit applicability for covered NYC uses rather than presume nationwide coverage or fairness (R11, agency overview). Current-product error rates, large-firm screening prevalence and 2027 hiring counts are not in source. An exclusive AI-vendor assessment risks gatekeeping; validate accessibility, adverse impacts and alternatives before deployment. Disconfirm my view if transparent routes narrow or trained juniors lose supervised work despite stable demand.\\n\\nMethods: chamber01/disruptors, adopted card v0.1, common evidence v0.1, initial round 1. Supplied transcript and R01–R15 plus disruptors-P001–P003, disruptors-A001 and power-critics-A001; no clerk notes or peer outputs seen, no tools used. H1 has no specified rate. This is conditional judgment, not a calibrated forecast; human verification required before manuscript use.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 297167,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

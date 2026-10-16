@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: My initial 2027 view for large U.S. firms is earlier, more direct recruiting and more explicit testing of judgment, verification and collaboration with AI—not a proven collapse in junior hiring. The continued-investment premise supplies no numerical growth rate or labor-demand forecast (H1). Protect paid routes into the profession while testing whether redesigned work benefits clients and workers. This is a designed worker-voice commitment, not an endorsed author position (displaced-C101–C105; displaced-P001, pp.1–6).\\n\\nMechanism: For summer recruiting conducted in 2027, firms could move outreach and decisions earlier, then use supervised work samples that ask candidates to check an AI-assisted draft, explain errors and handle confidentiality. Employer-sponsored methods already dominated offers for summer 2026, most made before July 2025 (R01, pp.1–2); R13 (survey overview) identifies 2026 recruiting for summer 2027, not its results. Thus associates STARTING in 2027 largely reflect earlier decisions; 2027 summer cohorts may start still later. Recommend structured interviews, accessible non-AI alternatives, documented scoring and periodic adverse-impact checks: these are design proposals, not observed sector practice. AI used to select people differs from AI used on client work; covered NYC employment-decision tools have location- and use-dependent requirements (R11, agency overview), not a nationwide rule.\\n\\nFor lateral associates, counsel and partners, compare practice-specific demand, client requirements and replacement vacancies before reducing requisitions. Technical, knowledge-management and operations roles might shift toward implementation and review, but growth in those jobs is not in source. Offer letters and onboarding could specify tool access, paid training time, supervision and how junior lawyers acquire drafting and client skills. ABA guidance discusses competence and supervision, not a hiring quota (R08, pp.10–11); a student experiment suggests training can matter on one bounded task (R09, abstract). A firm reports an AI summer-associate exercise, not a sector outcome (R12, news recap). Ask affected associates and staff to help redesign tasks and fund transition rather than treating lost apprenticeship as free savings (displaced-C103–C105).\\n\\nStrongest objection: Protected training slots or elaborate assessment can raise costs, delay hiring and exclude new entrants if client demand changes. Nor does investment imply displacement: lateral hiring rose in 2025 (R02, pp.1–3), associate demand rose in Q2 2026 (R04, ‘Who’s actually doing the rowing’), and attrition creates replacement needs (R14, announcement). Permit faster redesign if measured client value, worker choice, income and skills improve; tighten protections if verification burdens, coerced exits or lost formation emerge.\\n\\nEvidence limits: The class-of-2025 graduate-start snapshot is not 2027 recruiting or AI causation (R03, pp.1–3). Adoption and offer preferences are self-reported mixed populations, not large-firm vacancies (R05, pp.23, 2–6; R06, methodology/talent); R06 and R07 share a survey family. Associate confidence is not competence (R15, release methodology). Current product error rates, net verification savings, 2027 offers, and effects on legal apprenticeship are not in source (R10, abstract; displaced-C106).\\n\\nMethods: chamber01/displaced, adopted card v0.1, initial round 1; common evidence v0.1 and supplied card/ledger/source register only. No clerk notes or peer outputs seen; no tools used. Scenario H1 assumed; no independent verification or isolation claimed. Request cohort-level offers, starts, exits, practice budgets, work-sample fairness and task-level correction costs before revising. Human verification required before manuscript use.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 312703,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}
