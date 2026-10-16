@@ -1,0 +1,7 @@
+{
+  "error": "GatewayError",
+  "phase": "argument",
+  "round": 3,
+  "completed_batch_calls": 74,
+  "scope": "Exact available artifacts retained. No fallback or invented operation."
+}

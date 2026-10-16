@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: I retain my fixed candidate: large U.S. firms may keep recruiting early and directly in 2027 and consider AI-aware assessment, but investment does not establish fewer hires. Recruiting in 2027 differs from summer-2027 positions recruited in 2026 and associates starting in 2027 (R01, pp.1–2; R13, overview).\\n\\nMechanism: I concede builders’ capacity-offset possibility (#58): expanded matters could sustain junior openings. I also concede displaced’s formation concern (#59): transferring routine tasks may remove learning opportunities. Accessible, vendor-neutral work samples and supervised onboarding remain recommendations, not observed 2027 practices (R08, pp.10–11; R12, recap).\\n\\nStrongest objection: Portable tools could reduce junior openings in exposed practices. My remaining disagreement with a displacement prediction is evidentiary, not categorical: task transfer need not reduce intake if demand, review or replacement work offsets it (R04, “Who’s actually doing the rowing”; R14, announcement). Nor does demand establish AI-created jobs.\\n\\nEvidence limits: Linked rollout, task allocation, verification costs, practice demand, offers and starts are not in source. Comparable practices showing post-rollout junior cuts despite stable demand would move me toward substitution; sustained intake alongside documented workload expansion and training would move me toward an offset. Cuts preceding rollout favor the demand rival.\\n\\nMethods: chamber01; disruptors/v0.1; final/round 3; supplied packet v0.1/transcript; R01,R04,R08,R12–R14; released prior messages only, same-round peers sealed; investment rate unspecified, linked records missing; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 454786,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

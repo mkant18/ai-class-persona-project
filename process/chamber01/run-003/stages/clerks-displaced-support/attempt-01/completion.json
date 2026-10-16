@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, continued legal-tech investment could change junior work and recruiting before it reduces entry-level hiring. Protect supervised skill formation and worker voice while testing whether substitution actually reaches offers and starts (displaced-C101–C105, claims ledger). This is a designed judgment, not a named author's endorsement or a 2027 forecast.\\n\\nMechanism: If AI takes routine junior tasks, firms may reduce junior intake; alternatively, demand, verification work and deliberate training may sustain it. In 2027, expect earlier/direct summer recruiting to remain a relevant baseline, not an AI-caused prediction: 80% of summer-2026 offers came through employer-sponsored methods, and 85% preceded July 2025 (R01, PDF pp.1–2). Separate recruiting in 2027 from 2027 associate starts and summer jobs leading to later starts (R13, survey overview). Work samples assessing supervised AI use are a possible redesign, not a documented sector practice. Lateral and technical-role changes require separate observation; 2025 lateral growth cautions against assuming universal contraction (R02, release pp.1–3).\\n\\nStrongest objection: Preserving every junior task could raise costs and obstruct access. Protect learning and credible transitions, not obsolete assignments (displaced-C101/C105, claims ledger). The substitution pathway weakens if adopting groups retain offers, starts and supervised training, or if declines precede rollout or follow demand; rising associate demand and a firm-run summer AI exercise show plausible offsets, not causal proof (R04, “Who’s actually doing the rowing”; R12, firm recap).\\n\\nEvidence limits: Class-of-2025 large-firm starts fell by approximately 540 versus the larger prior class, without identified AI causation (R03, release pp.1–3). Investment does not establish competence or savings: associate confidence was not strongly correlated with spend (R15, release methodology); supervision remains relevant (R08, printed pp.10–11). Actual 2027 offers, net verification costs, training outcomes, screening prevalence and firm-level rollout-linked records are not in source. AI candidate screening is distinct from AI legal work; NYC requirements are conditional, not nationwide (R11, agency overview).\\n\\nMethods: chamber01; displaced-support/v0.1, initial round 1; common packet v0.1 and supplied transcript; R01–R04/R08/R11–R13/R15 and card; scenario assumes continued momentum without a rate; own firm-level rollout/task/offer request partly answered by cohort baselines, linked records unavailable; no tools or peer drafts seen, no deviations; isolation unverified; coordinator files and verifies.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 261219,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

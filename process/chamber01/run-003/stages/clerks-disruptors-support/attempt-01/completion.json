@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Under the assumed continued investment, large U.S. firms may recruit earlier and test candidates’ ability to use and check legal AI, while selectively reconsidering junior intake. Neither a 2027 hiring cut nor universal AI screening is established. Earlier direct recruiting and nearly flat summer-offer volume predate this forecast (R01, pp.1–2); recruiting in 2027, summer 2027 positions and associates starting in 2027 are distinct (R13, survey overview).\\n\\nMechanism: Portable tools could move some junior tasks to AI-supported staff, reducing replacement needs in exposed practices—an inference, not an observed result (disruptors-C103; disruptors-P002, developer rationale). Firms might instead seek technical/operations skills and train summers; one firm reports an AI summer hackathon (R12, news recap), not sector-wide hiring effects. Screening work samples could test verification rather than tool access alone; this is a recommendation, not reported practice (R09, abstract; R10, abstract). Offers, onboarding and supervision may need training and output review (R08, pp.10–11). Covered automated hiring decisions raise separate, location-specific requirements (R11, agency overview).\\n\\nStrongest objection: Demand, turnover and laterals can absorb efficiency gains: associate demand rose in Q2 2026 (R04, Who’s actually doing the rowing); 2025 lateral hiring grew (R02, pp.1–3); departures create replacement needs (R14, announcement). Investment does not establish productive adoption: associate confidence did not strongly track spend (R15, release methodology). Displacement would be defeated if comparable exposed practices maintained intake, cuts preceded rollout or followed demand instead, or task allocation did not change.\\n\\nEvidence limits: The requested firm-level rollout, task and 2027 hiring panel is unavailable. R01–R03 partly answer pipeline baselines, not AI causation; R05, printed pp.2–6, is mixed-population self-report, not a large-U.S.-firm growth rate. No fixed headcount, probability, fairness outcome or net verification savings is in source.\\n\\nMethods: chamber01; disruptors-support/adopted v0.1; clerk-note/round 1; common packet v0.1 and supplied transcript; R01–R05, R08–R15 and cited card sources; scenario assumption and gaps above; no tools or peer notes seen, no deviations; coordinator filing pending, isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 249518,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

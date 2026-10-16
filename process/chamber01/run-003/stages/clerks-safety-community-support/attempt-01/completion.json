@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, continuing investment does not determine 2027 headcount. The strongest supported pathway is conditional: AI-assisted work may shift some junior tasks toward checking, correction and supervision, making review capacity and training part of staffing decisions—not necessarily increasing associate hiring. Earlier direct summer recruiting already predominated, and 2026 recruiting for summer 2027 is distinct from 2027 associate starts (R01, release pp.1–2; R13, survey overview). Firms could assess AI-assisted work and train new hires, but sector-wide screening changes are not in source.\\n\\nMechanism: Output-checking and supervisory responsibilities make unverified automation an uncertain substitute for junior labor (R08, opening summary and printed pp.10–11; R10, abstract, 2024 tools). Training may matter: a student experiment found benefits from brief instruction, while a large-firm associate survey linked confidence with training and leadership use—not proven productivity gains (R09, abstract; R15, release narrative/methodology). Pairing training with a summer pipeline has one firm-reported example (R12, news recap). This is a conditional staffing inference, not an observed 2027 hiring effect.\\n\\nStrongest objection: Automation could reduce junior work and hiring even after review costs; demand and practice mix could instead sustain hiring. Recent lateral growth and rising associate demand resist a universal-contraction story, while fewer class-of-2025 graduates joined 501+-lawyer firms; none identifies AI causation (R02, release pp.1–3; R04, demand/methodology sections; R03, selected-findings release pp.1–3). Defeat the review pathway if comparable adopting groups show little correction work or staffing response, or fewer junior hires tied to reduced junior work after demand and practice-mix adjustment.\\n\\nEvidence limits: The requested paired 2027 firm-level deployment, workload and hiring records are unavailable; the request is partly answered by supervision, reliability and training evidence, not by its proposed firm-level test. No hiring count, AI causal estimate, current error rate or automated-screening prevalence is in source. NYC screening rules concern covered uses, not legal-work AI generally (R11, agency overview). The composite’s control rationale is conditional, not a legal-hiring finding (safety-community-C103).\\n\\nMethods: chamber01; safety-community/v0.1, clerk-note/round 1; supplied common packet v0.1 and authorized transcript only; R01–R04, R08–R13, R15 and C103; continued investment assumed, rate unspecified; no tools, peers or deviations; isolation unverified; coordinator handles filing and human verification.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 259271,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

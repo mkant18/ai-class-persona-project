@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, continued investment could make 2027 recruiting more AI-aware, but does not establish fewer hires. Early employer-led summer recruiting already predates the scenario (R01, release pp.1–2). Recruiting conducted in 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 are distinct (R13, overview).\\n\\nMechanism: Firms might assess legal judgment, AI-output verification and confidentiality in supervised work samples, then train and mentor hires. These are recommendations, not observed 2027 practices; ABA guidance addresses competence and supervision, not hiring quotas (R08, printed pp.10–11). Secure deployment could also motivate technical, vendor-oversight or data-governance roles, but a specialist increase is not in source. Assess lateral, counsel and partner needs by practice. Candidate-selection AI is separate from legal-work AI; NYC requirements apply only to covered uses (R11, agency overview).\\n\\nStrongest objection: AI may remove junior tasks and weaken training pathways. Alternatively, client demand, turnover and prior offers may dominate staffing decisions: Q2 2026 associate demand rose and 2025 lateral hiring grew, neither forecasting 2027 (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3).\\n\\nEvidence limits: Linked 2027 requisitions, deployment, verification costs and net hiring effects are not in source. Compare dated offers, starts and role-specific hires across similarly situated practices before attributing changes to AI.\\n\\nMethods: chamber01; geopolitical-hawks/v0.1; argument/1; supplied packet v0.1/transcript, R01–R02,R04,R08,R11,R13; released prior messages seen, same-round arguments unseen; momentum assumed, rate unspecified; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 386985,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

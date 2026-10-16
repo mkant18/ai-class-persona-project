@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, my initial 2027 view is earlier, more direct recruiting and more explicit assessment of legal judgment alongside AI-assisted work—not a demonstrated collapse in junior hiring. In 2025 recruiting, most summer-2026 offers preceded July (R01, pp.1–2). Recruiting conducted in 2027 for future summer cohorts is distinct from associates starting in 2027; the survey of 2026 recruiting concerns summer 2027, not later starts (R13, overview). Firms should publish selection timelines, preserve accessible application routes, and track offers, acceptances and starts separately.\\n\\nMechanism: If investment continues, firms may test supervised drafting, source-checking and correction in work samples, while evaluating candidates’ independent reasoning. That is a recommendation, not a reported screening trend. Offer-stage disclosure of tools and paid onboarding with protected mentoring would let juniors build skills rather than merely absorb verification work; a firm reports an AI summer training example (R12, recap). Review and supervision remain relevant (R08, pp.10–11). Lateral, counsel, partner and technical/operations hiring may respond differently to client demand, practice mix, budgets and turnover; the direction of each is not in source. Separate AI used for legal work from candidate-selection tools, and review applicable local rules and disparate outcomes before deploying the latter (R11, agency overview).\\n\\nStrongest objection: Protected training costs money and could impede useful redesign or client access. Demand and replacement hiring may sustain intake even as tasks change: 2025 lateral hiring grew (R02, pp.1–3); Q2 2026 associate demand rose (R04, Who’s actually doing the rowing); attrition also creates vacancies (R14, announcement). Conversely, firm starts for the class of 2025 fell relative to the prior class (R03, pp.1–3). None isolates AI.\\n\\nEvidence limits: Continued investment is an unquantified scenario, not measured productivity. Surveyed AI preferences are not departures (R06, talent/methodology); student training results do not establish lawyer staffing effects (R09, abstract). Test net versus replacement hires, cohort offers/starts, practice demand, verification costs, pay and mentoring outcomes. No 2027 count or causal AI effect is in source.\\n\\nMethods: chamber01; displaced/v0.1; initial/round 1; supplied common evidence v0.1 and question transcript; R01–R04, R06, R08–R09, R11–R14; supplied inputs only, no peer outputs or tools; scenario and gaps above; no deviations; coordinator filing pending, isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 252631,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

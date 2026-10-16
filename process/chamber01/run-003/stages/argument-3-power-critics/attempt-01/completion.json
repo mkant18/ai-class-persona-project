@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: I retain my candidate: large U.S. firms may keep recruiting early and directly in 2027 and add AI-aware assessment, but continued investment establishes no AI-driven hiring cut. Recruiting in 2027, summer-2027 positions recruited in 2026, and 2027 associate starts are distinct (R01, pp.1–2; R13, overview).\\n\\nMechanism: I concede the capacity offset raised in #58: more matters could sustain junior openings. I also concede #60’s substitution pathway: AI could remove junior tasks faster than review replaces them. Neither outcome is established. Accessible verification work samples, disclosed criteria, human review and mentored onboarding remain recommendations, not observed 2027 practice (R08, pp.10–11; R12, recap). Applicant-selection AI is distinct from legal-work AI; NYC rules concern covered uses (R11, agency overview).\\n\\nStrongest objection: My remaining disagreement is with treating either cheaper work or task transfer as sufficient to predict hiring. Demand, earlier offers and replacement needs may dominate; Q2 2026 associate demand and 2025 lateral hiring rose, but neither forecasts 2027 (R01, pp.1–2; R02, pp.1–3; R04, “Who’s actually doing the rowing”).\\n\\nEvidence limits: Dated, comparable records of rollout, practice demand, junior tasks, review hours, offers, starts and replacement versus net hires would change my view. Cuts following documented substitution under comparable demand would favor displacement; sustained intake with demonstrated additional matters would favor an offset. Linked 2027 outcomes and vendor-dependent hiring effects are not in source.\\n\\nMethods: chamber01; power-critics/v0.1; argument/3; supplied packet v0.1/transcript, R01–R04/R08/R11–R13; released #58/#60 and prior rounds, same-round peers sealed; investment assumed, linked records absent; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 471625,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

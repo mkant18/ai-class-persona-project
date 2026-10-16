@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The strongest rival to an AI-driven hiring shift in 2027 is changing client demand, fees and practice mix, compounded by attrition and cohort timing. Continued AI investment alone does not establish fewer junior hires. NALP reports near-flat summer-2026 offer volume (R01, pp.1–2), 2025 lateral growth (R02, pp.1–3), and fewer class-of-2025 graduates entering 501+ lawyer firms (R03, pp.1–3). These describe different cohorts, not one AI trend.\\n\\nMechanism: Higher demand can sustain associate and lateral hiring even as tools improve; Q2 2026 associate demand rose (R04, ‘Who’s actually doing the rowing’). Departures can create replacement vacancies without net expansion (R14, public announcement). Conditional 2027 picture: firms may recruit summer cohorts early, adjust offers by practice, compete for laterals, and add AI training or supervised work samples; specific changes to screening, technical roles, compensation and headcount are not in source. Recruiting conducted in 2027 is not the same as associates starting then (R13, survey definitions; R03, pp.1–3). Separate AI-assisted legal work from AI candidate selection; covered NYC screening tools have specific requirements, not a nationwide mandate (R11, agency overview).\\n\\nStrongest objection: Automation could reduce junior work and intake despite strong demand. Test comparable firm-level deployment, task hours including verification, client demand, fees, dated plans, offers and actual starts. An AI explanation strengthens if deployed tools precede affected-role plan cuts unexplained by demand; it weakens if hiring tracks demand across deployment levels. Neither result is established. Training and supervision remain plausible costs, not guaranteed jobs (R08, pp.10–11; R09, abstract; R10, abstract).\\n\\nEvidence limits: My request for primary firm-level 2027 plans paired with demand and deployment records was partly answered: recruiting baselines and demand indicators were supplied (R01–R04, R13–R14); matched 2027 plans and causal comparisons are unavailable. Surveyed AI use is not large-U.S.-firm productivity (R05, pp.2–6, 23); associate confidence is not competence (R15, release methodology).\\n\\nMethods: chamber01; safety-community adopted composite v0.1; clerk-note/round 1; common packet v0.1 and supplied transcript; R01–R05, R08–R11, R13–R15; scenario assumes continued investment without a specified rate; no tools or peer outputs; no deviations; coordinator files exact output; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 257479,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

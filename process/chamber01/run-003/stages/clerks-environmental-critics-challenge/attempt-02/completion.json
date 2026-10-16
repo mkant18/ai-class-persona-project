@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, a 2027 AI-driven hiring contraction is not established. Expect continued early, direct summer recruiting and selective offers, with practice-specific adjustments rather than a uniform cut; this is a conditional scenario, not a forecast count (R01, PDF pp.1–2; R13, survey overview). Recruiting in 2027 differs from 2027 starts.\\n\\nMechanism: AI might alter junior work, work samples, training and supervision, while demand and replacement needs sustain entry and lateral hiring. AI used to screen applicants is a separate decision with local compliance questions (R08, printed pp.10–11; R11, agency overview). Recommend testing actual work allocation and verification costs before changing intake.\\n\\nStrongest objection: Client demand, profitability and turnover may explain hiring changes without AI substitution. Lateral hiring grew in 2025; Q2 2026 associate demand rose; reported associate attrition creates replacement needs (R02, pp.1–3; R04, ‘Who’s actually doing the rowing’; R14, public announcement). Earlier offers can also appear as later starts (R01, pp.1–2; R13, overview).\\n\\nEvidence limits: My request is partly answered: recruiting, demand and turnover indicators exist, but paired firm-level deployment, matter-volume, profitability and staffing records are not in source. Compare matched practices after accounting for those variables and cohort lag. Ecological effects on hiring: not in source.\\n\\nMethods: chamber01; environmental-critics adopted v0.1; clerk-note/round 1; packet v0.1 and supplied transcript; R01–R04, R08, R11, R13–R14; no peer outputs or tools; no deviations; isolation unverified; coordinator files exact record.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 209838,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

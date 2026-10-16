@@ -1,0 +1,5 @@
+{
+  "error": "GatewayError",
+  "reason": "dedicated native ChatGPT OAuth login required",
+  "fallback": false
+}

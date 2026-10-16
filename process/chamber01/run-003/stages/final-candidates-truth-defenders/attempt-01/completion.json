@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect 2027 recruiting to remain early and direct, with AI-aware assessment plausible—not a demonstrated AI-driven reduction in hiring. Early offers predate this scenario (R01, pp.1–2). Recruiting conducted in 2027 differs from summer-2027 positions recruited in 2026 and associates starting in 2027 (R13, overview).\\n\\nMechanism: Firms may assess legal judgment and verification through supervised work samples, then train entrants to check AI-assisted work. These are recommendations, not observed 2027 practices (R08, pp.10–11; R12, recap). Preserve accessible summer and entry routes; set lateral, counsel, partner and technical/operations openings by practice demand and implementation needs. Distinguish legal-work AI from applicant-selection AI, with human review and a route to challenge consequential screening errors. NYC requirements concern covered tools, not every firm or AI use (R11, agency overview).\\n\\nStrongest objection: AI could displace junior tasks faster than review creates work, reducing later-cohort intake. Equally, client demand, budgets and replacement hiring could explain changes without AI: associate demand rose in Q2 2026 and lateral hiring grew in 2025 (R04, “Who’s actually doing the rowing”; R02, pp.1–3). Neither trend forecasts 2027.\\n\\nEvidence limits: Continued investment has no specified rate and does not establish productivity. An earlier large-firm graduate-hire decline identifies no AI cause (R03, pp.1–3). Linked deployment, task, verification-cost and 2027 hiring records are not in source. Cuts following documented substitution under comparable demand would strengthen displacement; parallel demand-driven changes or sustained intake would weaken it.\\n\\nMethods: chamber01; truth-defenders/v0.1; candidate/round 3; supplied packet v0.1 and transcript, including released arguments; R01–R04,R08,R11–R13; investment assumed, linked records missing; no tools or external peers, no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 472057,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, continuing AI investment does not establish fewer 2027 hires. Expect earlier, direct summer recruiting as a baseline, not an AI forecast: 85% of summer-2026 offers preceded July 2025 (R01, pp.1–2). Recruiting in 2027, summer-2027 jobs recruited in 2026, and associate starts in 2027 differ (R13, overview; R03, pp.1–3).\\n\\nMechanism: Conditional AI use could alter junior work samples, onboarding and supervision, while demand, practice budgets and attrition shape offers and lateral replacement. Evaluate tools before using them to screen applicants; legal-work AI and hiring AI are distinct (R08, pp.10–11; R11, agency overview).\\n\\nStrongest objection: Demand and turnover may explain staffing better than substitution. Associate demand rose in Q2 2026 (R04, ‘Who’s actually doing the rowing’); 2025 lateral hiring rose among comparable reporters (R02, pp.1–3); departures create replacement needs (R14, announcement). Conversely, approximately 540 fewer graduates joined 501+-lawyer firms than from the prior class, but AI causation is not established (R03, pp.1–3). Compare firm-level deployment, fees, demand and dated plans before crediting AI.\\n\\nEvidence limits: Own request partly answered by demand and hiring baselines; paired firm-level 2027 plans, deployment and comparable demand records unavailable—not in source. No hiring count or causal estimate.\\n\\nMethods: chamber01; safety-community adopted v0.1; clerk-note/round 1; supplied packet v0.1 and authorized transcript; R01–R04,R08,R11,R13,R14; scenario assumed; no tools or peer outputs, deviations none; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 214382,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

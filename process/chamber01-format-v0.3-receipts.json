@@ -1,0 +1,59 @@
+{
+  "record": "3fb550cc-f4a7-81a6-91a5-edeba2b4f3ee",
+  "parts": [
+    {
+      "id": "3fb550cc-f4a7-8182-b15c-d77ecb2159d0",
+      "url": "https://app.notion.com/p/3fb550ccf4a78182b15cd77ecb2159d0?pvs=204",
+      "properties": {
+        "title": "Exact format v0.3 archive part 1 of 6"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-8183-89d4-f380539e6844",
+      "url": "https://app.notion.com/p/3fb550ccf4a7818389d4f380539e6844?pvs=204",
+      "properties": {
+        "title": "Exact format v0.3 archive part 2 of 6"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-817d-a88e-cd3f5630bc86",
+      "url": "https://app.notion.com/p/3fb550ccf4a7817da88ecd3f5630bc86?pvs=204",
+      "properties": {
+        "title": "Exact format v0.3 archive part 3 of 6"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-8140-8ca8-cfddab15b0f2",
+      "url": "https://app.notion.com/p/3fb550ccf4a781408ca8cfddab15b0f2?pvs=204",
+      "properties": {
+        "title": "Exact format v0.3 archive part 4 of 6"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-811f-b5ce-c04d4f3f181e",
+      "url": "https://app.notion.com/p/3fb550ccf4a7811fb5cec04d4f3f181e?pvs=204",
+      "properties": {
+        "title": "Exact format v0.3 archive part 5 of 6"
+      },
+      "exactReadback": true
+    },
+    {
+      "id": "3fb550cc-f4a7-81ab-87bb-e42e08d2480e",
+      "url": "https://app.notion.com/p/3fb550ccf4a781ab87bbe42e08d2480e?pvs=204",
+      "properties": {
+        "title": "Exact format v0.3 archive part 6 of 6"
+      },
+      "exactReadback": true
+    }
+  ],
+  "manifest": "3fb550cc-f4a7-8118-806f-dd7b95918865",
+  "archiveSha256": "8c9828994d68debe4ceb308f7901c7650be1ddddace8c644f0cde6706ef2c923",
+  "publication": "8c6ae795709e69b10a25fe369e80a97b91bbccfc",
+  "notionReadbackVerified": true,
+  "repositoryPublished": true,
+  "liveGitBook": "unverified"
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The strongest rival to an AI-driven 2027 hiring change is ordinary demand, turnover and recruiting lead times. On the supplied evidence, I would not attribute a change in large U.S. firms’ hiring to AI alone. Continuing investment is the question’s assumption, not a measured hiring effect.\\n\\nMechanism: Client work and practice mix can sustain associate demand despite automation: associate and non-equity-partner demand rose in Q2 2026 (R04, “Who’s actually doing the rowing”; “The cargo is heavier”). Replacement hiring also matters: lateral hires exceeded entry hires in the participating firms (R14, public announcement). Recruiting conducted in 2027 must be separated from 2027 starts: 85% of summer-2026 offers were made before July 2025 (R01, PDF pp.1–2), while R13’s survey overview concerns recruiting in 2026 for summer 2027. Conditionally, firms might adjust work samples, interviews, onboarding and supervised AI training without reducing offers; R12’s firm recap shows a summer training example, not sector practice. Candidate-screening AI is a separate decision with fact-dependent NYC requirements (R11, agency overview).\\n\\nStrongest objection: AI could reduce junior task demand or shift lateral and technical hiring. Yet 2025 lateral hiring grew across reported size groups (R02, release pp.1–3), and approximately 540 fewer class-of-2025 graduates entered 501+ lawyer firms than the prior class (R03, release pp.1–3); neither pattern identifies its cause. An AI explanation would gain ground if documented deployment preceded role-specific plan changes at otherwise comparable-demand firms, with management records linking staffing to changed work. Strategic-security or data-residency hiring effects are not in source.\\n\\nEvidence limits: No linked firm-level deployment, offer-date, planned-versus-actual headcount, client-demand and verification-cost panel was supplied. R05 (PDF pp.2–6, 23) measures mixed-population self-reports, not large-U.S.-firm productivity. R06–R07 share a survey family; stated talent preferences are not departures. R08 (printed pp.10–11) supports supervision considerations, not a hiring quota; R09–R10 were read at abstract level only. Recommend comparing cohorts, replacement versus net hires, practice budgets and training outcomes; fairness and professional formation require assessment, not an assumed benefit.\\n\\nMethods: chamber01; geopolitical-hawks-challenge/adopted v0.1; clerk-note/round 1; supplied transcript and common packet v0.1, R01–R15; no peers or tools seen, no deviations, isolation unverified. Own request partly answered by R01–R04, R13–R14; paired firm-level plans, explanations and deployment records unavailable. Coordinator handles filing; human verification pending.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 268271,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

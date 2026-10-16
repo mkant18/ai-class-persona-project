@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Under the assumed investment momentum, large U.S. firms may recruit earlier and assess AI-assisted work, but a uniform 2027 junior-hiring cut is unsupported. Employer-sponsored recruiting and early offers already dominated the summer-2026 pipeline (R01, pp.1–2). Recruiting in 2027, summer-2027 positions recruited in 2026, and associate starts are different cohorts (R13, survey overview; R03, pp.1–3).\\n\\nMechanism: The strongest supported pathway is implementation with human verification and training, not proven vendor lock-in. Firms could test issue-spotting, source-checking and judgment in work samples while preserving supervised junior work; those are conditional predictions, not observed screening practices. ABA guidance addresses checking and supervision but mandates no hiring level (R08, pp.10–11). Student-task evidence suggests training matters, with limited transfer to practice (R09, abstract); one firm reports summer AI training (R12, news recap). Recommend inspectable assessments and opportunities to challenge screening decisions, rather than assuming AI selects candidates fairly (R11, agency overview). Demand, practice mix and replacement needs could sustain laterals and operations roles, but specific 2027 role counts are not in source (R02, pp.1–3; R04, ‘Who’s actually doing the rowing’; R14, announcement).\\n\\nStrongest objection: Productivity gains could reduce junior intake despite review costs; conversely demand could absorb gains. The proposed vendor-dependence pathway fails if comparable dependent firms cut junior hiring without replacement review roles, or differences follow demand, fees or prior commitments. Oversight itself may favor incumbents; test its costs and whether candidates can actually contest decisions.\\n\\nEvidence limits: My request was partly answered on possible review/training constraints (R08–R10, cited sections/abstracts), unavailable on contracts, switching costs, comparable firm plans and actual 2027 outcomes: not in source. Investment is not measured productivity (R05, pp.2–6, 16–17, 23); associate confidence is not competence (R15, release methodology).\\n\\nMethods: chamber01; power-critics-support/adopted v0.1; clerk-note/round 1; common packet v0.1 and supplied transcript; R01–R15 considered; scenario assumption and gaps above; no tools or peer notes seen, no deviations; coordinator files output; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 248598,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Under the assumed continued investment, the strongest supported 2027 hiring pathway is a change in skills and training, not a demonstrated increase in environmental staff. Large U.S. firms may assess candidates’ ability to use and check legal AI while preserving supervision and junior development. That is an inference, not a forecast of headcount. A dedicated sustainability or procurement hiring effect is not in source.\\n\\nMechanism: Technology and knowledge-management spending is rising alongside associate demand (R04, “Below deck”; “Who’s actually doing the rowing”). AI confidence among associates is associated with training and visible leadership use, not strongly with spend (R15, release narrative/methodology); the ABA identifies competence and supervision duties for lawyers using generative AI (R08, printed pp.10–11). Firms could therefore add training to work samples, onboarding and summer programs; one firm reports an AI summer-associate hackathon (R12, firm recap). These sources do not show that firms will use AI to screen applicants. Resource-sensitive vendor assessment is a designed recommendation from the adopted card, not an observed hiring practice.\\n\\nStrongest objection: Growing demand and replacement hiring can sustain associate and lateral intake rather than displace it (R02, pp.1–3; R14, public announcement). Conversely, firms might absorb AI training and vendor review within existing teams. The proposed environmental hiring pathway would be defeated by growing AI use without resource-assessment requisitions, or by positions attributable instead to general compliance or client demand.\\n\\nEvidence limits: R01 (pp.1–2) documents earlier recruiting, not AI causation; R13 (survey overview) establishes that recruiting for summer 2027 occurs in 2026, not its results. Neither supplies 2027 hiring decisions. My request for linked 2026–27 firm requisitions, procurement policies and resource assessments was unavailable; general adoption, spending and training context was partly answered (R04–R05, R15). No numeric 2027 forecast or measured environmental staffing effect is in source.\\n\\nMethods: chamber01; environmental-critics-support/adopted v0.1; clerk-note/round 1; common packet v0.1 and supplied transcript; R01–R05, R08, R12–R15; assumed momentum without a specified rate; no tools or peer outputs; no deviations; coordinator files exact record; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 241061,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

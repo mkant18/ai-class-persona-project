@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect 2027 recruiting to remain early and direct, with AI-aware assessment plausible—not a demonstrated AI-driven cut in junior hiring. Early offers predate this scenario (R01, pp.1–2). Recruiting in 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 are distinct (R13, overview).\\n\\nMechanism: I would preserve summer pathways, use accessible work samples testing assisted verification and independent reasoning, and fund supervised onboarding. These are recommendations, not observed 2027 practices. One firm reports summer AI training (R12, recap); ABA guidance addresses competence and supervision, not hiring quotas (R08, pp.10–11). Assess lateral and technical hiring against practice demand. Keep legal-work AI separate from applicant-screening AI; NYC rules apply conditionally (R11, agency overview).\\n\\nStrongest objection: AI could remove junior learning tasks and reduce later-cohort intake. Conversely, demand and replacement needs could sustain hiring: Q2 2026 associate demand rose and 2025 lateral hiring grew (R04, “Who’s actually doing the rowing”; R02, pp.1–3). Neither establishes a 2027 effect. Unassisted assessment must not become an access barrier (humanists-C105).\\n\\nEvidence limits: Linked rollout, junior-work, training and hiring records—and 2027 counts—are not in source. Compare matched practices across adoption timing and demand before attributing changes to AI.\\n\\nMethods: chamber01; humanists/v0.1; argument/1; supplied packet v0.1/transcript and released prior messages; R01–R02,R04,R08,R11–R13; investment assumed, rate unspecified; no tools or sealed peer material; no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 386639,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

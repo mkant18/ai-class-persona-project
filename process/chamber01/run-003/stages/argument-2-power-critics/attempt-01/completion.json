@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Against builders #58, I concede that expanded capacity could preserve junior openings, but cheaper work does not show that clients gain access or applicants retain a fair route in. Against disruptors #60, I concede portable tools could reduce junior tasks; neither portability nor investment establishes a 2027 hiring cut. Earlier offers predate this scenario (R01, pp.1–2); recruiting in 2027 differs from summer-2027 positions recruited in 2026 and associates starting in 2027 (R13, overview).\\n\\nMechanism: Large U.S. firms might use supervised verification work samples and mentored onboarding, while setting entry, lateral and technical openings by practice demand. These are recommendations, not observed 2027 practices. Publish criteria, provide accessible alternatives and human review, and test whether applicants can challenge consequential screening errors. Legal-work AI is distinct from candidate-selection AI; NYC rules concern covered uses (R08, pp.10–11; R11, agency overview).\\n\\nStrongest objection: Contestability costs may entrench incumbents, while automation removes junior work faster than review replaces it. Concession: lighter controls are warranted where effective remedies and viable exit are demonstrated; neither outcome is established here (power-critics-C105/C106). Demand and replacement hiring also complicate substitution (R04, “Who’s actually doing the rowing”; R14, announcement).\\n\\nEvidence limits: Vendor switching costs, applicant outcomes, net verification costs and linked 2027 hiring plans: not in source. Compare dated rollout, offers, starts, demand and review work across practices.\\n\\nMethods: chamber01; power-critics/v0.1; argument/2; supplied packet v0.1/transcript; R01,R04,R08,R11,R13,R14; released #58/#60, no sealed peers; momentum assumed; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 426119,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

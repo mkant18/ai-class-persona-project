@@ -158,42 +158,46 @@ class Case:
                 supplement=(ROOT/'research-supplement-v0.2.md').read_text(encoding='utf-8')
                 self.admin('admit-common-supplement','supplement',supplement_id='research-v0-2',body=supplement)
                 self.evidence+='\n\n'+supplement;self.evidence_version='v0.2'
-            for number in (1,2,3):
-                if number==3:
-                    self.batch('final-candidates',ROSTER,'candidate','Propose your immutable final operative answer to the 2027 hiring-process question based on released rounds 1–2. Specify expected process, entry/lateral/technical roles, time distinction, assumptions, rival mechanism and signals that change it. No invented counts/probabilities. This candidate is a complete answer, not merely a question or a voting instruction.',2800)
-                purpose={1:'Opening position and proposed operative answer.',2:'Rebut strongest opposing published arguments by message ID; identify concessions.',3:'Final response: concessions, remaining disagreement, what evidence changes the view. Your own final candidate is fixed; do not materially rewrite it here.'}[number]
-                self.batch('argument-'+str(number),ROSTER,'argument',purpose+' Address released prior messages only; same-round peer arguments/candidates remain sealed. Cite R IDs; do not invent consensus or numeric 2027 forecasts.',2000)
-                self.admin('advance-round-'+str(number),'advance')
-            reviews=self.batch('jury-review',ROSTER,'review','Independent rubric recommendation, separate from operative ballot: identify candidate IDs you would retain/revise/reject as ARGUMENTS, with reasons on source fidelity, causal clarity, counterevidence, institutional plausibility, distribution and uncertainty. No factual/legal human-verification claim. No peer reviews visible.',2800,apply=False)
-            ballots=self.batch('sealed-ballots',ROSTER,'ballot','Select exactly one frozen candidate answer ID after considering all final candidates, with decisive evidence, strongest objection, reservations and changes from initial view; nominate a roster justice as winning author. No prescribed vote or author. If indispensable evidence prevents even a conditional choice, use null for answer AND nomination, state why and the cure; case pauses for Michael. No automatic abstention approval. Do not infer other ballots.',2400,
-                       extra=lambda a:dict(own_rubric_review=reviews[a],answers=self.broker.forum.answers),apply=False)
-            if any(v['answer'] is None for v in ballots.values()):
-                save(self.path/'result.json',dict(status='pending-human-abstention-review',ballots=ballots,calls=self.calls,secure=False))
-                return
-            for actor,value in ballots.items():
-                session=self.broker.issue_session(self.broker.coordinator_key,actor)
-                self.broker.call(session,'sealed-vote-'+actor,'vote',answer=value['answer'],rationale=value['body'],nomination=value['nomination'])
-            tally=self.admin('tally','tally')
-            author=tally['author']
-            if author:
-                self.batch('winning',[author],'winning','Write the WINNING brief for the EXACT selected candidate and tally. Give a concrete 2027 hiring journey and distinguish entry starts/recruitment, lateral and professional roles, observed conditions versus conditional projection, uncertainty, strongest objections, implementation and disconfirming signals. Do not imply all voters share each rationale, invent job counts, or materially alter the voted answer.',7000)
-                actors=[a for a in ROSTER if a!=author]
-                self.batch('separate-briefs',actors,lambda a:'concurrence' if ballots[a]['answer']==tally['answer'] else 'dissent',
-                           'Write your separate brief responding to the exact winning brief and your own sealed ballot. Explain actual agreement/disagreement in result, reasoning, source weight, scope and qualifications. No bare join, invented disagreement or material change of operative answer. Other separate briefs remain withheld.',3500)
-            else:
-                self.batch('deadlock-briefs',ROSTER,'deadlock-brief','No candidate won the required 5/9 majority. Write your reasoned separate brief stating your ballot and why no common answer was selected, strongest opposing case and what evidence or revised question could resolve it. No invented winner or author.',3500,apply=False)
-            events=json.loads(json.dumps(self.broker.forum.events));phase=self.broker.forum.phase
-            self.broker.close();self.broker=BrokerRuntime(self.path/'store',mode='protocol')
-            if self.broker.forum.events!=events: raise RuntimeError('Replay mismatch')
-            digest=self.broker.export(self.broker.coordinator_key,self.path/'forum')
-            save(self.path/'result.json',dict(case='chamber01',phase=phase,tally=tally,calls=self.calls,replay='passed',
-                 event_count=len(events),forum_sha256=digest,secure=False,software_test=self.software_test,
-                 review='Separate independent rubric recommendations archived; not human disposition',implementation=self.source))
+            self.hearing()
         except Exception as exc:
             save(self.path/'failure.json',dict(error=type(exc).__name__,phase=self.broker.forum.phase,round=self.broker.forum.round,
                  completed_batch_calls=self.calls,scope='Exact available artifacts retained. No fallback or invented operation.'))
             raise
         finally: self.broker.close()
+
+
+    def hearing(self, start_round=1, *, candidates_frozen=False):
+        for number in range(start_round,4):
+            if number==3 and not candidates_frozen:
+                self.batch('final-candidates',ROSTER,'candidate','Propose your immutable final operative answer to the 2027 hiring-process question based on released rounds 1–2. Specify expected process, entry/lateral/technical roles, time distinction, assumptions, rival mechanism and signals that change it. No invented counts/probabilities. This candidate is a complete answer, not merely a question or a voting instruction.',2800)
+            purpose={1:'Opening position and proposed operative answer.',2:'Rebut strongest opposing published arguments by message ID; identify concessions.',3:'Final response: concessions, remaining disagreement, what evidence changes the view. Your own final candidate is fixed; do not materially rewrite it here.'}[number]
+            self.batch('argument-'+str(number),ROSTER,'argument',purpose+' Address released prior messages only; same-round peer arguments/candidates remain sealed. Cite R IDs; do not invent consensus or numeric 2027 forecasts.',2000)
+            self.admin('advance-round-'+str(number),'advance')
+        reviews=self.batch('jury-review',ROSTER,'review','Independent rubric recommendation, separate from operative ballot: identify candidate IDs you would retain/revise/reject as ARGUMENTS, with reasons on source fidelity, causal clarity, counterevidence, institutional plausibility, distribution and uncertainty. No factual/legal human-verification claim. No peer reviews visible.',2800,apply=False)
+        ballots=self.batch('sealed-ballots',ROSTER,'ballot','Select exactly one frozen candidate answer ID after considering all final candidates, with decisive evidence, strongest objection, reservations and changes from initial view; nominate a roster justice as winning author. No prescribed vote or author. If indispensable evidence prevents even a conditional choice, use null for answer AND nomination, state why and the cure; case pauses for Michael. No automatic abstention approval. Do not infer other ballots.',2400,
+                   extra=lambda a:dict(own_rubric_review=reviews[a],answers=self.broker.forum.answers),apply=False)
+        if any(v['answer'] is None for v in ballots.values()):
+            save(self.path/'result.json',dict(status='pending-human-abstention-review',ballots=ballots,calls=self.calls,secure=False))
+            return
+        for actor,value in ballots.items():
+            session=self.broker.issue_session(self.broker.coordinator_key,actor)
+            self.broker.call(session,'sealed-vote-'+actor,'vote',answer=value['answer'],rationale=value['body'],nomination=value['nomination'])
+        tally=self.admin('tally','tally')
+        author=tally['author']
+        if author:
+            self.batch('winning',[author],'winning','Write the WINNING brief for the EXACT selected candidate and tally. Give a concrete 2027 hiring journey and distinguish entry starts/recruitment, lateral and professional roles, observed conditions versus conditional projection, uncertainty, strongest objections, implementation and disconfirming signals. Do not imply all voters share each rationale, invent job counts, or materially alter the voted answer.',7000)
+            actors=[a for a in ROSTER if a!=author]
+            self.batch('separate-briefs',actors,lambda a:'concurrence' if ballots[a]['answer']==tally['answer'] else 'dissent',
+                       'Write your separate brief responding to the exact winning brief and your own sealed ballot. Explain actual agreement/disagreement in result, reasoning, source weight, scope and qualifications. No bare join, invented disagreement or material change of operative answer. Other separate briefs remain withheld.',3500)
+        else:
+            self.batch('deadlock-briefs',ROSTER,'deadlock-brief','No candidate won the required 5/9 majority. Write your reasoned separate brief stating your ballot and why no common answer was selected, strongest opposing case and what evidence or revised question could resolve it. No invented winner or author.',3500,apply=False)
+        events=json.loads(json.dumps(self.broker.forum.events));phase=self.broker.forum.phase
+        self.broker.close();self.broker=BrokerRuntime(self.path/'store',mode='protocol')
+        if self.broker.forum.events!=events: raise RuntimeError('Replay mismatch')
+        digest=self.broker.export(self.broker.coordinator_key,self.path/'forum')
+        save(self.path/'result.json',dict(case='chamber01',phase=phase,tally=tally,calls=self.calls,replay='passed',
+             event_count=len(events),forum_sha256=digest,secure=False,software_test=self.software_test,
+             review='Separate independent rubric recommendations archived; not human disposition',implementation=self.source))
 
 
 def main():

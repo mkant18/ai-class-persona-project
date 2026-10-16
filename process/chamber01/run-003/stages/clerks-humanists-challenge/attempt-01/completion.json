@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, practice-group demand and replacement hiring are the strongest rivals to an AI-substitution account of 2027 hiring. Continuing investment is assumed, not evidence of a hiring decline. Earlier summer recruiting and conservative intake predate any demonstrated AI effect (R01, PDF pp.1–2); 2025 lateral hiring rose (R02, release pp.1–3), while 501+-lawyer firms hired fewer class-of-2025 graduates than from the larger preceding class (R03, release pp.1–3). These are different cohorts, not a 2027 trend.\\nMechanism: If client work shifts among practices, firms may redirect junior offers, recruit laterals to meet demand, or replace departures without increasing net headcount. Q2 2026 associate demand rose (R04, ‘Who’s actually doing the rowing’); attrition and lateral-heavy hiring make replacement material (R14, public announcement). Conditionally, 2027 recruiting could retain early, direct summer offers, vary intake by practice and emphasize supervised work samples and AI literacy; actual screening prevalence and offer criteria are not in source. Recruiting in 2027, summer 2027 placements recruited in 2026, and 2027 associate starts must remain distinct (R13, survey overview).\\nStrongest objection: AI may genuinely substitute for junior tasks even where demand holds. Compare matched practice groups’ demand, adoption, junior-work allocation, verification costs and signed hires over time. Documented post-adoption substitution under comparable demand would weaken the rival; demand-linked changes in low-AI groups would strengthen it. Training and supervision remain relevant (R08, competence/supervision, pp.10–11; R09, abstract), but neither establishes headcount effects.\\nEvidence limits: My request for firm-level 2027 plans, practice demand and AI use was partly answered by demand and hiring baselines (R02, R04, R14), not by the requested linked panel; 2027 outcomes are unavailable. Investment need not yield competence (R15, release methodology). AI-based candidate selection is separate and may face location-specific rules (R11, agency overview). No calibrated count or probability is supported.\\nMethods: chamber01; humanists-challenge/adopted v0.1; clerk-note/round 1; supplied packet v0.1 and transcript; R01–R04, R08–R09, R11, R13–R15; only supplied inputs, no peer drafts or tools; scenario assumed, linked data absent; no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 253223,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, continued investment may make recruiting conducted in 2027 more AI-aware; it establishes neither a hiring cut nor a specialist surge. Summer-2027 recruiting occurred in 2026, while associates starting in 2027 reflect earlier decisions (R13, survey overview; R01, pp.1–2).\\n\\nMechanism: I would test supervised work samples for verification and confidentiality, then train hires to check outputs. Secure deployment might create technical or data-governance work, but added positions are not in source. Assess entry, lateral and technical roles by practice demand. ABA guidance supports supervision, not hiring quotas (R08, pp.10–11).\\n\\nStrongest objection: The substitution case in messages 60 and 66 is serious: AI could remove junior work faster than review replaces it. Concede that intake could fall in exposed practices; neither message supplies linked task and hiring records. The demand alternative in messages 58 and 64 also matters: Q2 2026 associate demand rose and 2025 lateral hiring grew, but neither establishes a 2027 offset (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3).\\n\\nEvidence limits: Earlier direct offers are not an AI effect (R01, pp.1–2). Dated deployment, requisitions, verification costs and 2027 outcomes are not in source. Compare matched practices’ demand, offers, starts and filled roles before attribution.\\n\\nMethods: chamber01; geopolitical-hawks/v0.1; argument/2; supplied packet v0.1/transcript; R01–R02,R04,R08,R13; released prior messages only; investment assumed, rate unspecified; no tools or sealed peers, no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 417245,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

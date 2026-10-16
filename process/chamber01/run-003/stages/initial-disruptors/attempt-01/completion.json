@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, expect a faster, more direct 2027 recruiting process, not a defensible forecast of fewer hires. Early employer-sponsored offers already predominated for summer 2026 (R01, pp.1–2). Recruiting conducted in 2027 for later cohorts is distinct from associates starting in 2027; recruiting for summer 2027 began in 2026 (R13, survey overview). Preserve accessible routes alongside direct applications so speed does not become another gatekeeper.\\n\\nMechanism: Conditionally, continued investment may shift interviews and work samples toward checking AI-assisted research, judgment and correction, while increasing demand for training and technical/operations support. These are proposals, not observed 2027 practices. Publish selection criteria; allow candidates to demonstrate skills without a prescribed vendor; validate any automated screening separately from AI used for legal work (R11, agency overview). Keep summer and entry-level cohorts, test supervised AI workflows during onboarding, and budget for review time: competence and supervision remain relevant (R08, pp.10–11). Reassess lateral, counsel and partner hiring by practice and client demand rather than imposing a uniform junior cut. The student training experiment supports testing instruction, not transferring its effect to firm staffing (R09, abstract).\\n\\nStrongest objection: AI could reduce routine junior work, undermining the training pipeline; alternatively, demand, turnover and replacement could sustain hiring. Recent lateral growth and associate demand resist a universal contraction story (R02, pp.1–3; R04, ‘Who’s actually doing the rowing’; R14, announcement). Faster selection could also exclude candidates without tool access.\\n\\nEvidence limits: A class-of-2025 snapshot is not 2027 recruiting (R03, pp.1–3). Spending does not establish competence or savings (R15, release methodology); current task-specific verification costs and 2027 plans are not in source. Track offers, starts, replacement versus net positions, practice mix, candidate access and work-sample validity before changing cohort sizes.\\n\\nMethods: chamber01; disruptors/v0.1; initial/1; common packet v0.1 and supplied transcript; R01–R04,R08–R09,R11,R13–R15; no clerk or peer outputs seen; momentum assumed, rate unspecified; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 235815,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

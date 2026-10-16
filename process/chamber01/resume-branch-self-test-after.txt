@@ -1,0 +1,6 @@
+{"stage": "argument-3", "completed": 9, "calls": 83, "phase": "argument", "round": 3}
+{"stage": "jury-review", "completed": 9, "calls": 92, "phase": "ballot", "round": 3}
+{"stage": "sealed-ballots", "completed": 9, "calls": 101, "phase": "ballot", "round": 3}
+{"stage": "winning", "completed": 1, "calls": 102, "phase": "briefs", "round": 3}
+{"stage": "separate-briefs", "completed": 8, "calls": 110, "phase": "closed", "round": 3}
+Recovery branch software test passed: copied 63 accepted stages, fresh remainder, replay closure. No model call.

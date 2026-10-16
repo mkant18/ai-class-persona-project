@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "<stdin>", line 17, in <module>
+  File "M:\Coding_Projects\ai_ap_outcomes\process\chamber01\resume_case.py", line 47, in main
+    case.hearing(start_round=3)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\process\chamber01\run_case.py", line 172, in hearing
+    self.batch('final-candidates',ROSTER,'candidate','Propose your immutable final operative answer to the 2027 hiring-process question based on released rounds 1�2. Specify expected process, entry/lateral/technical roles, time distinction, assumptions, rival mechanism and signals that change it. No invented counts/probabilities. This candidate is a complete answer, not merely a question or a voting instruction.',2800)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\process\chamber01\run_case.py", line 114, in batch
+    jobs=[self.packet(tag+'-'+actor,actor,kind(actor) if callable(kind) else kind,
+          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          assignment(actor) if callable(assignment) else assignment,cap,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          extra(actor) if callable(extra) else extra) for actor in actors]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\process\chamber01\run_case.py", line 73, in packet
+    save(path/'prompt.json',dict(packet=packet,prompt=prompt,prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest()))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_launch.py", line 30, in save
+    with path.open('x', encoding='utf-8', newline='\n') as stream:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\pathlib\__init__.py", line 776, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: 'C:\\Users\\micha\\AppData\\Local\\Temp\\chamber01-resume-m6xhnenh\\run-004\\stages\\final-candidates-builders\\prompt.json'

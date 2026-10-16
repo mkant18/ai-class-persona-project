@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, 2027 recruiting may remain early and direct, with AI-aware assessment plausible; continued investment does not establish a hiring cut. Summer-2027 recruiting occurred in 2026, while recruiting conducted in 2027 and associate starts in 2027 are distinct (R01, pp.1–2; R13, overview).\\n\\nMechanism: Portable tools might shift junior tasks to AI-supported staff, reducing openings in exposed practices (disruptors-C103). Alternatively, firms could retain entrants while changing work samples and supervised onboarding. Vendor-neutral, accessible assessments are my recommendation, not observed practice (R08, pp.10–11; R12, recap). Applicant-screening AI is distinct from legal-work AI; NYC requirements concern covered uses (R11, agency overview).\\n\\nStrongest objection: Builders’ capacity offset (58) could sustain junior openings if cheaper work expands matters; I concede that possibility, but expanded access and AI-caused hiring are not in source. Displaced’s formation concern (59) is real: removing routine tasks could close learning routes. Preserve supervised entry pathways without freezing every task. Demand and replacement also rival displacement (R04, ‘Who’s actually doing the rowing’; R14, announcement).\\n\\nEvidence limits: Neither task substitution nor the capacity offset has a linked 2027 firm-level test. Compare rollout dates, matters, junior hours, offers and starts across practices; cuts preceding rollout would weaken displacement. No count is supported.\\n\\nMethods: chamber01; disruptors/v0.1; argument/2; supplied packet v0.1/transcript; R01,R04,R08,R11–R14; released messages 58–66 seen, same-round peers unseen; investment assumed, linked records absent; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 421276,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

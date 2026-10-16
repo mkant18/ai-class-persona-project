@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: For large U.S. firms, an early, direct recruiting pipeline remains plausible in 2027; an AI-caused hiring cut is not established. Recruiting during 2027, summer-2027 positions recruited in 2026, and associates starting in 2027 are distinct (R01, pp.1–2; R13, overview).\\n\\nMechanism: In response to #60, I concede that portable tools could displace junior tasks. But task transfer alone does not establish fewer openings: verification, training and demand may change the staffing calculation. R08 (pp.10–11) supports supervision, not additional hires. In response to #58, I concede that serving more matters could preserve openings, but capacity expansion and improved access are not in source. Firms could test supervised work samples and correction-focused onboarding; these are recommendations, not observed 2027 practices (R12, recap). Applicant-screening AI is separate from legal-work AI (R11, agency overview).\\n\\nStrongest objection: #59 argues that protecting junior formation can restrict affordable service; I concede the cost and favor testing redesigned training rather than preserving every task. Demand and replacement hiring also challenge attribution to AI (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3; R14, announcement).\\n\\nEvidence limits: Linked deployment, correction hours, demand and 2027 offers or starts are not in source. Compare exposed practices with similar less-exposed groups; separate replacement from net hires. No numeric forecast follows.\\n\\nMethods: chamber01; safety-community/v0.1; argument/2; supplied packet v0.1/transcript; R01–R02,R04,R08,R11–R14; released #58–66 seen, same-round peers sealed; investment assumed, linked records absent; no tools or deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 421906,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

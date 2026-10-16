@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Initial view, before clerk notes: continued investment may change how large U.S. firms recruit in 2027, but does not establish fewer hires. Recruiting conducted in 2027, summer 2027 placements recruited in 2026, and associates starting in 2027 are different cohorts (R13, survey overview; R03, pp.1–3). Earlier direct offers already dominated summer-2026 recruiting (R01, pp.1–2).\\n\\nMechanism: Conditionally, firms may seek juniors who can check AI-assisted work, laterals with practice expertise, and technical or operations staff to implement tools. I would retain summer pathways; assess legal reasoning and verification through supervised work samples; train new hires on confidentiality, review and client-facing judgment. These are recommendations, not documented 2027 selection practices (R08, competence and supervision, pp.10–11; R09, abstract). Keep any AI-assisted candidate screening separate from AI used for legal work; check applicable local rules and audit access and outcomes (R11, agency overview). Compare tool procurement’s energy, water and lifecycle burdens with demonstrable benefits; a large-firm hiring effect is not in source (environmental-critics-A001, §§3.1–3.3; A003, executive summary).\\n\\nStrongest objection: Automation might reduce routine junior work. Yet rising associate demand, lateral growth and replacement needs could offset substitution; client/practice mix and budgets offer rival explanations (R04, ‘Who’s actually doing the rowing’; R02, pp.1–3; R14, announcement). Protect supervised professional formation rather than treating productivity claims as proof of redundant trainees.\\n\\nEvidence limits: No supplied task-level panel ties investment to 2027 headcount, verification costs or screening prevalence. Adoption surveys are mixed-population self-report, not large-U.S.-firm ROI (R05, pp.23, 2–6). No count or probability follows.\\n\\nMethods: chamber01; environmental-critics/v0.1; initial/1; supplied common evidence v0.1 and question transcript; R01–R05, R08–R09, R11, R13–R14, A001/A003; supplied inputs only, no peers or tools; investment assumed, outcomes unknown; no deviations; coordinator files; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 230689,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}
