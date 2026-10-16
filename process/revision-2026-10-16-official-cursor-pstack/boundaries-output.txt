@@ -1,0 +1,25 @@
+ISSUES — base `dab773bab4194a48684c67d909bd2e55698cb88c`.
+
+What this repo does: coordinates staged research chambers and preserves exact submissions for one local operator. Reviewed worker, isolation, gateway and client transport boundaries using official Cursor pstack swarm/interrogate instructions and references, plus ponytail full/ponytail-audit. Local inherited-model review; no cross-model or isolation claim.
+
+Must fix:
+
+1. **Supervisor accepts packets worker rejects** (`scripts/chamber_isolation.py:60`, `runtime/chamber-worker/worker.py:100`).
+   - **Problem:** Supervisor measures compact JSON; worker measures default JSON containing extra spaces. Accepted packet can fail before generation.
+   - **Evidence:** In-memory reproduction using `{str(i): "x" for i in range(40000)}`: supervisor accepts **468,891 bytes**; worker calculation yields **548,890 bytes**, exceeding shared **500,000-byte** limit. Caller `scripts/chamber_launch.py:157` passes frozen packet through this boundary.
+   - **Smallest fix:** Give worker size calculation the same `separators=(",", ":")` as supervisor. Add boundary test proving accepted packet survives worker validation.
+   - **If skipped:** Structurally valid packets fail at launch despite passing supervisor admission.
+
+2. **Valid transcript exceeds client response limit** (`scripts/chamber_worker.py:18`, `scripts/chamber_runtime.py:305`).
+   - **Problem:** Broker sends entire visible transcript without response bound or pagination; client reads only 1,000,001 bytes.
+   - **Evidence:** Six permitted coordinator notices of 200,000 characters produce **1,200,896-byte** successful read response. Feeding that exact serialization through real `request()` using mocked connection raises `RuntimeError("Broker response incomplete")`. `Forum.post()` permits these notices; `Forum.read()` includes them. Actual protocol caller exists at `scripts/chamber_verify.py:58`.
+   - **Smallest fix:** Define matching bounded response handling at broker/client boundary. If supported transcripts can exceed that bound, add bounded pagination rather than silently truncating or merely raising the client limit.
+   - **If skipped:** Previously accepted records become unreadable through protocol client as transcript grows.
+
+Checks: read and traced `scripts/chamber_worker.py`, `scripts/chamber_isolation.py`, `runtime/chamber-worker/worker.py`, gateway implementations, broker handler, forum visibility/size checks, launch caller and associated tests. Ran `python -B -m unittest tests.test_chamber_gateway tests.test_chamber_runtime`: **15 tests passed**. Both reproductions ran in memory without repository changes. No lean finding justified.
+
+Verdict: fix inconsistent packet measurement and transcript transport contract. Passing tests currently miss both boundaries.
+
+Filing handoff: coordinator must archive exact assignment prompt and this exact output under stable ID `revision-2026-10-16-official-cursor-pstack` in Notion and GitBook repository process records, verify Notion read-back and repository publication separately, and separately report live GitBook rendering. This reviewer accessed neither destination.
+
+Not checked: Docker execution, live providers, credentials, live chambers, complete syscall/probe implementation, or unrelated repository files. No edits or delegation performed.

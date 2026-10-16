@@ -104,3 +104,4 @@
 * [pstack installation and ponytail repository audit](verification-2026-10-15-pstack-ponytail.md)
 
 * [Interrupted login check and barrier recovery](revision-2026-10-16-chamber01-recovery.md)
+* [Official Cursor pstack source correction](revision-2026-10-16-official-cursor-pstack.md)

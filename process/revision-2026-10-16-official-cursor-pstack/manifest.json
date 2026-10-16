@@ -1,0 +1,67 @@
+[
+  {
+    "path": "boundaries-output.txt",
+    "sha256": "8f22dc8d9a9f4bad30d1196f1e7b956d3dc1e30797962b13e761917df2f20e80",
+    "bytes": 3344
+  },
+  {
+    "path": "boundaries-prompt.txt",
+    "sha256": "8a10bb7d1c0e80f2b73ee62a5c56473fac88c7ad9f04a3957822956d4e7cf52d",
+    "bytes": 1495
+  },
+  {
+    "path": "dispatches.json",
+    "sha256": "8850bedf61b059d755e472430c5be1842e2b948a8ff35e382ab498ddb14d4feb",
+    "bytes": 1539
+  },
+  {
+    "path": "LICENSE.txt",
+    "sha256": "0b179de8c206d95074651dc54810d1278cbe3c7edef85f6d3eb09c7bd2c2f02f",
+    "bytes": 1088
+  },
+  {
+    "path": "official-skills-01.json",
+    "sha256": "71064efeb73095baee1abaa68f377e4ff4248359fd679733457f8a8ade6036fd",
+    "bytes": 163329
+  },
+  {
+    "path": "official-skills-02.json",
+    "sha256": "b279ce4acd6a79a6b71c5875ebd2e1160a5cf0cc8605541ceec1f5f2b420a8fa",
+    "bytes": 132538
+  },
+  {
+    "path": "official-skills-03.json",
+    "sha256": "52b6435be8ce03411adac620dca15db8d154144e4f0d711a253bed06a6dc3fd4",
+    "bytes": 156892
+  },
+  {
+    "path": "official-skills-04.json",
+    "sha256": "657d55ad7a532f6ac75195e46dc423a72e3a345ae14a6528c03adba7f7aa73fd",
+    "bytes": 168929
+  },
+  {
+    "path": "official-skills-05.json",
+    "sha256": "dfe6df9c35d6b90029ee79151d1f16c0d51323427c61733ba33c7ed84920a15d",
+    "bytes": 48876
+  },
+  {
+    "path": "runtime-output.txt",
+    "sha256": "de0a9ca5a0edb9dd0fffb7065009ac2e43b57ad11487f09ebe1bd49355a0f5de",
+    "bytes": 2783
+  },
+  {
+    "path": "runtime-prompt.txt",
+    "sha256": "dfc12f3097e4c15c1e7f40a5c00b8a7d171c1e55d09fc06ecd5f005496e21a70",
+    "bytes": 1483
+  },
+  {
+    "path": "skillspector.json",
+    "sha256": "baca0d1d3560daa2c2e3b37305b5f2d6809eb1aa21e98c8afbe380c736638fce",
+    "bytes": 93220
+  },
+  {
+    "path": "README.md",
+    "sha256": "6f1be2ad7f861497f43fd15be50e416c38e790ff21cc43b8296ba6bcf3183a6f",
+    "bytes": 611
+  }
+]

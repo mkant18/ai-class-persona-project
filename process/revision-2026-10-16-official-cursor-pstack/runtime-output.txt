@@ -1,0 +1,17 @@
+ISSUES — base `dab773bab4194a48684c67d909bd2e55698cb88c`.
+
+What this repo does: Runs staged local chamber discussions and preserves exact submissions for replay and archival. Assumed load: one trusted research operator. Reviewed `scripts/chamber_forum.py`, `chamber_runtime.py`, `chamber_worker.py`, `chamber_launch.py`, related tests and operator documentation.
+
+1. **Must fix: null submission kind bypasses phase restrictions.** Location: `scripts/chamber_forum.py:71–73`. In ballot, briefs or closed phases, missing mapping returns `None`; supplied JSON `kind:null` equals that value. Reproduced a justice successfully appending a private post during ballot phase. Smallest fix: require a recognized phase or non-null expected kind before comparing. Add regression rejecting null kinds outside submission phases. Secure invocation remains blocked, but protocol authorization is still incorrect.
+
+2. **Must fix: malformed ballot skips documented format retry.** Location: `scripts/chamber_launch.py:85`, retry handler at `:172`. Model JSON with `"answer":[]` raises `TypeError` during set membership; stage catches only `ValueError`, so no rejection artifact or second format attempt occurs. Reproduced directly with otherwise valid body and nomination. Smallest fix: validate answer type before membership and raise `ValueError`. Test list/object answer values through stage retry handling.
+
+3. **Must fix: valid transcript exceeds client response limit.** Location: `scripts/chamber_worker.py:18`; unbounded response writer at `scripts/chamber_runtime.py:305`. Six valid 200,000-character procedural notices produce a legitimate read response larger than 1,000,001 bytes. Client reads a partial line and raises `RuntimeError: Broker response incomplete`. Reproduced using real loopback broker and client, with temporary store. Smallest complete fix: establish a shared bounded response contract and handle accumulated transcripts through bounded pages; merely increasing the fixed limit moves failure. Test accumulated valid messages across the boundary.
+
+Checks: 21 forum/runtime/launch unit tests passed. Three targeted probes reproduced findings. No repository edits; temporary artifacts cleaned automatically.
+
+Applied official Cursor pstack review rubric and ponytail full/audit. Local inherited-model review only; no cross-model or isolated-review claim.
+
+Filing handoff: archive exact assignment and this output under stable ID `revision-2026-10-16-official-cursor-pstack`; coordinator handles Notion read-back, GitBook repository publication and separate live-render verification.
+
+Not checked: providers, credentials, Docker, live chambers or archival destinations. Current operator metadata also contains stale first-case status; excluded from three-finding limit.
