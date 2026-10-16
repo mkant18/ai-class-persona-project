@@ -1,0 +1,127 @@
+{
+  "stable_id": "verification-2026-10-15-pstack-ponytail",
+  "date": "2026-10-16",
+  "timezone": "America/New_York",
+  "record": "process/verification-2026-10-15-pstack-ponytail.md",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/3fb550ccf4a781748612d787920e8a01",
+    "page_readback": true,
+    "all_attachments_linked": true,
+    "exact_attachment_readbacks": [
+      {
+        "filename": "pstack-ponytail-audit-exact.json",
+        "file_upload_id": "3fb550cc-f4a7-8131-9388-00b2e7f92ad3",
+        "exact": true,
+        "keys": [
+          "file_upload_id",
+          "filename",
+          "content_type",
+          "content_length",
+          "content"
+        ]
+      },
+      {
+        "filename": "installed-skills-01.json",
+        "file_upload_id": "3fb550cc-f4a7-812d-b291-00b2cab7ad6c",
+        "exact": true,
+        "keys": [
+          "file_upload_id",
+          "filename",
+          "content_type",
+          "content_length",
+          "content"
+        ]
+      },
+      {
+        "filename": "installed-skills-02.json",
+        "file_upload_id": "3fb550cc-f4a7-8165-9566-00b29ffd50d6",
+        "exact": true,
+        "keys": [
+          "file_upload_id",
+          "filename",
+          "content_type",
+          "content_length",
+          "content"
+        ]
+      },
+      {
+        "filename": "installed-skills-03.json",
+        "file_upload_id": "3fb550cc-f4a7-81d3-aad9-00b2e40ed3c9",
+        "exact": true,
+        "keys": [
+          "file_upload_id",
+          "filename",
+          "content_type",
+          "content_length",
+          "content"
+        ]
+      },
+      {
+        "filename": "installed-skills-04.json",
+        "file_upload_id": "3fb550cc-f4a7-8172-a8a4-00b28c288e1a",
+        "exact": true,
+        "keys": [
+          "file_upload_id",
+          "filename",
+          "content_type",
+          "content_length",
+          "content"
+        ]
+      },
+      {
+        "filename": "installed-skills-05.json",
+        "file_upload_id": "3fb550cc-f4a7-81df-b4b8-00b2cafcffb9",
+        "exact": true,
+        "keys": [
+          "file_upload_id",
+          "filename",
+          "content_type",
+          "content_length",
+          "content"
+        ]
+      },
+      {
+        "filename": "skillspector.json",
+        "file_upload_id": "3fb550cc-f4a7-8109-b163-00b286bbd4d1",
+        "exact": true,
+        "keys": [
+          "file_upload_id",
+          "filename",
+          "content_type",
+          "content_length",
+          "content"
+        ]
+      }
+    ]
+  },
+  "gitbook_repository": {
+    "status": "published",
+    "branch": "origin/main",
+    "publication_commit": "1a584c458a6187c1492c210cfc6a989059ef9496",
+    "remote_head_checked": true,
+    "record_present": true
+  },
+  "gitbook_live": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "result": "Web tool returned inaccessible/internal error; rendering not verified."
+  },
+  "verification": {
+    "unit_tests": 48,
+    "result": "passed",
+    "installed_skills": 54,
+    "installed_files": 133,
+    "normalized_content_mismatches": 0,
+    "static_verdict": "100/100 CRITICAL posture; max individual HIGH; 24 issues; semantic CAUTION",
+    "diff_check": "Default staged diff check flagged an original reviewer whitespace-only line and final blank record line. Preserved frozen exact artifacts. Rerun disabling only blank-at-eol and blank-at-eof checks passed; no code edits."
+  },
+  "limits": [
+    "Same-model inherited-history implementation subagents, no persona isolation or model diversity.",
+    "No Docker, providers, credentials or substantive chambers checked.",
+    "Inspector prompt archived retrospectively; audit assignments frozen before dispatch.",
+    "Installed-source manifest hashes refer to local installed bytes; Git and text reads can normalize CRLF/LF. JSON installed-source parts retain exact escaped installed content.",
+    "Full verbose coordinator test stream not separately frozen; exact command and terminal summary excerpt archived.",
+    "Concurrent unrelated tracked change process/chamber01/run_case.py and untracked work excluded from commit."
+  ]
+}
