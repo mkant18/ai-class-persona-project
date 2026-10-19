@@ -1,6 +1,7 @@
 {
   "project": "tool-agnostic-chamber-platform",
   "updated": "2026-10-19",
+  "revision": "red-team-kanban-2026-10-19",
   "source_plan": "writing/tool-agnostic-work-plan-v0.1.md",
   "columns": ["backlog", "ready", "in_progress", "review", "done", "blocked"],
   "cards": [
@@ -59,59 +60,174 @@
       "column": "review",
       "stage": 1,
       "depends_on": ["TAP-S1-DOCTOR", "TAP-S1-MANIFEST", "TAP-S1-DOCS"],
-      "note": "Repository record complete; Notion read-back and live GitBook pending publication"
+      "note": "Repository record complete; Notion read-back and live GitBook pending publication. Recommended before TAP-S6b bundle claims synced."
     },
     {
       "id": "TAP-S2",
-      "title": "Stage 2 — Manual reference transport",
-      "column": "ready",
+      "title": "Stage 2 — Manual reference transport (umbrella)",
+      "column": "done",
       "stage": 2,
-      "summary": "export-stage / import-stage with validation; Python+Git only synthetic path.",
+      "summary": "export-stage / import-stage with barrier validation; Python+Git synthetic path; no secure claim.",
+      "depends_on": ["TAP-S2-SPEC", "TAP-S2-CLI"],
+      "gate": "No secure claim from manual transport alone; not instruction-only without Michael authorization artifact.",
+      "doc": "docs/chamber-manual-transport.md",
+      "note": "Closed 2026-10-19 after TAP-S2-SPEC and TAP-S2-CLI. process/setup-2026-10-19-manual-transport.md."
+    },
+    {
+      "id": "TAP-S2-SPEC",
+      "title": "S2: manual transport spec + negative capability",
+      "column": "done",
+      "stage": 2,
+      "summary": "Import/export contract, idempotency aligned with BrokerRuntime, isolation_receipt null, subagent≠transport.",
       "depends_on": ["TAP-S1"],
-      "gate": "No secure claim from manual transport alone."
+      "doc": "docs/chamber-manual-transport.md",
+      "note": "Spec written 2026-10-19. Negative capability: manual files are not Cursor subagents and not a secure claim."
+    },
+    {
+      "id": "TAP-S2-CLI",
+      "title": "S2: export-stage / import-stage CLI + tests",
+      "column": "done",
+      "stage": 2,
+      "summary": "Synthetic fixture via files only; coordinator-owned ledger; phase barriers before accept.",
+      "depends_on": ["TAP-S2-SPEC"],
+      "note": "tests/test_chamber_manual.py. Full suite 65 tests, 4 skipped with CHAMBER_SKIP_DOCKER=1."
+    },
+    {
+      "id": "TAP-S4-RECONCILE",
+      "title": "S4 prep: map secure-runtime stack to roadmap gaps",
+      "column": "ready",
+      "stage": 4,
+      "summary": "Inventory chamber_launch SyntheticRun vs TextInvocation; container relay vs gateway boundary; chambers.md probe matrix.",
+      "depends_on": ["TAP-S1"],
+      "doc": "process/setup-2026-10-15-secure-runtime.md"
     },
     {
       "id": "TAP-S3",
       "title": "Stage 3 — Runner boundary + adapters",
       "column": "backlog",
       "stage": 3,
-      "summary": "TextInvocation; Codex/Pi through one interface; attempt IDs.",
-      "depends_on": ["TAP-S2"],
-      "gate": "Two backends pass same synthetic transport contract."
+      "summary": "Extract TextInvocation; refactor launch to two demonstrated backends (Codex/Pi V1 only); attempt IDs on stage receipts.",
+      "depends_on": ["TAP-S2-SPEC", "TAP-S4-RECONCILE"],
+      "gate": "Two backends pass same synthetic transport contract; no Claude/Gemini without V2 card."
     },
     {
       "id": "TAP-S4",
-      "title": "Stage 4 — Verified isolation integration",
+      "title": "Stage 4 — Verified isolation integration (umbrella)",
       "column": "backlog",
       "stage": 4,
-      "summary": "Secure runner bound to broker sessions; adversarial probes.",
-      "depends_on": ["TAP-S3"],
+      "summary": "Broker–worker–gateway E2E; session binding; adversarial receipts with explicit scope labels.",
+      "depends_on": ["TAP-S3", "TAP-S4-GATEWAY-ADV"],
       "doc": "docs/chamber-runtime.md"
+    },
+    {
+      "id": "TAP-S4-GATEWAY-ADV",
+      "title": "S4: model-side gateway adversarial probes",
+      "column": "backlog",
+      "stage": 4,
+      "summary": "Prompt-injection tool/repo requests; not container IPC only; map to chambers.md L23 checklist.",
+      "depends_on": ["TAP-S3"]
+    },
+    {
+      "id": "TAP-CASE-PREREQS",
+      "title": "Case gates — writer/exposure + first-case authorization",
+      "column": "blocked",
+      "stage": 5,
+      "summary": "Michael decisions: writer assignments, writer/juror exposure, real question authorization separate from infra.",
+      "depends_on": [],
+      "blocker": "michael_case_prerequisites",
+      "doc": "docs/chambers.md"
+    },
+    {
+      "id": "TAP-S5-ADMISSION-RECORD",
+      "title": "S5: versioned secure-admission manifest + digest binding",
+      "column": "backlog",
+      "stage": 5,
+      "summary": "Machine admission artifact; update setup-2026-10-15-secure-runtime admission section; no boolean bypass.",
+      "depends_on": ["TAP-S4"],
+      "doc": "process/setup-2026-10-15-secure-runtime.md"
+    },
+    {
+      "id": "TAP-S5-NATIVE-TOOLS",
+      "title": "S5: native outgoing tools JSON proof (or equivalent)",
+      "column": "backlog",
+      "stage": 5,
+      "summary": "Wire-level or intercepted proof; catalog-only zero-tool claims insufficient for admission.",
+      "depends_on": ["TAP-S4"]
+    },
+    {
+      "id": "TAP-S5-SCALE-9",
+      "title": "S5: nine-justice + clerk infra synthetic (not adopted personas)",
+      "column": "backlog",
+      "stage": 5,
+      "summary": "Scale/concurrency receipt; distinct from three-justice fixture and chamber01 non-secure simulation.",
+      "depends_on": ["TAP-S4"]
     },
     {
       "id": "TAP-S5",
       "title": "Stage 5 — Secure admission",
       "column": "blocked",
       "stage": 5,
-      "summary": "Replace fail-closed gate only with enforcement evidence; Michael opts in for real cases.",
-      "depends_on": ["TAP-S4"],
+      "summary": "Replace fail-closed gate only with admitted enforcement evidence; Michael opts in for real cases.",
+      "depends_on": [
+        "TAP-S4",
+        "TAP-S5-ADMISSION-RECORD",
+        "TAP-S5-NATIVE-TOOLS",
+        "TAP-S5-SCALE-9",
+        "TAP-CASE-PREREQS"
+      ],
       "blocker": "secure_admission"
     },
     {
       "id": "TAP-S6",
-      "title": "Stage 6 — Portable research + filing",
+      "title": "Stage 6 — Portable research + filing (umbrella)",
+      "column": "in_progress",
+      "stage": 6,
+      "summary": "Close when S6a contract and S6b bundle validator ship.",
+      "depends_on": ["TAP-S6a", "TAP-S6b"]
+    },
+    {
+      "id": "TAP-S6a",
+      "title": "S6a: portable evidence contract (no Codex heartbeat required)",
       "column": "ready",
       "stage": 6,
-      "summary": "Evidence contract; filing bundle; Notion/Git without Codex heartbeat.",
-      "depends_on": ["TAP-S1"]
+      "summary": "persona-research parity; coordinator research rules; optional ARS; manual recurrence checks in coordinator-guide.",
+      "depends_on": ["TAP-S1"],
+      "doc": "docs/persona-research.md"
+    },
+    {
+      "id": "TAP-S6b",
+      "title": "S6b: filing bundle + three-destination receipt validator",
+      "column": "backlog",
+      "stage": 6,
+      "summary": "Exact archive bundle; synced only with Notion read-back + origin/main Git + live GitBook verification.",
+      "depends_on": ["TAP-S6a", "TAP-S2-CLI", "TAP-S1-FILING"],
+      "doc": "docs/notion-process.md"
+    },
+    {
+      "id": "TAP-S7-PROTO",
+      "title": "S7: protocol support matrix + clean-checkout reproduction",
+      "column": "backlog",
+      "stage": 7,
+      "summary": "support-matrix.md tiers 0–2; doctor/CI tiers; no secure row until S5.",
+      "depends_on": ["TAP-S3", "TAP-S6a"],
+      "doc": "docs/support-matrix.md"
+    },
+    {
+      "id": "TAP-S7-SECURE",
+      "title": "S7: secure support matrix row (post-admission only)",
+      "column": "blocked",
+      "stage": 7,
+      "summary": "Per-backend secure receipts; second-operator isolated reproduction.",
+      "depends_on": ["TAP-S5", "TAP-S7-PROTO"],
+      "blocker": "secure_admission"
     },
     {
       "id": "TAP-S7",
-      "title": "Stage 7 — Compatibility matrix + operator docs",
+      "title": "Stage 7 — Compatibility matrix + operator docs (umbrella)",
       "column": "backlog",
       "stage": 7,
-      "summary": "support-matrix.md; clean-checkout reproduction; per-backend receipts.",
-      "depends_on": ["TAP-S3", "TAP-S5", "TAP-S6"]
+      "summary": "Close when S7-PROTO done; S7-SECURE when admission unblocks.",
+      "depends_on": ["TAP-S7-PROTO", "TAP-S7-SECURE"]
     }
   ]
 }

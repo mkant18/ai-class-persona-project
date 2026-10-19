@@ -37,6 +37,11 @@
       "type": "string",
       "enum": ["pending", "partial", "synced"]
     },
-    "legacy_mode_label": { "type": "string" }
+    "legacy_mode_label": { "type": "string" },
+    "authorization_ref": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Required by chamber_manual.advance_mode when mode is instruction-only. Optional for every other mode. Not a secure-admission receipt."
+    }
   }
 }

@@ -39,6 +39,8 @@ Coordinator research must satisfy [`persona-research.md`](persona-research.md). 
 
 Nine v0.1 jury composites are confirmed; panel equals jury. Michael adopts additions; voting count stays odd. Secure runs remain **fail-closed** until isolated runner evidence is admitted. Instruction-only trials require Michael's explicit choice.
 
+File transport for a synthetic protocol fixture is [`chamber-manual-transport.md`](chamber-manual-transport.md): `export-stage` / `import-stage` through the coordinator and `BrokerRuntime`. That path is not a Cursor subagent dispatch and not a secure run.
+
 ## Artifacts and schemas
 
 Run manifests, stage receipts, and capability reports use versioned JSON under [`schemas/`](../schemas/). Policy: [`chamber-artifacts.md`](chamber-artifacts.md).

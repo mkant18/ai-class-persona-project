@@ -25,11 +25,13 @@ Validate **new** emits at write time. Do not re-validate completed historical ar
 | Value | Meaning |
 | --- | --- |
 | `protocol` | Broker/software tests without secure worker claim |
-| `instruction-only` | Michael explicitly authorized non-isolated persona trial |
+| `instruction-only` | Michael explicitly authorized non-isolated persona trial. `authorization_ref` must be a non-empty string. `scripts.chamber_manual.advance_mode` refuses the mode without that field. |
 | `non-secure-authorized` | Authorized simulation (e.g. chamber01) |
 | `synthetic` | Infrastructure synthetic fixture |
 
 `legacy_mode_label` preserves human-readable strings from earlier manifests.
+
+`authorization_ref` is an optional run-manifest string (patch addition, 2026-10-19). `schema_version` stays **1.0.0** because the field is not required and older manifests remain valid. It records Michael's instruction-only authorization artifact. It is not an isolation receipt and does not open secure mode.
 
 ## Filing status
 
