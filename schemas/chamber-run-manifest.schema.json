@@ -37,6 +37,15 @@
       "type": "string",
       "enum": ["pending", "partial", "synced"]
     },
+    "filing_receipts": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "notion_readback": { "type": "string", "minLength": 1 },
+        "git_publication": { "type": "string", "minLength": 1 }
+      }
+    },
+    "instruction_only_authorization": { "type": "string", "minLength": 1 },
     "legacy_mode_label": { "type": "string" }
   }
 }

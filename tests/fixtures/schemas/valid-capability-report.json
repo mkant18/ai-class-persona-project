@@ -3,6 +3,7 @@
   "repo_root": "/tmp/repo",
   "profile": "coordinator",
   "tier": 0,
+  "quick": false,
   "overall": "pass",
   "git_head": "abc123",
   "blockers": [

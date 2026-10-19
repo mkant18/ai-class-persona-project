@@ -9,6 +9,7 @@
     "repo_root",
     "profile",
     "tier",
+    "quick",
     "overall",
     "blockers",
     "tier_commands",
@@ -22,6 +23,7 @@
     "repo_root": { "type": "string", "minLength": 1 },
     "profile": { "type": "string", "enum": ["coordinator", "operator"] },
     "tier": { "type": "integer", "minimum": 0, "maximum": 4 },
+    "quick": { "type": "boolean" },
     "overall": { "type": "string", "enum": ["pass", "fail"] },
     "git_head": { "type": "string" },
     "blockers": {

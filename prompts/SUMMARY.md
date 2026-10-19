@@ -2,6 +2,9 @@
 
 * [Prompt library](README.md)
 * [Coordinator protocol](coordinator.md)
+* [Coordinator bootstrap](coordinator-bootstrap.md)
+* [Coordinator Codex host pointer](coordinator-codex.md)
+* [Coordinator Claude host pointer](coordinator-claude.md)
 * [Fresh chamber stage dispatch](chamber-dispatch.md)
 * [GPT6-Luna prompt — import Notion process archive into GitBook](gitbook-notion-import.md)
 * [missing-lenses-diagnostic-v0.1](missing-lenses-diagnostic-v0.1.md)

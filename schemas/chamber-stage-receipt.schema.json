@@ -29,7 +29,10 @@
     "prompt_path": { "type": "string", "minLength": 1 },
     "output_path": { "type": ["string", "null"] },
     "prompt_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
-    "output_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "output_sha256": {
+      "type": ["string", "null"],
+      "pattern": "^[a-f0-9]{64}$"
+    },
     "card_hash": { "type": ["string", "null"] },
     "packet_hash": { "type": ["string", "null"] },
     "transcript_hash": { "type": ["string", "null"] },

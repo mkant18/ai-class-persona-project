@@ -21,8 +21,9 @@
       "summary": "Coordinator hub, JSON schemas, project_doctor profiles, manifest retrofit, process record.",
       "depends_on": ["TAP-ROADMAP"],
       "doc": "docs/coordinator-guide.md",
-      "gate": "Unfamiliar coordinator explains secure blockers and passes tier 0 without Codex install.",
-      "evidence": "process/setup-2026-10-19-tool-agnostic-stage1.md"
+      "gate": "Code only: tier 0 passes without a Codex install, and the schema/doctor contract tests pass. Publication remains TAP-S1-FILING.",
+      "evidence": "process/setup-2026-10-19-tool-agnostic-stage1.md",
+      "note": "Code gate only. Notion read-back and origin/main publication stay on TAP-S1-FILING."
     },
     {
       "id": "TAP-S1-SCHEMAS",
@@ -59,7 +60,7 @@
       "column": "review",
       "stage": 1,
       "depends_on": ["TAP-S1-DOCTOR", "TAP-S1-MANIFEST", "TAP-S1-DOCS"],
-      "note": "Repository record complete; Notion read-back and live GitBook pending publication"
+      "note": "Stays in review until Notion read-back and origin/main publication are confirmed. Live GitBook is a separate pending check."
     },
     {
       "id": "TAP-S2",

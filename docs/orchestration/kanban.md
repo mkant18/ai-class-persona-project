@@ -21,12 +21,12 @@ Human view of [`cards.json`](cards.json). Machine source of truth for agents: up
 
 ### Done
 
-- **TAP-S1** — Stage 1 portable entry + artifact contract ([process record](../../process/setup-2026-10-19-tool-agnostic-stage1.md))
+- **TAP-S1** — Stage 1 code gate only (tier 0 and schema/doctor contract). Publication stays on TAP-S1-FILING ([process record](../../process/setup-2026-10-19-tool-agnostic-stage1.md))
 - **TAP-S1-SCHEMAS**, **TAP-S1-DOCS**, **TAP-S1-DOCTOR**, **TAP-S1-MANIFEST**
 
 ### Review
 
-- **TAP-S1-FILING** — Repository record filed; Notion + live GitBook receipts pending publication
+- **TAP-S1-FILING** — Stays here until Notion read-back and `origin/main` publication are confirmed. Live GitBook is a separate pending check.
 
 ### In progress
 

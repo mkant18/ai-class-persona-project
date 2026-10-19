@@ -78,7 +78,7 @@ def check_imports() -> dict:
 def check_node() -> dict:
     path = shutil.which("node")
     if not path:
-        return {"name": "node", "status": "fail", "detail": "node not on PATH", "required": True}
+        return {"name": "node", "status": "fail", "detail": "node not on PATH", "required": False}
     completed = subprocess.run(
         ["node", "--version"], capture_output=True, text=True, check=False, timeout=15
     )
@@ -87,18 +87,33 @@ def check_node() -> dict:
         "name": "node",
         "status": _status(ok),
         "detail": (completed.stdout or completed.stderr or "").strip(),
-        "required": True,
+        "required": False,
     }
 
 
 def check_docker() -> dict:
-    completed = subprocess.run(
-        ["docker", "version", "--format", "{{json .Server}}"],
-        capture_output=True,
-        text=True,
-        check=False,
-        timeout=20,
-    )
+    if not shutil.which("docker"):
+        return {
+            "name": "docker",
+            "status": "fail",
+            "detail": "docker engine unavailable",
+            "required": False,
+        }
+    try:
+        completed = subprocess.run(
+            ["docker", "version", "--format", "{{json .Server}}"],
+            capture_output=True,
+            text=True,
+            check=False,
+            timeout=20,
+        )
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        return {
+            "name": "docker",
+            "status": "fail",
+            "detail": f"docker engine unavailable: {exc}",
+            "required": False,
+        }
     if completed.returncode != 0:
         return {
             "name": "docker",
@@ -138,16 +153,33 @@ def check_git(root: Path) -> dict:
         check=False,
         timeout=60,
     )
+    fetch_ok = fetch.returncode == 0
+    branch_ok = branch.returncode == 0
     return {
         "name": "git",
-        "status": "pass" if branch.returncode == 0 else "fail",
+        "status": "pass" if branch_ok and fetch_ok else "fail",
         "detail": {
             "branch": (branch.stdout or "").strip(),
             "dirty_files": len((dirty.stdout or "").splitlines()),
-            "fetch": "ok" if fetch.returncode == 0 else "failed",
+            "fetch": "ok" if fetch_ok else "failed",
+            "fetch_detail": (fetch.stderr or fetch.stdout or "").strip()[-500:],
         },
         "required": False,
     }
+
+
+def operator_path_next(missing: list[str]) -> list[str]:
+    """Name the tool that is actually missing. Codex bootstrap does not install Pi."""
+    steps: list[str] = []
+    if "pi_package" in missing:
+        steps.append(
+            "pi_package: install Pi or set pi_package in .chamber-runtime/local.json "
+            "(discovered under ~/.pi/agent/install/releases/*/node_modules/@earendil-works/pi-coding-agent). "
+            "python -m scripts.bootstrap_codex does not install Pi."
+        )
+    if "codex_cli" in missing or "codex_native_binary" in missing:
+        steps.append("codex: python -m scripts.bootstrap_codex")
+    return steps
 
 
 def check_operator_paths() -> dict:
@@ -166,7 +198,7 @@ def check_operator_paths() -> dict:
         "detail": config,
         "missing": missing,
         "required": False,
-        "next": [] if ok else ["python -m scripts.bootstrap_codex"],
+        "next": [] if ok else operator_path_next(missing),
     }
 
 
@@ -235,14 +267,21 @@ def check_instruction_only_gate() -> dict:
     }
 
 
+REPOSITORY_DOC_PATHS = (
+    "AGENTS.md",
+    "docs/chambers.md",
+    "docs/coordinator-guide.md",
+    "docs/getting-started.md",
+    "docs/chamber-artifacts.md",
+    "prompts/coordinator.md",
+    "prompts/coordinator-bootstrap.md",
+    "prompts/coordinator-codex.md",
+    "prompts/coordinator-claude.md",
+)
+
+
 def check_repository_docs(root: Path) -> dict:
-    required = [
-        root / "AGENTS.md",
-        root / "docs" / "chambers.md",
-        root / "docs" / "coordinator-guide.md",
-        root / "docs" / "getting-started.md",
-        root / "prompts" / "coordinator-bootstrap.md",
-    ]
+    required = [root / relative for relative in REPOSITORY_DOC_PATHS]
     missing = [p.relative_to(root).as_posix() for p in required if not p.is_file()]
     ok = not missing
     return {
@@ -253,18 +292,35 @@ def check_repository_docs(root: Path) -> dict:
     }
 
 
+ARTIFACT_SCHEMA_NAMES = (
+    "chamber-run-manifest.schema.json",
+    "chamber-stage-receipt.schema.json",
+    "coordinator-capability-report.schema.json",
+)
+
+
 def check_artifact_schemas(root: Path) -> dict:
-    names = (
-        "chamber-run-manifest.schema.json",
-        "chamber-stage-receipt.schema.json",
-        "coordinator-capability-report.schema.json",
-    )
-    missing = [name for name in names if not (schemas_dir(root) / name).is_file()]
-    ok = not missing
+    missing = []
+    invalid = []
+    for name in ARTIFACT_SCHEMA_NAMES:
+        path = schemas_dir(root) / name
+        if not path.is_file():
+            missing.append(name)
+            continue
+        try:
+            json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            invalid.append({"name": name, "error": str(exc)})
+    ok = not missing and not invalid
+    detail: object
+    if ok:
+        detail = ARTIFACT_SCHEMA_NAMES
+    else:
+        detail = {"schemas_dir": str(schemas_dir(root)), "missing": missing, "invalid": invalid}
     return {
         "name": "artifact_schemas",
         "status": _status(ok),
-        "detail": {"schemas_dir": str(schemas_dir(root)), "missing": missing} if missing else names,
+        "detail": detail,
         "required": True,
     }
 
@@ -401,12 +457,23 @@ def run_bootstrap_codex() -> dict:
 
 
 def evaluate_tier(checks: list[dict], tier: int, *, profile: str = "coordinator") -> bool:
+    """Tier gates follow each check's ``required`` flag plus explicit tier rules.
+
+    Node, Docker, Codex, and Pi stay non-blocking at tier 0 (``required`` false).
+    Coordinator tier 0 still fails when repository docs, schemas, unittest,
+    chamber_verify, or the chamber01 self-test fail. Tier 2 still requires both
+    OAuth probes and operator paths, even when those checks are marked optional
+    at lower tiers.
+    """
     by_name = {check["name"]: check for check in checks}
 
     def must_pass(name: str) -> bool:
         check = by_name.get(name)
         return bool(check and check["status"] == "pass")
 
+    for check in checks:
+        if check.get("required") and check.get("status") != "pass":
+            return False
     if not must_pass("python") or not must_pass("python_imports"):
         return False
     if profile == "coordinator":
@@ -478,6 +545,7 @@ def build_report(
         "repo_root": str(root),
         "profile": profile,
         "tier": tier,
+        "quick": bool(quick),
         "overall": "pass" if ok else "fail",
         "git_head": git_head(root),
         "blockers": default_blockers() if profile == "coordinator" else [],
@@ -488,12 +556,28 @@ def build_report(
 
 
 def print_human(report: dict) -> None:
-    print(f"Project doctor — tier {report['tier']} — {report['overall']}")
+    print(
+        f"Project doctor — tier {report['tier']} — {report['overall']} — quick={report.get('quick')}"
+    )
     for check in report["checks"]:
-        print(f"  [{check['status']}] {check['name']}: {check.get('detail') if check['name'] != 'operator_paths' else 'see JSON'}")
+        if check["name"] == "git":
+            detail = check.get("detail")
+            if isinstance(detail, dict) and detail.get("dirty_files"):
+                print(f"  Working tree is dirty ({detail['dirty_files']} files).")
+        suffix = ""
+        if check.get("status") == "fail" and not check.get("required"):
+            suffix = " (non-blocking)"
+        if check["name"] == "operator_paths":
+            shown = {"missing": check.get("missing") or [], "next": check.get("next") or []}
+        else:
+            shown = check.get("detail")
+        print(f"  [{check['status']}] {check['name']}{suffix}: {shown}")
     if report["overall"] != "pass":
         print("Suggested next steps:")
-        for step in report["tier_commands"].get(report["tier"], []):
+        commands = report["tier_commands"].get(report["tier"], [])
+        if commands is None:
+            commands = report["tier_commands"].get(str(report["tier"]), [])
+        for step in commands:
             print(f"  {step}")
 
 

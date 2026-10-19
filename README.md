@@ -16,7 +16,7 @@ Study U.S. legal services through **2035**, with a **2030 checkpoint**: who perf
 | [Coordinator hub](docs/coordinator-guide.md) | Tool-agnostic entry, permissions, preflight, roadmap Kanban. |
 | [Operator setup](docs/getting-started.md) | Cross-platform bootstrap, `project_doctor` tiers, Docker/OAuth/chamber01 runs. |
 
-Chamber panel equals jury. Nine existing members are confirmed; Michael may adopt additions while total jurors remain odd. Writer assignments remain unresolved. No first-case question/task has been supplied, no substantive case has begun, and secure execution remains blocked. Shared-workspace subagents are implementation collaborators, not isolated research participants. Historical rounds remain synthetic/historical evidence.
+Chamber panel equals jury. Nine existing members are confirmed; Michael may adopt additions while total jurors remain odd. Writer assignments remain unresolved. Michael supplied the chamber01 question on 2026-10-15: 2027 hiring at large U.S. firms. That completed run is his explicitly approved non-secure simulation and is not a manuscript finding. Secure execution remains blocked. Shared-workspace subagents are implementation collaborators, not isolated research participants. Historical rounds remain synthetic/historical evidence.
 
 GitBook is primary for requirements and decisions; [freshness/publication](docs/gitbook-metadata.md) governs coordinator work. [Notion](https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48) is the archival mirror. Notion read-back, GitHub publication and live GitBook rendering have separate receipts.
 

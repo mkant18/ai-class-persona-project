@@ -10,6 +10,16 @@ from typing import Any
 
 SCHEMA_VERSION = "1.0.0"
 PROTOCOL_ID = "chamber-v0.2"
+SHA256_HEX = re.compile(r"^[a-f0-9]{64}$")
+SECURITY_CLAIM_KEYS = (
+    "secure",
+    "isolated",
+    "isolated_end_to_end",
+    "isolation_verified",
+)
+INSTRUCTION_ONLY_AUTHORIZATION = "instruction_only_authorization"
+FILING_RECEIPTS = "filing_receipts"
+FILING_RECEIPT_FIELDS = ("notion_readback", "git_publication")
 
 SCHEMA_RUN_MANIFEST = "chamber-run-manifest.schema.json"
 SCHEMA_STAGE_RECEIPT = "chamber-stage-receipt.schema.json"
@@ -76,10 +86,16 @@ def _validate(value: Any, schema: dict, path: str, errors: list[str]) -> None:
             errors.append(f"{path}: above maximum")
 
     if isinstance(value, dict):
-        if schema.get("additionalProperties") is False:
-            extra = set(value) - set(schema.get("properties", {}))
+        properties = schema.get("properties", {})
+        additional = schema.get("additionalProperties", True)
+        if additional is False:
+            extra = set(value) - set(properties)
             if extra:
                 errors.append(f"{path}: additional properties not allowed: {sorted(extra)}")
+        elif isinstance(additional, dict):
+            for key, item in value.items():
+                if key not in properties:
+                    _validate(item, additional, f"{path}.{key}", errors)
         for key in schema.get("required", []):
             if key not in value:
                 errors.append(f"{path}: missing required property {key!r}")
@@ -102,9 +118,58 @@ def validate_instance(instance: Any, schema: dict) -> list[str]:
     return errors
 
 
+def _nonempty_str(value: Any) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def _filing_receipts_complete(receipts: Any) -> bool:
+    if not isinstance(receipts, dict) or not receipts:
+        return False
+    return all(_nonempty_str(receipts.get(key)) for key in FILING_RECEIPT_FIELDS)
+
+
+def _run_manifest_contract_errors(instance: Any) -> list[str]:
+    if not isinstance(instance, dict):
+        return []
+    errors: list[str] = []
+    claimed = sorted(key for key in SECURITY_CLAIM_KEYS if key in instance)
+    if claimed:
+        errors.append(f"$: security-claim keys are not allowed: {claimed}")
+    if instance.get("mode") == "instruction-only" and not _nonempty_str(
+        instance.get(INSTRUCTION_ONLY_AUTHORIZATION)
+    ):
+        errors.append(
+            "$: mode instruction-only requires non-empty instruction_only_authorization"
+        )
+    if instance.get("filing_status") == "synced" and not _filing_receipts_complete(
+        instance.get(FILING_RECEIPTS)
+    ):
+        errors.append(
+            "$: filing_status synced requires filing_receipts with non-empty "
+            "notion_readback and git_publication"
+        )
+    return errors
+
+
+def _stage_receipt_contract_errors(instance: Any) -> list[str]:
+    if not isinstance(instance, dict):
+        return []
+    if instance.get("completion_state") != "pass":
+        return []
+    digest = instance.get("output_sha256")
+    if isinstance(digest, str) and SHA256_HEX.fullmatch(digest):
+        return []
+    return ["$: completion_state pass requires output_sha256 to be a 64-character hex digest"]
+
+
 def validate_document(schema_name: str, instance: Any, root: Path | None = None) -> list[str]:
     schema = load_schema(schema_name, root)
-    return validate_instance(instance, schema)
+    errors = validate_instance(instance, schema)
+    if schema_name == SCHEMA_RUN_MANIFEST:
+        errors.extend(_run_manifest_contract_errors(instance))
+    elif schema_name == SCHEMA_STAGE_RECEIPT:
+        errors.extend(_stage_receipt_contract_errors(instance))
+    return errors
 
 
 def question_sha256(question: str) -> str:
@@ -132,8 +197,20 @@ def build_run_manifest(
     evidence_sha256: str | None = None,
     implementation: dict[str, str] | None = None,
     legacy_mode_label: str | None = None,
+    instruction_only_authorization: str | None = None,
+    filing_receipts: dict | None = None,
     extra: dict | None = None,
 ) -> dict:
+    if extra:
+        claimed = sorted(set(extra) & set(SECURITY_CLAIM_KEYS))
+        if claimed:
+            raise ValueError(f"run manifest must not claim security via keys {claimed}")
+    if mode == "instruction-only" and not _nonempty_str(instruction_only_authorization):
+        raise ValueError("mode instruction-only requires instruction_only_authorization")
+    if filing_status == "synced" and not _filing_receipts_complete(filing_receipts):
+        raise ValueError(
+            "filing_status synced requires filing_receipts with notion_readback and git_publication"
+        )
     manifest: dict = {
         "schema_version": SCHEMA_VERSION,
         "run_id": run_id,
@@ -159,6 +236,10 @@ def build_run_manifest(
         manifest["implementation_sha256"] = implementation_sha256(implementation)
     if legacy_mode_label:
         manifest["legacy_mode_label"] = legacy_mode_label
+    if instruction_only_authorization:
+        manifest[INSTRUCTION_ONLY_AUTHORIZATION] = instruction_only_authorization
+    if filing_receipts is not None:
+        manifest[FILING_RECEIPTS] = filing_receipts
     if extra:
         manifest.update(extra)
     return manifest

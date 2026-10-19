@@ -1,4 +1,6 @@
 import json
+import os
+import stat
 from pathlib import Path
 import tempfile
 import unittest
@@ -58,7 +60,20 @@ class LaunchTests(unittest.TestCase):
             self.fail('Explicit choice must not prompt')
         self.assertEqual(select_session('pi', 'gpt-6-sol', ask=no_prompt)['model'], 'gpt-6-sol')
         self.assertEqual(select_session('codex', ask=no_prompt), {'provider': 'codex', 'model': None})
-        native = session_gateway({'provider': 'codex', 'model': None}, None)
+        from scripts.project_config import discover_codex_cli
+        if discover_codex_cli() is None:
+            with tempfile.TemporaryDirectory() as tmp:
+                cli = Path(tmp) / "codex"
+                cli.write_text("#!/bin/sh\nexit 0\n", encoding="utf-8")
+                cli.chmod(cli.stat().st_mode | stat.S_IEXEC)
+                previous = os.environ.get("PATH", "")
+                os.environ["PATH"] = tmp + os.pathsep + previous
+                try:
+                    native = session_gateway({"provider": "codex", "model": None}, None)
+                finally:
+                    os.environ["PATH"] = previous
+        else:
+            native = session_gateway({"provider": "codex", "model": None}, None)
         self.assertIsInstance(native, CodexOAuthGateway)
         with self.assertRaises(ValueError):
             select_session('pi', 'arbitrary', ask=no_prompt)

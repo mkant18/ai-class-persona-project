@@ -31,7 +31,7 @@ V1 backends: Codex/ChatGPT and Pi. Claude and Gemini are **V2** (documented only
 | **Drafting persona / clerk / justice** | Frozen packet text only | Tools, browsing, files, peer messaging, Notion/GitBook |
 | **Cursor subagents** | Same tool surface as parent (implementation collaborators) | **Not** isolated chamber workers — see [`chambers.md`](chambers.md) |
 
-Coordinator research must satisfy [`persona-research.md`](persona-research.md). Academic Research Suite is optional when available; do not strip provenance, locators, or read-scope limits.
+Coordinator research must satisfy [`persona-research.md`](persona-research.md). Use Academic Research Suite when the host has it. If it is absent, record that limit. Do not drop provenance, locators, or read-scope.
 
 ## Chamber workflow (default)
 

@@ -49,6 +49,14 @@ def install_codex(root: Path) -> dict:
     }
 
 
+AFTER_INSTALL_LINES = (
+    "Coordinator preflight does not need this Codex install: "
+    "python -m scripts.project_doctor --profile coordinator --json --tier 0",
+    "Codex OAuth check only (Pi is separate; doctor tier 2 still requires both "
+    "oauth_codex and oauth_pi): python -m scripts.chamber_launch oauth-check --provider codex",
+)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="Print machine-readable result")
@@ -68,7 +76,8 @@ def main():
         for key in ("codex_cli", "codex_native_binary", "codex_home"):
             print(f"  {key}: {result[key]}")
         print(f"  Next: {result['login_hint']}")
-        print("  Then: python -m scripts.project_doctor --profile coordinator --json --tier 2 --provider codex")
+        for line in AFTER_INSTALL_LINES:
+            print(f"  Then: {line}")
     return 0
 
 

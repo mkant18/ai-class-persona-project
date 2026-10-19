@@ -13,6 +13,16 @@ Run all commands from the **repository root** (the directory that contains `AGEN
 
 Optional for coordinator filing: Cursor **Notion** plugin or `NOTION_TOKEN` / `NOTION_API_KEY` for API checks. Git access to publish via `origin/main` Git Sync.
 
+## Coordinator tier 0
+
+Coordinator preflight does not need `bootstrap_codex`, Node, Docker, or OAuth:
+
+```bash
+python -m scripts.project_doctor --profile coordinator --json --tier 0
+```
+
+`project_doctor --tier` accepts only `0`, `1`, and `2`. Tiers 3 and 4 below are operator commands, not doctor flags.
+
 ## First-time bootstrap
 
 ### Bash / zsh
@@ -62,9 +72,9 @@ Exit code `0` means the selected tier passed. JSON lists each check and suggeste
 | --- | --- | --- |
 | 0 | Software only; no Docker or OAuth | `python -m unittest discover -s tests -v` (set `CHAMBER_SKIP_DOCKER=1` if Docker is off); `python -m scripts.chamber_verify --output .chamber-runtime/check-001`; `python process/chamber01/run_case.py --self-test` |
 | 1 | Container boundary | `python -m scripts.chamber_launch build` then `verify-isolation` |
-| 2 | OAuth gateway probe | `oauth-check`, `verify-gateway` |
-| 3 | Full synthetic fixture | `python -m scripts.chamber_launch synthetic ...` (long; bounded real generations) |
-| 4 | Nine-justice case | `python process/chamber01/run_case.py` (creates next `run-NNN`; **NON-SECURE**) |
+| 2 | OAuth gateway probe (doctor flag; requires both Codex and Pi OAuth) | `oauth-check`, `verify-gateway` |
+| 3 | Full synthetic fixture (operator command, not a `--tier` value) | `python -m scripts.chamber_launch synthetic ...` (long; bounded real generations) |
+| 4 | Nine-justice case (operator command, not a `--tier` value) | `python process/chamber01/run_case.py` (creates next `run-NNN`; **NON-SECURE**) |
 
 Deep operator commands, recovery, and receipts: [chamber-operator.md](chamber-operator.md). Secure case admission remains **blocked** until existing evidence gates pass; `secure-start` exits nonzero by design.
 

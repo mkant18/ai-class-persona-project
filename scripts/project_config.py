@@ -13,7 +13,16 @@ LOCAL_CONFIG_NAME = "local.json"
 
 
 def repo_root(start: Path | None = None) -> Path:
-    return (start or Path(__file__)).resolve().parents[1]
+    """Return the repository root.
+
+    Called with no argument, this file lives in ``scripts/``, one level down.
+    An explicit path is already the repository root. Do not walk parents again:
+    a shallow checkout such as ``/workspace`` has no ``parents[1]``, and a deep
+    checkout would point ``.chamber-runtime`` outside the repository.
+    """
+    if start is None:
+        return Path(__file__).resolve().parents[1]
+    return Path(start).resolve()
 
 
 def runtime_dir(root: Path | None = None) -> Path:

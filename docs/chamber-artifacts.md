@@ -14,18 +14,20 @@ Current `schema_version` for all three: **1.0.0** (`scripts/chamber_schema.SCHEM
 
 ## Versioning policy
 
-- Bump **patch** (1.0.x) for optional fields with defaults; old manifests remain valid if `additionalProperties` allows legacy keys.
-- Bump **minor** (1.x.0) for new required fields on **new** runs only; label pre-change directories `legacy_pre_schema` in process records.
+- Bump **patch** (1.0.x) for optional fields and tighter checks on new emits.
+- Bump **minor** (1.x.0) for new required fields on **new** runs only.
 - Bump **major** (x.0.0) only when breaking required fields or enum semantics; never auto-migrate historical `process/` bytes.
 
-Validate **new** emits at write time. Do not re-validate completed historical archives unless reproducing a run.
+Pre-schema archives are `legacy_pre_schema`. They are not re-validated. `process/chamber01/run-004/manifest.json` is one of those archives and stays byte-for-byte. `additionalProperties: true` keeps ordinary legacy keys on **new** manifests (`clerks`, `driver_sha256`, limits). That allowance does not make a pre-schema file a valid current manifest.
+
+Validate **new** emits at write time with `validate_document`. Do not re-validate completed historical archives unless reproducing a run.
 
 ## Modes (`chamber-run-manifest`)
 
 | Value | Meaning |
 | --- | --- |
 | `protocol` | Broker/software tests without secure worker claim |
-| `instruction-only` | Michael explicitly authorized non-isolated persona trial |
+| `instruction-only` | Michael explicitly authorized non-isolated persona trial. New manifests require non-empty `instruction_only_authorization` (a path or decision id). The subset validator has no if/then; `validate_document` enforces this. |
 | `non-secure-authorized` | Authorized simulation (e.g. chamber01) |
 | `synthetic` | Infrastructure synthetic fixture |
 
@@ -33,7 +35,11 @@ Validate **new** emits at write time. Do not re-validate completed historical ar
 
 ## Filing status
 
-`pending` | `partial` | `synced` — coordinator sets; synced only after Notion read-back **and** Git publication receipts per [`notion-process.md`](notion-process.md).
+`pending` | `partial` | `synced` — coordinator sets. Default is `pending`. `synced` is valid only when `filing_receipts` is a non-empty object with non-empty `notion_readback` and `git_publication` strings (Notion read-back and Git publication). Live GitBook stays a separate check. See [`notion-process.md`](notion-process.md).
+
+New manifests must not include security-claim keys: `secure`, `isolated`, `isolated_end_to_end`, `isolation_verified`.
+
+Stage receipts may set `output_sha256` to null when there is no output. `completion_state: pass` requires a 64-character hex `output_sha256`.
 
 ## Credentials
 
