@@ -55,7 +55,7 @@ Pending items and next action: Push the feature branch; do not treat that push a
 GitBook record path (process/setup-2026-10-19-manual-transport.md): `process/setup-2026-10-19-manual-transport.md`
 Notion sync: partial (summary read back 2026-10-19; exact source paste not duplicated)
 GitBook repository publication: pending (`origin/main` diverged; ff-only refused)
-Publication commit and remote branch: pending on `cursor/tap-s2-manual-transport`
+Publication commit and remote branch: `d0c2b0ca844b082b1837a82ebe9b589acadb38a0` on `cursor/tap-s2-manual-transport`. That commit holds the transport files. It is not on `origin/main`. Feature-branch push is recorded separately and is not Git Sync.
 Exact archive paths and SHA-256 manifest: table above
 Navigation entry in process/SUMMARY.md: added 2026-10-19
 Live GitBook verification: pending
