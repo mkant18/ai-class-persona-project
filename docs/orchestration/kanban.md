@@ -26,7 +26,7 @@ Human view of [`cards.json`](cards.json). Machine source of truth for agents: up
 
 ### Review
 
-- **TAP-S1-FILING** — Stays here until Notion read-back and `origin/main` publication are confirmed. Live GitBook is a separate pending check.
+- **TAP-S1-FILING** — `origin/main` `6af79a5` is published. Stays here until Notion read-back is confirmed. Live GitBook rendered the record body at 2026-10-19 12:31 EDT.
 
 ### In progress
 

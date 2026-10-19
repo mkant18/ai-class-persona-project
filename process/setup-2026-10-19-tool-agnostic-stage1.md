@@ -56,17 +56,17 @@ Limitations, failures, and redactions: Academic Research Suite was not invoked; 
 
 ## Filing recovery
 
-Write/read-back result: Repository record updated in git. Notion mirror for this revision is pending read-back.
-Pending items and next action: Publish through Git Sync to `origin/main` only if that update fast-forwards or merges without discarding other work. Read the Notion child back. Check live GitBook separately. Leave TAP-S1-FILING in `review` until Notion read-back and `origin/main` publication are both confirmed.
+Write/read-back result: Repository record is on `origin/main`. Notion MCP authentication timed out on 2026-10-19; no write and no read-back for this revision. The earlier child URL is not a read-back of this text.
+Pending items and next action: Retry the Notion mirror and read it back. Leave TAP-S1-FILING in `review` until that read-back exists. `origin/main` publication is already confirmed.
 
 ## GitBook filing
 
 GitBook record path: `process/setup-2026-10-19-tool-agnostic-stage1.md`
 Notion sync: pending
-GitBook repository publication: pending
-Publication commit and remote branch: pending until `origin/main` contains the fix
+GitBook repository publication: published
+Publication commit and remote branch: `origin/main` `6af79a5f634fdea134e4063c6bf884a550ec2b46` (fast-forward from `77ea6f0`; contains `9c2a35ea6e85b10334f131e2c3276f6307fa2afb` and `18349c2`)
 Exact archive paths: `process/setup-2026-10-19-tool-agnostic-stage1/capability-report-v1.json` (SHA-256 `e7753729916191bed29a701864bdd1d74d66ca3fe1e0d2547075934c11b56ab0`) and `capability-report-v1-precommit-quick-snapshot.json`
 Navigation entry in process/SUMMARY.md: updated 2026-10-19
-Live GitBook verification: pending
-Verified site URL and check date (if available): not checked in this revision yet
-Destination-specific failures and recovery action: none recorded yet
+Live GitBook verification: verified for the record body fetched at 2026-10-19 12:31 EDT from https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-10-19-tool-agnostic-stage1 (HTTP 200; page text included `9c2a35e`, `legacy_pre_schema`, `78 tests`, and SHA-256 `e775372`; navigation listed the capability report and the pre-commit snapshot). The capability-report JSON URL returned HTTP 200, and its static HTML did not include the JSON body. This publication-status paragraph is newer than that fetch.
+Verified site URL and check date (if available): https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-10-19-tool-agnostic-stage1 at 2026-10-19 12:31 EDT
+Destination-specific failures and recovery action: Notion MCP authentication timed out. Retry that write and read-back. Do not mark `filing_status: synced`.
