@@ -1,0 +1,117 @@
+{
+  "project": "tool-agnostic-chamber-platform",
+  "updated": "2026-10-19",
+  "source_plan": "writing/tool-agnostic-work-plan-v0.1.md",
+  "columns": ["backlog", "ready", "in_progress", "review", "done", "blocked"],
+  "cards": [
+    {
+      "id": "TAP-ROADMAP",
+      "title": "Tool-agnostic chamber platform (7-stage roadmap)",
+      "column": "in_progress",
+      "stage": 0,
+      "summary": "Portable coordinator entry, neutral artifacts, manual transport, adapters, isolation, secure admission, filing, compatibility matrix.",
+      "depends_on": [],
+      "doc": "writing/tool-agnostic-work-plan-v0.1.md"
+    },
+    {
+      "id": "TAP-S1",
+      "title": "Stage 1 — Portable entry + artifact contract",
+      "column": "done",
+      "stage": 1,
+      "summary": "Coordinator hub, JSON schemas, project_doctor profiles, manifest retrofit, process record.",
+      "depends_on": ["TAP-ROADMAP"],
+      "doc": "docs/coordinator-guide.md",
+      "gate": "Unfamiliar coordinator explains secure blockers and passes tier 0 without Codex install.",
+      "evidence": "process/setup-2026-10-19-tool-agnostic-stage1.md"
+    },
+    {
+      "id": "TAP-S1-SCHEMAS",
+      "title": "S1: schemas + chamber_schema validator + tests",
+      "column": "done",
+      "stage": 1,
+      "depends_on": ["TAP-S1"],
+      "doc": "schemas/"
+    },
+    {
+      "id": "TAP-S1-DOCS",
+      "title": "S1: coordinator-guide and de-Codex coordinator prompts",
+      "column": "done",
+      "stage": 1,
+      "depends_on": ["TAP-S1"]
+    },
+    {
+      "id": "TAP-S1-DOCTOR",
+      "title": "S1: project_doctor coordinator profile + write-report",
+      "column": "done",
+      "stage": 1,
+      "depends_on": ["TAP-S1-SCHEMAS"]
+    },
+    {
+      "id": "TAP-S1-MANIFEST",
+      "title": "S1: schema-valid manifests (synthetic + chamber01 self-test)",
+      "column": "done",
+      "stage": 1,
+      "depends_on": ["TAP-S1-SCHEMAS"]
+    },
+    {
+      "id": "TAP-S1-FILING",
+      "title": "S1: process record + filing receipts",
+      "column": "review",
+      "stage": 1,
+      "depends_on": ["TAP-S1-DOCTOR", "TAP-S1-MANIFEST", "TAP-S1-DOCS"],
+      "note": "Repository record complete; Notion read-back and live GitBook pending publication"
+    },
+    {
+      "id": "TAP-S2",
+      "title": "Stage 2 — Manual reference transport",
+      "column": "ready",
+      "stage": 2,
+      "summary": "export-stage / import-stage with validation; Python+Git only synthetic path.",
+      "depends_on": ["TAP-S1"],
+      "gate": "No secure claim from manual transport alone."
+    },
+    {
+      "id": "TAP-S3",
+      "title": "Stage 3 — Runner boundary + adapters",
+      "column": "backlog",
+      "stage": 3,
+      "summary": "TextInvocation; Codex/Pi through one interface; attempt IDs.",
+      "depends_on": ["TAP-S2"],
+      "gate": "Two backends pass same synthetic transport contract."
+    },
+    {
+      "id": "TAP-S4",
+      "title": "Stage 4 — Verified isolation integration",
+      "column": "backlog",
+      "stage": 4,
+      "summary": "Secure runner bound to broker sessions; adversarial probes.",
+      "depends_on": ["TAP-S3"],
+      "doc": "docs/chamber-runtime.md"
+    },
+    {
+      "id": "TAP-S5",
+      "title": "Stage 5 — Secure admission",
+      "column": "blocked",
+      "stage": 5,
+      "summary": "Replace fail-closed gate only with enforcement evidence; Michael opts in for real cases.",
+      "depends_on": ["TAP-S4"],
+      "blocker": "secure_admission"
+    },
+    {
+      "id": "TAP-S6",
+      "title": "Stage 6 — Portable research + filing",
+      "column": "ready",
+      "stage": 6,
+      "summary": "Evidence contract; filing bundle; Notion/Git without Codex heartbeat.",
+      "depends_on": ["TAP-S1"]
+    },
+    {
+      "id": "TAP-S7",
+      "title": "Stage 7 — Compatibility matrix + operator docs",
+      "column": "backlog",
+      "stage": 7,
+      "summary": "support-matrix.md; clean-checkout reproduction; per-backend receipts.",
+      "depends_on": ["TAP-S3", "TAP-S5", "TAP-S6"]
+    }
+  ]
+}

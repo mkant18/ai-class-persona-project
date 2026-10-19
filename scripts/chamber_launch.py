@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import platform
 from pathlib import Path
 import subprocess
 import time
@@ -11,6 +12,7 @@ import shutil
 from scripts.chamber_gateway import OAuthGateway, CodexOAuthGateway, GatewayError
 from scripts.chamber_isolation import DockerWorker, build_image, verify_isolation
 from scripts.chamber_runtime import BrokerRuntime
+from scripts.chamber_schema import build_run_manifest, validate_document, SCHEMA_RUN_MANIFEST
 from scripts.project_config import discover_pi_package, codex_gateway_paths
 
 
@@ -93,8 +95,9 @@ def parse_output(text, kind, *, allow_abstention=False):
 class SyntheticRun:
     """Trusted supervisor: worker identity captured at launch, never from its text."""
 
-    def __init__(self, output, image, gateway, *, max_generations=30, seconds=1200, checkpoint=None):
+    def __init__(self, output, image, gateway, *, session=None, max_generations=30, seconds=1200, checkpoint=None):
         self.path, self.image, self.gateway = Path(output), image, gateway
+        self.session = session or {}
         self.path.mkdir(parents=True, exist_ok=False)
         self.implementation = identity_digest()
         self.deadline, self.remaining, self.serial = time.monotonic() + seconds, max_generations, 0
@@ -120,6 +123,23 @@ class SyntheticRun:
         self.admin_serial = 0
         self.admin_prefix = 'branch-admin' if checkpoint is not None else 'admin'
         self.request_prefix = 'branch-' if checkpoint is not None else ''
+        manifest = build_run_manifest(
+            run_id=self.path.name,
+            mode='synthetic',
+            question=QUESTION,
+            roster=list(ROSTER),
+            software_test=False,
+            provider=self.session.get('provider'),
+            model=self.session.get('model'),
+            host_version=platform.platform(),
+            implementation=self.implementation,
+            legacy_mode_label='Actual isolated OAuth synthetic fixture; not a real case',
+            extra={'store': str((self.path / 'store').resolve())},
+        )
+        errors = validate_document(SCHEMA_RUN_MANIFEST, manifest)
+        if errors:
+            raise RuntimeError('Synthetic manifest schema validation failed: ' + '; '.join(errors))
+        save(self.path / 'manifest.json', manifest)
 
     def admin(self, operation, **params):
         self.admin_serial += 1
@@ -333,7 +353,7 @@ def main():
         elif args.command == 'synthetic-branch':
             if not all((args.image, args.output, args.checkpoint, args.scenario)):
                 parser.error('--image, --output, --checkpoint and --scenario required')
-            run = SyntheticRun(args.output, args.image, gateway(), max_generations=6,
+            run = SyntheticRun(args.output, args.image, gateway(), session=selection, max_generations=6,
                                seconds=360, checkpoint=args.checkpoint)
             try:
                 save(run.path / 'isolation.json', verify_isolation(args.image, output=run.path / 'containment'))
@@ -369,14 +389,15 @@ def main():
                 save(Path(args.output) / 'isolation.json', result)
             else:
                 # Never start model workers if actual containment probes fail.
-                run = SyntheticRun(args.output, args.image, gateway())
+                run = SyntheticRun(args.output, args.image, gateway(), session=selection)
                 try:
                     containment = verify_isolation(args.image, output=run.path / 'containment')
                     save(run.path / 'isolation.json', containment)
                     result = run.run()
                     for scenario in ('abstention', 'deadlock'):
-                        branch = SyntheticRun(run.path / scenario, args.image, gateway(), max_generations=8,
-                                              seconds=360, checkpoint=run.path / 'pre-ballot-checkpoint')
+                        branch = SyntheticRun(run.path / scenario, args.image, gateway(), session=selection,
+                                              max_generations=8, seconds=360,
+                                              checkpoint=run.path / 'pre-ballot-checkpoint')
                         branch.supplementary(scenario)
                 finally:
                     run.broker.close()

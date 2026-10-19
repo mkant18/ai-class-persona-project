@@ -4,6 +4,7 @@ Version 0.2, 15 October 2026. Michael is sole author. Start with the [research b
 
 ## From evidence to manuscript
 
+0. Coordinators start at [coordinator guide](coordinator-guide.md) and run `python -m scripts.project_doctor --profile coordinator --json --tier 0`. Track platform work on [orchestration Kanban](orchestration/kanban.md).
 1. Refresh origin/main safely, inspect local changes and read primary metadata using [GitBook freshness/publication](gitbook-metadata.md). Preserve unrelated work and reconcile requirements before dependent work.
 2. Michael supplies the substantive task and answer form. Prepare dated primary legal authorities, guidance, scholarship and documented studies with IDs, locators, jurisdiction, dates, provenance and limits. Search counterevidence and rival explanations; record gaps before scenarios. Follow [research preparation](persona-research.md).
 3. Maintain source/claim registers and classify observed conditions, plausible causal pathways, speculation and normative recommendations. Record human verification separately from AI retrieval. Use [research templates](https://github.com/mkant18/ai-class-persona-project/blob/main/templates/README.md).

@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "repo_root": "/Users/michaelkanter/Desktop/Existing Folders/Coding_Projects/class_work/ai_law/agent-paper/ai-class-persona-project",
+  "profile": "coordinator",
+  "tier": 0,
+  "overall": "pass",
+  "git_head": "ded63f090a7234d2af32fe18587463047b04bb91",
+  "blockers": [
+    {
+      "id": "secure_admission",
+      "summary": "Secure chamber runs remain fail-closed until isolated end-to-end evidence is admitted",
+      "doc": "process/setup-2026-10-15-secure-runtime.md"
+    },
+    {
+      "id": "subagent_isolation",
+      "summary": "Shared-workspace subagents do not satisfy secure worker isolation",
+      "doc": "docs/chambers.md"
+    },
+    {
+      "id": "instruction_only_default",
+      "summary": "Instruction-only trials require Michael's explicit choice",
+      "doc": "docs/chambers.md"
+    }
+  ],
+  "tier_commands": {
+    "0": [
+      "python -m unittest discover -s tests -v",
+      "python -m scripts.chamber_verify --output .chamber-runtime/check-001",
+      "python process/chamber01/run_case.py --self-test"
+    ],
+    "1": [
+      "python -m scripts.chamber_launch build",
+      "python -m scripts.chamber_launch verify-isolation --image <from-build> --output .chamber-runtime/isolation-001"
+    ],
+    "2": [
+      "python -m scripts.chamber_launch oauth-check --provider codex",
+      "python -m scripts.chamber_launch verify-gateway --provider codex --output .chamber-runtime/gateway-001"
+    ]
+  },
+  "checks": [
+    {
+      "name": "python",
+      "status": "pass",
+      "detail": "3.12.0",
+      "required": true
+    },
+    {
+      "name": "python_imports",
+      "status": "pass",
+      "detail": "scripts package imports",
+      "required": true
+    },
+    {
+      "name": "node",
+      "status": "pass",
+      "detail": "v26.7.0",
+      "required": true
+    },
+    {
+      "name": "git",
+      "status": "pass",
+      "detail": {
+        "branch": "cursor/cross-platform-operator-setup",
+        "dirty_files": 21,
+        "fetch": "ok"
+      },
+      "required": false
+    },
+    {
+      "name": "operator_paths",
+      "status": "fail",
+      "detail": {
+        "repo_root": "/Users/michaelkanter/Desktop/Existing Folders/Coding_Projects/class_work/ai_law/agent-paper/ai-class-persona-project",
+        "platform": "Darwin",
+        "python_version": "3.12.0",
+        "codex_version_pin": "0.162.1",
+        "codex_catalog_hash": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+        "pi_package": null,
+        "codex_install": "/Users/michaelkanter/Desktop/Existing Folders/Coding_Projects/class_work/ai_law/.chamber-runtime/codex-current",
+        "codex_cli": "/Users/michaelkanter/.nvm/versions/node/v24.15.0/lib/node_modules/@openai/codex/bin/codex.js",
+        "codex_native_binary": "/Users/michaelkanter/.nvm/versions/node/v24.15.0/lib/node_modules/@openai/codex/bin/codex.js",
+        "codex_native_error": null,
+        "codex_home": "/Users/michaelkanter/Desktop/Existing Folders/Coding_Projects/class_work/ai_law/.chamber-runtime/codex-oauth-home",
+        "local_config": "/Users/michaelkanter/Desktop/Existing Folders/Coding_Projects/class_work/ai_law/.chamber-runtime/local.json"
+      },
+      "missing": [
+        "pi_package"
+      ],
+      "required": false,
+      "next": [
+        "python -m scripts.bootstrap_codex"
+      ]
+    },
+    {
+      "name": "docker",
+      "status": "fail",
+      "detail": "docker engine unavailable",
+      "required": false
+    },
+    {
+      "name": "notion",
+      "status": "skip",
+      "detail": "pending; mirror required per docs/notion-process.md (https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48)",
+      "required": false
+    },
+    {
+      "name": "secure_admission",
+      "status": "skip",
+      "detail": "blocked until isolated end-to-end evidence admitted",
+      "doc": "process/setup-2026-10-15-secure-runtime.md",
+      "required": false
+    },
+    {
+      "name": "repository_docs",
+      "status": "pass",
+      "detail": "canonical coordinator entry paths present",
+      "required": true
+    },
+    {
+      "name": "artifact_schemas",
+      "status": "pass",
+      "detail": [
+        "chamber-run-manifest.schema.json",
+        "chamber-stage-receipt.schema.json",
+        "coordinator-capability-report.schema.json"
+      ],
+      "required": true
+    },
+    {
+      "name": "subagent_isolation",
+      "status": "skip",
+      "detail": "shared Cursor/workspace subagents are collaborators, not isolated chamber workers",
+      "doc": "docs/chambers.md",
+      "required": false
+    },
+    {
+      "name": "instruction_only_default",
+      "status": "skip",
+      "detail": "instruction-only persona trials require Michael's explicit choice; not default",
+      "doc": "docs/chambers.md",
+      "required": false
+    },
+    {
+      "name": "unittest",
+      "status": "pass",
+      "detail": "test_reopened_runtime_rejects_other_issued_session_in_body (tests.test_chamber_security_review.RuntimeSecurityReviewTests.test_reopened_runtime_rejects_other_issued_session_in_body) ... ok\ntest_reopened_runtime_rejects_prefixed_session_token (tests.test_chamber_security_review.RuntimeSecurityReviewTests.test_reopened_runtime_rejects_prefixed_session_token) ... ok\ntest_two_live_store_owners_cannot_corrupt_journal (tests.test_chamber_security_review.RuntimeSecurityReviewTests.test_two_live_store_owners_cannot_corrupt_journal) ... ok\ntest_actor_name_is_not_a_credential (tests.test_chamber_security_review.SecurityReviewTests.test_actor_name_is_not_a_credential) ... ok\ntest_body_cannot_elevate_identity_or_phase (tests.test_chamber_security_review.SecurityReviewTests.test_body_cannot_elevate_identity_or_phase) ... ok\ntest_candidate_cannot_bypass_simultaneous_argument_seal (tests.test_chamber_security_review.SecurityReviewTests.test_candidate_cannot_bypass_simultaneous_argument_seal) ... ok\ntest_cross_chamber_research_read_and_write_denied (tests.test_chamber_security_review.SecurityReviewTests.test_cross_chamber_research_read_and_write_denied) ... ok\ntest_every_non_protocol_mode_stays_blocked (tests.test_chamber_security_review.SecurityReviewTests.test_every_non_protocol_mode_stays_blocked) ... ok\ntest_additional_properties_allowed_on_run_manifest (tests.test_chamber_schema.ChamberSchemaTests.test_additional_properties_allowed_on_run_manifest) ... ok\ntest_build_run_manifest_validates (tests.test_chamber_schema.ChamberSchemaTests.test_build_run_manifest_validates) ... ok\ntest_capability_report_rejects_extra_top_level (tests.test_chamber_schema.ChamberSchemaTests.test_capability_report_rejects_extra_top_level) ... ok\ntest_invalid_run_manifest_fixture (tests.test_chamber_schema.ChamberSchemaTests.test_invalid_run_manifest_fixture) ... ok\ntest_load_all_schemas (tests.test_chamber_schema.ChamberSchemaTests.test_load_all_schemas) ... ok\ntest_valid_capability_report_fixture (tests.test_chamber_schema.ChamberSchemaTests.test_valid_capability_report_fixture) ... ok\ntest_valid_run_manifest_fixture (tests.test_chamber_schema.ChamberSchemaTests.test_valid_run_manifest_fixture) ... ok\n\n----------------------------------------------------------------------\nRan 56 tests in 3.129s\n\nOK",
+      "required": true
+    },
+    {
+      "name": "chamber_verify",
+      "status": "pass",
+      "detail": "{\n  \"label\": \"SYNTHETIC scripted broker acceptance; no model workers\",\n  \"protocol\": \"passed\",\n  \"recovery\": \"passed\",\n  \"secure\": {\n    \"status\": \"blocked\",\n    \"reason\": \"Secure worker and model gateway capability denial unverified; secure invocation blocked\",\n    \"isolated_end_to_end\": \"not run\"\n  },\n  \"forum_sha256\": \"4607236adfe1fdcf87c35c0ddf64a7fa9640a23d34bf9c4ee4d0fe00f47ec93b\"\n}\n",
+      "output_dir": "/Users/michaelkanter/Desktop/Existing Folders/Coding_Projects/class_work/ai_law/agent-paper/ai-class-persona-project/.chamber-runtime/doctor-verify-b89fc631eafd5091",
+      "required": true
+    },
+    {
+      "name": "chamber01_self_test",
+      "status": "pass",
+      "detail": "\": 9, \"calls\": 64, \"phase\": \"argument\", \"round\": 3}\n{\"stage\": \"argument-3\", \"completed\": 9, \"calls\": 73, \"phase\": \"argument\", \"round\": 3}\n{\"stage\": \"jury-review\", \"completed\": 9, \"calls\": 82, \"phase\": \"ballot\", \"round\": 3}\n{\"stage\": \"sealed-ballots\", \"completed\": 9, \"calls\": 91, \"phase\": \"ballot\", \"round\": 3}\n{\"stage\": \"winning\", \"completed\": 1, \"calls\": 92, \"phase\": \"briefs\", \"round\": 3}\n{\"stage\": \"separate-briefs\", \"completed\": 8, \"calls\": 100, \"phase\": \"closed\", \"round\": 3}\n{\"stage\": \"initial\", \"completed\": 9, \"calls\": 10, \"phase\": \"initial\", \"round\": 1}\n{\"stage\": \"clerks\", \"completed\": 18, \"calls\": 28, \"phase\": \"initial\", \"round\": 1}\n{\"stage\": \"memoranda\", \"completed\": 9, \"calls\": 37, \"phase\": \"memorandum\", \"round\": 1}\n{\"stage\": \"argument-1\", \"completed\": 9, \"calls\": 46, \"phase\": \"argument\", \"round\": 1}\n{\"stage\": \"argument-2\", \"completed\": 9, \"calls\": 55, \"phase\": \"argument\", \"round\": 2}\n{\"stage\": \"final-candidates\", \"completed\": 9, \"calls\": 64, \"phase\": \"argument\", \"round\": 3}\n{\"stage\": \"argument-3\", \"completed\": 9, \"calls\": 73, \"phase\": \"argument\", \"round\": 3}\n{\"stage\": \"jury-review\", \"completed\": 9, \"calls\": 82, \"phase\": \"ballot\", \"round\": 3}\n{\"stage\": \"sealed-ballots\", \"completed\": 9, \"calls\": 91, \"phase\": \"ballot\", \"round\": 3}\n{\"stage\": \"winning\", \"completed\": 1, \"calls\": 92, \"phase\": \"briefs\", \"round\": 3}\n{\"stage\": \"separate-briefs\", \"completed\": 8, \"calls\": 100, \"phase\": \"closed\", \"round\": 3}\nSoftware orchestration self-test passed; no model or isolation evidence.\n",
+      "required": true
+    }
+  ]
+}

@@ -13,6 +13,7 @@ Study U.S. legal services through **2035**, with a **2030 checkpoint**: who perf
 | [Chamber protocol](docs/chambers.md) | Structured argument and recommendations subordinate to evidence review. |
 | [Writing](writing/README.md) | Versioned plans, scenario comparisons and manuscript under Michael's control. |
 | [Process records](process/README.md) | Exact requests, prompts, outputs, changes, checks and separate filing receipts. |
+| [Coordinator hub](docs/coordinator-guide.md) | Tool-agnostic entry, permissions, preflight, roadmap Kanban. |
 | [Operator setup](docs/getting-started.md) | Cross-platform bootstrap, `project_doctor` tiers, Docker/OAuth/chamber01 runs. |
 
 Chamber panel equals jury. Nine existing members are confirmed; Michael may adopt additions while total jurors remain odd. Writer assignments remain unresolved. No first-case question/task has been supplied, no substantive case has begun, and secure execution remains blocked. Shared-workspace subagents are implementation collaborators, not isolated research participants. Historical rounds remain synthetic/historical evidence.

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "coordinator-capability-report.schema.json",
+  "title": "Coordinator capability report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "repo_root",
+    "profile",
+    "tier",
+    "overall",
+    "blockers",
+    "tier_commands",
+    "checks"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "repo_root": { "type": "string", "minLength": 1 },
+    "profile": { "type": "string", "enum": ["coordinator", "operator"] },
+    "tier": { "type": "integer", "minimum": 0, "maximum": 4 },
+    "overall": { "type": "string", "enum": ["pass", "fail"] },
+    "git_head": { "type": "string" },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "summary"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string" },
+          "summary": { "type": "string" },
+          "doc": { "type": "string" }
+        }
+      }
+    },
+    "tier_commands": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "status"],
+        "additionalProperties": true,
+        "properties": {
+          "name": { "type": "string" },
+          "status": {
+            "type": "string",
+            "enum": ["pass", "fail", "skip"]
+          },
+          "detail": {},
+          "required": { "type": "boolean" },
+          "doc": { "type": "string" },
+          "next": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

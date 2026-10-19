@@ -1,6 +1,9 @@
 # Workflow and methods
 
 * [Workflow](README.md)
+* [Coordinator guide (tool-agnostic entry)](coordinator-guide.md)
+* [Chamber artifact schemas](chamber-artifacts.md)
+* [Platform Kanban](orchestration/kanban.md)
 * [AI Outcomes research brief](project-brief.md)
 * [Legal profession research method](legal-research-method.md)
 * [Confirmed jury and proposed additions](panel-coverage.md)

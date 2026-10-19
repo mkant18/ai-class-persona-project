@@ -1,6 +1,6 @@
 # Tool-agnostic system work plan v0.1
 
-Date: 2026-10-14, America/New_York. Status: proposed implementation plan; no runtime change or persona adoption. Requested branch: `tool-agnostic`.
+Date: 2026-10-14, America/New_York. Status: proposed implementation plan; Stage 1 implemented 2026-10-19 (see [process record](../process/setup-2026-10-19-tool-agnostic-stage1.md) and [Kanban](../docs/orchestration/kanban.md)). Requested branch: `tool-agnostic`.
 
 ## Outcome and boundary
 

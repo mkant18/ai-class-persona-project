@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "synthetic-001",
+  "protocol_id": "chamber-v0.2",
+  "case": "chamber00",
+  "mode": "synthetic",
+  "question_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "roster": ["fixture-a"],
+  "software_test": false,
+  "provider": "codex",
+  "model": null,
+  "filing_status": "pending"
+}

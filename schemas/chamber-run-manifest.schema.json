@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "chamber-run-manifest.schema.json",
+  "title": "Chamber run manifest",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "run_id",
+    "protocol_id",
+    "mode",
+    "question_sha256",
+    "filing_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "run_id": { "type": "string", "minLength": 1 },
+    "protocol_id": { "type": "string", "minLength": 1 },
+    "case": { "type": "string" },
+    "mode": {
+      "type": "string",
+      "enum": ["protocol", "instruction-only", "non-secure-authorized", "synthetic"]
+    },
+    "question_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "roster": { "type": "array", "items": { "type": "string" } },
+    "roster_card_version": { "type": "string" },
+    "software_test": { "type": "boolean" },
+    "provider": { "type": ["string", "null"] },
+    "model": { "type": ["string", "null"] },
+    "host_version": { "type": "string" },
+    "implementation_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "evidence_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "filing_status": {
+      "type": "string",
+      "enum": ["pending", "partial", "synced"]
+    },
+    "legacy_mode_label": { "type": "string" }
+  }
+}

@@ -5,6 +5,8 @@
 * [AI Outcomes planning document v0.1](revision-2026-10-15-planning-document.md)
 
 * [Process records](README.md)
+* [Tool-agnostic platform Stage 1 — portable entry and schemas](setup-2026-10-19-tool-agnostic-stage1.md)
+  * [Capability report v1 JSON](setup-2026-10-19-tool-agnostic-stage1/capability-report-v1.json)
 * [Secure launch computer-setup session prompt](setup-2026-10-15-secure-launch-session-prompt.md)
   * [Exact reusable prompt](setup-2026-10-15-secure-launch-session-prompt/prompt-v0.1.txt)
   * [Exact navigation change](setup-2026-10-15-secure-launch-session-prompt/navigation-v0.1.json)

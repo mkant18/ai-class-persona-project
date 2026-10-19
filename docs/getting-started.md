@@ -39,10 +39,20 @@ Use `python -m scripts.project_doctor --fix --tier 0` to re-run the Codex npm in
 
 ## Preflight (single entry)
 
+Coordinators (default profile includes docs/schemas blockers):
+
 ```bash
-python -m scripts.project_doctor --json
-python -m scripts.project_doctor --tier 2 --provider codex
+python -m scripts.project_doctor --profile coordinator --json --tier 0
+python -m scripts.project_doctor --write-report .chamber-runtime/capability-report.json --tier 0
 ```
+
+Operators (tier/OAuth focus):
+
+```bash
+python -m scripts.project_doctor --profile operator --json --tier 2 --provider codex
+```
+
+Artifact schemas: [`docs/chamber-artifacts.md`](chamber-artifacts.md). Platform roadmap: [`docs/orchestration/kanban.md`](orchestration/kanban.md).
 
 Exit code `0` means the selected tier passed. JSON lists each check and suggested tier commands.
 

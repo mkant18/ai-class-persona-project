@@ -68,6 +68,7 @@ def main():
         for key in ("codex_cli", "codex_native_binary", "codex_home"):
             print(f"  {key}: {result[key]}")
         print(f"  Next: {result['login_hint']}")
+        print("  Then: python -m scripts.project_doctor --profile coordinator --json --tier 2 --provider codex")
     return 0
 
 

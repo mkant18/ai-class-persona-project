@@ -14,6 +14,12 @@ from pathlib import Path
 
 from scripts.chamber_gateway import GatewayError
 from scripts.chamber_launch import default_pi_package, session_gateway, select_session
+from scripts.chamber_schema import (
+    SCHEMA_CAPABILITY_REPORT,
+    SCHEMA_VERSION,
+    schemas_dir,
+    validate_document,
+)
 from scripts.project_config import operator_config, repo_root
 
 NOTION_PROCESS_URL = "https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48"
@@ -209,6 +215,91 @@ def check_secure_gate() -> dict:
     }
 
 
+def check_subagent_isolation() -> dict:
+    return {
+        "name": "subagent_isolation",
+        "status": "skip",
+        "detail": "shared Cursor/workspace subagents are collaborators, not isolated chamber workers",
+        "doc": "docs/chambers.md",
+        "required": False,
+    }
+
+
+def check_instruction_only_gate() -> dict:
+    return {
+        "name": "instruction_only_default",
+        "status": "skip",
+        "detail": "instruction-only persona trials require Michael's explicit choice; not default",
+        "doc": "docs/chambers.md",
+        "required": False,
+    }
+
+
+def check_repository_docs(root: Path) -> dict:
+    required = [
+        root / "AGENTS.md",
+        root / "docs" / "chambers.md",
+        root / "docs" / "coordinator-guide.md",
+        root / "docs" / "getting-started.md",
+        root / "prompts" / "coordinator-bootstrap.md",
+    ]
+    missing = [p.relative_to(root).as_posix() for p in required if not p.is_file()]
+    ok = not missing
+    return {
+        "name": "repository_docs",
+        "status": _status(ok),
+        "detail": {"missing": missing} if missing else "canonical coordinator entry paths present",
+        "required": True,
+    }
+
+
+def check_artifact_schemas(root: Path) -> dict:
+    names = (
+        "chamber-run-manifest.schema.json",
+        "chamber-stage-receipt.schema.json",
+        "coordinator-capability-report.schema.json",
+    )
+    missing = [name for name in names if not (schemas_dir(root) / name).is_file()]
+    ok = not missing
+    return {
+        "name": "artifact_schemas",
+        "status": _status(ok),
+        "detail": {"schemas_dir": str(schemas_dir(root)), "missing": missing} if missing else names,
+        "required": True,
+    }
+
+
+def git_head(root: Path) -> str:
+    completed = subprocess.run(
+        ["git", "rev-parse", "HEAD"],
+        cwd=root,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    return (completed.stdout or "").strip() or "unknown"
+
+
+def default_blockers() -> list[dict]:
+    return [
+        {
+            "id": "secure_admission",
+            "summary": "Secure chamber runs remain fail-closed until isolated end-to-end evidence is admitted",
+            "doc": SECURE_RUNTIME_DOC,
+        },
+        {
+            "id": "subagent_isolation",
+            "summary": "Shared-workspace subagents do not satisfy secure worker isolation",
+            "doc": "docs/chambers.md",
+        },
+        {
+            "id": "instruction_only_default",
+            "summary": "Instruction-only trials require Michael's explicit choice",
+            "doc": "docs/chambers.md",
+        },
+    ]
+
+
 def run_unittest(quick: bool) -> dict:
     env = os.environ.copy()
     if not shutil.which("docker"):
@@ -223,6 +314,7 @@ def run_unittest(quick: bool) -> dict:
             "tests.test_chamber_gateway",
             "tests.test_chamber_launch",
             "tests.test_chamber_security_review",
+            "tests.test_chamber_schema",
             "-v",
         ]
     else:
@@ -308,7 +400,7 @@ def run_bootstrap_codex() -> dict:
     }
 
 
-def evaluate_tier(checks: list[dict], tier: int) -> bool:
+def evaluate_tier(checks: list[dict], tier: int, *, profile: str = "coordinator") -> bool:
     by_name = {check["name"]: check for check in checks}
 
     def must_pass(name: str) -> bool:
@@ -317,6 +409,10 @@ def evaluate_tier(checks: list[dict], tier: int) -> bool:
 
     if not must_pass("python") or not must_pass("python_imports"):
         return False
+    if profile == "coordinator":
+        for name in ("repository_docs", "artifact_schemas"):
+            if not must_pass(name):
+                return False
     if tier >= 0:
         for name in ("unittest", "chamber_verify", "chamber01_self_test"):
             if not must_pass(name):
@@ -332,7 +428,15 @@ def evaluate_tier(checks: list[dict], tier: int) -> bool:
     return True
 
 
-def build_report(tier: int, *, quick: bool, provider: str, model: str | None, fix: bool) -> dict:
+def build_report(
+    tier: int,
+    *,
+    quick: bool,
+    provider: str,
+    model: str | None,
+    fix: bool,
+    profile: str,
+) -> dict:
     root = repo_root()
     checks: list[dict] = []
     if fix:
@@ -349,6 +453,15 @@ def build_report(tier: int, *, quick: bool, provider: str, model: str | None, fi
             check_secure_gate(),
         ]
     )
+    if profile == "coordinator":
+        checks.extend(
+            [
+                check_repository_docs(root),
+                check_artifact_schemas(root),
+                check_subagent_isolation(),
+                check_instruction_only_gate(),
+            ]
+        )
     if tier >= 0:
         checks.append(run_unittest(quick))
         checks.append(run_chamber_verify())
@@ -359,14 +472,19 @@ def build_report(tier: int, *, quick: bool, provider: str, model: str | None, fi
     elif provider:
         checks.append(check_oauth(provider, model))
 
-    ok = evaluate_tier(checks, tier)
-    return {
+    ok = evaluate_tier(checks, tier, profile=profile)
+    report = {
+        "schema_version": SCHEMA_VERSION,
         "repo_root": str(root),
+        "profile": profile,
         "tier": tier,
         "overall": "pass" if ok else "fail",
+        "git_head": git_head(root),
+        "blockers": default_blockers() if profile == "coordinator" else [],
         "tier_commands": TIER_COMMANDS,
         "checks": checks,
     }
+    return report
 
 
 def print_human(report: dict) -> None:
@@ -379,6 +497,20 @@ def print_human(report: dict) -> None:
             print(f"  {step}")
 
 
+def validate_report(report: dict, *, enforce: bool) -> list[str]:
+    errors = validate_document(SCHEMA_CAPABILITY_REPORT, report)
+    if enforce and errors:
+        raise SystemExit(f"Capability report failed schema validation: {errors}")
+    return errors
+
+
+def write_report(path: Path, report: dict, *, schema_validate: bool) -> None:
+    if schema_validate:
+        validate_report(report, enforce=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(report, indent=2, default=str) + "\n", encoding="utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="Print JSON report")
@@ -386,6 +518,23 @@ def main():
     parser.add_argument("--quick", action="store_true", help="Run subset of unit tests")
     parser.add_argument("--provider", choices=("codex", "pi"), help="Optional OAuth probe")
     parser.add_argument("--model", choices=("gpt-6-sol", "gpt-6-luna"), help="Pi model for OAuth probe")
+    parser.add_argument(
+        "--profile",
+        choices=("coordinator", "operator"),
+        default="coordinator",
+        help="Coordinator includes filing/docs blockers; operator focuses on runtime tiers",
+    )
+    parser.add_argument(
+        "--write-report",
+        metavar="PATH",
+        help="Write schema-validated JSON capability report to PATH",
+    )
+    parser.add_argument(
+        "--schema-validate",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Validate JSON report against coordinator-capability-report schema (default: on)",
+    )
     parser.add_argument(
         "--fix",
         action="store_true",
@@ -398,11 +547,20 @@ def main():
         provider=args.provider or "",
         model=args.model,
         fix=args.fix,
+        profile=args.profile,
     )
+    if args.schema_validate and args.json:
+        validate_report(report, enforce=True)
+    if args.write_report:
+        write_report(Path(args.write_report), report, schema_validate=args.schema_validate)
     if args.json:
         print(json.dumps(report, indent=2, default=str))
     else:
         print_human(report)
+        if report.get("blockers"):
+            print("Known blockers (coordinator):")
+            for blocker in report["blockers"]:
+                print(f"  - {blocker['id']}: {blocker['summary']}")
     raise SystemExit(0 if report["overall"] == "pass" else 1)
 
 

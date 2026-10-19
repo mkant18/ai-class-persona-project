@@ -12,6 +12,8 @@ REPO = ROOT.parents[1]
 sys.path.insert(0, str(REPO))
 from scripts.chamber_launch import default_pi_package, save, select_session, session_gateway, identity_digest
 from scripts.chamber_runtime import BrokerRuntime
+from scripts.chamber_schema import SCHEMA_RUN_MANIFEST, build_run_manifest, validate_document
+import platform
 
 ROSTER = ('builders','displaced','disruptors','environmental-critics','geopolitical-hawks',
           'humanists','power-critics','safety-community','truth-defenders')
@@ -37,14 +39,42 @@ class Case:
         self.software_test = software_test
         self.plans = json.loads((ROOT/'research-plans.json').read_text(encoding='utf-8'))['plans']
         evidence_sha = hashlib.sha256(self.evidence.encode()).hexdigest()
-        save(self.path/'manifest.json',dict(case='chamber01',mode='Explicitly approved NON-SECURE simulation',
-             roster=ROSTER,clerks=CLERKS,question=QUESTION,source=self.source,
-             evidence_sha256=evidence_sha,driver_sha256=self.driver_hash,
-             provider=self.session['provider'],model=self.session.get('model'),
-             concurrency=3,max_calls=200,seconds=2700,
-             prompt_limit=320000,frame_byte_limit=2000000,transport_byte_limit=16000000,
-             majority=5,denominator=9,abstention='Pause for Michael; no automatic approval',
-             writer_experiment='not included',software_test=software_test))
+        canonical_mode = 'protocol' if software_test else 'non-secure-authorized'
+        legacy_mode = 'Explicitly approved NON-SECURE simulation'
+        manifest = build_run_manifest(
+            run_id=self.path.name,
+            mode=canonical_mode,
+            question=QUESTION,
+            case='chamber01',
+            roster=list(ROSTER),
+            roster_card_version='v0.1',
+            software_test=software_test,
+            provider=self.session['provider'],
+            model=self.session.get('model'),
+            host_version=platform.platform(),
+            evidence_sha256=evidence_sha,
+            implementation=self.source,
+            legacy_mode_label=legacy_mode if not software_test else None,
+            extra=dict(
+                clerks=CLERKS,
+                source=self.source,
+                driver_sha256=self.driver_hash,
+                concurrency=3,
+                max_calls=200,
+                seconds=2700,
+                prompt_limit=320000,
+                frame_byte_limit=2000000,
+                transport_byte_limit=16000000,
+                majority=5,
+                denominator=9,
+                abstention='Pause for Michael; no automatic approval',
+                writer_experiment='not included',
+            ),
+        )
+        errors = validate_document(SCHEMA_RUN_MANIFEST, manifest)
+        if errors:
+            raise RuntimeError('Run manifest schema validation failed: ' + '; '.join(errors))
+        save(self.path / 'manifest.json', manifest)
         if not software_test:
             print('CHAMBER01 NON-SECURE simulation — not secure isolation, not Michael\'s manuscript conclusion')
             print(f'  run_dir: {self.path}')
