@@ -1,0 +1,6 @@
+{
+  "pi_package": "/absolute/path/to/node_modules/@earendil-works/pi-coding-agent",
+  "codex_install": ".chamber-runtime/codex-current",
+  "codex_cli": "",
+  "codex_home": ".chamber-runtime/codex-oauth-home"
+}

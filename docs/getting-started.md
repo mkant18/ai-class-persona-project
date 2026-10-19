@@ -1,0 +1,85 @@
+# Getting started — full chamber operator setup
+
+Run all commands from the **repository root** (the directory that contains `AGENTS.md` and `scripts/`). Works on macOS and Windows (bash, zsh, or PowerShell).
+
+## Prerequisites
+
+| Tool | Purpose |
+| --- | --- |
+| Python 3.11+ | Broker, launcher, tests (stdlib only for chamber scripts) |
+| Node.js + npm | Pi SDK gateway; project-local Codex install |
+| Docker Desktop | Restricted worker containers (tier 1+) |
+| ChatGPT OAuth | Codex and/or Pi model routes (tier 2+) |
+
+Optional for coordinator filing: Cursor **Notion** plugin or `NOTION_TOKEN` / `NOTION_API_KEY` for API checks. Git access to publish via `origin/main` Git Sync.
+
+## First-time bootstrap
+
+### Bash / zsh
+
+```bash
+python -m scripts.bootstrap_codex
+# Log in once into the dedicated home (do not use global CODEX_HOME):
+#   CODEX_HOME=.chamber-runtime/codex-oauth-home <path-from-bootstrap> login
+cp templates/chamber-local.example.json .chamber-runtime/local.json
+# Edit local.json only if auto-discovery fails (Pi path, etc.)
+python -m scripts.project_doctor --tier 0
+```
+
+### PowerShell
+
+```powershell
+python -m scripts.bootstrap_codex
+# CODEX_HOME=.chamber-runtime/codex-oauth-home <path-from-bootstrap> login
+Copy-Item templates/chamber-local.example.json .chamber-runtime/local.json
+python -m scripts.project_doctor --tier 0
+```
+
+Use `python -m scripts.project_doctor --fix --tier 0` to re-run the Codex npm install before checks.
+
+## Preflight (single entry)
+
+```bash
+python -m scripts.project_doctor --json
+python -m scripts.project_doctor --tier 2 --provider codex
+```
+
+Exit code `0` means the selected tier passed. JSON lists each check and suggested tier commands.
+
+## Capability tiers
+
+| Tier | Purpose | Representative commands |
+| --- | --- | --- |
+| 0 | Software only; no Docker or OAuth | `python -m unittest discover -s tests -v` (set `CHAMBER_SKIP_DOCKER=1` if Docker is off); `python -m scripts.chamber_verify --output .chamber-runtime/check-001`; `python process/chamber01/run_case.py --self-test` |
+| 1 | Container boundary | `python -m scripts.chamber_launch build` then `verify-isolation` |
+| 2 | OAuth gateway probe | `oauth-check`, `verify-gateway` |
+| 3 | Full synthetic fixture | `python -m scripts.chamber_launch synthetic ...` (long; bounded real generations) |
+| 4 | Nine-justice case | `python process/chamber01/run_case.py` (creates next `run-NNN`; **NON-SECURE**) |
+
+Deep operator commands, recovery, and receipts: [chamber-operator.md](chamber-operator.md). Secure case admission remains **blocked** until existing evidence gates pass; `secure-start` exits nonzero by design.
+
+## chamber01 new run (tier 4)
+
+```bash
+python process/chamber01/run_case.py --provider codex
+python process/chamber01/run_case.py --provider pi --model gpt-6-sol --run-dir run-005
+```
+
+Historical completed simulation: [process/chamber01.md](../process/chamber01.md). Do not reuse completed run directories; each attempt gets a fresh folder.
+
+## Cursor coordinator
+
+1. Open this repository in Cursor.
+2. Paste [prompts/coordinator-bootstrap.md](../prompts/coordinator-bootstrap.md) when starting coordinator work.
+3. New process record: `python -m scripts.new_process_record setup-YYYY-MM-DD-slug "Title"`.
+4. Follow [gitbook-metadata.md](gitbook-metadata.md) and [notion-process.md](notion-process.md) for publication and three-way filing receipts.
+
+## Local config
+
+Gitignored operator file: `.chamber-runtime/local.json` (see [templates/chamber-local.example.json](../templates/chamber-local.example.json)). Optional env vars: [templates/env.example](../templates/env.example).
+
+## Platform notes
+
+- **Codex** installs under `.chamber-runtime/codex-current/`; OAuth store is `.chamber-runtime/codex-oauth-home/` only.
+- **Pi** SDK is auto-discovered under `~/.pi/agent/install/releases/*/.../pi-coding-agent` unless overridden in `local.json`.
+- **Windows Docker** socket recovery (quarantine transient dirs) is documented in [chamber-operator.md](chamber-operator.md); macOS typically uses Docker Desktop without that step.

@@ -11,9 +11,13 @@ import shutil
 from scripts.chamber_gateway import OAuthGateway, CodexOAuthGateway, GatewayError
 from scripts.chamber_isolation import DockerWorker, build_image, verify_isolation
 from scripts.chamber_runtime import BrokerRuntime
+from scripts.project_config import discover_pi_package, codex_gateway_paths
 
 
-PACKAGE = Path.home() / '.pi/agent/install/releases/1.0.4/node_modules/@earendil-works/pi-coding-agent'
+def default_pi_package():
+    return discover_pi_package() or Path.home() / (
+        '.pi/agent/install/releases/1.0.4/node_modules/@earendil-works/pi-coding-agent'
+    )
 SESSION_PROVIDERS = ('codex', 'pi')
 PI_MODELS = ('gpt-6-sol', 'gpt-6-luna')
 ROSTER = ['fixture-a', 'fixture-b', 'fixture-c']
@@ -63,9 +67,8 @@ def session_gateway(selection, package):
     provider = selection['provider']
     if provider == 'pi':
         return OAuthGateway(package, model=selection['model'])
-    root = Path(__file__).resolve().parents[1]
-    return CodexOAuthGateway(root / '.chamber-runtime/codex-current/node_modules/.bin/codex.cmd',
-                             root / '.chamber-runtime/codex-oauth-home')
+    cli, home = codex_gateway_paths()
+    return CodexOAuthGateway(cli, home)
 
 
 def parse_output(text, kind, *, allow_abstention=False):
@@ -300,12 +303,14 @@ def main():
                                           'synthetic', 'synthetic-branch', 'secure-start', 'stop', 'recover'])
     parser.add_argument('--image', help='Immutable sha256 worker image from build')
     parser.add_argument('--output', help='Fresh evidence directory, never overwritten')
-    parser.add_argument('--pi-package', type=Path, default=PACKAGE, help='Trusted operator installed Pi SDK path')
+    parser.add_argument('--pi-package', type=Path, default=None, help='Trusted operator installed Pi SDK path')
     parser.add_argument('--provider', choices=SESSION_PROVIDERS, help='Explicit session provider; omission prompts at startup')
     parser.add_argument('--model', choices=PI_MODELS, help='Explicit Pi model; omission prompts when Pi is chosen')
     parser.add_argument('--checkpoint', type=Path, help='Exact synthetic pre-ballot checkpoint for a new supplementary attempt')
     parser.add_argument('--scenario', choices=['abstention', 'deadlock'], help='Supplementary synthetic branch')
     args = parser.parse_args()
+    if args.pi_package is None:
+        args.pi_package = default_pi_package()
     try:
         selection = None
         if args.command in {'start', 'doctor', 'oauth-check', 'verify-gateway', 'synthetic', 'synthetic-branch'}:

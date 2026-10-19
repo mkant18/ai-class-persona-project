@@ -10,6 +10,8 @@ import tempfile
 import threading
 import time
 
+from scripts.project_config import CODEX_CATALOG_HASH, CODEX_VERSION, resolve_codex_native_binary
+
 
 _JS = r"""
 process.on('uncaughtException', error => {
@@ -194,7 +196,7 @@ class CodexOAuthGateway:
     _PROMPT_LIMIT = 320_000
     _FRAME_LIMIT = 2_000_000
     _TRANSPORT_LIMIT = 16_000_000
-    _CATALOG_HASH = "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14"
+    _CATALOG_HASH = CODEX_CATALOG_HASH
     _CATALOG = (Path(__file__).resolve().parents[1] /
                 "process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json")
     _DISABLED = ("shell_tool", "view_image", "multi_agent", "hooks", "plugins", "apps",
@@ -221,11 +223,10 @@ class CodexOAuthGateway:
             raise GatewayError("native model not pinned for gateway")
         if not self.cli.is_file() or not self.codex_home.is_dir():
             raise GatewayError("native runtime or dedicated home unavailable")
-        if self.cli.suffix.lower() == ".cmd":
-            binary = (self.cli.parents[1] / "@openai/codex-win32-x64/vendor/x86_64-pc-windows-msvc/bin/codex.exe")
-            if not binary.is_file():
-                raise GatewayError("pinned native Codex binary unavailable")
-            self.cli = binary
+        try:
+            self.cli = resolve_codex_native_binary(self.cli)
+        except OSError:
+            raise GatewayError("pinned native Codex binary unavailable") from None
         if self.codex_home.name != "codex-oauth-home" or self.codex_home.parent.name != ".chamber-runtime":
             raise GatewayError("dedicated native home required")
         if self._CATALOG.is_symlink() or not self._CATALOG.is_file():
@@ -247,7 +248,8 @@ class CodexOAuthGateway:
                 env=self._environment(), cwd=self.codex_home, timeout=self.timeout,
                 check=False,
             )
-            if version.returncode or version.stdout.strip() != "codex-cli 0.162.1":
+            expected = f"codex-cli {CODEX_VERSION}"
+            if version.returncode or version.stdout.strip() != expected:
                 raise GatewayError("pinned native Codex version required")
             result = subprocess.run(
                 [str(self.cli), "login", "status"], text=True, capture_output=True,

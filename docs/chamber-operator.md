@@ -2,9 +2,13 @@
 
 Updated 2026-10-16. Michael remains sole author; nine adopted cards and MAIN_Chamber unchanged. [chamber01](../process/chamber01.md), his first substantive large-U.S.-firm hiring question, completed in the explicitly authorized non-secure mode with a 4–2–2–1 deadlock. Separate writer/exposure decisions remain unresolved. Secure admission remains blocked; a working Docker engine or provider credential metadata is insufficient.
 
-Run from `M:\Coding_Projects\ai_ap_outcomes` with installed Python, Node, Docker Desktop and the chosen provider runtime.
+Run from the **repository root** with Python, Node, Docker Desktop, and the chosen provider runtime. First-time setup: [getting-started.md](getting-started.md) and `python -m scripts.project_doctor`.
 
 ## Choose a session
+
+```bash
+python -m scripts.chamber_launch
+```
 
 ```powershell
 python -m scripts.chamber_launch
