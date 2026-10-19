@@ -1,0 +1,19 @@
+---
+description: AI Outcomes coordinator task-start checklist (this repo only)
+globs:
+  - "**/*"
+alwaysApply: false
+---
+
+# AI Outcomes coordinator
+
+When Michael asks for coordinator work in this repository:
+
+1. Read `AGENTS.md`, `docs/gitbook-metadata.md`, and the relevant process record before changing dependent work.
+2. Safely integrate `origin/main`; do not force-push or discard others' work.
+3. Blind drafting personas get frozen packets only; coordinator uses tools and filing destinations.
+4. Do not dispatch secure chamber runs or claim isolation without admitted receipts; `secure-start` remains blocked by design.
+5. File stable-ID records in `process/` and Notion; verify Notion read-back, Git publication, and live GitBook separately.
+6. Operator bootstrap: `docs/getting-started.md`, `python -m scripts.project_doctor`.
+
+Paste prompt: `prompts/coordinator-bootstrap.md`.

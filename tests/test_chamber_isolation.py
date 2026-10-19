@@ -1,9 +1,20 @@
+import os
+import shutil
 import unittest
 import secrets
 
 from scripts.chamber_isolation import DockerWorker, IsolationError, build_image, verify_isolation
 
 
+def _docker_required() -> bool:
+    if os.environ.get("CHAMBER_SKIP_DOCKER") == "1":
+        return False
+    if not shutil.which("docker"):
+        return False
+    return True
+
+
+@unittest.skipUnless(_docker_required(), "Docker unavailable or CHAMBER_SKIP_DOCKER=1")
 class DockerIsolationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

@@ -1,4 +1,5 @@
 """Nine-justice, eighteen-clerk NON-SECURE simulation; exact phase inputs retained."""
+import argparse
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
@@ -9,7 +10,7 @@ import time
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
 sys.path.insert(0, str(REPO))
-from scripts.chamber_launch import save, session_gateway, identity_digest
+from scripts.chamber_launch import default_pi_package, save, select_session, session_gateway, identity_digest
 from scripts.chamber_runtime import BrokerRuntime
 
 ROSTER = ('builders','displaced','disruptors','environmental-critics','geopolitical-hawks',
@@ -21,9 +22,10 @@ QUESTION = ("Ok, lets now try the test with a real question. Focusing just on th
 
 
 class Case:
-    def __init__(self, path, gateway, *, software_test=False):
+    def __init__(self, path, gateway, *, software_test=False, session=None):
         self.path, self.gateway = Path(path), gateway
         self.path.mkdir(exist_ok=False)
+        self.session = session or {'provider': 'codex', 'model': None}
         self.source = identity_digest()
         self.driver_hash = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
         self.evidence = (ROOT/'evidence-v0.1.md').read_text(encoding='utf-8')
@@ -34,13 +36,20 @@ class Case:
         self.deadline, self.calls = time.monotonic()+2700, 0
         self.software_test = software_test
         self.plans = json.loads((ROOT/'research-plans.json').read_text(encoding='utf-8'))['plans']
+        evidence_sha = hashlib.sha256(self.evidence.encode()).hexdigest()
         save(self.path/'manifest.json',dict(case='chamber01',mode='Explicitly approved NON-SECURE simulation',
              roster=ROSTER,clerks=CLERKS,question=QUESTION,source=self.source,
-             evidence_sha256=hashlib.sha256(self.evidence.encode()).hexdigest(),driver_sha256=self.driver_hash,
-             provider='codex',model='gpt-6-sol',concurrency=3,max_calls=200,seconds=2700,
+             evidence_sha256=evidence_sha,driver_sha256=self.driver_hash,
+             provider=self.session['provider'],model=self.session.get('model'),
+             concurrency=3,max_calls=200,seconds=2700,
              prompt_limit=320000,frame_byte_limit=2000000,transport_byte_limit=16000000,
              majority=5,denominator=9,abstention='Pause for Michael; no automatic approval',
              writer_experiment='not included',software_test=software_test))
+        if not software_test:
+            print('CHAMBER01 NON-SECURE simulation — not secure isolation, not Michael\'s manuscript conclusion')
+            print(f'  run_dir: {self.path}')
+            print(f'  evidence_sha256: {evidence_sha}')
+            print(f'  session: {self.session}')
 
     def check_binding(self):
         if identity_digest()!=self.source or hashlib.sha256(Path(__file__).read_bytes()).hexdigest()!=self.driver_hash:
@@ -200,8 +209,32 @@ class Case:
              review='Separate independent rubric recommendations archived; not human disposition',implementation=self.source))
 
 
+def next_run_dir() -> Path:
+    numbers = []
+    for entry in ROOT.iterdir():
+        if entry.is_dir() and entry.name.startswith('run-'):
+            suffix = entry.name[4:]
+            if suffix.isdigit():
+                numbers.append(int(suffix))
+    return ROOT / f'run-{max(numbers, default=0) + 1:03d}'
+
+
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--self-test', action='store_true', help='Software orchestration only; no model calls')
+    parser.add_argument('--format-probe', action='store_true', help='Single-context format probe')
+    parser.add_argument('--run-dir', type=Path, help='New run directory under process/chamber01 (never overwrite)')
+    parser.add_argument('--run-001', action='store_true', help='Legacy: use run-001')
+    parser.add_argument('--run-002', action='store_true', help='Legacy: use run-002')
+    parser.add_argument('--run-003', action='store_true', help='Legacy: use run-003')
+    parser.add_argument('--provider', choices=('codex', 'pi'), default='codex')
+    parser.add_argument('--model', choices=('gpt-6-sol', 'gpt-6-luna'), help='Pi model when --provider pi')
+    return parser.parse_args(argv)
+
+
 def main():
-    if '--self-test' in sys.argv:
+    args = parse_args()
+    if args.self_test:
         import tempfile
         class Fake:
             def __init__(self,scenario): self.scenario=scenario;self.retried=False
@@ -223,14 +256,31 @@ def main():
                 if scenario=='abstention': assert result['status']=='pending-human-abstention-review' and result['calls']==90
                 else: assert result['phase']==('deadlocked' if scenario=='deadlock' else 'closed') and result['tally']['denominator']==9 and result['calls']==(100 if scenario in {'format-retry','invalid-json'} else 99)
             print('Software orchestration self-test passed; no model or isolation evidence.')
-    elif '--format-probe' in sys.argv:
-        case=Case(ROOT/'format-probe-v0.3',session_gateway({'provider':'codex','model':None},None))
+        return
+    session = select_session(args.provider, args.model)
+    package = default_pi_package()
+    gateway = lambda: session_gateway(session, package)
+    if args.format_probe:
+        case = Case(ROOT / 'format-probe-v0.3', gateway(), session=session)
         try:
-            case.batch('initial',['builders'],'initial','Independently answer the 2027 hiring-process question. Offer concrete timeline/selection/onboarding changes and rival explanations; initial view only, before clerk notes. Distinguish starts from recruitment and avoid invented counts.',2600)
-        finally: case.broker.close()
+            case.batch('initial', ['builders'], 'initial',
+                       'Independently answer the 2027 hiring-process question. Offer concrete timeline/selection/onboarding changes and rival explanations; initial view only, before clerk notes. Distinguish starts from recruitment and avoid invented counts.',
+                       2600)
+        finally:
+            case.broker.close()
+        return
+    if args.run_dir:
+        run_path = args.run_dir if args.run_dir.is_absolute() else ROOT / args.run_dir
+    elif args.run_003:
+        run_path = ROOT / 'run-003'
+    elif args.run_002:
+        run_path = ROOT / 'run-002'
+    elif args.run_001:
+        run_path = ROOT / 'run-001'
     else:
-        attempt='run-003' if '--run-003' in sys.argv else ('run-002' if '--run-002' in sys.argv else 'run-001')
-        Case(ROOT/attempt,session_gateway({'provider':'codex','model':None},None)).run()
+        run_path = next_run_dir()
+    Case(run_path, gateway(), session=session).run()
 
 
-if __name__=='__main__': main()
+if __name__ == '__main__':
+    main()
