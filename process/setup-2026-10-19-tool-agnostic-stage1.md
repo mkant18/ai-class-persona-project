@@ -6,7 +6,7 @@ Status: sync pending
 Notion parent: https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48
 Notion child URL: https://app.notion.com/p/3fe550ccf4a78192b069d7abaeb23ec4
 Last verified sync: not re-verified for this audit revision
-Repository and base commit: fix commit SHA is the `git_head` of [capability-report-v1.json](setup-2026-10-19-tool-agnostic-stage1/capability-report-v1.json). That report is generated on a clean checkout of the commit that contains these fixes. This record and the report are added in the following evidence commit, so `git_head` is the parent.
+Repository and base commit: `9c2a35ea6e85b10334f131e2c3276f6307fa2afb` (schema contract and doctor truthfulness). [capability-report-v1.json](setup-2026-10-19-tool-agnostic-stage1/capability-report-v1.json) was generated on a clean checkout of that commit (`dirty_files` 0). This record and the report land in the child evidence commit, so the report's `git_head` stays `9c2a35e`.
 
 Request and scope: Stage 1 audit fixes Michael accepted on 2026-10-19. Schema contract and doctor truthfulness before Stage 2. No Stage 2 design, no secure-run authorization, no new case question, no persona adoption, no manuscript conclusion.
 
@@ -40,13 +40,13 @@ Decisions by Michael versus proposals: Michael accepted this audit-fix list. No 
 
 ## Verification
 
-Checks performed on the fix commit, clean tree, `CHAMBER_SKIP_DOCKER=1`:
+Checks performed on `9c2a35ea6e85b10334f131e2c3276f6307fa2afb`, clean tree, `CHAMBER_SKIP_DOCKER=1`:
 
-- `python3 -m unittest discover -s tests -v` — result recorded from the run against that commit
-- `python3 -m scripts.project_doctor --profile coordinator --json --tier 0 --quick` — overall pass; blockers `secure_admission`, `subagent_isolation`, `instruction_only_default`; `chamber_verify` secure status `blocked`
-- The same doctor command without `--quick` — overall pass or the exact failure recorded in the evidence commit
+- `python3 -m unittest discover -s tests -v` → exit 0, **78 tests OK (skipped=4)**
+- `python3 -m scripts.project_doctor --profile coordinator --json --tier 0 --quick` → exit 0, **overall pass**, `quick` true, `dirty_files` 0; blockers `secure_admission`, `subagent_isolation`, `instruction_only_default`; `chamber_verify` secure status `blocked`
+- `python3 -m scripts.project_doctor --profile coordinator --json --tier 0` → exit 0, **overall pass**, `quick` false, `dirty_files` 0, `git_head` `9c2a35ea6e85b10334f131e2c3276f6307fa2afb`; same three blockers; unittest check inside the doctor reports **78 tests OK (skipped=4)**; `chamber_verify` secure status `blocked`
 
-Counts and `git_head` in the capability report are the source of truth for the clean run. A dirty pre-commit full run on this machine reported 78 tests, skipped=4, overall pass, and the same three blockers. That dirty run is not the filed receipt.
+The filed receipt is `capability-report-v1.json` from the command without `--quick`. The pre-commit quick snapshot remains labeled and is not this receipt.
 
 Inherited evidence versus current checks: Secure-runtime receipts unchanged. `BrokerRuntime` secure mode still raises. `secure-start` is not set to success. Shared-workspace subagents are not isolated workers.
 
@@ -65,7 +65,7 @@ GitBook record path: `process/setup-2026-10-19-tool-agnostic-stage1.md`
 Notion sync: pending
 GitBook repository publication: pending
 Publication commit and remote branch: pending until `origin/main` contains the fix
-Exact archive paths: `process/setup-2026-10-19-tool-agnostic-stage1/capability-report-v1.json` and `capability-report-v1-precommit-quick-snapshot.json`
+Exact archive paths: `process/setup-2026-10-19-tool-agnostic-stage1/capability-report-v1.json` (SHA-256 `e7753729916191bed29a701864bdd1d74d66ca3fe1e0d2547075934c11b56ab0`) and `capability-report-v1-precommit-quick-snapshot.json`
 Navigation entry in process/SUMMARY.md: updated 2026-10-19
 Live GitBook verification: pending
 Verified site URL and check date (if available): not checked in this revision yet
