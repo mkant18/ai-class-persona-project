@@ -1,0 +1,10 @@
+# verification-2026-10-19-gitbook-freshness — incoming operator setup
+
+Checked 2026-10-19 12:23 America/New_York. Assignment: refresh project GitBook backing metadata without overwriting work.
+Fetched origin/main advanced from 92e6a1036208294f1b9d31c6dac0ece4bd791fdc to 4073c27d21270533b737385558d50c1b5c53faba (merged cross-platform operator setup). Fast-forward integration succeeded. Unrelated .reticle/, .skillopt-sleep/ and tmp/ preserved; no local changes staged from those directories.
+
+Incoming exact contents remain in published Git commit 4073c27 and parent ded63f0. Sixteen paths changed: coordinator bootstrap/Cursor rule, getting-started/operator/readme, CI, project config/doctor/bootstrap/record scripts, gateway/launcher/case driver, example config/environment and isolation tests. Read new coordinator bootstrap/rule and operator setup entry points. Existing AGENTS.md and GitBook metadata unchanged. Operator setup is optional per task, repository-root based and cross-platform; secure admission remains fail-closed. No setup command, credential action, inference or runtime test executed by this heartbeat. Remote implementation tests and historical case outcomes are not heartbeat verification.
+
+Repository freshness verified by fetch and safe fast-forward only. Notion archival coverage and live rendering for incoming PR artifacts were not established here; no process record/receipt added by that incoming change was found in its file list. Those destination gaps remain pending. Exact incoming code is preserved in the published commit, not reconstructed or altered by this receipt.
+
+Receipt filing: exact Notion write/read-back and repository publication confirmed separately after freeze. Live GitBook verification of this receipt and new operator pages remains pending. No claim that Git Sync configuration establishes rendering. Recovery: verify affected canonical getting-started/bootstrap navigation and rendered content, and reconcile full incoming PR process filing without copying credentials or claiming tests reran.
