@@ -3,10 +3,13 @@
 Usage:
   python -m scripts.chamber_ask "your question" [--sources FILE ...] [--research-methods a,b] [--provider codex|pi]
          [--model gpt-6-sol|gpt-6-luna] [--port 8765] [--no-open] [--yes-non-secure]
+  OPENROUTER_API_KEY=... python -m scripts.chamber_ask "q" --provider openrouter --model org/model --upstream Provider
   python -m scripts.chamber_ask --self-test        # fake gateway, no model calls
 
-Trust boundary: NON-SECURE simulation through the OAuth gateway (not an isolation boundary;
-secure admission stays blocked). Output is not Michael's manuscript conclusion or a finding.
+Trust boundary: NON-SECURE simulation through the OAuth gateway or the OpenRouter candidate
+adapter (provider_adapters.OpenRouterAdapter: key from the OPENROUTER_API_KEY environment variable only,
+explicit model + upstream, no fallback, ZDR requested but unverified, pay-per-token, unqualified test seam;
+not an isolation boundary; secure admission stays blocked). Output is not Michael's manuscript conclusion or a finding.
 Generalized from process/chamber01/run_case.py, which is frozen history and left untouched.
 Bypasses agent_supervisor validation, like chamber01. The viewer serves only index.html and
 status.json (metadata: phase states and counts, never bodies or sealed ballots); it binds
@@ -54,6 +57,21 @@ def research_plan_text():
             'avoid generic words. Aim them at the strongest supported pathway (support clerk) or the strongest opposing case (challenge clerk).')
 
 
+def openrouter_gateway(model, upstream, env=os.environ):
+    """OpenRouter candidate adapter with a fixed route; the key never touches argv, prompts or receipts."""
+    from scripts.provider_adapters import OpenRouterAdapter
+    key = env.get('OPENROUTER_API_KEY')
+    if not key:
+        raise SystemExit('Set OPENROUTER_API_KEY in the environment (keys are never accepted on the command line).')
+    if not model or not upstream:
+        raise SystemExit('--provider openrouter needs --model (e.g. anthropic/claude-sonnet-5-5) and --upstream (OpenRouter provider name, e.g. Anthropic).')
+    route = dict(route_id='openrouter-' + model.replace('/', '-'), adapter='openrouter', model=model, upstream=upstream,
+                 auth_class='api-key-env', status='candidate',
+                 limits=dict(input_bytes=1_000_000, output_bytes=64_000, output_tokens=8192, context_tokens=200_000,
+                             timeout_seconds=180, max_cost_microusd=0))
+    return OpenRouterAdapter(route, key)
+
+
 def build_evidence(files):
     """Labelled S01.. blocks from operator-supplied files; the only research this runner has."""
     if not files:
@@ -67,7 +85,7 @@ class Status:
     def __init__(self, path, question, run_id, software_test):
         self.path, self.lock = Path(path), threading.Lock()
         self.doc = dict(run_id=run_id, question=question, label='NON-SECURE simulation - not a finding',
-                        software_test=software_test, state='running', started=time.time(), calls=0,
+                        software_test=software_test, state='running', started=time.time(), calls=0, spend_usd=0.0,
                         broker_phase=None, round=None, tally=None, error=None,
                         limitation='Research pending: coordinator will run clerk queries on public sources; excerpts are unverified.',
                         phases=[dict(id=p, state='pending', done=0, total=0, actors={}) for p in PHASES])
@@ -82,6 +100,11 @@ class Status:
         tmp = self.path.with_suffix('.tmp')
         tmp.write_text(json.dumps(self.doc), encoding='utf-8')
         os.replace(tmp, self.path)
+
+    def add_spend(self, microusd):
+        with self.lock:
+            self.doc['spend_usd'] = round(self.doc['spend_usd'] + (microusd or 0) / 1e6, 6)
+            self.flush()
 
     def update(self, tag=None, state=None, total=None, actor=None, done=None, **top):
         with self.lock:
@@ -184,6 +207,7 @@ class Case:
                 save(path / 'failure.json', dict(error=type(exc).__name__, fallback=False))
                 raise
             save(path / 'completion.json', dict(text=text, gateway=receipt))
+            self.status.add_spend(((receipt or {}).get('usage') or {}).get('cost_microusd'))
             value = None
             try:
                 value = json.loads(text)
@@ -370,8 +394,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('question', nargs='?')
     ap.add_argument('--sources', nargs='*', default=[], help='Files forming the common evidence packet')
-    ap.add_argument('--provider', choices=('codex', 'pi'), default='codex')
-    ap.add_argument('--model', choices=('gpt-6-sol', 'gpt-6-luna'))
+    ap.add_argument('--provider', choices=('codex', 'pi', 'openrouter'), default='codex')
+    ap.add_argument('--model', help='Pi: gpt-6-sol|gpt-6-luna. OpenRouter: exact model id, e.g. anthropic/claude-sonnet-5-5')
+    ap.add_argument('--upstream', help='OpenRouter provider name the route is pinned to (no fallback)')
     ap.add_argument('--research-methods', help='Comma list of research methods (default: all registered; see scripts/chamber_research.py)')
     ap.add_argument('--port', type=int, default=8765)
     ap.add_argument('--no-open', action='store_true')
@@ -386,8 +411,15 @@ def main(argv=None):
     print('NON-SECURE simulation: OAuth gateway, no verified isolation; output is not a finding or your conclusion.')
     if not args.yes_non_secure and input('Authorize this non-secure run? Type yes: ').strip().lower() != 'yes':
         print('Not authorized; nothing started.'); return 1
-    session = select_session(args.provider, args.model)
-    gateway = session_gateway(session, default_pi_package())
+    if args.provider == 'openrouter':
+        gateway = openrouter_gateway(args.model, args.upstream)
+        session = {'provider': 'openrouter', 'model': args.model}
+        print(f'OpenRouter: pay-per-token with {args.model} via {args.upstream} (~120 calls, each carrying the full research packet); spend shows on the page when the API reports it.')
+    else:
+        if args.upstream:
+            ap.error('--upstream is only for --provider openrouter')
+        session = select_session(args.provider, args.model)
+        gateway = session_gateway(session, default_pi_package())
     case = Case(next_run_dir(), gateway, args.question, build_evidence(args.sources), session=session,
                 authorized='flag --yes-non-secure' if args.yes_non_secure else 'operator-typed yes',
                 methods=args.research_methods.split(',') if args.research_methods else None)

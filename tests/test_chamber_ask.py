@@ -67,6 +67,24 @@ class ChamberAskTests(unittest.TestCase):
         self.assertIn('Associate hiring fell', cr.best_window(text, q))
         self.assertTrue(cr.BOILERPLATE.search('We use cookies. Accept all'))
 
+    def test_openrouter_gateway_needs_env_key_model_and_upstream(self):
+        with self.assertRaises(SystemExit):
+            ca.openrouter_gateway('org/model', 'Provider', env={})
+        with self.assertRaises(SystemExit):
+            ca.openrouter_gateway('org/model', None, env={'OPENROUTER_API_KEY': 'k'})
+        gw = ca.openrouter_gateway('org/model', 'Provider', env={'OPENROUTER_API_KEY': 'sk-secret-zzz'})
+        self.assertEqual((gw.route['model'], gw.route['upstream']), ('org/model', 'Provider'))
+        self.assertNotIn('sk-secret-zzz', json.dumps(gw.route))
+        with self.assertRaises(Exception):  # ambiguous routes are refused by the adapter
+            ca.openrouter_gateway('openrouter/auto', 'Provider', env={'OPENROUTER_API_KEY': 'k'})
+
+    def test_spend_is_accumulated(self):
+        with tempfile.TemporaryDirectory() as d:
+            st = ca.Status(Path(d) / 's.json', 'q', 'r', True)
+            st.add_spend(1_500_000)
+            st.add_spend(None)
+            self.assertEqual(json.loads((Path(d) / 's.json').read_text())['spend_usd'], 1.5)
+
     def test_ddg_and_text_parsing(self):
         from scripts import chamber_research as cr
         self.assertEqual(cr.page_text('<nav>x</nav><p>Hi <b>there</b></p><script>bad()</script>'), 'Hi there')
