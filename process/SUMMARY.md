@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Removed GitHub Actions CI workflow](revision-2026-11-17-ci-removal.md)
+
 * [Resolved main conflicts and merged persona agents](revision-2026-11-17-persona-agents-main-merge.md)
 
 * [Nine reusable persona agents and complete chamber loops](setup-2026-11-17-persona-agent-loops.md)
