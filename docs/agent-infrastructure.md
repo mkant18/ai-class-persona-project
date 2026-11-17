@@ -12,7 +12,72 @@ records exact source, tests and remaining gaps.
 card supplies perspective; its version/hash and Michael's adoption remain
 separate from runtime identity. `.codex/agents/` supplies optional host
 instructions, not enforced isolation or persona adoption. The new examples are
-synthetic fixtures; they neither replace nor run the nine adopted v0.1 cards.
+retained as compiler fixtures. `agents/persona-registry-v1.json` now resolves all
+nine adopted v0.1 cards by canonical path, exact Git UTF-8/LF content hash and version, separately
+binding each portable agent definition's LF byte hash. CRLF checkout conversion is normalized explicitly; card files and adoption are unchanged.
+
+## Complete custom-agent operator
+
+From the repository root, without login, credentials, Docker or model inference:
+
+```powershell
+python -m scripts.chamber_launch agent-synthetic --output .chamber-runtime/agents-001
+python -m scripts.chamber_launch agent-recover --output .chamber-runtime/agents-001
+```
+
+The first command runs nine initial submissions, eighteen independent clerk
+assignments, nine memoranda, nine candidates, three simultaneous argument rounds,
+nine sealed ballots, tally, winning brief and eight separate briefs: 90 declared
+agent stages. These are deterministic test outputs, not simulated persona opinions
+or a substantive discussion. `--scenario abstention` exercises approved fictional
+abstention; `--scenario deadlock` stops at the reasoned full-roster tally without
+inventing a winner. All nine exact adopted cards resolve in every scenario.
+
+`scripts/persona_agents.py` is the runtime resolver, and
+`workflows/chamber-personas-v1.json` declares 126 permitted stages, including
+alternative brief kinds. Clerk supporting/opposing tasks reuse the owning card
+as a perspective with an independent role assignment; they adopt no new persona.
+Every invocation constructs a fresh adapter. The validated registry loop policy
+drives the two-attempt format-repair bound; durable supervisor states implement
+reservation, fresh dispatch, validation, broker application and accepted handoff.
+Personas receive no tools or delegation. Optional `.codex/agents` projections
+are not required and cannot change these portable runtime contracts.
+
+Continuity is an explicit frozen `broker_view` with actor, phase, round, complete
+authorized events and canonical hash. Supervisor compares it with the real Forum
+view and requires each visible model event to have one exact durable
+broker-applied supervisor source and matching broker outcome. Broker permissions
+remain authoritative for independent submissions, private chambers, current-round
+sealing, ballots, winning-author order and separate briefs. Coordinator alone
+advances/releases, supplies common supplements and performs filing. Text in a
+handoff cannot select a route, identity, operation or capability.
+
+`--routes <JSON>` replaces the complete per-agent/per-stage route map only for a
+new run. Unknown/missing stages and live routes fail before adapter construction.
+OpenRouter and native Claude/Codex candidate adapters remain independently tested
+seams; no provider factory or secure admission was enabled. No paid inference is
+performed by either agent command. Old `synthetic` / `synthetic-branch` CLI commands
+now refuse the direct-gateway bypass and point here. Their historical three-actor
+harness remains for archived tests, and historical chamber01 artifacts are intact.
+
+For restart verification, add `--fault before-tally` (or the phase checkpoints in
+`--help`) to the first command, then run `agent-recover` against the same directory.
+Recovery validates the frozen source/card/registry hashes, routes and persisted
+budget. It repairs known local completion/application/acceptance without repeated
+inference or broker effects. An undispatched prepared reservation can resume
+within its original deadline; a dispatched attempt without durable completion
+becomes unknown and blocks. Unknown outcomes never trigger an automatic retry.
+Changed implementation or malformed/torn artifacts require inspection; preserve
+them and use a new versioned run rather than editing history.
+
+Current implementation evidence and exact filing:
+[persona agent loops](../process/setup-2026-11-17-persona-agent-loops.md).
+This is offline integration only. Gateway filesystem/network/tool/credential
+denial, current native subscription entitlement, exact OpenRouter model/upstream
+privacy and bounded live qualification remain prerequisites for live operation.
+Michael remains sole author; writer/jury exposure decisions remain unresolved.
+
+## Frozen stages
 
 `workflows/` defines stages, actor bindings, permitted operations, channels and
 handoff barriers. Each dispatch freezes its definitions, authorized inputs,

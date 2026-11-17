@@ -1,0 +1,1 @@
+{"status": "blocked", "error": "InjectedStop", "reason": "Injected coordinator stop at before-tally; recover existing output"}

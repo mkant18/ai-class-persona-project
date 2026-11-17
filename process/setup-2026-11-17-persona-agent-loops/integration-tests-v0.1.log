@@ -1,0 +1,42 @@
+test_budget_is_durable_and_cannot_be_raised_on_recovery (tests.test_chamber_agents.ChamberAgentFailureTests.test_budget_is_durable_and_cannot_be_raised_on_recovery) ... ok
+test_forged_authorized_view_and_actor_spoof_refused_before_adapter (tests.test_chamber_agents.ChamberAgentFailureTests.test_forged_authorized_view_and_actor_spoof_refused_before_adapter) ... ok
+test_live_routes_and_unknown_agent_stage_rejected_before_execution (tests.test_chamber_agents.ChamberAgentFailureTests.test_live_routes_and_unknown_agent_stage_rejected_before_execution) ... ok
+test_prepared_and_broker_applied_interruptions_resume_without_duplicate_effect (tests.test_chamber_agents.ChamberAgentFailureTests.test_prepared_and_broker_applied_interruptions_resume_without_duplicate_effect) ... ok
+test_unknown_outcome_never_retries_after_operator_restart (tests.test_chamber_agents.ChamberAgentFailureTests.test_unknown_outcome_never_retries_after_operator_restart) ... ok
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Python314\Lib\unittest\__main__.py", line 18, in <module>
+    main(module=None)
+    ~~~~^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\main.py", line 104, in __init__
+    self.runTests()
+    ~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\unittest\main.py", line 270, in runTests
+    self.result = testRunner.run(self.test)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\runner.py", line 257, in run
+    test(result)
+    ~~~~^^^^^^^^
+  File "C:\Python314\Lib\unittest\suite.py", line 84, in __call__
+    return self.run(*args, **kwds)
+           ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\suite.py", line 122, in run
+    test(result)
+    ~~~~^^^^^^^^
+  File "C:\Python314\Lib\unittest\suite.py", line 84, in __call__
+    return self.run(*args, **kwds)
+           ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\suite.py", line 122, in run
+    test(result)
+    ~~~~^^^^^^^^
+  File "C:\Python314\Lib\unittest\suite.py", line 84, in __call__
+    return self.run(*args, **kwds)
+           ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\suite.py", line 122, in run
+    test(result)
+    ~~~~^^^^^^^^
+  File "C:\Python314\Lib\unittest\case.py", line 725, in __call__
+    return self.run(*args, **kwds)
+           ~~~~~~~~^^^^^^^^^^^^^^^
+TypeError: 'ChamberAgents' object is not callable

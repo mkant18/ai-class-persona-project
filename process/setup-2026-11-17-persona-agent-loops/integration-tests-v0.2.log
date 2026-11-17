@@ -1,0 +1,18 @@
+test_budget_is_durable_and_cannot_be_raised_on_recovery (tests.test_chamber_agents.ChamberAgentFailureTests.test_budget_is_durable_and_cannot_be_raised_on_recovery) ... ok
+test_forged_authorized_view_and_actor_spoof_refused_before_adapter (tests.test_chamber_agents.ChamberAgentFailureTests.test_forged_authorized_view_and_actor_spoof_refused_before_adapter) ... ok
+test_live_routes_and_unknown_agent_stage_rejected_before_execution (tests.test_chamber_agents.ChamberAgentFailureTests.test_live_routes_and_unknown_agent_stage_rejected_before_execution) ... ok
+test_prepared_and_broker_applied_interruptions_resume_without_duplicate_effect (tests.test_chamber_agents.ChamberAgentFailureTests.test_prepared_and_broker_applied_interruptions_resume_without_duplicate_effect) ... ok
+test_unknown_outcome_never_retries_after_operator_restart (tests.test_chamber_agents.ChamberAgentFailureTests.test_unknown_outcome_never_retries_after_operator_restart) ... ok
+test_all_adopted_runtime_definitions_routes_and_fresh_contexts_are_bound (tests.test_chamber_agents.ChamberAgentJourneyTests.test_all_adopted_runtime_definitions_routes_and_fresh_contexts_are_bound) ... ok
+test_cli_completed_recovery_uses_actual_entry_without_authentication (tests.test_chamber_agents.ChamberAgentJourneyTests.test_cli_completed_recovery_uses_actual_entry_without_authentication) ... ok
+test_complete_real_operator_recovery_has_nine_agents_and_no_duplicate_generation (tests.test_chamber_agents.ChamberAgentJourneyTests.test_complete_real_operator_recovery_has_nine_agents_and_no_duplicate_generation) ... ok
+test_private_canaries_and_current_submissions_do_not_cross_release_barriers (tests.test_chamber_agents.ChamberAgentJourneyTests.test_private_canaries_and_current_submissions_do_not_cross_release_barriers) ... ok
+test_all_nine_personas_resolve_exact_adopted_card_and_workflow (tests.test_persona_agents.PersonaAgentRegistryTests.test_all_nine_personas_resolve_exact_adopted_card_and_workflow) ... ok
+test_card_tampering_and_invalid_loop_policy_fail_closed (tests.test_persona_agents.PersonaAgentRegistryTests.test_card_tampering_and_invalid_loop_policy_fail_closed) ... ok
+test_forum_preflight_accepts_every_initial_and_clerk_stage (tests.test_persona_agents.PersonaAgentRegistryTests.test_forum_preflight_accepts_every_initial_and_clerk_stage) ... ok
+test_unknown_persona_stage_actor_and_version_fail_closed (tests.test_persona_agents.PersonaAgentRegistryTests.test_unknown_persona_stage_actor_and_version_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 13.359s
+
+OK

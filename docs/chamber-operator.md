@@ -1,5 +1,14 @@
 # Chamber operator commands v0.1
 
+Current operator (2026-11-17): use the [nine-agent registry workflow](agent-infrastructure.md)
+with `python -m scripts.chamber_launch agent-synthetic --output <fresh directory>`
+and `agent-recover --output <existing directory>`. This performs the complete
+deterministic chamber without credentials or inference. The historical direct
+`synthetic` and `synthetic-branch` commands below now refuse execution; their
+dated examples and receipts are preserved for context. Live provider and secure
+admission remain unqualified. Do not run historical chamber01 again under this
+infrastructure authorization.
+
 Updated 2026-10-16. Michael remains sole author; nine adopted cards and MAIN_Chamber unchanged. [chamber01](../process/chamber01.md), his first substantive large-U.S.-firm hiring question, completed in the explicitly authorized non-secure mode with a 4–2–2–1 deadlock. Separate writer/exposure decisions remain unresolved. Secure admission remains blocked; a working Docker engine or provider credential metadata is insufficient.
 
 Run from the **repository root** with Python, Node, Docker Desktop, and the chosen provider runtime. First-time setup: [getting-started.md](getting-started.md) and `python -m scripts.project_doctor`.

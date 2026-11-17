@@ -1,0 +1,1 @@
+{"status": "pass", "output": "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1", "scenarios": {"majority": "closed", "abstention": "closed", "deadlock": "deadlocked"}}

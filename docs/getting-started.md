@@ -77,7 +77,7 @@ Exit code `0` means the selected tier passed. JSON lists each check and suggeste
 | 0 | Software only; no Docker or OAuth | `python -m unittest discover -s tests -v` (set `CHAMBER_SKIP_DOCKER=1` if Docker is off); `python -m scripts.chamber_verify --output .chamber-runtime/check-001`; `python process/chamber01/run_case.py --self-test` |
 | 1 | Container boundary | `python -m scripts.chamber_launch build` then `verify-isolation` |
 | 2 | Selected route auth/path inspection (explicit repeatable `--provider`; no generation) | `project_doctor --tier 2 --provider codex` |
-| 3 | Full synthetic fixture (operator command, not a `--tier` value) | `python -m scripts.chamber_launch synthetic ...` (long; bounded real generations) |
+| 3 | Complete registry-driven deterministic chamber (operator command, not a `--tier` value) | `python -m scripts.chamber_launch agent-synthetic --output .chamber-runtime/agents-001` (offline; no model calls) |
 | 4 | Nine-justice case (operator command, not a `--tier` value) | `python process/chamber01/run_case.py` (creates next `run-NNN`; **NON-SECURE**) |
 
 Deep operator commands, recovery, and receipts: [chamber-operator.md](chamber-operator.md). Secure case admission remains **blocked** until existing evidence gates pass; `secure-start` exits nonzero by design.

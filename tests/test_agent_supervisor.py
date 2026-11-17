@@ -137,6 +137,57 @@ class SupervisorTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(accepted["output"].encode()).hexdigest(), accepted["output_sha256"])
         self.assertNotIn("session", accepted)
 
+    def test_prepared_reservation_resumes_without_reallocating_or_repreparing(self):
+        row=self.supervisor.prepare(self.dispatch,self.prompt,attempt_id="resume-prepared")
+        self.assertEqual(row["state"],"prepared")
+        completed=self.supervisor.resume_prepared("resume-prepared",self.prompt)
+        self.assertEqual(completed["state"],"broker-applied")
+        self.assertEqual(sum(r["reservation"]["generations"] for r in self.supervisor._records.values()),1)
+
+    def test_broker_view_is_bound_and_checked_before_inference(self):
+        from scripts.agent_contract import compile_request
+        request=request_for("A1")
+        request["broker_view"]=self.broker.snapshot_view(self.broker.coordinator_key,"fixture-a")
+        dispatch,prompt=compile_request(request,PROJECT)
+        self.assertIn("AUTHORIZED BROKER HANDOFF",prompt.decode("utf-8"))
+        self.broker.coordinator_call(self.broker.coordinator_key,"view-change","post",
+                                     channel="MAIN_Chamber",kind="notice",body="Synthetic phase notice.")
+        called=[]
+        self.supervisor.adapter_factory=lambda route: called.append(route)
+        with self.assertRaises(ValueError):
+            self.supervisor.prepare(dispatch,prompt.decode("utf-8"),attempt_id="stale-view")
+        self.assertEqual(called,[])
+
+    def test_broker_view_rejects_model_event_without_durable_supervisor_acceptance(self):
+        from scripts.agent_contract import compile_request
+        from scripts.chamber_forum import MAIN_CHAMBER
+        self.broker.forum._event("fixture-a",MAIN_CHAMBER,"candidate",{"id":"foreign","answer":"unaccepted"})
+        request=request_for("A1")
+        request["broker_view"]=self.broker.snapshot_view(self.broker.coordinator_key,"fixture-a")
+        dispatch,prompt=compile_request(request,PROJECT)
+        called=[]
+        self.supervisor.adapter_factory=lambda route: called.append(route)
+        with self.assertRaisesRegex(ValueError,"durable supervisor acceptance"):
+            self.supervisor.prepare(dispatch,prompt.decode("utf-8"),attempt_id="foreign-view-event")
+        self.assertEqual(called,[])
+
+    def test_same_phase_view_change_after_generation_retains_validated_output_only(self):
+        from scripts.agent_contract import prepare_bundle
+        request=request_for("A1")
+        request["broker_view"]=self.broker.snapshot_view(self.broker.coordinator_key,"fixture-a")
+        dispatch,prompt=prepare_bundle(request,PROJECT,self.root/"view-race-bundle")
+        def add_notice():
+            self.broker.coordinator_call(self.broker.coordinator_key,"same-phase-notice","post",
+                                         channel="MAIN_Chamber",kind="notice",body="Synthetic same-phase notice.")
+        adapter=RecordingAdapter(dispatch["route"],callback=add_notice)
+        self.supervisor.adapter_factory=lambda route: adapter
+        with self.assertRaisesRegex(ValueError,"stale or differs"):
+            self.supervisor.execute(dispatch,prompt.decode("utf-8"),attempt_id="same-phase-view-race")
+        row=self.supervisor._record("same-phase-view-race")
+        self.assertEqual(row["state"],"validated")
+        self.assertEqual(row["params"]["body"],"Synthetic output.")
+        self.assertEqual([event["kind"] for event in self.broker.forum.events], ["question","notice"])
+
     def test_bundle_loader_revalidates_wp1_prompt_and_source_snapshot(self):
         dispatch, prompt = bundle_for("A1", self.root / "bundle-load")
         loaded_dispatch, loaded_prompt = Supervisor.load_dispatch(self.root / "bundle-load", PROJECT)

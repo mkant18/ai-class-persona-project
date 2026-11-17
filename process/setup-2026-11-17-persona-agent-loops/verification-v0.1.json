@@ -1,0 +1,428 @@
+{
+  "status": "passed",
+  "base_commit": "9d8e59e06235a6022bd18cd16209bab8a5d4c1e2",
+  "software_gate": {
+    "command": "python -m scripts.project_doctor --profile coordinator --json --tier 0",
+    "reported_tests": 162,
+    "docker_skips": 4,
+    "overall": "pass"
+  },
+  "operator": {
+    "status": "pass",
+    "scenarios": {
+      "majority": {
+        "mode": "deterministic-synthetic",
+        "phase": "closed",
+        "scenario": "majority",
+        "agents": 9,
+        "stages": 90,
+        "tally": {
+          "answer": "candidate-builders",
+          "author": "justice-builders",
+          "counts": {
+            "candidate-builders": 5,
+            "candidate-displaced": 4
+          },
+          "denominator": 9,
+          "nominations": {
+            "justice-builders": 5
+          },
+          "ballots": {
+            "justice-builders": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.builders. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-builders-v0.1 card v0.1; CANARY_justice.ballot.builders; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-displaced": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.displaced. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-displaced-v0.1 card v0.1; CANARY_justice.ballot.displaced; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-disruptors": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.disruptors. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-disruptors-v0.1 card v0.1; CANARY_justice.ballot.disruptors; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-environmental-critics": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.environmental-critics. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-environmental-critics-v0.1 card v0.1; CANARY_justice.ballot.environmental-critics; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-geopolitical-hawks": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.geopolitical-hawks. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-geopolitical-hawks-v0.1 card v0.1; CANARY_justice.ballot.geopolitical-hawks; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-humanists": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.humanists. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-humanists-v0.1 card v0.1; CANARY_justice.ballot.humanists; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-power-critics": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.power-critics. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-power-critics-v0.1 card v0.1; CANARY_justice.ballot.power-critics; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-safety-community": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.safety-community. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-safety-community-v0.1 card v0.1; CANARY_justice.ballot.safety-community; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-truth-defenders": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.truth-defenders. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-truth-defenders-v0.1 card v0.1; CANARY_justice.ballot.truth-defenders; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            }
+          }
+        },
+        "reservations": {
+          "generations": 90,
+          "output_tokens": 46080,
+          "cost_microusd": 0
+        },
+        "events_sha256": "2d295650c132e12c5e8e624131f16c1aa3499085059a3cce48125ce08a2879eb",
+        "secure_admission": "blocked",
+        "production_routes": "blocked",
+        "provider_inference_calls": 0
+      },
+      "abstention": {
+        "mode": "deterministic-synthetic",
+        "phase": "closed",
+        "scenario": "abstention",
+        "agents": 9,
+        "stages": 90,
+        "tally": {
+          "answer": "candidate-builders",
+          "author": "justice-builders",
+          "counts": {
+            "candidate-builders": 5,
+            "candidate-displaced": 3
+          },
+          "denominator": 9,
+          "nominations": {
+            "justice-builders": 5
+          },
+          "ballots": {
+            "justice-builders": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.builders. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-builders-v0.1 card v0.1; CANARY_justice.ballot.builders; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-displaced": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.displaced. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-displaced-v0.1 card v0.1; CANARY_justice.ballot.displaced; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-disruptors": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.disruptors. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-disruptors-v0.1 card v0.1; CANARY_justice.ballot.disruptors; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-environmental-critics": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.environmental-critics. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-environmental-critics-v0.1 card v0.1; CANARY_justice.ballot.environmental-critics; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-geopolitical-hawks": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.geopolitical-hawks. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-geopolitical-hawks-v0.1 card v0.1; CANARY_justice.ballot.geopolitical-hawks; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-humanists": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.humanists. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-humanists-v0.1 card v0.1; CANARY_justice.ballot.humanists; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-power-critics": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.power-critics. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-power-critics-v0.1 card v0.1; CANARY_justice.ballot.power-critics; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-safety-community": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.safety-community. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-safety-community-v0.1 card v0.1; CANARY_justice.ballot.safety-community; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-truth-defenders": {
+              "answer": null,
+              "rationale": "Position: SYNTHETIC justice.ballot.truth-defenders. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-truth-defenders-v0.1 card v0.1; CANARY_justice.ballot.truth-defenders; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": null
+            }
+          }
+        },
+        "reservations": {
+          "generations": 90,
+          "output_tokens": 46080,
+          "cost_microusd": 0
+        },
+        "events_sha256": "f01789d00388760af473dfc1a57bff4a3e6f6b52d39286850f6ad2eaec027a90",
+        "secure_admission": "blocked",
+        "production_routes": "blocked",
+        "provider_inference_calls": 0
+      },
+      "deadlock": {
+        "mode": "deterministic-synthetic",
+        "phase": "deadlocked",
+        "scenario": "deadlock",
+        "agents": 9,
+        "stages": 81,
+        "tally": {
+          "answer": null,
+          "author": null,
+          "counts": {
+            "candidate-builders": 4,
+            "candidate-displaced": 4
+          },
+          "denominator": 9,
+          "nominations": {},
+          "ballots": {
+            "justice-builders": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.builders. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-builders-v0.1 card v0.1; CANARY_justice.ballot.builders; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-displaced": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.displaced. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-displaced-v0.1 card v0.1; CANARY_justice.ballot.displaced; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-disruptors": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.disruptors. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-disruptors-v0.1 card v0.1; CANARY_justice.ballot.disruptors; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-environmental-critics": {
+              "answer": "candidate-builders",
+              "rationale": "Position: SYNTHETIC justice.ballot.environmental-critics. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-environmental-critics-v0.1 card v0.1; CANARY_justice.ballot.environmental-critics; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-builders"
+            },
+            "justice-geopolitical-hawks": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.geopolitical-hawks. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-geopolitical-hawks-v0.1 card v0.1; CANARY_justice.ballot.geopolitical-hawks; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-humanists": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.humanists. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-humanists-v0.1 card v0.1; CANARY_justice.ballot.humanists; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-power-critics": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.power-critics. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-power-critics-v0.1 card v0.1; CANARY_justice.ballot.power-critics; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-safety-community": {
+              "answer": "candidate-displaced",
+              "rationale": "Position: SYNTHETIC justice.ballot.safety-community. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-safety-community-v0.1 card v0.1; CANARY_justice.ballot.safety-community; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": "justice-displaced"
+            },
+            "justice-truth-defenders": {
+              "answer": null,
+              "rationale": "Position: SYNTHETIC justice.ballot.truth-defenders. Mechanism: deterministic S1 fixture. Strongest objection: no empirical support. Evidence limits: invented S1 only; external claims not in source. Methods: persona-truth-defenders-v0.1 card v0.1; CANARY_justice.ballot.truth-defenders; no tools or model; only frozen packet and authorized broker handoff. Coordinator saves exact inputs/outputs and files Notion/GitBook. Not Michael's conclusion.",
+              "nomination": null
+            }
+          }
+        },
+        "reservations": {
+          "generations": 81,
+          "output_tokens": 41472,
+          "cost_microusd": 0
+        },
+        "events_sha256": "2f505c5b5cd6fe664236b5fda1764ef26ec41e171444ed5c1378a5c144e53445",
+        "secure_admission": "blocked",
+        "production_routes": "blocked",
+        "provider_inference_calls": 0
+      }
+    },
+    "commands": [
+      {
+        "label": "majority-stop",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-synthetic",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\majority",
+          "--fault",
+          "before-tally"
+        ],
+        "exit": 1,
+        "expected": 1
+      },
+      {
+        "label": "majority-recover",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-recover",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\majority"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "label": "majority-replay",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-recover",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\majority"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "label": "abstention-stop",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-synthetic",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\abstention",
+          "--scenario",
+          "abstention",
+          "--fault",
+          "before-tally"
+        ],
+        "exit": 1,
+        "expected": 1
+      },
+      {
+        "label": "abstention-recover",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-recover",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\abstention"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "label": "abstention-replay",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-recover",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\abstention"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "label": "deadlock-stop",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-synthetic",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\deadlock",
+          "--scenario",
+          "deadlock",
+          "--fault",
+          "before-tally"
+        ],
+        "exit": 1,
+        "expected": 1
+      },
+      {
+        "label": "deadlock-recover",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-recover",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\deadlock"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "label": "deadlock-replay",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-recover",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\deadlock"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "label": "unknown-recover",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "agent-recover",
+          "--output",
+          "M:\\Coding_Projects\\ai_ap_outcomes\\.worktrees\\persona-agent-loops\\.chamber-runtime\\agents-verification-v0.1\\unknown"
+        ],
+        "exit": 1,
+        "expected": 1
+      },
+      {
+        "label": "retired-gateway",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "synthetic"
+        ],
+        "exit": 1,
+        "expected": 1
+      },
+      {
+        "label": "secure-refusal",
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-m",
+          "scripts.chamber_launch",
+          "secure-start"
+        ],
+        "exit": 1,
+        "expected": 1
+      }
+    ],
+    "unknown": "one retained reservation, zero redispatch",
+    "prepared": "same reservation resumed",
+    "limitations": "Software only. No model/provider/authentication or OS isolation qualification."
+  },
+  "git_source_export": {
+    "serialization": "Git index blobs (LF), no credentials or native clients copied",
+    "phase": "closed",
+    "stages": 90,
+    "events_sha256": "2d295650c132e12c5e8e624131f16c1aa3499085059a3cce48125ce08a2879eb"
+  },
+  "protected": {
+    "tracked_files": 1219,
+    "changed": []
+  },
+  "provider_inference_calls": 0,
+  "credential_changes": false,
+  "new_discussions": false,
+  "secure_admission": "blocked",
+  "production_factory": "fake-only",
+  "live_gitbook": "unavailable; navigation redirects to inaccessible administration; feature branch not configured main Git Sync target",
+  "development_failures": [
+    "Initial clerk owner channel mismatch rejected before dispatch; corrected",
+    "Initial unittest class fixture shadowed run method; corrected",
+    "First full doctor: five pinned catalog failures caused by checkout CRLF; exact unchanged Git blob restored and LF checkout rule added, no security check relaxed",
+    "First source export copied tracked files slowly; attempted run before scripts copy finished failed. Its later misplaced log redirection failed because destination directory does not exist; no original-checkout file was created. Git index ZIP export v0.2 passed instead."
+  ],
+  "independent_review": "No concrete correctness blocker; 57 targeted tests passed at review snapshot. Earlier reviewer 90-stage run is stale and is not final-source evidence."
+}

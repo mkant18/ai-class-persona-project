@@ -1,0 +1,7 @@
+{
+  "path": "process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json",
+  "reason": "Git autocrlf checkout changed pinned historical catalog bytes; restore exact unchanged Git blob and pin LF checkout. No pin/gateway security check weakened.",
+  "worktree_before_sha256": "0e9f67a7816746747f568cf01f33bd2278f744c613d2e0e63a66c126ff9eb1de",
+  "restored_git_blob_sha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+  "tracked_content_changed": false
+}

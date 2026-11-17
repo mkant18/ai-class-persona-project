@@ -233,9 +233,16 @@ class FakeAdapter(_Adapter):
 
     provider = "synthetic"
 
+    def __init__(self, route, *, completion=None):
+        super().__init__(route)
+        if self.route["adapter"] != "fake":
+            raise GatewayError("deterministic adapter requires fake route")
+        self.completion = completion
+
     def complete(self, prompt):
         self._prompt(prompt)
-        text = json.dumps({"body": f"SYNTHETIC[{self.route['route_id']}]"}, separators=(",", ":"))
+        text = (self.completion if self.completion is not None else
+                json.dumps({"body": f"SYNTHETIC[{self.route['route_id']}]"}, separators=(",", ":")))
         if len(text.encode("utf-8")) > self.limits["output_bytes"]:
             raise GatewayError("completion exceeds route output byte limit")
         return text, self._receipt(usage={"output_tokens": 0, "cost_microusd": 0})

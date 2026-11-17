@@ -1,2 +1,13 @@
 output/pdf/ai-outcomes-planning-document-v0.1.pdf -text
 output/docx/ai-outcomes-planning-document-v0.2.docx -text
+agents/persona-*.json text eol=lf
+workflows/chamber-personas-v1.json text eol=lf
+scripts/agent_contract.py text eol=lf
+scripts/agent_supervisor.py text eol=lf
+scripts/chamber_agents.py text eol=lf
+scripts/chamber_launch.py text eol=lf
+scripts/chamber_runtime.py text eol=lf
+scripts/persona_agents.py text eol=lf
+scripts/provider_adapters.py text eol=lf
+process/setup-2026-11-17-persona-agent-loops/archive/*.zip -text
+process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json text eol=lf

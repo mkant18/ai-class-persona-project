@@ -29,7 +29,7 @@ MODEL_FIELDS = {
     "vote": {"answer", "nomination", "rationale"},
 }
 BROKER_OPERATIONS = set(MODEL_FIELDS)
-FORMAT_FAILURES = {"invalid-output-json", "output-fields-mismatch", "output-body-must-be-text", "output-byte-limit"}
+FORMAT_FAILURES = {"invalid-output-json", "output-fields-mismatch", "output-body-must-be-text", "output-byte-limit", "output-vote-fields-invalid"}
 
 
 def canonical_hash(value: Any) -> str:
@@ -114,7 +114,7 @@ def _validate_attempt(row):
         if row["state"] in {"validated", "broker-applied"}:
             output = load_json(row["completion"])
             operation = dispatch["operation"]
-            expected_params = {**operation["params"], "channel": operation["channel"], **output}
+            expected_params = {**operation["params"], **({"channel":operation["channel"]} if "channel" in operation else {}), **output}
             if (row["output_sha256"] != hashlib.sha256(row["completion"].encode("utf-8")).hexdigest()
                     or row["operation"] != operation["broker_operation"] or row["params"] != expected_params):
                 raise ValueError()
@@ -287,6 +287,58 @@ class Supervisor:
             if outcome is None or outcome.get("status") != "accepted" or outcome.get("value") != source.get("broker_result"):
                 raise ValueError("Handoff source broker acceptance is unavailable")
 
+    def _verify_broker_view(self, view: dict, dispatch: dict) -> None:
+        if view is None:
+            return
+        actor=dispatch["actor_id"]
+        if view != self.broker.snapshot_view(self.broker.coordinator_key, actor):
+            raise ValueError("Broker view is stale or differs from current actor authorization")
+        workflow=dispatch["definition_snapshot"]["workflow"]
+        current_stages={stage["id"]:stage for stage in workflow["stages"]}
+        agents=dispatch["definition_snapshot"]["agents"]
+        model_kinds={"initial","clerk-note","memorandum","argument","candidate","ballot","brief"}
+        for event in view["events"]:
+            if event.get("kind") not in model_kinds:
+                continue
+            matches=[]
+            for row in self._records.values():
+                if (row["state"] != "broker-applied" or row.get("session_actor") != event.get("actor")
+                        or (row.get("phase"),row.get("round")) != (event.get("phase"),event.get("round"))
+                        or row["dispatch"].get("workflow") != dispatch.get("workflow")):
+                    continue
+                op=row.get("operation"); params=row.get("params",{})
+                source_stage=current_stages.get(row["dispatch"].get("stage",{}).get("id"))
+                source_agent=agents.get(row["dispatch"].get("agent",{}).get("id"))
+                if (source_stage is None or source_agent is None
+                        or source_stage.get("actor") != event.get("actor")
+                        or source_stage.get("agent") != row["dispatch"].get("agent",{}).get("id")
+                        or row["dispatch"].get("stage",{}).get("sha256") != canonical_hash(source_stage)
+                        or row["dispatch"].get("agent",{}).get("definition_sha256") != canonical_hash(source_agent)
+                        or row["dispatch"].get("operation") != source_stage.get("operation")):
+                    continue
+                if event["kind"] in {"initial","clerk-note","memorandum","argument"}:
+                    match=(op=="post" and params.get("kind")==event["kind"]
+                           and params.get("body")==event.get("body") and params.get("channel")==event.get("channel"))
+                elif event["kind"]=="candidate":
+                    body=event.get("body",{})
+                    match=(op=="candidate" and params.get("answer_id")==body.get("id")
+                           and params.get("body")==body.get("answer"))
+                elif event["kind"]=="ballot":
+                    match=(op=="vote" and {k:params.get(k) for k in ("answer","nomination","rationale")}==event.get("body"))
+                else:
+                    body=event.get("body",{})
+                    match=(op=="brief" and params.get("kind")==body.get("kind")
+                           and params.get("body")==body.get("text"))
+                if match:
+                    outcome=self.broker.lookup_request(self.broker.coordinator_key,row["session_actor"],
+                                                       row["broker_request_id"],row["operation"],row["params"])
+                    expected_result=event["id"] if op=="post" else None
+                    if (outcome is not None and outcome.get("status")=="accepted"
+                            and outcome.get("value")==row.get("broker_result")==expected_result):
+                        matches.append(row)
+            if len(matches)!=1:
+                raise ValueError("Broker view contains a model event without one durable supervisor acceptance")
+
     def prepare(self, dispatch: dict, prompt: str, *, attempt_id: str | None = None) -> dict:
         with self._lock:
             self._require_healthy()
@@ -296,10 +348,13 @@ class Supervisor:
         self.validate_dispatch(dispatch)
         self._verify_handoffs(dispatch)
         operation = dispatch["operation"]
-        if operation["broker_operation"] != "post":
-            raise ValueError("Current offline workflow supports post stages only")
-        self.broker.preflight_post(self.broker.coordinator_key, dispatch["actor_id"],
-                                   operation["channel"], operation["params"]["kind"])
+        actor=dispatch["actor_id"]
+        preflight_params=dict(operation["params"])
+        if "channel" in operation: preflight_params["channel"]=operation["channel"]
+        self.broker.preflight_operation(self.broker.coordinator_key, actor,
+                                        operation["broker_operation"], preflight_params)
+        view=dispatch.get("broker_view")
+        self._verify_broker_view(view,dispatch)
         if not isinstance(prompt, str):
             raise ValueError("Exact prompt text required")
         encoded = prompt.encode("utf-8")
@@ -347,9 +402,43 @@ class Supervisor:
             frozen = copy.deepcopy(dispatch)
             return self._execute(frozen, prompt, attempt_id=attempt_id)
 
+    def resume_prepared(self, attempt_id: str, prompt: str) -> dict:
+        """Resume a durable reservation only when no provider dispatch began."""
+        with self._lock:
+            self._require_healthy()
+            row=self._record(attempt_id)
+            if row["state"] != "prepared":
+                raise ValueError("Only a prepared, undispatched attempt can resume")
+            dispatch=row["dispatch"]
+            self.validate_dispatch(dispatch)
+            self._verify_handoffs(dispatch)
+            actor=dispatch["actor_id"]
+            operation=dispatch["operation"]
+            preflight_params=dict(operation["params"])
+            if "channel" in operation: preflight_params["channel"]=operation["channel"]
+            self.broker.preflight_operation(self.broker.coordinator_key,actor,
+                                            operation["broker_operation"],preflight_params)
+            view=dispatch.get("broker_view")
+            self._verify_broker_view(view,dispatch)
+            if (not isinstance(prompt,str) or hashlib.sha256(prompt.encode("utf-8")).hexdigest()!=row["prompt_sha256"]
+                    or len(prompt.encode("utf-8")) > dispatch["limits"]["input_bytes"]):
+                raise ValueError("Exact reserved prompt required")
+            if self.clock() >= row["deadline"]:
+                return self._transition(row,"failed",failure="deadline-before-dispatch")
+            return self._dispatch_prepared(row,prompt)
+
     def _execute(self, dispatch: dict, prompt: str, *, attempt_id: str | None = None) -> dict:
         row = self.prepare(dispatch, prompt, attempt_id=attempt_id)
+        return self._dispatch_prepared(row,prompt)
+
+    def _dispatch_prepared(self,row:dict,prompt:str)->dict:
+        dispatch=row["dispatch"]
         try:
+            view=dispatch.get("broker_view")
+            try:
+                self._verify_broker_view(view,dispatch)
+            except ValueError:
+                return self._transition(row,"failed",failure="broker-view-invalid-before-dispatch")
             if self.clock() >= row["deadline"]:
                 return self._transition(row, "failed", failure="deadline-before-dispatch")
             row = self._transition(row, "dispatched", dispatched_at=self.clock())
@@ -419,11 +508,15 @@ class Supervisor:
             return self._transition(row, "failed", failure="invalid-output-json")
         operation = dispatch["operation"]
         op = operation["broker_operation"]
-        fields = MODEL_FIELDS[op]
+        fields = set(dispatch["agent"]["output_contract"]["exact_keys"])
         if not isinstance(output, dict) or set(output) != fields:
             return self._transition(row, "failed", failure="output-fields-mismatch")
-        if fields == {"body"} and not isinstance(output["body"], str):
+        if "body" in fields and not isinstance(output["body"], str):
             return self._transition(row, "failed", failure="output-body-must-be-text")
+        if op == "vote" and (output["answer"] is not None and not isinstance(output["answer"],str)
+                              or output["nomination"] is not None and not isinstance(output["nomination"],str)
+                              or not isinstance(output["rationale"],str)):
+            return self._transition(row, "failed", failure="output-vote-fields-invalid")
         params = dict(operation["params"])
         if "channel" in operation:
             params.setdefault("channel", operation["channel"])
@@ -468,6 +561,7 @@ class Supervisor:
         if prior is None:
             if (self.broker.forum.phase, self.broker.forum.round) != (row["phase"], row["round"]):
                 raise RuntimeError("Broker phase changed after stage preparation; refusing stale application")
+            self._verify_broker_view(dispatch.get("broker_view"), dispatch)
             token = self.broker.issue_session(self.broker.coordinator_key, dispatch["actor_id"])
             try:
                 result = self.broker.call(token, row["broker_request_id"], row["operation"], **row["params"])

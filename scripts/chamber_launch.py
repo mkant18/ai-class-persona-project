@@ -93,7 +93,7 @@ def parse_output(text, kind, *, allow_abstention=False):
 
 
 class SyntheticRun:
-    """Trusted supervisor: worker identity captured at launch, never from its text."""
+    """Historical three-actor harness retained for replay/tests, outside current CLI."""
 
     def __init__(self, output, image, gateway, *, session=None, max_generations=30, seconds=1200, checkpoint=None):
         self.path, self.image, self.gateway = Path(output), image, gateway
@@ -320,7 +320,8 @@ class SyntheticRun:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', nargs='?', default='start', choices=['start', 'doctor', 'build', 'oauth-check', 'verify-gateway', 'verify-isolation',
-                                          'synthetic', 'synthetic-branch', 'secure-start', 'stop', 'recover'])
+                                          'synthetic', 'synthetic-branch', 'agent-synthetic', 'agent-recover',
+                                          'secure-start', 'stop', 'recover'])
     parser.add_argument('--image', help='Immutable sha256 worker image from build')
     parser.add_argument('--output', help='Fresh evidence directory, never overwritten')
     parser.add_argument('--pi-package', type=Path, default=None, help='Trusted operator installed Pi SDK path')
@@ -328,15 +329,33 @@ def main():
     parser.add_argument('--model', choices=PI_MODELS, help='Explicit Pi model; omission prompts when Pi is chosen')
     parser.add_argument('--checkpoint', type=Path, help='Exact synthetic pre-ballot checkpoint for a new supplementary attempt')
     parser.add_argument('--scenario', choices=['abstention', 'deadlock'], help='Supplementary synthetic branch')
+    parser.add_argument('--routes', type=Path, help='Complete per-agent/stage route JSON for agent-synthetic (fake only)')
+    parser.add_argument('--fault', choices=['after-initial', 'after-argument-1', 'after-argument-2',
+                        'after-argument-3', 'before-tally', 'after-winning'],
+                        help='Deterministic coordinator stop; agent-recover resumes without duplicate effects')
     args = parser.parse_args()
     if args.pi_package is None:
         args.pi_package = default_pi_package()
     try:
+        if args.command in {'synthetic', 'synthetic-branch'}:
+            raise RuntimeError('Legacy direct-gateway synthetic route retired. Use agent-synthetic for the complete registry-driven offline chamber. Live routes remain unqualified.')
         selection = None
-        if args.command in {'start', 'doctor', 'oauth-check', 'verify-gateway', 'synthetic', 'synthetic-branch'}:
+        if args.command in {'start', 'doctor', 'oauth-check', 'verify-gateway'}:
             selection = select_session(args.provider, args.model)
         gateway = lambda: session_gateway(selection, args.pi_package)
-        if args.command == 'start':
+        if args.command in {'agent-synthetic', 'agent-recover'}:
+            from scripts.chamber_agents import run_chamber_agents
+            from scripts.agent_contract import load_json
+            if not args.output:
+                parser.error('--output required')
+            if args.provider or args.model or args.image or args.checkpoint:
+                parser.error('agent commands accept frozen per-stage routes, without legacy provider/image/checkpoint flags')
+            if args.command == 'agent-recover' and (args.routes or args.scenario or args.fault):
+                parser.error('agent-recover uses only its frozen output manifest')
+            result = run_chamber_agents(args.output, resume=args.command == 'agent-recover',
+                        scenario=args.scenario or 'majority', fault=args.fault,
+                        routes=load_json(args.routes.read_text(encoding='utf-8')) if args.routes else None)
+        elif args.command == 'start':
             result = {'session': selection, 'oauth': gateway().check(),
                       'status': 'selected; synthetic and security admission still required',
                       'fallback': False, 'real_case': 'deferred'}
@@ -350,16 +369,6 @@ def main():
                       'real_case': 'deferred; no task or writer/exposure decisions supplied'}
         elif args.command == 'oauth-check':
             result = gateway().check()
-        elif args.command == 'synthetic-branch':
-            if not all((args.image, args.output, args.checkpoint, args.scenario)):
-                parser.error('--image, --output, --checkpoint and --scenario required')
-            run = SyntheticRun(args.output, args.image, gateway(), session=selection, max_generations=6,
-                               seconds=360, checkpoint=args.checkpoint)
-            try:
-                save(run.path / 'isolation.json', verify_isolation(args.image, output=run.path / 'containment'))
-                result = run.supplementary(args.scenario)
-            finally:
-                run.broker.close()
         elif args.command == 'verify-gateway':
             if not args.output:
                 parser.error('--output fresh evidence directory required')
@@ -381,26 +390,11 @@ def main():
             except GatewayError:
                 save(target / 'failure.json', {'status': 'blocked', 'reason': 'OAuth generation failed; no fallback'})
                 raise
-        elif args.command in {'verify-isolation', 'synthetic'}:
+        elif args.command == 'verify-isolation':
             if not args.image or not args.output:
                 parser.error('--image and --output required')
-            if args.command == 'verify-isolation':
-                result = verify_isolation(args.image, output=args.output)
-                save(Path(args.output) / 'isolation.json', result)
-            else:
-                # Never start model workers if actual containment probes fail.
-                run = SyntheticRun(args.output, args.image, gateway(), session=selection)
-                try:
-                    containment = verify_isolation(args.image, output=run.path / 'containment')
-                    save(run.path / 'isolation.json', containment)
-                    result = run.run()
-                    for scenario in ('abstention', 'deadlock'):
-                        branch = SyntheticRun(run.path / scenario, args.image, gateway(), session=selection,
-                                              max_generations=8, seconds=360,
-                                              checkpoint=run.path / 'pre-ballot-checkpoint')
-                        branch.supplementary(scenario)
-                finally:
-                    run.broker.close()
+            result = verify_isolation(args.image, output=args.output)
+            save(Path(args.output) / 'isolation.json', result)
         elif args.command == 'secure-start':
             raise RuntimeError('Secure admission blocked: isolated end-to-end and gateway evidence not yet admitted; real task and writer/exposure prerequisites deferred')
         elif args.command == 'stop':
