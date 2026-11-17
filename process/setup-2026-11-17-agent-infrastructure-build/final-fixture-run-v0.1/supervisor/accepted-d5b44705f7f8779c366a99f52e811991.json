@@ -1,0 +1,16 @@
+{
+  "attempt_id": "d5b44705f7f8779c366a99f52e811991",
+  "dispatch_sha256": "80abaac4a358e2c4dbeefaf72c89e774462909865fb67519fef1884385ae6fc5",
+  "operation": "post",
+  "operation_id": "a8960b8c1a81476d50237cd85bfa2aee2f57bb888075791b0efceaaacc13342b",
+  "output": "{\"body\":\"SYNTHETIC[fake-clerk]\"}",
+  "output_sha256": "7c4beb2b0ccd6af9264aa3a235f3d57d3306207b5c64660ac3dd2b47d1d3132e",
+  "params": {
+    "body": "SYNTHETIC[fake-clerk]",
+    "channel": "fixture-a",
+    "kind": "clerk-note"
+  },
+  "prompt_sha256": "377e97eaf420b2f3a404ce6265eccbb751c6d4fbd2edbd02cec80bb7391d3f68",
+  "result": 3,
+  "route_sha256": "1b07cdf5610c92927b55bb074fcb45d9d9a72a96e1ce4ad456fb8af4d7830373"
+}

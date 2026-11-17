@@ -2,6 +2,7 @@
 
 * [Workflow](README.md)
 * [Coordinator guide (tool-agnostic entry)](coordinator-guide.md)
+* [Current agent infrastructure and qualification](agent-infrastructure.md)
 * [Chamber artifact schemas](chamber-artifacts.md)
 * [Platform Kanban](orchestration/kanban.md)
 * [AI Outcomes research brief](project-brief.md)

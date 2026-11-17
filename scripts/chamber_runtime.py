@@ -1,6 +1,7 @@
 """Durable, local protocol broker. This is not a secure worker sandbox."""
 
 import hashlib
+import copy
 import json
 import os
 import re
@@ -274,6 +275,46 @@ class BrokerRuntime:
             self._deny("invalid coordinator authority")
             raise PermissionError("Coordinator authority required")
         return self._invoke("coordinator", request_id, operation, params)
+
+    def lookup_request(self, admin_key, actor, request_id, operation, params):
+        """Coordinator-only exact outcome lookup, including after phase advance.
+
+        No operation is applied and no worker session is restored. Used to repair
+        supervisor acceptance artifacts after broker success without generating
+        or posting again. The exact payload must match the durable request.
+        """
+        if not isinstance(admin_key, str) or not secrets.compare_digest(admin_key, self._admin):
+            raise PermissionError("Coordinator authority required")
+        if (not isinstance(actor, str) or actor not in self.forum.credentials
+                or not isinstance(request_id, str) or not 1 <= len(request_id) <= 128
+                or not isinstance(operation, str) or operation not in OPERATIONS
+                or not isinstance(params, dict)):
+            raise ValueError("Invalid exact request lookup")
+        fingerprint = hashlib.sha256(json.dumps([operation, params], sort_keys=True,
+                                                ensure_ascii=False).encode()).hexdigest()
+        with self.lock:
+            self._require_healthy()
+            prior = self._requests.get((actor, request_id))
+            if prior is None:
+                return None
+            if prior[0] != fingerprint:
+                raise ValueError("Request ID reused with different payload")
+            return json.loads(json.dumps(prior[1]))
+
+    def preflight_post(self, admin_key, actor, channel, kind):
+        """Check the existing Forum policy on an inert copy before generation.
+
+        No session, journal intent, body or event is created in the actual case.
+        The real submission is still checked again when applied.
+        """
+        if not isinstance(admin_key, str) or not secrets.compare_digest(admin_key, self._admin):
+            raise PermissionError("Coordinator authority required")
+        with self.lock:
+            self._require_healthy()
+            if not isinstance(actor, str) or actor not in self.forum.credentials:
+                raise ValueError("Unknown worker")
+            preview = copy.deepcopy(self.forum)
+            preview.post(preview.credentials[actor], channel, kind, "SYNTHETIC_PREFLIGHT_ONLY")
 
     def export(self, admin_key, directory):
         if not isinstance(admin_key, str) or not secrets.compare_digest(admin_key, self._admin):

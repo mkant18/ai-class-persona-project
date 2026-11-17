@@ -12,6 +12,8 @@ Version 1.0.0, 19 October 2026. Machine-readable contracts live in [`schemas/`](
 
 Current `schema_version` for all three: **1.0.0** (`scripts/chamber_schema.SCHEMA_VERSION`).
 
+New offline agent-stage bundles and supervisor journals are separate versioned contracts described in [agent infrastructure](agent-infrastructure.md). `agent-qualification.schema.json` version **1.0.0** applies only to the new diagnostic receipt, validated at write time. It requires separate relay/gateway/provider evidence and `secure_admission: blocked`; it cannot migrate old receipts or authorize execution. Historical chamber schemas/archives remain unchanged.
+
 ## Versioning policy
 
 - Bump **patch** (1.0.x) for optional fields and tighter checks on new emits.

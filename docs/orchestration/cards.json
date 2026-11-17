@@ -1,15 +1,22 @@
 {
   "project": "tool-agnostic-chamber-platform",
-  "updated": "2026-10-19",
+  "updated": "2026-11-17",
   "source_plan": "writing/tool-agnostic-work-plan-v0.1.md",
-  "columns": ["backlog", "ready", "in_progress", "review", "done", "blocked"],
+  "columns": [
+    "backlog",
+    "ready",
+    "in_progress",
+    "review",
+    "done",
+    "blocked"
+  ],
   "cards": [
     {
       "id": "TAP-ROADMAP",
       "title": "Tool-agnostic chamber platform (7-stage roadmap)",
       "column": "in_progress",
       "stage": 0,
-      "summary": "Portable coordinator entry, neutral artifacts, manual transport, adapters, isolation, secure admission, filing, compatibility matrix.",
+      "summary": "Current sequence: offline contracts, durable supervisor, per-stage routing, candidate providers, separate boundary qualification, evidence-bound secure admission. Earlier seven-stage ordering retained as history.",
       "depends_on": [],
       "doc": "writing/tool-agnostic-work-plan-v0.1.md"
     },
@@ -19,7 +26,9 @@
       "column": "done",
       "stage": 1,
       "summary": "Coordinator hub, JSON schemas, project_doctor profiles, manifest retrofit, process record.",
-      "depends_on": ["TAP-ROADMAP"],
+      "depends_on": [
+        "TAP-ROADMAP"
+      ],
       "doc": "docs/coordinator-guide.md",
       "gate": "Code only: tier 0 passes without a Codex install, and the schema/doctor contract tests pass. Publication remains TAP-S1-FILING.",
       "evidence": "process/setup-2026-10-19-tool-agnostic-stage1.md",
@@ -30,7 +39,9 @@
       "title": "S1: schemas + chamber_schema validator + tests",
       "column": "done",
       "stage": 1,
-      "depends_on": ["TAP-S1"],
+      "depends_on": [
+        "TAP-S1"
+      ],
       "doc": "schemas/"
     },
     {
@@ -38,38 +49,51 @@
       "title": "S1: coordinator-guide and de-Codex coordinator prompts",
       "column": "done",
       "stage": 1,
-      "depends_on": ["TAP-S1"]
+      "depends_on": [
+        "TAP-S1"
+      ]
     },
     {
       "id": "TAP-S1-DOCTOR",
       "title": "S1: project_doctor coordinator profile + write-report",
       "column": "done",
       "stage": 1,
-      "depends_on": ["TAP-S1-SCHEMAS"]
+      "depends_on": [
+        "TAP-S1-SCHEMAS"
+      ]
     },
     {
       "id": "TAP-S1-MANIFEST",
       "title": "S1: schema-valid manifests (synthetic + chamber01 self-test)",
       "column": "done",
       "stage": 1,
-      "depends_on": ["TAP-S1-SCHEMAS"]
+      "depends_on": [
+        "TAP-S1-SCHEMAS"
+      ]
     },
     {
       "id": "TAP-S1-FILING",
       "title": "S1: process record + filing receipts",
       "column": "review",
       "stage": 1,
-      "depends_on": ["TAP-S1-DOCTOR", "TAP-S1-MANIFEST", "TAP-S1-DOCS"],
+      "depends_on": [
+        "TAP-S1-DOCTOR",
+        "TAP-S1-MANIFEST",
+        "TAP-S1-DOCS"
+      ],
       "note": "origin/main contains 6af79a5. Stays in review until Notion read-back is confirmed. Live GitBook rendered the record body at 2026-10-19 12:31 EDT; Notion is still pending."
     },
     {
       "id": "TAP-S2",
       "title": "Stage 2 — Manual reference transport",
-      "column": "ready",
+      "column": "backlog",
       "stage": 2,
       "summary": "export-stage / import-stage with validation; Python+Git only synthetic path.",
-      "depends_on": ["TAP-S1"],
-      "gate": "No secure claim from manual transport alone."
+      "depends_on": [
+        "TAP-S1"
+      ],
+      "gate": "No secure claim from manual transport alone.",
+      "note": "Optional legacy manual transport; current ranked plan reuses broker and frozen offline bundles instead of requiring a second transport framework."
     },
     {
       "id": "TAP-S3",
@@ -77,8 +101,12 @@
       "column": "backlog",
       "stage": 3,
       "summary": "TextInvocation; Codex/Pi through one interface; attempt IDs.",
-      "depends_on": ["TAP-S2"],
-      "gate": "Two backends pass same synthetic transport contract."
+      "depends_on": [
+        "AIP-WP1",
+        "AIP-WP2"
+      ],
+      "gate": "Two backends pass same synthetic transport contract.",
+      "note": "Current candidate adapter/fake supervisor work tracked by AIP-WP3-4; two live-qualified backends remain unproven."
     },
     {
       "id": "TAP-S4",
@@ -86,7 +114,9 @@
       "column": "backlog",
       "stage": 4,
       "summary": "Secure runner bound to broker sessions; adversarial probes.",
-      "depends_on": ["TAP-S3"],
+      "depends_on": [
+        "TAP-S3"
+      ],
       "doc": "docs/chamber-runtime.md"
     },
     {
@@ -95,7 +125,9 @@
       "column": "blocked",
       "stage": 5,
       "summary": "Replace fail-closed gate only with enforcement evidence; Michael opts in for real cases.",
-      "depends_on": ["TAP-S4"],
+      "depends_on": [
+        "TAP-S4"
+      ],
       "blocker": "secure_admission"
     },
     {
@@ -104,7 +136,9 @@
       "column": "ready",
       "stage": 6,
       "summary": "Evidence contract; filing bundle; Notion/Git without Codex heartbeat.",
-      "depends_on": ["TAP-S1"]
+      "depends_on": [
+        "TAP-S1"
+      ]
     },
     {
       "id": "TAP-S7",
@@ -112,7 +146,81 @@
       "column": "backlog",
       "stage": 7,
       "summary": "support-matrix.md; clean-checkout reproduction; per-backend receipts.",
-      "depends_on": ["TAP-S3", "TAP-S5", "TAP-S6"]
+      "depends_on": [
+        "TAP-S3",
+        "TAP-S5",
+        "TAP-S6"
+      ]
+    },
+    {
+      "id": "AIP-WP0",
+      "title": "Software-only preflight",
+      "column": "done",
+      "depends_on": [],
+      "gate": "Tier0 passes without Docker/auth, tier1 selects real container tests; selected-route auth only at tier2.",
+      "doc": "docs/agent-infrastructure.md",
+      "evidence": "process/setup-2026-11-17-agent-infrastructure-build.md",
+      "note": "Offline code gate only; current exact verification and separate destination receipts in implementation record. No live route or secure admission."
+    },
+    {
+      "id": "AIP-WP1",
+      "title": "Frozen offline stage contracts",
+      "column": "done",
+      "depends_on": [
+        "AIP-WP0"
+      ],
+      "gate": "Actual A1/B1/A2 CLI; authorized handoff only, route-independent authority, immutable exact artifacts.",
+      "doc": "docs/agent-infrastructure.md",
+      "evidence": "process/setup-2026-11-17-agent-infrastructure-build.md",
+      "note": "Offline code gate only; current exact verification and separate destination receipts in implementation record. No live route or secure admission."
+    },
+    {
+      "id": "AIP-WP2",
+      "title": "Durable provider-attempt supervisor",
+      "column": "done",
+      "depends_on": [
+        "AIP-WP1"
+      ],
+      "gate": "Crash/unknown outcome and exact broker acceptance recovery; no repeat inference; persisted reservations.",
+      "doc": "docs/agent-infrastructure.md",
+      "evidence": "process/setup-2026-11-17-agent-infrastructure-build.md",
+      "note": "Offline code gate only; current exact verification and separate destination receipts in implementation record. No live route or secure admission."
+    },
+    {
+      "id": "AIP-WP3-4",
+      "title": "Stage routes and candidate adapters",
+      "column": "done",
+      "depends_on": [
+        "AIP-WP2"
+      ],
+      "gate": "Fake staged journey and injected OpenRouter/native adapter tests. Live execution remains unavailable.",
+      "doc": "docs/agent-infrastructure.md",
+      "evidence": "process/setup-2026-11-17-agent-infrastructure-build.md",
+      "note": "Offline code gate only; current exact verification and separate destination receipts in implementation record. No live route or secure admission."
+    },
+    {
+      "id": "AIP-WP5-6",
+      "title": "Independent gateway qualification and admission",
+      "column": "blocked",
+      "depends_on": [
+        "AIP-WP3-4"
+      ],
+      "gate": "Current OS/client/upstream denial receipts; changed policy invalidates evidence. Secure refusal unchanged until separate reviewed admission.",
+      "doc": "docs/agent-infrastructure.md",
+      "evidence": "process/setup-2026-11-17-agent-infrastructure-build.md"
+    },
+    {
+      "id": "AIP-WP7",
+      "title": "Current support matrix and operator entry",
+      "column": "review",
+      "depends_on": [
+        "AIP-WP1"
+      ],
+      "gate": "Single current offline path; qualification limits and independent filing statuses; second operator verification remains distinct.",
+      "doc": "docs/agent-infrastructure.md",
+      "evidence": "process/setup-2026-11-17-agent-infrastructure-build.md",
+      "note": "Current docs and fresh Luna source-export verification; authenticated clean-clone/native qualification remain separate, CLI Git auth unavailable."
     }
-  ]
+  ],
+  "current_plan": "process/setup-2026-11-17-agent-infrastructure-plan/plan-v0.1.md"
 }

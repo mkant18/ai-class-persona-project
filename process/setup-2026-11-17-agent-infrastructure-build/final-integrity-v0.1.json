@@ -1,0 +1,9 @@
+{
+  "final_export_source_matches": true,
+  "changed_after_operator_freeze": [],
+  "local_relative_links_missing": [],
+  "protected_diff_paths": [],
+  "tests_reported": 142,
+  "docker_skips": 4,
+  "scope": "Final source matches tested export; changed local links checked, archive README now exists; receipt deliberately separate metadata"
+}

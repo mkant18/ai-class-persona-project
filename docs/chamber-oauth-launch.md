@@ -1,5 +1,7 @@
 # OAuth chamber launch v0.2 — V1 Codex/ChatGPT and Pi
 
+Current status (2026-11-17): [agent infrastructure](agent-infrastructure.md) supersedes the current support/ordering recommendations below. This page retains the dated V1 observations. OpenRouter API and native Claude candidate code are separate from legacy Pi and are not live-qualified. Historical generation counts do not qualify the current host/client; no secure gate is opened.
+
 2026-10-15, America/New_York. [Operator launcher and startup selection](chamber-operator.md) now exist. Native Codex and Pi each completed actual OAuth synthetic main, abstention and deadlock runs. Secure admission remains blocked: native outgoing tool JSON has not been observed, and an implementation-bound admission integration has not replaced the existing refusal. MAIN_Chamber and the nine adopted v0.1 jurors remain unchanged. Michael's first substantive question is now [chamber01](../process/chamber01.md), completed as an explicitly non-secure simulation; separate writer exposures remain unresolved. [Exact implementation record](../process/setup-2026-10-15-secure-runtime.md).
 
 ## Recommended first implementation

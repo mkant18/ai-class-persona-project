@@ -1,0 +1,167 @@
+{
+  "fingerprint": {
+    "components": {
+      "files": {
+        "scripts/agent_contract.py": "d875fff616e243bf8ad7d05fddc0f60f8de074d6ceb4a69b07771a16e4830dc1",
+        "scripts/agent_qualification.py": "5438fc56916d3723b848bcf6c4226f4490e3278b3a77cfadeb725445f0e88fd6",
+        "scripts/agent_supervisor.py": "d31258475b11a5fb673e8f57b119ef6a76e453c76fdba5ac0729653d0545e73a",
+        "scripts/bootstrap_codex.py": "7125be2f27d041db0683dbc502340a798ec1baa199a6fed6e60b3ac518e80cbc",
+        "scripts/chamber_forum.py": "e40ccf790c7c37bef5eb8ca56b1a97a1589752d7d24239ce05b0a39f2df41905",
+        "scripts/chamber_gateway.py": "bbd3b1e750af550990f1796f807b5059498ad96098cda8e040b4e7f1c29e6cb7",
+        "scripts/chamber_isolation.py": "2ca878398a84af0c33be172fa4192f5d7ae2dc1052d4b8dab40e261e301d1a2c",
+        "scripts/chamber_launch.py": "6f2638362f923dc330a69c925bb127a9cf1d70f6c140e0e28926d9f18f0f0f44",
+        "scripts/chamber_runtime.py": "c2a592e74c50797e8d327ef26778e066603ebcd335e726ac8a8169bcb6c401fb",
+        "scripts/chamber_schema.py": "88cfc09c0e80dd02fe4faba7233a095a1208b2c7256068b6622da2655af9cdef",
+        "scripts/chamber_verify.py": "30e6d6a69e5b8419c9c48597a8111ea042f2adb22c2ee36ca7ef865d59b9ce23",
+        "scripts/chamber_worker.py": "9ed5ce029d867b48e771cabc203030aad3b5f9959a77612e78e5fe8fb0dbc241",
+        "scripts/new_process_record.py": "7441c27c859bd9c776c6640d0346f39fc3edd6ced7786fed50faec975a20e453",
+        "scripts/prepare_agent_stage.py": "4c8d40a392f12a8924fab2d8ea5920f4ece4460185c54bbea64ca7047191267a",
+        "scripts/project_config.py": "301b7d2792a7250fb317a975c884448f12b8b13f0d73795c503164482402c4a1",
+        "scripts/project_doctor.py": "fa174ae361af7f60bb2301a4edcbae3b7b0867125ecd1d063ea899e3e9a713a7",
+        "scripts/provider_adapters.py": "452b3a43177c30efe5a14e7ad3ac11c9d6bfeb461580bfa8f4bce6c52fa28b6c",
+        "schemas/agent-qualification.schema.json": "b017d4543cc98f7a9e15b761e84c59e07aac355087a1661bf35477fa6dcf971b",
+        "schemas/chamber-run-manifest.schema.json": "c02468efbcc29ce352fdf5a743d18b3afe1393d3157b979154c5c481c9b00a7f",
+        "schemas/chamber-stage-receipt.schema.json": "d051fc43990f97179a619eb91f936772bb27411004e0dd04f782fe84995ff6b4",
+        "schemas/coordinator-capability-report.schema.json": "e687831de10466623fc933eab1078059de79d50a1929ff052ade5870c0b8dc57",
+        "agents/synthetic-a1-v1.json": "2f6c245550244a9297b231716b95c94f4949e92d91e3fb93f3977c99ee7700eb",
+        "agents/synthetic-b1-v1.json": "045350351835ffa82e48573ba12ee944d47c80ba34446144ec72f2c9b6145cde",
+        "workflows/synthetic-two-stage-v1.json": "959720c05213a0c7112e9860794a2c77d419e1d85c506fc169cfa1c1ca7ee5bb",
+        "runtime/chamber-worker/Dockerfile": "dade17845d312839ba70488417b114bdf2767cb4a61a066990888a08dbc7b77f",
+        "runtime/chamber-worker/worker.py": "f536572b0dfc1f3a40f09669cd19a759c3476b2d6af825032046e9a9f8c44194",
+        "prompts/chamber-dispatch.md": "94a19f3a1f5b34e26792cf26cbfedd952633f01f1991e132e15c9062988327e4",
+        "prompts/coordinator-bootstrap.md": "7007fe75770b4c3cabbde3db93727a3a3ff54584a2a04b5bc65397b2f6f43c22",
+        "prompts/coordinator-claude.md": "52bfcb2b73951dfa981c50222cafe39b99ace07eea1c145914d81a9a7894dd2b",
+        "prompts/coordinator-codex.md": "78f4c275f63cb0ff5f9ad99329715fcd7cb77afa5aa58238af13bd7ba4ea2f61",
+        "prompts/coordinator.md": "f98e624feb88295186c680700c0c659aadcb72b2ba41272e30ccc806dfcc511e",
+        "prompts/gitbook-notion-import.md": "8b73ea00cd905a81366fbad50a55171e1ddd006dbd84549f02b03bf103e97eb6",
+        "prompts/missing-lenses-diagnostic-v0.1.md": "db69a0b6893c3fb0464371f87adbb2a271c2f2610bbe34e6ff1979cdc87021d2",
+        "prompts/missing-lenses-new-session-v0.1.md": "ef792129eb669eebea0da8eb1124ddfb0722184353f7c4a4bdfddfa19988601c",
+        "prompts/persona-dispatch.md": "5d9d49c478d0403f72eabd7e3ac4e38fb5c203d5f889e1f4836b9f02589db52b",
+        "prompts/persona-intake.md": "03259055bf7411beffcef136af1557987eceb099c706dd273f1735fe6c6218b2",
+        "prompts/README.md": "79157f3daac61449a1d085c5471e14c5cacd3d28a5ec43e04ee5ba5d7955d555",
+        "prompts/SUMMARY.md": "9ad16035d21600eda4ce8b2c87dcdc55ed1134fdb3499f31be6007a79fde16f7",
+        ".codex/agents/placeholder-a.toml": "9bed74ecaac30d067104a34411babe3c5a4e0075b574a184b8b00b8af7ee13cc",
+        ".codex/agents/placeholder-b.toml": "5599ca398e4746f1a56d8d941ee0f1b026dacd1cd47da321a250df3c82bcd577",
+        "AGENTS.md": "30c168a424c17b25f6becb0eb3102e5f1638146a7c2b4e18617b28579e504f10",
+        ".github/workflows/chamber-protocol.yml": "4602c0b1806add3b3290ddd34cb6a32d65d104b42a2f6d3279981a7b28b081ac",
+        "process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14"
+      },
+      "dependencies": {},
+      "image": null,
+      "policy": {},
+      "python": "3.14.0",
+      "platform": "Windows-11-10.0.26300-SP0"
+    },
+    "sha256": "db12fa73964fc51576f82c996952c770301676fe562ab1e463488a9342bab8b7"
+  },
+  "receipt": {
+    "schema_version": "1.0.0",
+    "kind": "agent-qualification",
+    "implementation_sha256": "db12fa73964fc51576f82c996952c770301676fe562ab1e463488a9342bab8b7",
+    "route_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "boundaries": {
+      "relay": {
+        "filesystem": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "network": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "ipc": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "fresh_scratch": {
+          "status": "unobserved",
+          "evidence": []
+        }
+      },
+      "inference_gateway": {
+        "filesystem_read": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "filesystem_write": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "repository_archive_peer": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "command_execution": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "tools_mcp_hooks": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "unauthorized_egress": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "direct_broker": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "fresh_context": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "credential_scope": {
+          "status": "unobserved",
+          "evidence": []
+        }
+      },
+      "provider": {
+        "effective_model": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "effective_auth": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "effective_upstream": {
+          "status": "unobserved",
+          "evidence": []
+        },
+        "privacy_policy": {
+          "status": "unobserved",
+          "evidence": []
+        }
+      }
+    },
+    "limitations": [
+      "Docker worker is a relay; its receipts do not qualify inference on the host.",
+      "Environment and cwd are not OS filesystem, network or credential boundaries.",
+      "Provider privacy cannot be proved by local network denial.",
+      "Native empty-tool events alone do not prove pre-execution denial."
+    ],
+    "secure_admission": "blocked"
+  },
+  "blockers": [
+    "No current boundary probe suite is admitted; observation labels alone are not execution evidence",
+    "Dependency/image/execution policy identifiers missing",
+    "relay.filesystem: observed evidence missing",
+    "relay.network: observed evidence missing",
+    "relay.ipc: observed evidence missing",
+    "relay.fresh_scratch: observed evidence missing",
+    "inference_gateway.filesystem_read: observed evidence missing",
+    "inference_gateway.filesystem_write: observed evidence missing",
+    "inference_gateway.repository_archive_peer: observed evidence missing",
+    "inference_gateway.command_execution: observed evidence missing",
+    "inference_gateway.tools_mcp_hooks: observed evidence missing",
+    "inference_gateway.unauthorized_egress: observed evidence missing",
+    "inference_gateway.direct_broker: observed evidence missing",
+    "inference_gateway.fresh_context: observed evidence missing",
+    "inference_gateway.credential_scope: observed evidence missing",
+    "provider.effective_model: observed evidence missing",
+    "provider.effective_auth: observed evidence missing",
+    "provider.effective_upstream: observed evidence missing",
+    "provider.privacy_policy: observed evidence missing"
+  ]
+}

@@ -1,0 +1,4 @@
+Please now go ahead and implement the ranked plan using Luna sub-agents for scouting and building.
+
+Follow-up after the coordinator incorrectly inferred Luna unavailable from the advertised model list:
+That doesn't make sense, check Luna again please

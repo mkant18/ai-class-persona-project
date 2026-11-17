@@ -1,0 +1,17 @@
+AGENT CARD synthetic-card-a v1.0.0 sha256:1b16cfb6e0eadefe68bb8148c30d5b8983d3ec44f72d6d1b03d0d55a37d4f4cc
+Synthetic fixture card A. No real speaker or adopted persona.
+
+AGENT ASSIGNMENT
+Prepare an independent synthetic response using only the authorized packet and handoffs.
+
+STAGE ASSIGNMENT
+Prepare the synthetic memorandum using only this packet and the explicit clerk-note handoff.
+
+AUTHORIZED PACKET packet-a2
+CANARY_PACKET_A2_ONLY
+
+AUTHORIZED HANDOFF B1 B1_complete
+SYNTHETIC[fake-clerk]
+
+OUTPUT CONTRACT
+{"body_only": true, "exact_keys": ["body"], "format": "json_object", "max_bytes": 2048}

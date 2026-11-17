@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Ranked infrastructure implementation with Luna](setup-2026-11-17-agent-infrastructure-build.md)
+
 * [Prioritized agent infrastructure improvement plan](setup-2026-11-17-agent-infrastructure-plan.md)
   * [Ranked plan and implementation gates](setup-2026-11-17-agent-infrastructure-plan/plan-v0.1.md)
 

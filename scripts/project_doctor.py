@@ -356,10 +356,13 @@ def default_blockers() -> list[dict]:
     ]
 
 
-def run_unittest(quick: bool) -> dict:
+def run_unittest(quick: bool, tier: int) -> dict:
     env = os.environ.copy()
-    if not shutil.which("docker"):
+    if tier == 0:
         env["CHAMBER_SKIP_DOCKER"] = "1"
+    else:
+        # Tier 1 is the real container gate; an inherited skip must not weaken it.
+        env.pop("CHAMBER_SKIP_DOCKER", None)
     if quick:
         command = [
             sys.executable,
@@ -371,6 +374,7 @@ def run_unittest(quick: bool) -> dict:
             "tests.test_chamber_launch",
             "tests.test_chamber_security_review",
             "tests.test_chamber_schema",
+            *( ["tests.test_chamber_isolation"] if tier >= 1 else [] ),
             "-v",
         ]
     else:
@@ -382,13 +386,14 @@ def run_unittest(quick: bool) -> dict:
         text=True,
         check=False,
         timeout=600,
+        env=env,
     )
     ok = completed.returncode == 0
     tail = "\n".join((completed.stdout + completed.stderr).splitlines()[-20:])
     return {
         "name": "unittest",
         "status": _status(ok),
-        "detail": tail,
+        "detail": {"output": tail, "docker_tests": "skipped by tier 0" if tier == 0 else "selected"},
         "required": True,
     }
 
@@ -461,9 +466,8 @@ def evaluate_tier(checks: list[dict], tier: int, *, profile: str = "coordinator"
 
     Node, Docker, Codex, and Pi stay non-blocking at tier 0 (``required`` false).
     Coordinator tier 0 still fails when repository docs, schemas, unittest,
-    chamber_verify, or the chamber01 self-test fail. Tier 2 still requires both
-    OAuth probes and operator paths, even when those checks are marked optional
-    at lower tiers.
+    chamber_verify, or the chamber01 self-test fail. Tier 2 requires matching
+    operator-path and OAuth checks for every explicitly selected route.
     """
     by_name = {check["name"]: check for check in checks}
 
@@ -487,10 +491,14 @@ def evaluate_tier(checks: list[dict], tier: int, *, profile: str = "coordinator"
     if tier >= 1 and by_name.get("docker", {}).get("status") != "pass":
         return False
     if tier >= 2:
-        if not must_pass("operator_paths"):
+        paths = {check["name"][len("operator_path_"):] for check in checks
+                 if check.get("name", "").startswith("operator_path_")}
+        auth = {check["name"][len("oauth_"):] for check in checks
+                if check.get("name", "").startswith("oauth_")}
+        if not paths or paths != auth or paths - {"codex", "pi"}:
             return False
-        for name in ("oauth_codex", "oauth_pi"):
-            if not must_pass(name):
+        for route in paths:
+            if not must_pass(f"operator_path_{route}") or not must_pass(f"oauth_{route}"):
                 return False
     return True
 
@@ -500,6 +508,7 @@ def build_report(
     *,
     quick: bool,
     provider: str,
+    providers: list[str] | None = None,
     model: str | None,
     fix: bool,
     profile: str,
@@ -530,14 +539,24 @@ def build_report(
             ]
         )
     if tier >= 0:
-        checks.append(run_unittest(quick))
+        checks.append(run_unittest(quick, tier))
         checks.append(run_chamber_verify())
         checks.append(run_self_test())
+    selected = list(dict.fromkeys(providers or ([provider] if provider else [])))
+    invalid_routes = [route for route in selected if route not in {"codex", "pi"}]
+    if tier >= 2 and (not selected or invalid_routes):
+        detail = "tier 2 requires at least one --provider route" if not selected else "unsupported selected provider route"
+        checks.append({"name": "selected_routes", "status": "fail", "detail": detail, "required": True})
     if tier >= 2:
-        checks.append(check_oauth("codex", None))
-        checks.append(check_oauth("pi", model or "gpt-6-sol"))
-    elif provider:
-        checks.append(check_oauth(provider, model))
+        config = operator_config()
+        for route in selected:
+            if route in invalid_routes:
+                continue
+            path = config.get("pi_package") if route == "pi" else config.get("codex_cli") and config.get("codex_native_binary")
+            checks.append({"name": f"operator_path_{route}", "status": _status(bool(path)), "detail": path or f"{route} route is not installed/configured", "required": True})
+            checks.append(check_oauth(route, model if route == "pi" else None))
+    else:
+        checks.append({"name": "authentication_routes", "status": "skip", "detail": "authentication qualification runs only at tier 2", "required": False})
 
     ok = evaluate_tier(checks, tier, profile=profile)
     report = {
@@ -600,7 +619,7 @@ def main():
     parser.add_argument("--json", action="store_true", help="Print JSON report")
     parser.add_argument("--tier", type=int, default=0, choices=(0, 1, 2), help="Required capability tier")
     parser.add_argument("--quick", action="store_true", help="Run subset of unit tests")
-    parser.add_argument("--provider", choices=("codex", "pi"), help="Optional OAuth probe")
+    parser.add_argument("--provider", choices=("codex", "pi"), action="append", help="Route to probe at tier 2; repeat to select multiple routes")
     parser.add_argument("--model", choices=("gpt-6-sol", "gpt-6-luna"), help="Pi model for OAuth probe")
     parser.add_argument(
         "--profile",
@@ -628,7 +647,8 @@ def main():
     report = build_report(
         args.tier,
         quick=args.quick,
-        provider=args.provider or "",
+        provider="",
+        providers=args.provider,
         model=args.model,
         fix=args.fix,
         profile=args.profile,

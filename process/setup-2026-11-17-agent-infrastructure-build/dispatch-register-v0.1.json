@@ -1,0 +1,66 @@
+{
+  "model_request": "gpt-6-luna",
+  "initial_history": "fork_turns=none",
+  "engineering_followups": "Own task history retained for engineering repairs; not provider/persona workflow stages",
+  "agents": [
+    {
+      "task": "/root/luna_scout",
+      "roles": [
+        "read-only WP0/WP1 scout",
+        "read-only WP2-WP6 scout",
+        "WP2/WP3 builder"
+      ],
+      "briefs": [
+        "luna-scout-prompt-v0.1.txt",
+        "wp2-scout-prompt-v0.1.txt",
+        "wp2-build-prompt-v0.1.txt"
+      ],
+      "output": "luna-scout-wp2-output-v0.1.md"
+    },
+    {
+      "task": "/root/luna_wp0",
+      "roles": [
+        "WP0 builder",
+        "WP4 builder",
+        "bounded transport builder",
+        "read-only independent reviewer"
+      ],
+      "briefs": [
+        "wp0-prompt-v0.1.txt",
+        "wp4-prompt-v0.1.txt",
+        "wp4-transport-prompt-v0.1.txt",
+        "review-prompt-v0.1.txt"
+      ],
+      "outputs": [
+        "luna-wp0-wp4-output-v0.1.md",
+        "luna-independent-review-v0.1.md"
+      ]
+    },
+    {
+      "task": "/root/luna_wp1",
+      "roles": [
+        "WP1 builder"
+      ],
+      "briefs": [
+        "wp1-prompt-v0.1.txt"
+      ],
+      "output": "luna-wp1-output-v0.1.md"
+    },
+    {
+      "task": "/root/luna_operator",
+      "roles": [
+        "fresh source-export operator verification"
+      ],
+      "briefs": [
+        "operator-prompt-v0.1.txt",
+        "operator-prompt-v0.2.txt"
+      ],
+      "outputs": [
+        "luna-operator-output-v0.1.md",
+        "luna-operator-output-v0.2.md"
+      ]
+    }
+  ],
+  "channels": "Coordinator-scoped engineering tasks; expressly authorized interface-only coordination between builders; no research participant messaging. Coordinator owns filing.",
+  "process_deviation": "First availability scout prompt saved after dispatch. Subsequent brief files saved before dispatch. No blinded/secure/persona run occurred."
+}

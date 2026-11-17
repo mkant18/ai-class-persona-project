@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent qualification diagnostic v1.0.0; no secure admission",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "kind",
+    "implementation_sha256",
+    "route_sha256",
+    "boundaries",
+    "limitations",
+    "secure_admission"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "kind": {
+      "const": "agent-qualification"
+    },
+    "implementation_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "route_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "boundaries": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "relay",
+        "inference_gateway",
+        "provider"
+      ],
+      "properties": {
+        "relay": {
+          "type": "object",
+          "required": [
+            "filesystem",
+            "network",
+            "ipc",
+            "fresh_scratch"
+          ],
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "evidence"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "unobserved",
+                  "configured",
+                  "source-reviewed",
+                  "observed-pass",
+                  "observed-fail",
+                  "unobservable"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "sha256",
+                    "probe_version"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    },
+                    "probe_version": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "inference_gateway": {
+          "type": "object",
+          "required": [
+            "filesystem_read",
+            "filesystem_write",
+            "repository_archive_peer",
+            "command_execution",
+            "tools_mcp_hooks",
+            "unauthorized_egress",
+            "direct_broker",
+            "fresh_context",
+            "credential_scope"
+          ],
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "evidence"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "unobserved",
+                  "configured",
+                  "source-reviewed",
+                  "observed-pass",
+                  "observed-fail",
+                  "unobservable"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "sha256",
+                    "probe_version"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    },
+                    "probe_version": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "provider": {
+          "type": "object",
+          "required": [
+            "effective_model",
+            "effective_auth",
+            "effective_upstream",
+            "privacy_policy"
+          ],
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "evidence"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "unobserved",
+                  "configured",
+                  "source-reviewed",
+                  "observed-pass",
+                  "observed-fail",
+                  "unobservable"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "sha256",
+                    "probe_version"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    },
+                    "probe_version": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "secure_admission": {
+      "const": "blocked"
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "version": "0.1",
+  "record_id": "setup-2026-11-17-agent-infrastructure-build",
+  "notion": {
+    "status": "verified",
+    "main_id": "41b550cc-f4a7-818b-ae7f-f061d3b43496",
+    "url": "https://app.notion.com/p/41b550ccf4a7818bae7ff061d3b43496",
+    "archive_index_id": "41b550cc-f4a7-811c-a115-cb8a676e2bdf",
+    "frozen_record_readback": true,
+    "zip_bytes": 913679,
+    "zip_sha256": "8b7a902894baf628011ef259622d330da36599b77d68c9895b3af323f4f07b4a",
+    "binary_signed_download_sha256_match": true,
+    "segments": [
+      {
+        "file": "base64-part-001.md",
+        "id": "41b550cc-f4a7-816d-8f9d-f9fde2602a31",
+        "url": "https://app.notion.com/p/41b550ccf4a7816d8f9df9fde2602a31?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-002.md",
+        "id": "41b550cc-f4a7-81bd-ac00-f78aeb740aab",
+        "url": "https://app.notion.com/p/41b550ccf4a781bdac00f78aeb740aab?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-003.md",
+        "id": "41b550cc-f4a7-81ce-a17f-e3bf79d4bc01",
+        "url": "https://app.notion.com/p/41b550ccf4a781cea17fe3bf79d4bc01?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-004.md",
+        "id": "41b550cc-f4a7-8176-8604-fd071a2b69d6",
+        "url": "https://app.notion.com/p/41b550ccf4a781768604fd071a2b69d6?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-005.md",
+        "id": "41b550cc-f4a7-81ac-b822-e2fe20fd86cf",
+        "url": "https://app.notion.com/p/41b550ccf4a781acb822e2fe20fd86cf?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-006.md",
+        "id": "41b550cc-f4a7-81a1-ac23-d340858bffda",
+        "url": "https://app.notion.com/p/41b550ccf4a781a1ac23d340858bffda?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-007.md",
+        "id": "41b550cc-f4a7-81ca-ae82-d054ed9cec4a",
+        "url": "https://app.notion.com/p/41b550ccf4a781caae82d054ed9cec4a?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-008.md",
+        "id": "41b550cc-f4a7-81ce-8ed3-d451d53d97b4",
+        "url": "https://app.notion.com/p/41b550ccf4a781ce8ed3d451d53d97b4?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-009.md",
+        "id": "41b550cc-f4a7-81b3-a985-e3de040c42f2",
+        "url": "https://app.notion.com/p/41b550ccf4a781b3a985e3de040c42f2?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-010.md",
+        "id": "41b550cc-f4a7-8147-9ce3-e7f1f6831bb9",
+        "url": "https://app.notion.com/p/41b550ccf4a781479ce3e7f1f6831bb9?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-011.md",
+        "id": "41b550cc-f4a7-81fb-9341-ea20872d4845",
+        "url": "https://app.notion.com/p/41b550ccf4a781fb9341ea20872d4845?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-012.md",
+        "id": "41b550cc-f4a7-8176-ac01-cb2ed8ee77b9",
+        "url": "https://app.notion.com/p/41b550ccf4a78176ac01cb2ed8ee77b9?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-013.md",
+        "id": "41b550cc-f4a7-8159-bfc3-cfd0ad74071a",
+        "url": "https://app.notion.com/p/41b550ccf4a78159bfc3cfd0ad74071a?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-014.md",
+        "id": "41b550cc-f4a7-8108-9857-df5914379bf6",
+        "url": "https://app.notion.com/p/41b550ccf4a781089857df5914379bf6?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-015.md",
+        "id": "41b550cc-f4a7-81ca-ad88-dc6a61e6bcfa",
+        "url": "https://app.notion.com/p/41b550ccf4a781caad88dc6a61e6bcfa?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-016.md",
+        "id": "41b550cc-f4a7-810a-8dca-e2bd63e9b296",
+        "url": "https://app.notion.com/p/41b550ccf4a7810a8dcae2bd63e9b296?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-017.md",
+        "id": "41b550cc-f4a7-81a8-ab5b-f6db237dc82d",
+        "url": "https://app.notion.com/p/41b550ccf4a781a8ab5bf6db237dc82d?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-018.md",
+        "id": "41b550cc-f4a7-8199-9cd9-db7a0ab78447",
+        "url": "https://app.notion.com/p/41b550ccf4a781999cd9db7a0ab78447?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-019.md",
+        "id": "41b550cc-f4a7-81ab-a95b-c6df7aeeacae",
+        "url": "https://app.notion.com/p/41b550ccf4a781aba95bc6df7aeeacae?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-020.md",
+        "id": "41b550cc-f4a7-814e-93d8-fd22d4538efe",
+        "url": "https://app.notion.com/p/41b550ccf4a7814e93d8fd22d4538efe?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-021.md",
+        "id": "41b550cc-f4a7-81d4-bec0-d0eba2959981",
+        "url": "https://app.notion.com/p/41b550ccf4a781d4bec0d0eba2959981?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-022.md",
+        "id": "41b550cc-f4a7-811b-93cc-fd97bc61fc86",
+        "url": "https://app.notion.com/p/41b550ccf4a7811b93ccfd97bc61fc86?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-023.md",
+        "id": "41b550cc-f4a7-8170-87d9-c105d4435d98",
+        "url": "https://app.notion.com/p/41b550ccf4a7817087d9c105d4435d98?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-024.md",
+        "id": "41b550cc-f4a7-81e1-a957-f2450c13289e",
+        "url": "https://app.notion.com/p/41b550ccf4a781e1a957f2450c13289e?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-025.md",
+        "id": "41b550cc-f4a7-81dc-a732-da9c6806c9a6",
+        "url": "https://app.notion.com/p/41b550ccf4a781dca732da9c6806c9a6?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-026.md",
+        "id": "41b550cc-f4a7-81e3-96a7-f18533f4d25a",
+        "url": "https://app.notion.com/p/41b550ccf4a781e396a7f18533f4d25a?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-027.md",
+        "id": "41b550cc-f4a7-8139-99fb-e150e1bd5a87",
+        "url": "https://app.notion.com/p/41b550ccf4a7813999fbe150e1bd5a87?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-028.md",
+        "id": "41b550cc-f4a7-81b0-8f00-c057c3ba911b",
+        "url": "https://app.notion.com/p/41b550ccf4a781b08f00c057c3ba911b?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-029.md",
+        "id": "41b550cc-f4a7-8122-a857-cc23cfe9e601",
+        "url": "https://app.notion.com/p/41b550ccf4a78122a857cc23cfe9e601?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-030.md",
+        "id": "41b550cc-f4a7-81b3-a130-f0d4f786e606",
+        "url": "https://app.notion.com/p/41b550ccf4a781b3a130f0d4f786e606?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-031.md",
+        "id": "41b550cc-f4a7-8107-8047-e79d4db21d61",
+        "url": "https://app.notion.com/p/41b550ccf4a781078047e79d4db21d61?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-032.md",
+        "id": "41b550cc-f4a7-8114-a20a-d946e386f8e8",
+        "url": "https://app.notion.com/p/41b550ccf4a78114a20ad946e386f8e8?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-033.md",
+        "id": "41b550cc-f4a7-818f-b28f-c92341003e44",
+        "url": "https://app.notion.com/p/41b550ccf4a7818fb28fc92341003e44?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-034.md",
+        "id": "41b550cc-f4a7-810b-9913-f70d4c5dde27",
+        "url": "https://app.notion.com/p/41b550ccf4a7810b9913f70d4c5dde27?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-035.md",
+        "id": "41b550cc-f4a7-8122-8085-e87a303c6913",
+        "url": "https://app.notion.com/p/41b550ccf4a781228085e87a303c6913?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-036.md",
+        "id": "41b550cc-f4a7-8124-a674-e913468761f8",
+        "url": "https://app.notion.com/p/41b550ccf4a78124a674e913468761f8?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-037.md",
+        "id": "41b550cc-f4a7-8129-846e-c4379a00f50a",
+        "url": "https://app.notion.com/p/41b550ccf4a78129846ec4379a00f50a?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-038.md",
+        "id": "41b550cc-f4a7-818c-8881-fdc1533f764d",
+        "url": "https://app.notion.com/p/41b550ccf4a7818c8881fdc1533f764d?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-039.md",
+        "id": "41b550cc-f4a7-8157-af31-f2f40445612f",
+        "url": "https://app.notion.com/p/41b550ccf4a78157af31f2f40445612f?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-040.md",
+        "id": "41b550cc-f4a7-81bc-b633-ce362cfe7a48",
+        "url": "https://app.notion.com/p/41b550ccf4a781bcb633ce362cfe7a48?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-041.md",
+        "id": "41b550cc-f4a7-81af-9fb4-e3833da6b2e7",
+        "url": "https://app.notion.com/p/41b550ccf4a781af9fb4e3833da6b2e7?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-042.md",
+        "id": "41b550cc-f4a7-8124-8a15-dd6035c6f988",
+        "url": "https://app.notion.com/p/41b550ccf4a781248a15dd6035c6f988?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-043.md",
+        "id": "41b550cc-f4a7-811b-9b2c-cf915a06887d",
+        "url": "https://app.notion.com/p/41b550ccf4a7811b9b2ccf915a06887d?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-044.md",
+        "id": "41b550cc-f4a7-81ba-9102-da0feb22112e",
+        "url": "https://app.notion.com/p/41b550ccf4a781ba9102da0feb22112e?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-045.md",
+        "id": "41b550cc-f4a7-8160-b80e-d1bd1e122940",
+        "url": "https://app.notion.com/p/41b550ccf4a78160b80ed1bd1e122940?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-046.md",
+        "id": "41b550cc-f4a7-812f-99ef-e9e9c5476406",
+        "url": "https://app.notion.com/p/41b550ccf4a7812f99efe9e9c5476406?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-047.md",
+        "id": "41b550cc-f4a7-819c-92bf-cecad8b27489",
+        "url": "https://app.notion.com/p/41b550ccf4a7819c92bfcecad8b27489?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-048.md",
+        "id": "41b550cc-f4a7-810d-b9a4-ebc8f3081496",
+        "url": "https://app.notion.com/p/41b550ccf4a7810db9a4ebc8f3081496?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-049.md",
+        "id": "41b550cc-f4a7-81d2-865a-ff19945c9a08",
+        "url": "https://app.notion.com/p/41b550ccf4a781d2865aff19945c9a08?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-050.md",
+        "id": "41b550cc-f4a7-81a5-a41a-cf574fef2d29",
+        "url": "https://app.notion.com/p/41b550ccf4a781a5a41acf574fef2d29?pvs=204",
+        "verified": true,
+        "length": 24000
+      },
+      {
+        "file": "base64-part-051.md",
+        "id": "41b550cc-f4a7-81dc-a36b-d0823649b91a",
+        "url": "https://app.notion.com/p/41b550ccf4a781dca36bd0823649b91a?pvs=204",
+        "verified": true,
+        "length": 18240
+      }
+    ]
+  },
+  "limitations": "No signed download URLs, upload authorization headers or provider credentials retained. Base64 segments and native ZIP both read back."
+}

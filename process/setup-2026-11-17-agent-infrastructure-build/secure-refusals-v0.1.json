@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "scripts.chamber_launch",
+        "secure-start"
+      ],
+      "exit_code": 1,
+      "stdout": "{\"status\": \"blocked\", \"error\": \"RuntimeError\", \"reason\": \"Secure admission blocked: isolated end-to-end and gateway evidence not yet admitted; real task and writer/exposure prerequisites deferred\"}\n",
+      "stderr": "",
+      "expected_refusal": true
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "scripts.chamber_worker",
+        "--secure"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Secure worker isolation and model gateway verification unavailable\n",
+      "expected_refusal": true
+    }
+  ],
+  "all_refused": true
+}

@@ -17,6 +17,8 @@ Optional for coordinator filing: Cursor **Notion** plugin or `NOTION_TOKEN` / `N
 
 Coordinator preflight does not need `bootstrap_codex`, Node, Docker, or OAuth:
 
+Start new infrastructure preparation with the [current offline path and support matrix](agent-infrastructure.md). Bootstrap/login and historical live launch commands below are optional operator actions, not required setup side effects. Existing local configuration must not be overwritten.
+
 ```bash
 python -m scripts.project_doctor --profile coordinator --json --tier 0
 ```
@@ -31,7 +33,7 @@ python -m scripts.project_doctor --profile coordinator --json --tier 0
 python -m scripts.bootstrap_codex
 # Log in once into the dedicated home (do not use global CODEX_HOME):
 #   CODEX_HOME=.chamber-runtime/codex-oauth-home <path-from-bootstrap> login
-cp templates/chamber-local.example.json .chamber-runtime/local.json
+test -e .chamber-runtime/local.json || cp templates/chamber-local.example.json .chamber-runtime/local.json
 # Edit local.json only if auto-discovery fails (Pi path, etc.)
 python -m scripts.project_doctor --tier 0
 ```
@@ -41,7 +43,9 @@ python -m scripts.project_doctor --tier 0
 ```powershell
 python -m scripts.bootstrap_codex
 # CODEX_HOME=.chamber-runtime/codex-oauth-home <path-from-bootstrap> login
-Copy-Item templates/chamber-local.example.json .chamber-runtime/local.json
+if (-not (Test-Path -LiteralPath '.chamber-runtime/local.json')) {
+    Copy-Item -LiteralPath 'templates/chamber-local.example.json' -Destination '.chamber-runtime/local.json'
+}
 python -m scripts.project_doctor --tier 0
 ```
 
@@ -72,7 +76,7 @@ Exit code `0` means the selected tier passed. JSON lists each check and suggeste
 | --- | --- | --- |
 | 0 | Software only; no Docker or OAuth | `python -m unittest discover -s tests -v` (set `CHAMBER_SKIP_DOCKER=1` if Docker is off); `python -m scripts.chamber_verify --output .chamber-runtime/check-001`; `python process/chamber01/run_case.py --self-test` |
 | 1 | Container boundary | `python -m scripts.chamber_launch build` then `verify-isolation` |
-| 2 | OAuth gateway probe (doctor flag; requires both Codex and Pi OAuth) | `oauth-check`, `verify-gateway` |
+| 2 | Selected route auth/path inspection (explicit repeatable `--provider`; no generation) | `project_doctor --tier 2 --provider codex` |
 | 3 | Full synthetic fixture (operator command, not a `--tier` value) | `python -m scripts.chamber_launch synthetic ...` (long; bounded real generations) |
 | 4 | Nine-justice case (operator command, not a `--tier` value) | `python process/chamber01/run_case.py` (creates next `run-NNN`; **NON-SECURE**) |
 

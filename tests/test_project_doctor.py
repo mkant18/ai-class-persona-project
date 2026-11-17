@@ -17,9 +17,22 @@ from scripts.project_doctor import (
     evaluate_tier,
     operator_path_next,
     print_human,
+    run_unittest,
+    build_report,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def _doctor_probe_patches():
+    return patch.multiple(
+        "scripts.project_doctor",
+        check_node=lambda: {"name": "node", "status": "skip", "required": False},
+        check_git=lambda _root: {"name": "git", "status": "skip", "required": False},
+        check_operator_paths=lambda: {"name": "operator_paths", "status": "skip", "required": False},
+        check_docker=lambda: {"name": "docker", "status": "fail", "required": False},
+        git_head=lambda _root: "test-head",
+    )
 
 
 def _tier0_checks(**overrides):
@@ -44,6 +57,50 @@ def _tier0_checks(**overrides):
 
 
 class ProjectDoctorTests(unittest.TestCase):
+    def test_unittest_receives_tier_specific_docker_skip(self):
+        captured = {}
+        def fake_run(command, **kwargs):
+            captured["command"] = command
+            captured.update(kwargs)
+            return unittest.mock.Mock(returncode=0, stdout="Ran 1 test", stderr="")
+        with patch("scripts.project_doctor.subprocess.run", side_effect=fake_run), patch.dict(
+            "os.environ", {"CHAMBER_SKIP_DOCKER": "inherited"}, clear=False
+        ):
+            run_unittest(False, 0)
+            self.assertEqual(captured["env"]["CHAMBER_SKIP_DOCKER"], "1")
+            run_unittest(True, 1)
+            self.assertNotIn("CHAMBER_SKIP_DOCKER", captured["env"])
+            self.assertIn("tests.test_chamber_isolation", captured["command"])
+
+    def test_auth_is_not_probed_below_tier2_even_when_provider_selected(self):
+        with _doctor_probe_patches(), patch("scripts.project_doctor.run_unittest", return_value={"name":"unittest","status":"pass","required":True}), \
+             patch("scripts.project_doctor.run_chamber_verify", return_value={"name":"chamber_verify","status":"pass","required":True}), \
+             patch("scripts.project_doctor.run_self_test", return_value={"name":"chamber01_self_test","status":"pass","required":True}), \
+             patch("scripts.project_doctor.check_oauth") as oauth:
+            build_report(0, quick=False, provider="", providers=["codex"], model=None, fix=False, profile="operator")
+        oauth.assert_not_called()
+
+    def test_tier2_requires_selected_route_and_only_selected_provider(self):
+        with _doctor_probe_patches(), patch("scripts.project_doctor.run_unittest", return_value={"name":"unittest","status":"pass","required":True}), \
+             patch("scripts.project_doctor.run_chamber_verify", return_value={"name":"chamber_verify","status":"pass","required":True}), \
+             patch("scripts.project_doctor.run_self_test", return_value={"name":"chamber01_self_test","status":"pass","required":True}), \
+             patch("scripts.project_doctor.check_oauth", side_effect=lambda p, m: {"name":f"oauth_{p}","status":"pass","required":False}) as oauth:
+            report = build_report(2, quick=False, provider="", providers=["pi"], model="gpt-6-sol", fix=False, profile="operator")
+            empty = build_report(2, quick=False, provider="", providers=[], model=None, fix=False, profile="operator")
+        oauth.assert_called_once_with("pi", "gpt-6-sol")
+        self.assertIn("operator_path_pi", [c["name"] for c in report["checks"]])
+        self.assertIn("selected_routes", [c["name"] for c in empty["checks"]])
+        self.assertEqual(empty["overall"], "fail")
+
+    def test_tier2_rejects_unknown_provider_without_probing_it(self):
+        with _doctor_probe_patches(), patch("scripts.project_doctor.run_unittest", return_value={"name":"unittest","status":"pass","required":True}), \
+             patch("scripts.project_doctor.run_chamber_verify", return_value={"name":"chamber_verify","status":"pass","required":True}), \
+             patch("scripts.project_doctor.run_self_test", return_value={"name":"chamber01_self_test","status":"pass","required":True}), \
+             patch("scripts.project_doctor.check_oauth") as oauth:
+            report = build_report(2, quick=False, provider="", providers=["unknown"], model=None, fix=False, profile="operator")
+        oauth.assert_not_called()
+        self.assertEqual(report["overall"], "fail")
+
     def test_missing_docker_is_a_failed_check(self):
         with patch("scripts.project_doctor.shutil.which", return_value=None):
             result = check_docker()
@@ -66,14 +123,23 @@ class ProjectDoctorTests(unittest.TestCase):
             checks = _tier0_checks(**{name: {"status": "fail", "required": True}})
             self.assertFalse(evaluate_tier(checks, 0, profile="coordinator"), name)
 
-    def test_tier2_requires_both_oauth_probes(self):
-        checks = _tier0_checks(
-            docker={"status": "pass", "required": False},
-            operator_paths={"status": "pass", "required": False},
-            oauth_codex={"status": "pass", "required": False},
-            oauth_pi={"status": "fail", "required": False},
-        )
+    def test_tier2_requires_matching_selected_route_path_and_auth(self):
+        checks = [check for check in _tier0_checks() if not check["name"].startswith("oauth_")]
+        checks.extend([
+            {"name": "docker", "status": "pass", "required": False},
+            {"name": "operator_path_pi", "status": "pass", "required": True},
+            {"name": "oauth_pi", "status": "pass", "required": False},
+        ])
+        self.assertTrue(evaluate_tier(checks, 2, profile="coordinator"))
+        checks.append({"name": "oauth_codex", "status": "pass", "required": False})
         self.assertFalse(evaluate_tier(checks, 2, profile="coordinator"))
+        checks.pop()
+        checks.append({"name": "operator_path_codex", "status": "pass", "required": True})
+        self.assertFalse(evaluate_tier(checks, 2, profile="coordinator"))
+
+    def test_tier1_requires_docker_engine(self):
+        checks = _tier0_checks()
+        self.assertFalse(evaluate_tier(checks, 1, profile="coordinator"))
 
     def test_missing_pi_package_names_pi_not_only_codex_bootstrap(self):
         steps = operator_path_next(["pi_package"])

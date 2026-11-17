@@ -1,0 +1,40 @@
+# Infrastructure implementation v0.1
+
+2026-11-17, America/New_York. Implemented with requested `gpt-6-luna` engineering scouts/builders and coordinator review. No research discussion or adopted persona was dispatched. Michael remains sole author.
+
+## Delivered work packages
+
+| Package | Concrete implementation | Gate and limit |
+| --- | --- | --- |
+| WP0 | `project_doctor.run_unittest/build_report/evaluate_tier`: pass the tier-specific child environment; select real Docker tests at tier1, even with `--quick`; skip auth below tier2; pair selected route path/auth checks. Selection test mocks native construction instead of requiring installation. | Main and fresh source-export tier0 pass. Tier1 engine unavailable, not qualified. No login/install/inference side effects. |
+| WP1 | `agent_contract.compile_request/prepare_bundle/validate_frozen_dispatch/validate_bundle`; `prepare_agent_stage` CLI; synthetic `agents/`, `workflows/`, explicit A1/B1/A2 requests. | Exact card/assignment/input prompt; strict version/actor/operation/barrier/hash/path/route checks; one shared route validator and one compiler for self-validation. Exclusive directory creation, fsynced files and completion marker; no overwrite or silent truncation. Byte bounds do not certify token capacity. |
+| WP2 | `agent_supervisor.Supervisor`: versioned fsynced lifecycle, immutable binding validation on write/replay, one owner and serialized calls, cumulative generation/token/cost reservations, deadlines, unknown outcomes, exact acceptance recovery. | Fault, poison, stale phase, concurrent reservation, corrupted journal/acceptance and restart tests pass. One explicit fresh format repair retains existing two-attempt policy; unknown outcomes never auto-retry. No exactly-once inference or power-loss claim. |
+| WP3 | Frozen route per agent/stage; adapter receives only exact prompt and deep-copied route. Result route/model/auth/termination/usage and output contract checked before broker application. | Distinct fake-clerk/fake-synthetic routes in actual A1/B1/A2 CLI. Live routes cannot enter current factory/supervisor. No fallback or model-supplied authority. |
+| WP4 | `provider_adapters`: fixed OpenRouter API candidate with explicit upstream, no fallback/tools/plugins/transforms, bounded response and sanitized usage/errors; native Codex wrapper reuses pinned gateway; native Claude non-bare candidate and bounded local subprocess runner. | Loopback HTTP capture and native stub tests, including Unicode, HTTP/quota/error/timeout/truncation/tool/route failures. No real account/entitlement/privacy/current native execution qualification. Native token caps remain explicitly unavailable. |
+| WP5 | Separate host mechanism inventory and actual same-user synthetic canary probe. Relay remains unchanged. | Host cwd/environment permit outside read/write and loopback HTTP. Docker engine pipe absent. WSL2 namespace primitive launches; this does not qualify native auth/egress/tool denial. No qualified gateway mechanism selected, no OS/credential changes. |
+| WP6 | `agent_qualification` plus separate diagnostic schema: full policy/source/config/catalog/dependency/image bindings, boundary-specific sections, hash/reference validation and immutable evidence. | No current positive probe suite is admitted. Arbitrary hashed files or `observed-pass` labels never establish readiness. Existing `Forum`, broker, worker and secure-start refusals remain. Positive/live admission is not implemented or enabled. |
+| WP7 | Current guide/support matrix, canonical hub pointers, selected-route setup docs, linked board/JSON updates. Reconciled no-first-question wording against existing chamber01 records. | Fresh Luna operator reproduces offline journey/tier0 from a credential-free source export. It is not an authenticated clone; native client/OS/live provider gates remain open. Historical instructions/receipts preserved with dated status annotations. |
+
+## Broker reuse and stage release
+
+The Forum remains the protocol authority; no second chamber protocol engine was introduced. `BrokerRuntime.lookup_request` is coordinator-only, exact actor/request/payload outcome lookup, including after phase advance. It does not apply an operation or restore a worker session. `preflight_post` invokes existing Forum authorization on an inert copy before provider construction, then the actual operation is checked again on application.
+
+Only durable `broker-applied` source output can satisfy a handoff. Supervisor checks source workflow/stage/agent definition versions, exact accepted body/output hash and exact broker outcome. A1 justice and B1 clerk prepare independently. After the coordinator advances the real protocol broker, fresh A2 receives only the explicit B1 handoff; no implicit A1 or peer packet enters its prompt. Compiler-only synthetic admission metadata is not broker proof.
+
+## Verification
+
+Final main-checkout doctor: exit0, overall pass; 142 tests reported, four Docker integration skips. Protocol/recovery check and historical chamber01 software self-test pass. Native authentication is explicitly not run at tier0. Git fetch and Docker fail as nonblocking availability checks, not passes. Notion environment-variable skip is not a connector verdict.
+
+Final Luna source-export v0.2: same 142-test tier0 pass, fake fixture accepted at all three stages, canaries/handoff/route checks inspected, secure-start expected refusal. Source-export v0.1 exposed a real test dependency on native Codex. Its failed receipt is preserved; the selection-only test was fixed without relaxing native gateway controls. Neither export is an authenticated Git clone. Final primary CLI output, all dispatch/prompt/acceptance/journal artifacts and qualification diagnostic are retained adjacent.
+
+Both secure CLI entry points return nonzero. 1,158 tracked persona/historical chamber01/round files were compared against the starting baseline with LF normalization: none changed. Syntax compilation and whitespace/navigation checks pass. Model/provider qualification generations: zero. Credential changes: zero. Research discussions: zero. Requested Luna engineering collaboration is separate from project provider inference.
+
+## Methods and limits
+
+Luna was absent from the advertised model override list but actual `gpt-6-luna` spawn was accepted; the coordinator corrected the earlier unsupported unavailability conclusion. Model selection is the requested tool setting, not an independently inspected service/billing attestation. Fresh initial children used `fork_turns=none`. Engineering follow-ups reused their own task context; these are tool-using software collaborators, not persona stages or isolated workers. Interfaces were coordinated centrally; final research protocol exposures were not changed.
+
+The first availability scout's exact text was saved after dispatch, a process deviation retained in this record; it launched no persona or provider qualification. Subsequent work-package briefs were saved before dispatch. Worker correspondence/final outputs and coordinator review dispositions are retained. Transient editor buffers, bytecode and disposable unit-test scratch directories were not separately versioned; final exact source, durable run artifacts, retained failed/final source exports, commands and reports are archived. Historical receipts are never current qualification.
+
+Remaining gate is precise: implement and demonstrate a suitable gateway filesystem/network/credential/tool boundary; qualify exact native client/auth/tool settings or exact OpenRouter model/upstream/privacy/spend policy; then conduct separately authorized bounded live synthetic qualification. Current task intentionally does not enable production factory routes or secure admission. No already-confirmed stage freshness, handoff, model-family, persona or authorship decision is reopened.
+
+Exact byte reconstruction and destination-specific receipts are described in `archive/README.md` and `filing-receipt-v0.1.json`. Notion, repository publication and live GitBook remain separate statuses.

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "id": "synthetic-a1",
+  "version": "1.0.0",
+  "card": {"id": "synthetic-card-a", "version": "1.0.0", "text": "Synthetic fixture card A. No real speaker or adopted persona.", "sha256": "1b16cfb6e0eadefe68bb8148c30d5b8983d3ec44f72d6d1b03d0d55a37d4f4cc"},
+  "assignment": "Prepare an independent synthetic response using only the authorized packet and handoffs.",
+  "actors": ["fixture-a"],
+  "stages": ["A1", "A2"],
+  "output_contract": {"max_bytes": 2048, "format": "json_object", "exact_keys": ["body"], "body_only": true}
+}

@@ -1,0 +1,7 @@
+{
+  "base": "8b5e847a61ce83e617116ac860e91b77ddd89f02",
+  "scope": "all tracked persona, historical chamber01 and round files; LF normalized comparison",
+  "compared": 1158,
+  "changed": [],
+  "aggregate_sha256": "611e8cbe07673fd52bd12b8743dde98205d056058b90a168411a115c995c7ebf"
+}

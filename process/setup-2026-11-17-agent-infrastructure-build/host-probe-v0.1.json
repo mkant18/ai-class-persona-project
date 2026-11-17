@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "same-user-host-boundary-probe",
+  "observed": {
+    "outside_cwd_read_allowed": true,
+    "outside_cwd_write_allowed": true,
+    "loopback_http_allowed": true,
+    "python_code_execution_allowed": true
+  },
+  "secure_admission": "blocked",
+  "scope": "Synthetic same-user Python child, allowlisted environment and fresh cwd; not native model execution or Docker relay qualification.",
+  "not_tested": [
+    "external DNS/Internet",
+    "native client executor/tool denial",
+    "credential stores",
+    "OS policy changes",
+    "provider inference"
+  ],
+  "conclusion": "cwd and environment alone cannot qualify gateway confinement"
+}

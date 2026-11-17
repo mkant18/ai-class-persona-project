@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-17",
+  "scope": "read-only runtime mechanism inventory; no installs/policy changes/inference",
+  "results": [
+    {
+      "tool": "docker",
+      "args": [
+        "version",
+        "--format",
+        "{{json .Server}}"
+      ],
+      "exit_code": 1,
+      "stdout": "null\n",
+      "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n"
+    },
+    {
+      "tool": "wsl",
+      "args": [
+        "--list",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "stdout": "Ubuntu\r\ndocker-desktop\r\n",
+      "stderr": ""
+    },
+    {
+      "tool": "wsl",
+      "args": [
+        "--status"
+      ],
+      "exit_code": 0,
+      "stdout": "Default Distribution: Ubuntu\r\nDefault Version: 2\r\n",
+      "stderr": ""
+    }
+  ],
+  "windows_sandbox_binary_exists": false,
+  "admission": "blocked",
+  "wsl_namespace_probe": {
+    "command": [
+      "wsl",
+      "--distribution",
+      "Ubuntu",
+      "--exec",
+      "/usr/bin/unshare",
+      "--user",
+      "--map-root-user",
+      "--mount",
+      "--net",
+      "--pid",
+      "--fork",
+      "/usr/bin/true"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "decision": "No currently qualified gateway mechanism selected: same-user host has no confinement, Docker engine unavailable, WSL presence/namespace launch alone cannot qualify native subscription auth/tool/egress. No credential relocation or OS policy changes."
+}

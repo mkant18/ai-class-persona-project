@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-17",
+  "research_scope": "Official interface documentation only; no live provider/auth call",
+  "sources": [
+    {"url": "https://openrouter.ai/docs/api/api-reference/chat/create-a-chat-completion", "observation": "Documented Chat Completions API retained; candidate uses its fixed endpoint and single user message."},
+    {"url": "https://openrouter.ai/docs/guides/routing/provider-selection", "observation": "Explicit provider allowlist/order, no fallback, required parameters and data-policy preferences exist; effective route still needs response and live qualification."},
+    {"url": "https://code.claude.com/docs/en/cli-reference", "observation": "Non-bare safe/restricted, empty tools, strict MCP and no persistence controls documented. Managed policy can retain hooks in safe mode; flags alone insufficient."},
+    {"url": "https://code.claude.com/docs/en/headless", "observation": "Bare mode excludes OAuth and keychain and retains built-in tools; unsuitable for subscription candidate."},
+    {"url": "https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan", "observation": "Native signed-in SDK and claude -p subscription usage supported; API-key billing is separate."},
+    {"url": "https://learn.chatgpt.com/docs/app-server", "observation": "Native app-server remains documented; existing project adapter/pin reused, not globally upgraded."},
+    {"url": "https://learn.chatgpt.com/docs/auth", "observation": "Subscription and API authentication are distinct; no tokens copied or custom subscription endpoint invented."}
+  ],
+  "luna": {"advertised_override_list": "omitted gpt-6-luna", "actual_spawn_model": "gpt-6-luna", "observed_result": "accepted", "settings": "fork_turns=none for initial children; scoped engineering follow-ups for later work packages", "limitation": "Tool acceptance proves launch availability; provider billing/underlying service identity not independently inspected."},
+  "discussions": 0,
+  "provider_qualification_generations": 0,
+  "credential_changes": false,
+  "secure_admission": "blocked"
+}

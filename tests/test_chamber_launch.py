@@ -1,13 +1,10 @@
 import json
-import os
-import stat
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
 
 from scripts.chamber_launch import parse_output, save, SyntheticRun, ROSTER, select_session, session_gateway
-from scripts.chamber_gateway import CodexOAuthGateway
 
 
 BODY = 'Position x. Mechanism S1. Strongest objection S2. Evidence limits synthetic. Methods supplied fixture only.'
@@ -60,21 +57,13 @@ class LaunchTests(unittest.TestCase):
             self.fail('Explicit choice must not prompt')
         self.assertEqual(select_session('pi', 'gpt-6-sol', ask=no_prompt)['model'], 'gpt-6-sol')
         self.assertEqual(select_session('codex', ask=no_prompt), {'provider': 'codex', 'model': None})
-        from scripts.project_config import discover_codex_cli
-        if discover_codex_cli() is None:
-            with tempfile.TemporaryDirectory() as tmp:
-                cli = Path(tmp) / "codex"
-                cli.write_text("#!/bin/sh\nexit 0\n", encoding="utf-8")
-                cli.chmod(cli.stat().st_mode | stat.S_IEXEC)
-                previous = os.environ.get("PATH", "")
-                os.environ["PATH"] = tmp + os.pathsep + previous
-                try:
-                    native = session_gateway({"provider": "codex", "model": None}, None)
-                finally:
-                    os.environ["PATH"] = previous
-        else:
-            native = session_gateway({"provider": "codex", "model": None}, None)
-        self.assertIsInstance(native, CodexOAuthGateway)
+        # Route selection is a software contract, not a native installation probe.
+        # Native constructor/account/config controls have separate gateway tests.
+        native = object()
+        with patch('scripts.chamber_launch.codex_gateway_paths', return_value=('pinned-cli', 'dedicated-home')), \
+             patch('scripts.chamber_launch.CodexOAuthGateway', return_value=native) as constructor:
+            self.assertIs(session_gateway({'provider': 'codex', 'model': None}, None), native)
+        constructor.assert_called_once_with('pinned-cli', 'dedicated-home')
         with self.assertRaises(ValueError):
             select_session('pi', 'arbitrary', ask=no_prompt)
         with self.assertRaises(ValueError):

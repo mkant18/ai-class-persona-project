@@ -1,0 +1,318 @@
+{
+  "version": "0.1",
+  "zip": "exact-artifacts-v0.1.zip",
+  "zip_bytes": 913679,
+  "zip_sha256": "8b7a902894baf628011ef259622d330da36599b77d68c9895b3af323f4f07b4a",
+  "zip_git_blob_sha1": "3cb01f668820b61fd84ee94217518a7091c90f4b",
+  "payload_entries": 422,
+  "manifest_sha256": "86be550835da86c4c99a251a8704d8a438e13c3f0706b17cfc980529af5d38d1",
+  "parts": [
+    {
+      "file": "base64-part-001.md",
+      "base64_start": 0,
+      "base64_length": 24000,
+      "sha256": "553910bf2dd4b614f4252b623dfa4617063801105a7bf3c169c058722f1ee4ee"
+    },
+    {
+      "file": "base64-part-002.md",
+      "base64_start": 24000,
+      "base64_length": 24000,
+      "sha256": "77bfebfc6ce1ecebe8fc093c397ebb13c3b8f0e39fdd5f5d829a813a8b9a4466"
+    },
+    {
+      "file": "base64-part-003.md",
+      "base64_start": 48000,
+      "base64_length": 24000,
+      "sha256": "03f3a08eb6d7241cd7db4247054c33570f845f1bcb73e2101d00ef01051f1511"
+    },
+    {
+      "file": "base64-part-004.md",
+      "base64_start": 72000,
+      "base64_length": 24000,
+      "sha256": "7819f5bddf14d0ccf81a89bcc66d4b18acd90d81e34df922140fc09ce4128182"
+    },
+    {
+      "file": "base64-part-005.md",
+      "base64_start": 96000,
+      "base64_length": 24000,
+      "sha256": "2a5f206dcd43a1b495ce1d9e02ed4f9820d386768494db403645bf9d065f041e"
+    },
+    {
+      "file": "base64-part-006.md",
+      "base64_start": 120000,
+      "base64_length": 24000,
+      "sha256": "833bfa4ecbc6b9c0a227c81160f5b297a53c6984a030a34b37966d717ac24bee"
+    },
+    {
+      "file": "base64-part-007.md",
+      "base64_start": 144000,
+      "base64_length": 24000,
+      "sha256": "e37a168bccf15ad253bc28adb037300770367ec7159da80277d964508bc9acfb"
+    },
+    {
+      "file": "base64-part-008.md",
+      "base64_start": 168000,
+      "base64_length": 24000,
+      "sha256": "46d00c6ebf9069fe98ac3444145fe2fd7245c4bfeee33bd17f4b00aee38c6b1d"
+    },
+    {
+      "file": "base64-part-009.md",
+      "base64_start": 192000,
+      "base64_length": 24000,
+      "sha256": "a656573c95ded8c8649f10e27d4517eb8b310f698eae3bec6a8cbe7d4a4be9a4"
+    },
+    {
+      "file": "base64-part-010.md",
+      "base64_start": 216000,
+      "base64_length": 24000,
+      "sha256": "cae10602d3f0a3d6d29a582c5302c6ad6190631520476747c7f9b941788c925d"
+    },
+    {
+      "file": "base64-part-011.md",
+      "base64_start": 240000,
+      "base64_length": 24000,
+      "sha256": "9426eb0682b646e3ba3aa2204e3378930464e3c3b1998f53247a8ccc5e5eb3b6"
+    },
+    {
+      "file": "base64-part-012.md",
+      "base64_start": 264000,
+      "base64_length": 24000,
+      "sha256": "e549150cdd2a54dd869c82ba735b3f52032d1aab47e199fbe600a52ef61d763b"
+    },
+    {
+      "file": "base64-part-013.md",
+      "base64_start": 288000,
+      "base64_length": 24000,
+      "sha256": "d35d197d117294653bc593fe0f0008cfa218fac0d3131256263b26168d71116f"
+    },
+    {
+      "file": "base64-part-014.md",
+      "base64_start": 312000,
+      "base64_length": 24000,
+      "sha256": "00be7190674415288bcdc049e660583c41a240e46e6ccedb9ddd0c706492d6a5"
+    },
+    {
+      "file": "base64-part-015.md",
+      "base64_start": 336000,
+      "base64_length": 24000,
+      "sha256": "ec8b6d81545ec16002d9dc555cfcbc83953095313d0c7be11f912d571af5e0bf"
+    },
+    {
+      "file": "base64-part-016.md",
+      "base64_start": 360000,
+      "base64_length": 24000,
+      "sha256": "efa34e67357f1f5b1ee464d3b4dfac4226cf9732f4c060d3187033c747d187b1"
+    },
+    {
+      "file": "base64-part-017.md",
+      "base64_start": 384000,
+      "base64_length": 24000,
+      "sha256": "25c1f45f87fbd9d7d92b79f438539d5b69b43800919a368143e4b59de3f38360"
+    },
+    {
+      "file": "base64-part-018.md",
+      "base64_start": 408000,
+      "base64_length": 24000,
+      "sha256": "181848ee9831c50ca824bacb5db193f9ab125c3393fa4f63f7e280bcbbb6448f"
+    },
+    {
+      "file": "base64-part-019.md",
+      "base64_start": 432000,
+      "base64_length": 24000,
+      "sha256": "921f4ea2e9fd1a33c82c5203e945b0a9b201c1f96463041840abf2f9eebe4f1c"
+    },
+    {
+      "file": "base64-part-020.md",
+      "base64_start": 456000,
+      "base64_length": 24000,
+      "sha256": "90ce046ca57b5e3a10a68d20ac222e1b5d53635d7c3b852a63355e4139f7dd8f"
+    },
+    {
+      "file": "base64-part-021.md",
+      "base64_start": 480000,
+      "base64_length": 24000,
+      "sha256": "5330c7460519193dff8c0bd655c67a1720574ed943598c1b4700337534e47e2d"
+    },
+    {
+      "file": "base64-part-022.md",
+      "base64_start": 504000,
+      "base64_length": 24000,
+      "sha256": "26361127f38118c2051e1af05546ce01493316fbe8fd72321db19e0a8e30cef3"
+    },
+    {
+      "file": "base64-part-023.md",
+      "base64_start": 528000,
+      "base64_length": 24000,
+      "sha256": "dc3ac15aabff9f34dfcc4052fbdfe8f72895604ecdbd91753f44afd15b54bf46"
+    },
+    {
+      "file": "base64-part-024.md",
+      "base64_start": 552000,
+      "base64_length": 24000,
+      "sha256": "a0ca414532f870887955dfe3dc032b54bf89016b117a7beec0049208756db6a0"
+    },
+    {
+      "file": "base64-part-025.md",
+      "base64_start": 576000,
+      "base64_length": 24000,
+      "sha256": "bddec5e608fbd3091df6420b5657646512ed62fcd98257d8679400ea0b2cd46f"
+    },
+    {
+      "file": "base64-part-026.md",
+      "base64_start": 600000,
+      "base64_length": 24000,
+      "sha256": "9505f2a6e1e534bf41764815e24b76e0c1be69112eb87ce9844b9061be171879"
+    },
+    {
+      "file": "base64-part-027.md",
+      "base64_start": 624000,
+      "base64_length": 24000,
+      "sha256": "919dbfbf76c6b829648371b85fcb62864337da3f51aa80876f0319558f26ccb8"
+    },
+    {
+      "file": "base64-part-028.md",
+      "base64_start": 648000,
+      "base64_length": 24000,
+      "sha256": "5c17f748fff46ca438669c074830541ec3430d10f94bf9f10e5be9e51066a8b1"
+    },
+    {
+      "file": "base64-part-029.md",
+      "base64_start": 672000,
+      "base64_length": 24000,
+      "sha256": "38e8af52b211eb004026d218172d6baaa5c3ce16208b397eedcca754ce25abdf"
+    },
+    {
+      "file": "base64-part-030.md",
+      "base64_start": 696000,
+      "base64_length": 24000,
+      "sha256": "a4c9be76a5bd380118c95bb63cad504c27c017549a05373b79d93a96c45c5352"
+    },
+    {
+      "file": "base64-part-031.md",
+      "base64_start": 720000,
+      "base64_length": 24000,
+      "sha256": "b4e4eefebdf3673105e4dd2043c74fec7fcecdea38ba2ff40cb16c5b8b13c01d"
+    },
+    {
+      "file": "base64-part-032.md",
+      "base64_start": 744000,
+      "base64_length": 24000,
+      "sha256": "184b50b72fdf111f6ccdbe2a54415d33f5b526e1d1cc8016cf2e8d53e5faaa8c"
+    },
+    {
+      "file": "base64-part-033.md",
+      "base64_start": 768000,
+      "base64_length": 24000,
+      "sha256": "bb006824e9aeac3d626d8210bd4c635c403d5a25b3f4212a3f6a832cddf757c1"
+    },
+    {
+      "file": "base64-part-034.md",
+      "base64_start": 792000,
+      "base64_length": 24000,
+      "sha256": "a877a5221e3a413a6c1bca912474715787440e76e8f03a4fe12a0ea17975e2ef"
+    },
+    {
+      "file": "base64-part-035.md",
+      "base64_start": 816000,
+      "base64_length": 24000,
+      "sha256": "124c17305650959256d11287a60bde0a595ee4dc60c6a431f499c13b775d26b5"
+    },
+    {
+      "file": "base64-part-036.md",
+      "base64_start": 840000,
+      "base64_length": 24000,
+      "sha256": "f64aedcf02387f23e99ec7ccae820c261e16bc5e93f842470af14cbf4ac5d7d8"
+    },
+    {
+      "file": "base64-part-037.md",
+      "base64_start": 864000,
+      "base64_length": 24000,
+      "sha256": "1f94a633017ef8f33eacb222d2dd88d22177198592e12ad232ccaff0b3967b74"
+    },
+    {
+      "file": "base64-part-038.md",
+      "base64_start": 888000,
+      "base64_length": 24000,
+      "sha256": "4205c3570c839bc1c85fbd178bda2c0450ec0e26500f7885bce0cd00a7433575"
+    },
+    {
+      "file": "base64-part-039.md",
+      "base64_start": 912000,
+      "base64_length": 24000,
+      "sha256": "661cf06f529f5b94411d06080321040bef95e97ae14978a9d62d9d37eeaa8d25"
+    },
+    {
+      "file": "base64-part-040.md",
+      "base64_start": 936000,
+      "base64_length": 24000,
+      "sha256": "5db1178abe992027749789938e41dadcc587a1ab3ece99e3d79b559e307997e6"
+    },
+    {
+      "file": "base64-part-041.md",
+      "base64_start": 960000,
+      "base64_length": 24000,
+      "sha256": "88e788cca362a0e179ec96fa47eb1ee852c61c1aed7b0f9483d54885da15941d"
+    },
+    {
+      "file": "base64-part-042.md",
+      "base64_start": 984000,
+      "base64_length": 24000,
+      "sha256": "7e8e7c2c49db99eb82f5b03b4c07143341210dedcf6df4073a47cb2899e3949c"
+    },
+    {
+      "file": "base64-part-043.md",
+      "base64_start": 1008000,
+      "base64_length": 24000,
+      "sha256": "997f68fd3aa8da6f1d2354d582e9a15a482e3fb250a9bc7fe2cc3903786d434f"
+    },
+    {
+      "file": "base64-part-044.md",
+      "base64_start": 1032000,
+      "base64_length": 24000,
+      "sha256": "448900d222fc157c4f22b88a56d50ea9b7bb2d4bf11e8d18c66f0b3ad908dfa4"
+    },
+    {
+      "file": "base64-part-045.md",
+      "base64_start": 1056000,
+      "base64_length": 24000,
+      "sha256": "a151675af7edef21fd8d029cec3962a556a4c30a542bd9393689f40e1c9f4c73"
+    },
+    {
+      "file": "base64-part-046.md",
+      "base64_start": 1080000,
+      "base64_length": 24000,
+      "sha256": "7bf19188b33e63599e0e8909bef0bea4ddca24d04aa4653f63d9b1487dfe94f2"
+    },
+    {
+      "file": "base64-part-047.md",
+      "base64_start": 1104000,
+      "base64_length": 24000,
+      "sha256": "84ead462a70de0eff5cb9bd34477b42c6a1f719fbe02dbb13c766110848abb8e"
+    },
+    {
+      "file": "base64-part-048.md",
+      "base64_start": 1128000,
+      "base64_length": 24000,
+      "sha256": "70960cdab3c66fb5e6a52edd892f2dcaceaae40d9056e77523a47f8dd320e0a3"
+    },
+    {
+      "file": "base64-part-049.md",
+      "base64_start": 1152000,
+      "base64_length": 24000,
+      "sha256": "f2d30c279c34f701a2996b927da469777e7a7289b8e14efec0b6c612bc59fed8"
+    },
+    {
+      "file": "base64-part-050.md",
+      "base64_start": 1176000,
+      "base64_length": 24000,
+      "sha256": "9fd0a4663c777128c0cb175c17ff37c9d567f17ed8a48decb82b2ca56df4b3e2"
+    },
+    {
+      "file": "base64-part-051.md",
+      "base64_start": 1200000,
+      "base64_length": 18240,
+      "sha256": "27634b8d28d9db3260d9da176be18ac389a6af5296b73ac09bbb6493ec7e232a"
+    }
+  ],
+  "verification": "Every ZIP payload byte count and SHA-256 read back; base64 concatenation decodes to identical ZIP"
+}

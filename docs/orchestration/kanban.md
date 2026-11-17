@@ -19,6 +19,19 @@ Human view of [`cards.json`](cards.json). Machine source of truth for agents: up
 
 ## Board (2026-10-19)
 
+Current continuation (2026-11-17): the [ranked plan](../../process/setup-2026-11-17-agent-infrastructure-plan/plan-v0.1.md) and [current support matrix](../agent-infrastructure.md) supersede the earlier implementation ordering. Historical gates below remain historical; live qualification and secure admission are not completed by offline tests.
+
+| Current card | State | Dependency / gate |
+| --- | --- | --- |
+| AIP-WP0 | done (offline code gate) | Software-only preflight; selected-route auth |
+| AIP-WP1 | done (offline code gate) | WP0; frozen offline A1/B1/A2 handoff journey |
+| AIP-WP2 | done (offline code gate) | WP1; durable reservations and no repeated ambiguous inference |
+| AIP-WP3-4 | done (offline code gate) | WP2; fake staged routes and candidate adapter contract tests |
+| AIP-WP5-6 | blocked | Exact gateway OS/tool/upstream evidence missing; secure refusal preserved |
+| AIP-WP7 | review | WP1; current operator path/support, second-operator gate separate |
+
+Exact current verification and filing: [implementation record](../../process/setup-2026-11-17-agent-infrastructure-build.md). TAP-S2 manual transport is now optional backlog rather than a prerequisite to reimplement working broker transport. TAP-S3 depends on AIP-WP1/WP2; its live two-backend gate remains open.
+
 ### Done
 
 - **TAP-S1** — Stage 1 code gate only (tier 0 and schema/doctor contract). Publication stays on TAP-S1-FILING ([process record](../../process/setup-2026-10-19-tool-agnostic-stage1.md))

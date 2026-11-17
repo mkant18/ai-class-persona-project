@@ -1,0 +1,16 @@
+{
+  "attempt_id": "0721044f95ba3b1fd0a42573096335eb",
+  "dispatch_sha256": "c984bbf3c4a3d4897e9a9d9867faee26892da3c0d3068e16a34d0ac19df02925",
+  "operation": "post",
+  "operation_id": "3384fd855360a1da17111e7ea0d6ef368aa35e9557c77e197b4c16ae844015fd",
+  "output": "{\"body\":\"SYNTHETIC[fake-synthetic]\"}",
+  "output_sha256": "27974f9e658e7c27d9be63c3758bd12c5dea466ac88cd91ba76c987d6340a479",
+  "params": {
+    "body": "SYNTHETIC[fake-synthetic]",
+    "channel": "fixture-a",
+    "kind": "initial"
+  },
+  "prompt_sha256": "6b501d495ed3465faddbe902568a80d35b8b2eaec2167d8e98f9bfd044d08fc3",
+  "result": 2,
+  "route_sha256": "7cf5a7d53e9602dc29bc57ae56cf25d826900b12686bb83f085db5af2d9e43e2"
+}

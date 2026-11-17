@@ -1,0 +1,16 @@
+{
+  "attempt_id": "ce44c46abc1b1e9f4af34b6ce8b7c14c",
+  "dispatch_sha256": "ba986d3125e11e70ad533479c1ee2e662f72cae5d769d06c2b6ef862260c4486",
+  "operation": "post",
+  "operation_id": "c1ef85b41e81971a929f89ef73e03011dba318b63c3ef3db2e023d1a6594ff5f",
+  "output": "{\"body\":\"SYNTHETIC[fake-synthetic]\"}",
+  "output_sha256": "27974f9e658e7c27d9be63c3758bd12c5dea466ac88cd91ba76c987d6340a479",
+  "params": {
+    "body": "SYNTHETIC[fake-synthetic]",
+    "channel": "fixture-a",
+    "kind": "memorandum"
+  },
+  "prompt_sha256": "f7a38746162c2786130a29e09c9f5469e7cfe94d9418fedec5a15f1eb662094c",
+  "result": 5,
+  "route_sha256": "7cf5a7d53e9602dc29bc57ae56cf25d826900b12686bb83f085db5af2d9e43e2"
+}

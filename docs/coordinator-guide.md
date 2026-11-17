@@ -21,7 +21,7 @@ Changing one axis must not silently change the others.
 | **Model backend** | OAuth/API route that performs text inference | Project-local Codex, Pi SDK (`codex`, `pi` in launch) |
 | **Isolation** | OS/process boundary for workers | Docker packet relay (`chamber_isolation`); secure admission **blocked** until evidence |
 
-V1 backends: Codex/ChatGPT and Pi. Claude and Gemini are **V2** (documented only; no adapter until demonstrated).
+Current execution/support matrix and offline preparation: [agent infrastructure](agent-infrastructure.md). Existing V1 launch menus remain Codex/ChatGPT and legacy Pi. OpenRouter and native Claude now have candidate test seams; live execution and secure admission remain blocked pending independent qualification. Do not infer support from a host model menu or historical receipt.
 
 ## Permissions
 

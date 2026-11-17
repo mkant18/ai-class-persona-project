@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "synthetic-two-stage",
+  "version": "1.0.0",
+  "actors": ["fixture-a", "fixture-a-clerk"],
+  "stages": [
+    {"id": "A1", "agent": "synthetic-a1", "actor": "fixture-a", "assignment": "Prepare the initial synthetic draft from the authorized packet.", "operation": {"id": "initial", "broker_operation": "post", "params": {"kind": "initial"}, "channel": "fixture-a"}, "requires": [], "handoffs": []},
+    {"id": "B1", "agent": "synthetic-b1", "actor": "fixture-a-clerk", "assignment": "Prepare an independent clerk note from the authorized packet; do not rely on prior-stage content.", "operation": {"id": "clerk-note", "broker_operation": "post", "params": {"kind": "clerk-note"}, "channel": "fixture-a"}, "requires": [], "handoffs": [{"recipient": "synthetic-a1", "channel": "handoff", "barrier": "B1_complete"}]},
+    {"id": "A2", "agent": "synthetic-a1", "actor": "fixture-a", "assignment": "Prepare the synthetic memorandum using only this packet and the explicit clerk-note handoff.", "operation": {"id": "memorandum", "broker_operation": "post", "params": {"kind": "memorandum"}, "channel": "fixture-a"}, "requires": ["B1_complete"], "handoffs": []}
+  ]
+}

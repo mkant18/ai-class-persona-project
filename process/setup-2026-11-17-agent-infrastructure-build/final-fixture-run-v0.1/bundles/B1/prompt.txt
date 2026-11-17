@@ -1,0 +1,14 @@
+AGENT CARD synthetic-card-b v1.0.0 sha256:6c37c0d132ac629d42bf4108138b70be288c7ef477d22f4824131bec26c4cab9
+Synthetic fixture card B. No real speaker or adopted persona.
+
+AGENT ASSIGNMENT
+Prepare an independent synthetic clerk note using only the authorized packet.
+
+STAGE ASSIGNMENT
+Prepare an independent clerk note from the authorized packet; do not rely on prior-stage content.
+
+AUTHORIZED PACKET packet-b1
+CANARY_PACKET_B1_ONLY
+
+OUTPUT CONTRACT
+{"body_only": true, "exact_keys": ["body"], "format": "json_object", "max_bytes": 2048}

@@ -1,0 +1,8 @@
+{"actor":"fixture-a","fingerprint":"22ed46ed289b44ad28506de5b67f8ebc19842b332709591906d698ffbc058b99","operation":"post","params":{"body":"SYNTHETIC[fake-synthetic]","channel":"fixture-a","kind":"initial"},"request_id":"2e9498c6738c0f6ff5cb87fddc2c775555c40871f684184366db61c7ed32ad30","seq":1,"state":"intent"}
+{"seq":1,"state":"result","status":"accepted","value":2}
+{"actor":"fixture-a-clerk","fingerprint":"d3d0ab8ab681b7a072ed8403f48eb73b23c1b7aada7ca2a41a85069104123539","operation":"post","params":{"body":"SYNTHETIC[fake-clerk]","channel":"fixture-a","kind":"clerk-note"},"request_id":"a8960b8c1a81476d50237cd85bfa2aee2f57bb888075791b0efceaaacc13342b","seq":2,"state":"intent"}
+{"seq":2,"state":"result","status":"accepted","value":3}
+{"actor":"coordinator","fingerprint":"623ba3560dad48c35a8209899e12e97c0c1ab3f6405e82a55194625c0153643a","operation":"advance","params":{},"request_id":"fixture-advance-A1","seq":3,"state":"intent"}
+{"seq":3,"state":"result","status":"accepted","value":null}
+{"actor":"fixture-a","fingerprint":"1018e3e8bf5725922a4f961ab356770899e2d2317a87f386488c8ce4610bc8a6","operation":"post","params":{"body":"SYNTHETIC[fake-synthetic]","channel":"fixture-a","kind":"memorandum"},"request_id":"c1ef85b41e81971a929f89ef73e03011dba318b63c3ef3db2e023d1a6594ff5f","seq":4,"state":"intent"}
+{"seq":4,"state":"result","status":"accepted","value":5}
