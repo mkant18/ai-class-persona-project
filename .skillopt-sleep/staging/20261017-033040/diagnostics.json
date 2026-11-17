@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.275,
+  "candidate_score": 0.275,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"When the user requests a proposal, plan, or workplan only, return that artifact without executing it or creating implementation files; follow any requested sections and scope exactly.\",\"anchor\":\"# Verify the change in the running app\",\"rationale\":\"Prevents verification or implementation workflows from overrunning an explicitly proposal-only request.\"}]",
+  "holdout_detail": [
+    {
+      "id": "task_a17fbf71aee6",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.55,
+      "response_len": 8406,
+      "response_head": "**Proposed workplan v0.4**  \nDate: 2026-10-17 \u00b7 Branch target: `codex/chamber-visualization`  \nStatus: proposal only; no UI or chamber case launched. Michael remains sole author and decision maker. Th",
+      "why": "The response is a detailed proposal and respects the no-build/no-merge/no-GitBook limits, but it says it could not save the workplan and does not show that it read AGENTS.md or the four specifically r"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.275,
+      "candidate_score": 0.21,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.275,
+          "candidate_score": 0.21,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.275,
+      "candidate_score": 0.275,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.275,
+          "candidate_score": 0.275,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

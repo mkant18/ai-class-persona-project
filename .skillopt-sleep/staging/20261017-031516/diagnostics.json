@@ -1,0 +1,50 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.275,
+  "candidate_score": 0.275,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[]",
+  "holdout_detail": [
+    {
+      "id": "task_5d8354376680",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.55,
+      "response_len": 515,
+      "response_head": "The official Cursor pstack and Ponytail repo audit is already recorded in [the process report](M:/Coding_Projects/ai_ap_outcomes/process/revision-2026-10-16-official-cursor-pstack.md). It used two sub",
+      "why": "The response says both pstack and Ponytail audits were run and mentions two subagents, but the rubric asks for several subagents, which usually means more than two. It also reports an existing audit r"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.275,
+      "candidate_score": 0.275,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.275,
+          "candidate_score": 0.275,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

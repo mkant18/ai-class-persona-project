@@ -1,0 +1,77 @@
+{
+  "night": 1,
+  "project": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "started_at": "2026-10-17T02:35:45",
+  "ended_at": "2026-10-17T02:37:36",
+  "n_sessions": 1,
+  "n_tasks": 1,
+  "n_replayed": 1,
+  "baseline_score": 0.09,
+  "candidate_score": 0.39,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When the user requests a plan, proposal, or workplan only, provide that deliverable without implementing it or attempting file changes.",
+      "anchor": "# Design Engineering",
+      "rationale": "Prevents turning planning requests into implementation or file-update attempts."
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "If the workspace is read-only, complete the requested planning or review in the response; do not treat inability to edit files as inability to deliver the requested work.",
+      "anchor": "# Design Engineering",
+      "rationale": "Keeps read-only constraints from blocking deliverables that do not require edits."
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 28528,
+  "notes": [],
+  "gate_no_regression": false,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.09,
+      "candidate_score": 0.39,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.09,
+          "candidate_score": 0.39,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.09,
+      "candidate_score": 0.39,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.09,
+          "candidate_score": 0.39,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

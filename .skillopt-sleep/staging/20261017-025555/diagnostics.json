@@ -1,0 +1,50 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.935,
+  "candidate_score": 0.935,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "llm_c448f463fe6f",
+      "reference_kind": "rubric",
+      "hard": 1.0,
+      "soft": 0.87,
+      "response_len": 2497,
+      "response_head": "**Proposed workplan \u2014 secure chamber admission**\n\nScope assumption: the intended implementation target is closing the secure-runner admission gaps documented in `docs/chambers.md`, `docs/chamber-runti",
+      "why": "Clear, actionable planning-level workplan with explicit scope, no edits or external actions, and strong alignment with the repository\u2019s fail-closed chamber requirements and exclusions. It distinguishe"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.935,
+      "candidate_score": 0.935,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_c448f463fe6f",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.935,
+          "candidate_score": 0.935,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

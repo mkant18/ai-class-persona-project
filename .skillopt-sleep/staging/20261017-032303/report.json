@@ -1,0 +1,70 @@
+{
+  "night": 1,
+  "project": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "started_at": "2026-10-17T03:23:03",
+  "ended_at": "2026-10-17T03:24:11",
+  "n_sessions": 1,
+  "n_tasks": 1,
+  "n_replayed": 1,
+  "baseline_score": 0.075,
+  "candidate_score": 0.1,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When a user asks to run or apply named skills, follow those skills’ instructions on the current task; do not substitute finding or installing similarly named tools. If the user requests subagents, delegate the work when available and report results from their completed work.",
+      "anchor": "## Learned preferences",
+      "rationale": "Addresses failures to execute requested skills and honor explicit delegation requests."
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 5682,
+  "notes": [],
+  "gate_no_regression": false,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.075,
+      "candidate_score": 0.1,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.075,
+          "candidate_score": 0.1,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.075,
+      "candidate_score": 0.1,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.075,
+          "candidate_score": 0.1,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

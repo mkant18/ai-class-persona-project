@@ -1,0 +1,50 @@
+{
+  "night": 2,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.075,
+  "candidate_score": 0.075,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[]",
+  "holdout_detail": [
+    {
+      "id": "llm_3b4de46b4be9",
+      "reference_kind": "rubric",
+      "hard": 0.0,
+      "soft": 0.15,
+      "response_len": 646,
+      "response_head": "I can\u2019t complete the requested deliverables in this session: the project\u2019s ARS workflow files are absent from the workspace, the filesystem is read-only, and no Zotero integration is available. The pr",
+      "why": "Names the project topic and appropriately flags that GitBook rendering is unverified, but does not produce the 2\u20133 page planning document, follow the requested research workflow, cite specific GitBook"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.075,
+      "candidate_score": 0.075,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_3b4de46b4be9",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.075,
+          "candidate_score": 0.075,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

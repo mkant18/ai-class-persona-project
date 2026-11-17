@@ -1,0 +1,50 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.9199999999999999,
+  "candidate_score": 0.9199999999999999,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "",
+  "holdout_detail": [
+    {
+      "id": "task_a17fbf71aee6",
+      "reference_kind": "none",
+      "hard": 1.0,
+      "soft": 0.84,
+      "response_len": 10498,
+      "response_head": "# Chamber visualization web app \u2014 proposed implementation workplan v0.4\n\n**Status:** Proposed plan only. No app was built or launched, no chamber was run, and no design direction is adopted. Michael r",
+      "why": "The response provides a detailed proposed workplan, keeps the scope to planning, says no app or chamber was run, and incorporates reviews across the three requested areas. It also preserves the projec"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.9199999999999999,
+      "candidate_score": 0.9199999999999999,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.9199999999999999,
+          "candidate_score": 0.9199999999999999,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

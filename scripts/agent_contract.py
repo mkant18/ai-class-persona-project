@@ -92,16 +92,36 @@ def validate_definitions(agents, workflow):
     if len(set(agent_ids))!=len(agent_ids): raise ContractError("duplicate agent identity")
     stages={}
     for s in workflow["stages"]:
-        _keys(s,("id","agent","actor","assignment","operation","requires","handoffs"))
+        _keys(s,("id","agent","actor","assignment","operation","requires","handoffs"),("output_contract",))
         if s["id"] in stages: raise ContractError("duplicate stage")
         for field in ("id","actor","assignment"): _text(s[field])
         if s["agent"] not in agents: raise ContractError("unknown stage agent")
-        _keys(s["operation"],("id","broker_operation","params","channel"))
+        _keys(s["operation"],("id","broker_operation","params"),("channel",))
         _text(s["operation"]["id"])
-        if s["operation"]["channel"] not in workflow["actors"]: raise ContractError("invalid operation channel")
-        if s["operation"]["broker_operation"] != "post": raise ContractError("unsupported broker operation")
-        _keys(s["operation"]["params"],("kind",))
-        if s["operation"]["params"]["kind"] not in {"initial","clerk-note","memorandum"}: raise ContractError("invalid operation kind")
+        op=s["operation"]["broker_operation"]
+        if op == "post":
+            if s["operation"].get("channel") not in workflow["actors"]: raise ContractError("invalid operation channel")
+            _keys(s["operation"]["params"],("kind",))
+            if s["operation"]["params"]["kind"] not in {"initial","clerk-note","memorandum","argument"}: raise ContractError("invalid operation kind")
+        elif op == "candidate":
+            if "channel" in s["operation"]: raise ContractError("unexpected operation channel")
+            _keys(s["operation"]["params"],("answer_id",))
+            _text(s["operation"]["params"]["answer_id"])
+        elif op == "vote":
+            if "channel" in s["operation"]: raise ContractError("unexpected operation channel")
+            _keys(s["operation"]["params"],())
+        elif op == "brief":
+            if "channel" in s["operation"]: raise ContractError("unexpected operation channel")
+            _keys(s["operation"]["params"],("kind",))
+            if s["operation"]["params"]["kind"] not in {"winning","concurrence","dissent","mixed","abstention"}: raise ContractError("invalid brief kind")
+        else: raise ContractError("unsupported broker operation")
+        if "output_contract" in s:
+            c=s["output_contract"]
+            _keys(c,("max_bytes","format","exact_keys","body_only"))
+            _limit(c["max_bytes"])
+            if c["format"]!="json_object" or not isinstance(c["exact_keys"],list) or len(set(c["exact_keys"]))!=len(c["exact_keys"]) or c["body_only"] is not (c["exact_keys"]==["body"]): raise ContractError("invalid stage output contract")
+            if c["exact_keys"] not in (["body"],["answer","nomination","rationale"]): raise ContractError("unsupported stage output fields")
+            if (op == "vote") != (c["exact_keys"] == ["answer","nomination","rationale"]): raise ContractError("stage output contract does not match operation")
         if not isinstance(s["requires"],list) or len(set(s["requires"]))!=len(s["requires"]) or not isinstance(s["handoffs"],list): raise ContractError("invalid stage barriers")
         for barrier in s["requires"]: _text(barrier)
         if s["actor"] not in agents[s["agent"]]["actors"] or s["id"] not in agents[s["agent"]]["stages"]: raise ContractError("stage authorization mismatch")
@@ -123,7 +143,7 @@ def validate_definitions(agents, workflow):
     return stages
 
 def _compile_request(request, load_definition):
-    _keys(request,("workflow","workflow_version","stage","actor","agent_id","agent_version","agents","routes","packet","handoffs","operation"),("output_dir",))
+    _keys(request,("workflow","workflow_version","stage","actor","agent_id","agent_version","agents","routes","packet","handoffs","operation"),("output_dir","broker_view"))
     agents={}; agent_sources={}
     for name, rel in request["agents"].items():
         agents[name]=load_definition(rel)
@@ -139,9 +159,16 @@ def _compile_request(request, load_definition):
     if stage["agent"] != request["agent_id"]: raise ContractError("stage agent mismatch")
     if stage["actor"] != request["actor"]: raise ContractError("stage actor mismatch")
     agent=agents[request["agent_id"]]
+    output_contract=stage.get("output_contract",agent["output_contract"])
     if agent["version"] != request["agent_version"]: raise ContractError("agent version mismatch")
     if request["stage"] not in agent["stages"] or request["actor"] not in agent["actors"]: raise ContractError("agent stage/actor mismatch")
     if request["operation"] != stage["operation"]: raise ContractError("operation mismatch")
+    broker_view=request.get("broker_view")
+    if broker_view is not None:
+        _keys(broker_view,("actor","phase","round","events","sha256"))
+        if broker_view["actor"] != request["actor"]: raise ContractError("broker view actor mismatch")
+        _text(broker_view["phase"]); _limit(broker_view["round"])
+        if not isinstance(broker_view["events"],list) or fingerprint(broker_view["events"]) != broker_view["sha256"]: raise ContractError("broker view hash mismatch")
     # Packet is literal authorized text, so no path can smuggle ambient/coordinator files.
     packet=request["packet"]
     _keys(packet,("id","text","sha256"))
@@ -179,13 +206,17 @@ def _compile_request(request, load_definition):
         raise ContractError("invalid frozen route") from exc
     prompt="AGENT CARD "+agent["card"]["id"]+" v"+agent["card"]["version"]+" sha256:"+agent["card"]["sha256"]+"\n"+agent["card"]["text"]+"\n\nAGENT ASSIGNMENT\n"+agent["assignment"]+"\n\nSTAGE ASSIGNMENT\n"+stage["assignment"]+"\n\nAUTHORIZED PACKET "+packet["id"]+"\n"+packet["text"]
     for h in expected: prompt += "\n\nAUTHORIZED HANDOFF "+h["source_stage"]+" "+h["barrier"]+"\n"+h["text"]
-    prompt += "\n\nOUTPUT CONTRACT\n"+json.dumps(agent["output_contract"],sort_keys=True)
+    if broker_view is not None:
+        prompt += "\n\nAUTHORIZED BROKER HANDOFF\n"+json.dumps(broker_view,ensure_ascii=False,sort_keys=True,separators=(",",":"))
+    prompt += "\n\nOUTPUT CONTRACT\n"+json.dumps(output_contract,sort_keys=True)
     pb=prompt.encode("utf-8")
     if len(pb)>route["limits"]["input_bytes"]: raise ContractError("prompt exceeds route input limit")
     defs={"workflow":fingerprint(workflow),"stage":fingerprint(stage),"agent":fingerprint(agent),"route":fingerprint(route)}
     inputs=[{"type":"packet","id":packet["id"],"sha256":packet["sha256"],"text":packet["text"],"byte_count":len(raw)}]+[{"type":"handoff","id":h["id"],"source_stage":h["source_stage"],"sender":h["sender"],"recipient":h["recipient"],"channel":h["channel"],"barrier":h["barrier"],"sha256":h["sha256"],"text":h["text"],"source_output_sha256":h["source_output_sha256"],"acceptance":h["acceptance"],"byte_count":len(h["text"].encode())} for h in expected]
     auth={"workflow":defs["workflow"],"stage":defs["stage"],"agent":defs["agent"],"actor":request["actor"],"operation":stage["operation"],"inputs":inputs,"prompt_sha256":sha256_bytes(pb)}
-    dispatch={"schema_version":1,"dispatch_id":fingerprint(auth),"actor_id":request["actor"],"agent":{"id":request["agent_id"],"version":agent["version"],"definition_sha256":defs["agent"],"card":agent["card"],"output_contract":agent["output_contract"]},"workflow":{"id":workflow["id"],"version":workflow["version"],"sha256":defs["workflow"]},"stage":{"id":request["stage"],"sha256":defs["stage"]},"operation":stage["operation"],"route":route,"route_sha256":defs["route"],"authorization_sha256":fingerprint(auth),"limits":route["limits"],"fresh_context":True,"inputs":inputs,"prompt":{"file":"prompt.txt","sha256":sha256_bytes(pb),"byte_count":len(pb)},"definition_fingerprints":defs,"definition_sources":{"workflow":workflow_source,"agents":agent_sources},"definition_snapshot":{"workflow":workflow,"agents":agents,"agent":agent,"stage":stage}}
+    if broker_view is not None: auth["broker_view_sha256"]=broker_view["sha256"]
+    dispatch={"schema_version":1,"dispatch_id":fingerprint(auth),"actor_id":request["actor"],"agent":{"id":request["agent_id"],"version":agent["version"],"definition_sha256":defs["agent"],"card":agent["card"],"output_contract":output_contract},"workflow":{"id":workflow["id"],"version":workflow["version"],"sha256":defs["workflow"]},"stage":{"id":request["stage"],"sha256":defs["stage"]},"operation":stage["operation"],"route":route,"route_sha256":defs["route"],"authorization_sha256":fingerprint(auth),"limits":route["limits"],"fresh_context":True,"inputs":inputs,"prompt":{"file":"prompt.txt","sha256":sha256_bytes(pb),"byte_count":len(pb)},"definition_fingerprints":defs,"definition_sources":{"workflow":workflow_source,"agents":agent_sources},"definition_snapshot":{"workflow":workflow,"agents":agents,"agent":agent,"stage":stage}}
+    if broker_view is not None: dispatch["broker_view"]=broker_view
     return dispatch,pb
 
 
@@ -265,6 +296,7 @@ def validate_frozen_dispatch(dispatch, prompt_bytes=None, artifact_root=None):
             "packet": {key: packets[0][key] for key in ("id", "text", "sha256")},
             "handoffs": [{key: item[key] for key in ("id", "sender", "recipient", "source_stage", "channel", "barrier", "text", "sha256", "source_output_sha256", "acceptance")} for item in handoffs],
             "operation": dispatch["operation"],
+            **({"broker_view":dispatch["broker_view"]} if dispatch.get("broker_view") is not None else {}),
         }
         expected, prompt = _compile_request(request, definitions.__getitem__)
         if dispatch != expected or (prompt_bytes is not None and prompt_bytes != prompt):

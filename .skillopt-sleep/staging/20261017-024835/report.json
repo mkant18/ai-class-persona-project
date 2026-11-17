@@ -1,0 +1,70 @@
+{
+  "night": 1,
+  "project": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "started_at": "2026-10-17T02:48:35",
+  "ended_at": "2026-10-17T02:50:17",
+  "n_sessions": 1,
+  "n_tasks": 1,
+  "n_replayed": 1,
+  "baseline_score": 0.175,
+  "candidate_score": 0.21,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When asked to develop a workplan in a named repository or branch, inspect that target directly and return the requested workplan there or as complete workplan content. Do not substitute a link to an existing artifact for the requested deliverable; reconcile it if present and report what changed.",
+      "anchor": "# Improve UI",
+      "rationale": "Ensures named-repository workplan requests produce a reviewable deliverable, even when a prior draft exists."
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 8927,
+  "notes": [],
+  "gate_no_regression": false,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.175,
+      "candidate_score": 0.21,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.175,
+          "candidate_score": 0.21,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.175,
+      "candidate_score": 0.21,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.175,
+          "candidate_score": 0.21,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

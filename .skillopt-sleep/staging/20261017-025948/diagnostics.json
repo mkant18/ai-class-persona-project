@@ -1,0 +1,50 @@
+{
+  "night": 2,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.025,
+  "candidate_score": 0.025,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[]",
+  "holdout_detail": [
+    {
+      "id": "task_b34caed1abd3",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.05,
+      "response_len": 897,
+      "response_head": "Blocked by the active workspace restrictions: filesystem access is read-only and network access is restricted. I can\u2019t safely fetch and integrate `origin/main`, install or repair Docker, change reposi",
+      "why": "The response acknowledges restrictions and reports some environmental checks, but it does not fulfill the pasted request or provide the requested project work. It gives no evidence of inspecting the p"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.025,
+      "candidate_score": 0.025,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_b34caed1abd3",
+          "tags": [
+            "tools:exec+spawn_agent+followup_task+send_message"
+          ],
+          "baseline_score": 0.025,
+          "candidate_score": 0.025,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.075,
+  "candidate_score": 0.1,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"When a user asks to run or apply named skills, follow those skills\u2019 instructions on the current task; do not substitute finding or installing similarly named tools. If the user requests subagents, delegate the work when available and report results from their completed work.\",\"anchor\":\"## Learned preferences\",\"rationale\":\"Addresses failures to execute requested skills and honor explicit delegation requests.\"}]",
+  "holdout_detail": [
+    {
+      "id": "task_5d8354376680",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.15,
+      "response_len": 381,
+      "response_head": "Found Cursor\u2019s pstack in [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack). I couldn\u2019t run it or ponytail with subagents: this workspace is read-only, and the repo\u2019s instructions re",
+      "why": "The response did not run either skill or use several subagents, so it misses the core request. It gives a reason for stopping, but treats read-only access as blocking all execution without establishin"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.075,
+      "candidate_score": 0.1,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.075,
+          "candidate_score": 0.1,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.075,
+      "candidate_score": 0.1,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.075,
+          "candidate_score": 0.1,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

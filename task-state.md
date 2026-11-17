@@ -1,18 +1,11 @@
-# Current task — custom-agent implementation handoff
+# Current task — resolve main conflicts and merge persona agents
 
-2026-11-17 America/New_York. Publication/environment task complete subject to destination receipt. Michael requested a new branch/worktree and next-session prompt to implement all nine personas as runtime custom agents and controlled agent loops; JEV/CDM components optional when evidenced.
+2026-11-17 America/New_York. Michael now explicitly authorizes resolving conflicts and merging the completed persona-agent branch into main. This supersedes the previous feature-only publication limit. No provider inference, credential changes, persona/card changes or secure/production enablement.
 
-Worktree: M:/Coding_Projects/ai_ap_outcomes/.worktrees/persona-agent-loops
-Branch: codex/persona-agent-loops
-Baseline: remote main d8386f13c615f70ffe609601fd1384423759a335.
-Prompt: process/setup-2026-11-17-persona-agent-worktree/session-prompt-v0.1.md.
-Record: process/setup-2026-11-17-persona-agent-worktree.md.
-Read adjacent filing-receipt-v0.1.json for final publication and Notion/live GitBook statuses.
+Remote freshness: main 9d8e59e06235a6022bd18cd16209bab8a5d4c1e2 and feature 3090ed5b0d515325564aefbb1ddffebdd7f63f8a confirmed through authenticated connector. Native Git HTTPS authentication fails; existing gh authentication is invalid. No login/credential repair performed.
 
-Prior infrastructure implementation: process/setup-2026-11-17-agent-infrastructure-build.md and adjacent implementation-v0.1.md/filing-receipt-v0.1.json. Strict offline compiler, durable supervisor/recovery/budgets, per-stage routes, candidate provider adapters and fake-only factory exist. Earlier 142-test/four-Docker-skip gate and complete three-stage fake journey are inherited evidence. New task must verify its actual runtime entry point and all nine definitions.
+Original main had local auto-snapshot commit 2dbeb942855a107e09a15835f7062a9d084b4101 and unfinished merge of remote main. Exact conflict buffers/index/stages saved under .chamber-runtime/merge-persona-agents-2026-11-17. Resolved 36 prior conflicts (35 line-endings-only, one JSON-value-equal); completed prior merge a66cb18564ceee5f669444a5bb6f18d4f74e4b45. Merged feature next; three documentation conflicts all had main content equal to feature's main base after LF normalization, so chose reviewed feature operator instructions. Completed local merge cc87cf8b1287abdaf5404767f187d910eb40510a.
 
-Preserve nine adopted v0.1 cards, historical cases, Michael's sole authorship and secure refusal. Every stage/invocation fresh; explicit authorized handoffs only. Shared-workspace engineering agents/worktrees are not isolated personas. Docker relay and trusted host inference gateway require separate qualification. No positive admission suite exists. No paid inference, credential changes, new discussion or secure enablement authorized.
+Nineteen frozen historical process files restored to exact feature-published bytes; explicit -text/CR-at-EOL attributes prevent repeated normalization conflicts. All original main committed local state files and local history preserved. Other worktrees and feature branch untouched.
 
-CLI Git authentication still fails; authenticated connector works. Exact current remote objects imported with SHA verification for a real Git worktree, without changing original main HEAD/index/working files. All prior project artifacts were already remote; unrelated .reticle/.skillopt-sleep/tmp retained locally. Original HEAD 8b5e847 remains intentionally unchanged. Prior task-state frozen adjacent to the handoff record.
-
-Next: start the new session in the worktree/branch, read the saved prompt and required guides, verify freshness, then implement complete custom-agent orchestration in bounded slices. Discover CDM meaning/interfaces before selecting any component. Keep live qualification limits explicit; publish feature work without force and file exact artifacts in both destinations.
+Next: run current tier0 and complete deterministic operator/recovery on main; preserve exact merge/history evidence; file Notion read-back; publish exact verified tree to remote main without force using expected head. Native CLI auth limitation requires connector publication; preserve local merge ancestry in backup ref/Git bundle before aligning local main to the identical published tree if connector cannot preserve local commit metadata. No reset/stash/force-push or data loss.

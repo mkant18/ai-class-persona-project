@@ -316,6 +316,42 @@ class BrokerRuntime:
             preview = copy.deepcopy(self.forum)
             preview.post(preview.credentials[actor], channel, kind, "SYNTHETIC_PREFLIGHT_ONLY")
 
+    def snapshot_view(self, admin_key, actor):
+        """Coordinator-only snapshot of exactly what this actor may read now."""
+        if not isinstance(admin_key, str) or not secrets.compare_digest(admin_key, self._admin):
+            raise PermissionError("Coordinator authority required")
+        with self.lock:
+            self._require_healthy()
+            if actor not in self.forum.credentials:
+                raise ValueError("Unknown worker")
+            events = copy.deepcopy(self.forum.read(self.forum.credentials[actor]))
+            return dict(actor=actor, phase=self.forum.phase, round=self.forum.round,
+                        events=events, sha256=hashlib.sha256(json.dumps(
+                            events, ensure_ascii=False, sort_keys=True, separators=(",", ":"),
+                            allow_nan=False).encode("utf-8")).hexdigest())
+
+    def preflight_operation(self, admin_key, actor, operation, params):
+        """Apply a synthetic operation to an inert Forum copy before inference."""
+        if not isinstance(admin_key, str) or not secrets.compare_digest(admin_key, self._admin):
+            raise PermissionError("Coordinator authority required")
+        if operation not in {"post", "candidate", "vote", "brief"} or not isinstance(params, dict):
+            raise ValueError("Invalid worker operation preflight")
+        with self.lock:
+            self._require_healthy()
+            if actor not in self.forum.credentials:
+                raise ValueError("Unknown worker")
+            preview = copy.deepcopy(self.forum)
+            credential = preview.credentials[actor]
+            values = dict(params)
+            if operation == "vote":
+                if not preview.answers:
+                    raise ValueError("No frozen candidates available for vote preflight")
+                values.update(answer=next(iter(preview.answers)), nomination=actor,
+                              rationale="SYNTHETIC_PREFLIGHT_ONLY")
+            else:
+                values["body"] = "SYNTHETIC_PREFLIGHT_ONLY"
+            getattr(preview, operation)(credential, **values)
+
     def export(self, admin_key, directory):
         if not isinstance(admin_key, str) or not secrets.compare_digest(admin_key, self._admin):
             self._deny("invalid coordinator authority")

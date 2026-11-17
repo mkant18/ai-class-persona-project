@@ -1,0 +1,6 @@
+{
+  "original": "process/setup-2026-11-17-persona-agent-loops/operator-independent-review-run-v0.1",
+  "retained": ".chamber-runtime/operator-independent-review-run-v0.1",
+  "reason": "Move coordinator-generated duplicated raw snapshots within this worktree; full bytes included in final archive ZIP instead of publishing hundreds of duplicate stage snapshots individually.",
+  "source_review": "operator-independent-review-v0.1.md retains original observed path; its stale run is historical development evidence only."
+}

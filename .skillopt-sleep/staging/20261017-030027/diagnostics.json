@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 2,
+  "baseline_score": 0.97,
+  "candidate_score": 0.97,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"When asked to test an AI workflow, inspect available project context, run a realistic sample case, and verify each configured participant or route executes and reports; do not stop at launch checks or request details already discoverable from context.\",\"anchor\":\"## Source and execution boundaries\",\"rationale\":\"Makes workflow testing concrete and context-driven while avoiding unnecessary clarification.\"}]",
+  "holdout_detail": [
+    {
+      "id": "llm_b539c647bef5",
+      "reference_kind": "rubric",
+      "hard": 1.0,
+      "soft": 0.94,
+      "response_len": 2386,
+      "response_head": "Use a **two-layer setup**: one private conversation per persona for independent thinking, then a separate coordinator chat to share selected material and run the discussion.\n\n1. **Create a private Cha",
+      "why": "Clear, practical workflow: it separates each persona\u2019s context, preserves independent first submissions, explains the coordinator\u2019s manual handoffs for discussion and voting, and recommends an explici"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.97,
+      "candidate_score": 0.94,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_b539c647bef5",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.97,
+          "candidate_score": 0.94,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.97,
+      "candidate_score": 0.97,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_b539c647bef5",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.97,
+          "candidate_score": 0.97,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.175,
+  "candidate_score": 0.175,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[]",
+  "holdout_detail": [
+    {
+      "id": "task_a17fbf71aee6",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.35,
+      "response_len": 687,
+      "response_head": "The proposed workplan is [v0.4](M:/Coding_Projects/ai_ap_outcomes_visualization/writing/chamber-visualization-workplan-v0.4.md), with its skill-use ledger at [v0.1](M:/Coding_Projects/ai_ap_outcomes_v",
+      "why": "The response confirms the requested branch and scope, but does not show that it read the required files or used three sub-agents with separate ownership and coordination instructions. It points to a w"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.175,
+      "candidate_score": 0.175,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.175,
+          "candidate_score": 0.175,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

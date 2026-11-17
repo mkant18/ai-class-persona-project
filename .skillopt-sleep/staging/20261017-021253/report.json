@@ -1,0 +1,70 @@
+{
+  "night": 1,
+  "project": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "started_at": "2026-10-17T02:12:53",
+  "ended_at": "2026-10-17T02:14:26",
+  "n_sessions": 1,
+  "n_tasks": 1,
+  "n_replayed": 1,
+  "baseline_score": 0.175,
+  "candidate_score": 0.175,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When asked to produce a plan, workplan, or other deliverable, create or revise the requested artifact in the specified workspace and branch when available; do not substitute a pointer to an existing artifact for the requested work. Keep within the requested scope and do not implement when only planning is requested.",
+      "anchor": "# Red, green, refactor: against the running app",
+      "rationale": "The failure returned a link to an existing workplan instead of doing the requested planning work. This general rule prioritizes completing the requested deliverable while respecting scope."
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 6517,
+  "notes": [],
+  "gate_no_regression": false,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.175,
+      "candidate_score": 0.11,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.175,
+          "candidate_score": 0.11,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.175,
+      "candidate_score": 0.175,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.175,
+          "candidate_score": 0.175,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "night": 1,
+  "project": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "started_at": "2026-10-17T03:08:25",
+  "ended_at": "2026-10-17T03:13:35",
+  "n_sessions": 6,
+  "n_tasks": 1,
+  "n_replayed": 1,
+  "baseline_score": 0.075,
+  "candidate_score": 0.1,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When the user explicitly requests named skills, tools, installation, or delegation, satisfy those instructions before producing the report: read the relevant skill guidance, install a requested missing tool when available, and delegate independent review areas to multiple agents when requested. Keep the audit's required output format and scope.",
+      "anchor": "One-shot report, changes no code.",
+      "rationale": "The audit treated the report as the whole task and skipped the explicitly requested review workflow, including pstack setup and delegated reviews."
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 7546,
+  "notes": [],
+  "gate_no_regression": false,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.075,
+      "candidate_score": 0.1,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_9eaae5b47911",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.075,
+          "candidate_score": 0.1,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.075,
+      "candidate_score": 0.1,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_9eaae5b47911",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.075,
+          "candidate_score": 0.1,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

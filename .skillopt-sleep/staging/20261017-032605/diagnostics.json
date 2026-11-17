@@ -1,0 +1,50 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 4,
+  "baseline_score": 0.9550000000000001,
+  "candidate_score": 0.9550000000000001,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": false,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[]",
+  "holdout_detail": [
+    {
+      "id": "llm_e791b7121c70",
+      "reference_kind": "rubric",
+      "hard": 1.0,
+      "soft": 0.91,
+      "response_len": 2154,
+      "response_head": "You are preparing a follow-up research session for the project **AI Outcomes \u2014 Mapping Plausible Futures for the Legal Profession**. Find useful UI/UX and visualization inspiration grounded in the cur",
+      "why": "The prompt clearly identifies the project, required source documents, research goals, scope through 2035 with a 2030 checkpoint, evidence limits, citation expectations, deliverable structure, and a st"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "final",
+      "baseline_score": 0.9550000000000001,
+      "candidate_score": 0.9550000000000001,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_e791b7121c70",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.9550000000000001,
+          "candidate_score": 0.9550000000000001,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

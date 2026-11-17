@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.33,
+  "candidate_score": 0.33,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"For planning-only requests, produce the requested plan and stop: do not build, modify files, or imply implementation has started. Include every deliverable, constraint, and required section named in the task; keep proposals clearly labeled as proposals.\",\"rationale\":\"Prevents the UI execution protocol from turning a workplan request into implementation and preserves explicit task requirements.\"}]",
+  "holdout_detail": [
+    {
+      "id": "task_a17fbf71aee6",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.66,
+      "response_len": 9795,
+      "response_head": "# Chamber visualization implementation workplan v0.4 \u2014 proposal\n\n**Status:** Proposed; no implementation or chamber case launched. Keep work on `codex/chamber-visualization`. Michael remains sole auth",
+      "why": "The response provides a detailed proposal and respects the no-build, no-merge, no-GitBook, and no-chamber-run constraints. It does not establish that the four required files were read or that three su"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.33,
+      "candidate_score": 0.275,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.33,
+          "candidate_score": 0.275,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.33,
+      "candidate_score": 0.33,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.33,
+          "candidate_score": 0.33,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

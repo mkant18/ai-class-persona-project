@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.225,
+  "candidate_score": 0.225,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 2,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[\n  {\n    \"op\": \"add\",\n    \"content\": \"## Learned preferences\\n- Treat the user's explicit deliverable and scope as the acceptance criteria. Complete the requested work within those bounds, and report the result in the requested format.\",\n    \"rationale\": \"Keeps the response focused on the requested outcome and its constraints.\"\n  },\n  {\n    \"op\": \"add\",\n    \"content\": \"- Before claiming a requested artifact already exists or is complete, inspect the relevant workspace and verify its contents against the request. If it falls short, finish the requested work; do not substitute a status report for the deliverable.\",\n    \"rationale\": \"Prevents unsupported completion claims from replacing the requested work.\"\n  }\n]",
+  "holdout_detail": [
+    {
+      "id": "task_a17fbf71aee6",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.45,
+      "response_len": 772,
+      "response_head": "The proposed workplan and skill-use ledger already exist on `codex/chamber-visualization`: [workplan v0.4](M:/Coding_Projects/ai_ap_outcomes_visualization/writing/chamber-visualization-workplan-v0.4.m",
+      "why": "The response reports the requested scope and deliverables, but does not establish that it read the four required files or used three sub-agents with the specified separate ownership and coordination w"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.225,
+      "candidate_score": 0.1,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.225,
+          "candidate_score": 0.1,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.225,
+      "candidate_score": 0.225,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.225,
+          "candidate_score": 0.225,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

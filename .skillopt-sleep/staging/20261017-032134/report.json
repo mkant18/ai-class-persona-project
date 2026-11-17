@@ -1,0 +1,70 @@
+{
+  "night": 1,
+  "project": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "started_at": "2026-10-17T03:21:34",
+  "ended_at": "2026-10-17T03:22:16",
+  "n_sessions": 1,
+  "n_tasks": 1,
+  "n_replayed": 1,
+  "baseline_score": 0.01,
+  "candidate_score": 0.075,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "When the user requests work outside animation and motion review, follow the user's explicit task and output requirements; do not emit the initial-response script unless the user has asked to invoke this review skill without a specific question.",
+      "anchor": "",
+      "rationale": "Prevents the skill's opening script from replacing an explicit request for a different task or deliverable."
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 8639,
+  "notes": [],
+  "gate_no_regression": false,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.01,
+      "candidate_score": 0.075,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.01,
+          "candidate_score": 0.075,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.01,
+      "candidate_score": 0.075,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.01,
+          "candidate_score": 0.075,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

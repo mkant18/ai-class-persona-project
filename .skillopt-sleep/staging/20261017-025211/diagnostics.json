@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.125,
+  "candidate_score": 0.125,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"## Learned preferences\\n- When asked to run named skills on a repository with several subagents, execute those skills and delegate the requested review work to multiple subagents; do not substitute a repository summary or stop at intent-setting.\",\"rationale\":\"Addresses the recurring mismatch between a request to run reviews and a response that only summarized the repository.\"}]",
+  "holdout_detail": [
+    {
+      "id": "task_5d8354376680",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.25,
+      "response_len": 3833,
+      "response_head": "What this repo does: It supports staged legal profession discussions with a local broker, a restricted worker design, and archived project procedures. Assumed load: one trusted coordinator on a deskto",
+      "why": "The response describes a repo review, but the rubric specifically asks to run the pstack and ponytail skills with several subagents. It claims multiple reviewers, yet the supplied project instructions"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.125,
+      "candidate_score": 0.125,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.125,
+      "candidate_score": 0.125,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.125,
+          "candidate_score": 0.125,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

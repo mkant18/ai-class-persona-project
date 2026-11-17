@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.165,
+  "candidate_score": 0.165,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"When the user requests a plan, workplan, or proposal, deliver that requested planning artifact within the stated scope; do not substitute a claim that an artifact already exists unless you have verified it and the user asked for a status check.\",\"anchor\":\"## Output\",\"rationale\":\"Addresses the failure to provide the requested proposed workplan while keeping the rule reusable across planning tasks.\"}]",
+  "holdout_detail": [
+    {
+      "id": "task_a17fbf71aee6",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.33,
+      "response_len": 557,
+      "response_head": "The proposed workplan is already present in [workplan v0.4](</M:/Coding_Projects/ai_ap_outcomes_visualization/writing/chamber-visualization-workplan-v0.4.md>) with its [skill-use ledger](</M:/Coding_P",
+      "why": "It points to a proposed workplan and ledger, but gives no evidence that it read the four required files, used three separately scoped sub-agents with ownership and coordination instructions, or wrote "
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.165,
+      "candidate_score": 0.075,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.165,
+          "candidate_score": 0.075,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.165,
+      "candidate_score": 0.165,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.165,
+          "candidate_score": 0.165,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

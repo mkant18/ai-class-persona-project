@@ -12,6 +12,7 @@ from scripts.agent_contract import (
     compile_request,
     load_json,
     prepare_bundle,
+    validate_frozen_dispatch,
     validate_bundle,
     validate_definitions,
 )
@@ -25,6 +26,11 @@ def request(stage="a1"):
 
 
 class AgentContractTests(unittest.TestCase):
+    def test_original_schema_v1_dispatch_without_broker_view_remains_valid(self):
+        dispatch,prompt=compile_request(request(),ROOT)
+        self.assertNotIn("broker_view",dispatch)
+        self.assertEqual(validate_frozen_dispatch(dispatch,prompt,ROOT),dispatch)
+
     def test_candidate_route_must_match_shared_adapter_policy_before_dispatch(self):
         value = request()
         route = value["routes"]["synthetic-a1"]["A1"]

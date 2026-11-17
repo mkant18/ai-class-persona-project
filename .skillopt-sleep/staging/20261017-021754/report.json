@@ -1,0 +1,77 @@
+{
+  "night": 1,
+  "project": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "started_at": "2026-10-17T02:17:54",
+  "ended_at": "2026-10-17T02:19:42",
+  "n_sessions": 1,
+  "n_tasks": 1,
+  "n_replayed": 1,
+  "baseline_score": 0.225,
+  "candidate_score": 0.225,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "## Learned preferences\n- Treat the user's explicit deliverable and scope as the acceptance criteria. Complete the requested work within those bounds, and report the result in the requested format.",
+      "anchor": "",
+      "rationale": "Keeps the response focused on the requested outcome and its constraints."
+    },
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "- Before claiming a requested artifact already exists or is complete, inspect the relevant workspace and verify its contents against the request. If it falls short, finish the requested work; do not substitute a status report for the deliverable.",
+      "anchor": "",
+      "rationale": "Prevents unsupported completion claims from replacing the requested work."
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 7764,
+  "notes": [],
+  "gate_no_regression": false,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.225,
+      "candidate_score": 0.1,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.225,
+          "candidate_score": 0.1,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.225,
+      "candidate_score": 0.225,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.225,
+          "candidate_score": 0.225,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

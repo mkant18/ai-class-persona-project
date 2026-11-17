@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.21,
+  "candidate_score": 0.9299999999999999,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"When asked for a plan, proposal, or workplan only, provide that deliverable and stop; do not implement it, substitute an existing artifact for the requested response, or claim completion without producing the requested deliverable.\",\"rationale\":\"Keeps planning requests bounded and ensures the response contains the requested workplan.\"}]",
+  "holdout_detail": [
+    {
+      "id": "task_a17fbf71aee6",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.42,
+      "response_len": 982,
+      "response_head": "The proposed workplan is already in [workplan v0.4](M:/Coding_Projects/ai_ap_outcomes_visualization/writing/chamber-visualization-workplan-v0.4.md). It compares the ledger, matrix, and bounded investi",
+      "why": "The response describes a proposed workplan and respects the instruction not to build the app or run chamber work. But it does not show that it read the required files or used the three requested sub-a"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.21,
+      "candidate_score": 0.9299999999999999,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.21,
+          "candidate_score": 0.9299999999999999,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.21,
+      "candidate_score": 0.9299999999999999,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.21,
+          "candidate_score": 0.9299999999999999,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

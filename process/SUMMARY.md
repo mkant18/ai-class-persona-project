@@ -1,5 +1,9 @@
 # Table of contents
 
+* [Resolved main conflicts and merged persona agents](revision-2026-11-17-persona-agents-main-merge.md)
+
+* [Nine reusable persona agents and complete chamber loops](setup-2026-11-17-persona-agent-loops.md)
+
 * [Ranked infrastructure implementation with Luna](setup-2026-11-17-agent-infrastructure-build.md)
 
 * [Prioritized agent infrastructure improvement plan](setup-2026-11-17-agent-infrastructure-plan.md)

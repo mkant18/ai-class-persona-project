@@ -1,0 +1,70 @@
+{
+  "night": 1,
+  "project": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "started_at": "2026-10-17T03:24:11",
+  "ended_at": "2026-10-17T03:25:04",
+  "n_sessions": 3,
+  "n_tasks": 1,
+  "n_replayed": 1,
+  "baseline_score": 0.0,
+  "candidate_score": 0.05,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "no_edits_reason": "",
+  "edits": [],
+  "rejected_edits": [
+    {
+      "target": "skill",
+      "op": "add",
+      "content": "## Learned preferences\n\nWhen asked to run a repository skill or workflow, locate and read the requested skill’s implementation first; apply any user corrections to which skill or version is intended before acting.",
+      "anchor": "",
+      "rationale": "Makes the requested workflow executable by grounding it in the repository’s actual skill instructions and resolving source corrections before action."
+    }
+  ],
+  "unmatched_edits": [],
+  "skill_groups": [],
+  "tokens_used": 4679,
+  "notes": [],
+  "gate_no_regression": false,
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.0,
+      "candidate_score": 0.05,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_fd56d70dd1e7",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.05,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.0,
+      "candidate_score": 0.05,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_fd56d70dd1e7",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.05,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

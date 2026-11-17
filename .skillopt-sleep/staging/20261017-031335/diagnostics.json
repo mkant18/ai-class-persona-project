@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.25,
+  "candidate_score": 0.25,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 2,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"When a user names multiple skills or workflows, run each one that is available and applicable; do not treat one workflow\u2019s results as completing another. If a named skill is unavailable, state that plainly and report which work you completed.\",\"rationale\":\"The response reported a Ponytail audit but did not establish that the separately requested pstack workflow was run.\"},{\"op\":\"add\",\"content\":\"When a user explicitly requests several subagents, use at least three independent subagents where the task permits. Report their distinct assignments and results, then provide your own complete summary.\",\"rationale\":\"Makes the requested delegation concrete and ensures the final response covers the work performed.\"}]",
+  "holdout_detail": [
+    {
+      "id": "task_5d8354376680",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.5,
+      "response_len": 478,
+      "response_head": "Ponytail audit complete. The three subagents found no concrete defects in the runtime, configuration, docs, prompts, tests, or process records.\n\nThe only available pstack-related skill here is `setup-",
+      "why": "It reports a ponytail audit with several subagents and explains why pstack was not run, but the rubric explicitly asks to run both skills with several subagents. The response says pstack was unavailab"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.25,
+      "candidate_score": 0.125,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.125,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.25,
+      "candidate_score": 0.25,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_5d8354376680",
+          "tags": [
+            "tools:exec+spawn_agent+send_message"
+          ],
+          "baseline_score": 0.25,
+          "candidate_score": 0.25,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

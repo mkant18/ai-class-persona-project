@@ -1,0 +1,2062 @@
+{
+  "schema_version": 1,
+  "id": "chamber-personas",
+  "version": "1.0.0",
+  "actors": [
+    "justice-builders",
+    "clerk-builders-supporting",
+    "clerk-builders-opposing",
+    "justice-displaced",
+    "clerk-displaced-supporting",
+    "clerk-displaced-opposing",
+    "justice-disruptors",
+    "clerk-disruptors-supporting",
+    "clerk-disruptors-opposing",
+    "justice-environmental-critics",
+    "clerk-environmental-critics-supporting",
+    "clerk-environmental-critics-opposing",
+    "justice-geopolitical-hawks",
+    "clerk-geopolitical-hawks-supporting",
+    "clerk-geopolitical-hawks-opposing",
+    "justice-humanists",
+    "clerk-humanists-supporting",
+    "clerk-humanists-opposing",
+    "justice-power-critics",
+    "clerk-power-critics-supporting",
+    "clerk-power-critics-opposing",
+    "justice-safety-community",
+    "clerk-safety-community-supporting",
+    "clerk-safety-community-opposing",
+    "justice-truth-defenders",
+    "clerk-truth-defenders-supporting",
+    "clerk-truth-defenders-opposing",
+    "MAIN_Chamber"
+  ],
+  "stages": [
+    {
+      "id": "justice.initial.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.builders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-builders"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "clerk-builders-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.builders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-builders"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "clerk-builders-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.builders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-builders"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.builders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-builders"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.builders",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-builders"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.builders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.builders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.builders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.builders",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.builders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.builders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.builders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.builders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.builders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.initial.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.displaced",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-displaced"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "clerk-displaced-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.displaced",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-displaced"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "clerk-displaced-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.displaced",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-displaced"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.displaced",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-displaced"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.displaced",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-displaced"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.displaced",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.displaced",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.displaced",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.displaced",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.displaced",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.displaced",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.displaced",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.displaced",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.displaced",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.initial.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.disruptors",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-disruptors"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "clerk-disruptors-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.disruptors",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-disruptors"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "clerk-disruptors-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.disruptors",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-disruptors"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.disruptors",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-disruptors"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.disruptors",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-disruptors"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.disruptors",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.disruptors",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.disruptors",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.disruptors",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.disruptors",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.disruptors",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.disruptors",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.disruptors",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.disruptors",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.initial.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.environmental-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-environmental-critics"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "clerk-environmental-critics-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.environmental-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-environmental-critics"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "clerk-environmental-critics-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.environmental-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-environmental-critics"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.environmental-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-environmental-critics"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.environmental-critics",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-environmental-critics"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.environmental-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.environmental-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.environmental-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.environmental-critics",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.environmental-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.environmental-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.environmental-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.environmental-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.environmental-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.initial.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.geopolitical-hawks",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-geopolitical-hawks"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "clerk-geopolitical-hawks-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.geopolitical-hawks",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-geopolitical-hawks"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "clerk-geopolitical-hawks-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.geopolitical-hawks",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-geopolitical-hawks"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.geopolitical-hawks",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-geopolitical-hawks"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.geopolitical-hawks",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-geopolitical-hawks"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.geopolitical-hawks",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.geopolitical-hawks",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.geopolitical-hawks",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.geopolitical-hawks",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.geopolitical-hawks",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.geopolitical-hawks",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.geopolitical-hawks",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.geopolitical-hawks",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.geopolitical-hawks",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.initial.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.humanists",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-humanists"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "clerk-humanists-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.humanists",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-humanists"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "clerk-humanists-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.humanists",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-humanists"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.humanists",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-humanists"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.humanists",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-humanists"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.humanists",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.humanists",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.humanists",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.humanists",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.humanists",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.humanists",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.humanists",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.humanists",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.humanists",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.initial.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.power-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-power-critics"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "clerk-power-critics-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.power-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-power-critics"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "clerk-power-critics-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.power-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-power-critics"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.power-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-power-critics"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.power-critics",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-power-critics"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.power-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.power-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.power-critics",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.power-critics",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.power-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.power-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.power-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.power-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.power-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.initial.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.safety-community",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-safety-community"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "clerk-safety-community-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.safety-community",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-safety-community"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "clerk-safety-community-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.safety-community",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-safety-community"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.safety-community",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-safety-community"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.safety-community",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-safety-community"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.safety-community",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.safety-community",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.safety-community",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.safety-community",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.safety-community",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.safety-community",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.safety-community",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.safety-community",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.safety-community",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.initial.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write an independent initial position from only the authorized case packet. Follow the card and supplied evidence limits.",
+      "operation": {
+        "id": "justice.initial.truth-defenders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "initial"
+        },
+        "channel": "justice-truth-defenders"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.supporting.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "clerk-truth-defenders-supporting",
+      "assignment": "Independently identify the strongest supporting mechanism for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.supporting.truth-defenders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-truth-defenders"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "clerk.opposing.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "clerk-truth-defenders-opposing",
+      "assignment": "Independently identify the strongest opposing case for this justice perspective from only the authorized packet. Do not use peer submissions.",
+      "operation": {
+        "id": "clerk.opposing.truth-defenders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "clerk-note"
+        },
+        "channel": "justice-truth-defenders"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.memorandum.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Revise the initial position into a memorandum using only the authorized packet and explicitly authorized handoffs.",
+      "operation": {
+        "id": "justice.memorandum.truth-defenders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "memorandum"
+        },
+        "channel": "justice-truth-defenders"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.candidate.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Submit a concise candidate answer grounded in the authorized packet.",
+      "operation": {
+        "id": "justice.candidate.truth-defenders",
+        "broker_operation": "candidate",
+        "params": {
+          "answer_id": "candidate-truth-defenders"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-1.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write argument round 1 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-1.truth-defenders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-2.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write argument round 2 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-2.truth-defenders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.argument-3.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write argument round 3 using only this phase packet and authorized handoffs.",
+      "operation": {
+        "id": "justice.argument-3.truth-defenders",
+        "broker_operation": "post",
+        "params": {
+          "kind": "argument"
+        },
+        "channel": "MAIN_Chamber"
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.ballot.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Cast an independent sealed ballot. Return exactly answer, nomination, rationale.",
+      "operation": {
+        "id": "justice.ballot.truth-defenders",
+        "broker_operation": "vote",
+        "params": {}
+      },
+      "requires": [],
+      "handoffs": [],
+      "output_contract": {
+        "max_bytes": 2048,
+        "format": "json_object",
+        "exact_keys": [
+          "answer",
+          "nomination",
+          "rationale"
+        ],
+        "body_only": false
+      }
+    },
+    {
+      "id": "justice.winning-brief.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write the winning brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.winning-brief.truth-defenders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "winning"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.concurrence-brief.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write the concurrence brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.concurrence-brief.truth-defenders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "concurrence"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.dissent-brief.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write the dissent brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.dissent-brief.truth-defenders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "dissent"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.mixed-brief.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write the mixed brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.mixed-brief.truth-defenders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "mixed"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.abstention-brief.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write the abstention brief only if coordinator assignment authorizes this submission; use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.abstention-brief.truth-defenders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "abstention"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "skillopt-sleep-staging",
+  "schema_version": 2,
+  "live_skill_path": "C:\\Users\\micha\\.codex\\skills\\false-green-tests\\SKILL.md",
+  "live_memory_path": "M:\\Coding_Projects\\ai_ap_outcomes\\CLAUDE.md",
+  "has_skill": false,
+  "has_memory": false,
+  "has_managed_skill": true,
+  "has_managed_memory": false,
+  "accepted": true,
+  "legacy": {
+    "skill": {
+      "proposed_file": "proposed_SKILL.md",
+      "live_path": "C:\\Users\\micha\\.codex\\skills\\false-green-tests\\SKILL.md",
+      "sha256": "ec502669aab0103fa98f3c6667fcd1c5dd7523a86ecda12e9e6eada6d32afc72",
+      "live_sha256": "8e73203c6bc756af7ed557b32f8ae0a489bc0f28ddd9a24de181fedc127c0d44",
+      "live_realpath": "C:\\Users\\micha\\.codex\\skills\\false-green-tests\\SKILL.md"
+    }
+  }
+}

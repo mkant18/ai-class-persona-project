@@ -1,0 +1,30 @@
+{
+  "model_requested": "gpt-6-luna",
+  "model_tool_acceptance": "Accepted despite omitted advertised slug; not an independent service-model/billing attestation",
+  "fresh_initial_children": true,
+  "fork_turns": "none",
+  "engineering_only": true,
+  "isolated_persona_workers": false,
+  "dispatches": [
+    {"agent":"/root/core","brief":"core-worker-brief-v0.1.txt","initial_message":"Read and execute your frozen engineering brief at M:/Coding_Projects/ai_ap_outcomes/.worktrees/persona-agent-loops/process/setup-2026-11-17-persona-agent-loops/core-worker-brief-v0.1.txt . Exact brief saved before dispatch. Follow its ownership and filing handoff; report interface choices immediately."},
+    {"agent":"/root/registry","brief":"registry-worker-brief-v0.1.txt","initial_message":"Read and execute your frozen engineering brief at M:/Coding_Projects/ai_ap_outcomes/.worktrees/persona-agent-loops/process/setup-2026-11-17-persona-agent-loops/registry-worker-brief-v0.1.txt . Exact brief saved before dispatch. Follow ownership and filing handoff; report API/stage/actor naming immediately so parent can implement orchestration."},
+    {"agent":"/root/interfaces","brief":"scout-brief-v0.1.txt","initial_message":"Execute frozen brief M:/Coding_Projects/ai_ap_outcomes/.worktrees/persona-agent-loops/process/setup-2026-11-17-persona-agent-loops/scout-brief-v0.1.txt . Independent discovery only. Save exact report/evidence, no runtime edits, return filing handoff."},
+    {"agent":"/root/interfaces","brief":"review-brief-v0.1.txt","followup_message":"Execute next frozen brief process/setup-2026-11-17-persona-agent-loops/review-brief-v0.1.txt in same worktree. Independent operator review plus precise Claude docs reconciliation. No runtime edits.","failure":"First turn failed before output; repeated same bounded review under existing authorization."}
+  ],
+  "coordinator_review_dispositions": [
+    "Actor IDs must satisfy existing Forum regex; use hyphens, not dots. Stage IDs may use dots.",
+    "Clerk-note channel must be owning justice, not clerk actor. Initial operator correctly rejected mismatch.",
+    "Candidate answer IDs are immutable declared candidate-<slug>, never coordinator mutation after compile.",
+    "Registry binds exact canonical adopted paths and definition hashes, rejecting remapping/tampering.",
+    "Canonical Git UTF-8/LF card bytes and LF agent JSON survive CRLF checkout conversion; no persona words changed.",
+    "Undispatched reservation recovery uses original attempt/deadline, not a new charge.",
+    "Visible model events require durable supervisor/broker provenance from exact frozen workflow/stage/agent.",
+    "Optional broker_view omitted when absent to preserve old schema-v1 fixture dispatch shape.",
+    "Recheck current broker view before new effect; preserve exact accepted outcome repair after phase advance.",
+    "Retire old direct-gateway CLI synthetic commands; retain historical harness/tests and chamber01.",
+    "JEV not retained without target-domain measured benefit; CDM undefined in searched inventory.",
+    "Independent review old run is stale; final coordinator three-scenario evidence and Git-source export supersede it."
+  ],
+  "exact_worker_outputs": ["core-worker-output-v0.1.md","registry-worker-output-v0.1.md","registry-worker-output-v0.2.md","registry-worker-output-v0.3.md","component-interface-review-v0.1.md","operator-independent-review-v0.1.md"],
+  "limits":"Frozen briefs, final exact outputs and coordinator dispositions retained; ephemeral tool displays and editor buffers are not represented as a verbatim complete chat export. Followups continue engineering context, never persona context."
+}

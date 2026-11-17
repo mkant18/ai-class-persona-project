@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.29,
+  "candidate_score": 0.29,
+  "accepted": false,
+  "gate_action": "reject",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"### Learned preferences\\n- When asked for an implementation workplan, follow the repository\u2019s applicable instructions and the user\u2019s explicit scope; inspect relevant project context before proposing work. State the objective, bounded steps, affected areas, and verification approach. Never invent a feature or claim missing context makes planning impossible when the request provides enough to plan.\",\"anchor\":\"## 8. PRE-OUTPUT CHECKLIST\",\"rationale\":\"Addresses the recurring failure to produce a useful, instruction-aware workplan while keeping plans grounded and scoped.\"}]",
+  "holdout_detail": [
+    {
+      "id": "llm_100216653482",
+      "reference_kind": "rubric",
+      "hard": 0.0,
+      "soft": 0.58,
+      "response_len": 1538,
+      "response_head": "Proposed workplan \u2014 `M:\\Coding_Projects\\ai_ap_outcomes`, branch `main`, HEAD `92e6a1036208294f1b9d31c6dac0ece4bd791fdc`\n\nThe implementation request has no feature or deliverable specified, so a code-c",
+      "why": "The response correctly avoids inventing implementation scope, respects the read-only boundary, and makes repository-specific references. However, it adds process requirements beyond the rubric\u2019s reque"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.29,
+      "candidate_score": 0.025,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_100216653482",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.29,
+          "candidate_score": 0.025,
+          "status": "regressed",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.29,
+      "candidate_score": 0.29,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_100216653482",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.29,
+          "candidate_score": 0.29,
+          "status": "unchanged",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

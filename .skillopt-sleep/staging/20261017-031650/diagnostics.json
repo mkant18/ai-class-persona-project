@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.335,
+  "candidate_score": 0.9099999999999999,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"When the user asks for a plan or workplan only, return a bounded, actionable plan and do not execute it: make no repository changes, run no commands, and build nothing.\",\"anchor\":\"# Record a journey once, re-verify it forever\",\"rationale\":\"The recurring task required planning only; the response should respect that scope and avoid implementation.\"}]",
+  "holdout_detail": [
+    {
+      "id": "task_a17fbf71aee6",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.67,
+      "response_len": 6805,
+      "response_head": "**Proposed implementation workplan \u2014 chamber visualization**\n\n**Product goal.** Help Michael see what each chamber considered, how positions changed, where agreement exists, and why the result followe",
+      "why": "The response provides a coherent proposed workplan, respects the no-build/no-merge/no-GitBook scope, preserves project constraints, and reports no chamber run. However, it does not show that it read t"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.335,
+      "candidate_score": 0.9099999999999999,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.335,
+          "candidate_score": 0.9099999999999999,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.335,
+      "candidate_score": 0.9099999999999999,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_a17fbf71aee6",
+          "tags": [
+            "tools:exec+send_message"
+          ],
+          "baseline_score": 0.335,
+          "candidate_score": 0.9099999999999999,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

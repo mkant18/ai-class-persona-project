@@ -1,0 +1,7 @@
+{
+  "path": "process/setup-2026-11-17-persona-agent-loops/core-worker-output-v0.1.md",
+  "archive_original_sha256": "431eef5a4fa70c1ebf4ed642c9d66df5fa0b29b053e06adcbeafb88814b65478",
+  "publication_sha256": "36d2afb6eb0dfef4225d144b18abcf56caeae8088c6ed690cadf03346130dd0a",
+  "exact_transform": "rstrip CR/LF bytes at EOF, then append one LF; original exact response remains in ZIP manifest. No output words changed.",
+  "reason": "Required git diff --check rejected a trailing blank line in saved worker output."
+}

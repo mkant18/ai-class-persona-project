@@ -1,0 +1,3 @@
+warning: in the working copy of 'process/SUMMARY.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'task-state.md', LF will be replaced by CRLF the next time Git touches it
+{"files": 2892, "bytes": 1450325, "sha256": "295f1b7a600e1d47f06a4219989c81075225ae0e97e7d7e4fc771cbefc56458d"}

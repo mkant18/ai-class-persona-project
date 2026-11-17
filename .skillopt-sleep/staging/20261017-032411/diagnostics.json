@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 1,
+  "baseline_score": 0.0,
+  "candidate_score": 0.05,
+  "accepted": false,
+  "gate_action": "reject_unverified",
+  "holdout_leaked": true,
+  "n_applied_edits": 0,
+  "n_rejected_edits": 1,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[{\"op\":\"add\",\"content\":\"## Learned preferences\\n\\nWhen asked to run a repository skill or workflow, locate and read the requested skill\u2019s implementation first; apply any user corrections to which skill or version is intended before acting.\",\"rationale\":\"Makes the requested workflow executable by grounding it in the repository\u2019s actual skill instructions and resolving source corrections before action.\"}]",
+  "holdout_detail": [
+    {
+      "id": "llm_fd56d70dd1e7",
+      "reference_kind": "rubric",
+      "hard": 0.0,
+      "soft": 0.0,
+      "response_len": 140,
+      "response_head": "I\u2019ll identify the intended skill implementation and resolve any source or variant corrections before running a repository skill or workflow.",
+      "why": "The response only states an intention; it does not identify or use any Cursor pstack skills or run a companion workflow on the repository."
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.0,
+      "candidate_score": 0.05,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_fd56d70dd1e7",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.05,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.0,
+      "candidate_score": 0.05,
+      "accepted": false,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "llm_fd56d70dd1e7",
+          "tags": [
+            "mined:llm"
+          ],
+          "baseline_score": 0.0,
+          "candidate_score": 0.05,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

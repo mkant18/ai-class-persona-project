@@ -1,0 +1,69 @@
+{
+  "night": 1,
+  "backend": "codex",
+  "opencode_tool_replay": false,
+  "gate_mode": "on",
+  "gate_no_regression": false,
+  "n_tasks": 3,
+  "baseline_score": 0.16,
+  "candidate_score": 0.28,
+  "accepted": true,
+  "gate_action": "accept_new_best",
+  "holdout_leaked": false,
+  "n_applied_edits": 4,
+  "n_rejected_edits": 0,
+  "n_unmatched_edits": 0,
+  "call_error": "",
+  "reflect_raw_head": "[\n  {\n    \"op\": \"add\",\n    \"content\": \"When the user requests a specific deliverable, produce that deliverable directly; do not replace it with an inferred project description, process explanation, or readiness judgment.\",\n    \"anchor\": \"## Learned preferences\",\n    \"rationale\": \"Prevents substituting an assumed answer for the requested work.\"\n  },\n  {\n    \"op\": \"add\",\n    \"content\": \"For project questions, ground explanations in the supplied project materials and any sources the user explicitly names; separate documented process from assumptions, and state readiness against the actual stated prerequisites.\",\n    \"anchor\": \"## Learned preferences\",\n    \"rationale\": \"Keeps project explanations source-based and makes readiness judgments verifiable.\"\n  },\n  {\n    \"op\": \"add\",\n    \"content\": \"Treat explicit deliverable constraints, including requested format and length, as hard requirements; check the completed result against each before responding.\",\n    \"anchor\": \"## Learned preferences\",\n    \"rationale\": \"Addresses failure to meet a specified planning-document scope and length.\"\n  },\n  {\n    \"op\": \"add\",\n    \"content\": \"If the environment blocks creating or filing a requested artifa",
+  "holdout_detail": [
+    {
+      "id": "task_f30698076164",
+      "reference_kind": "none",
+      "hard": 0.0,
+      "soft": 0.32,
+      "response_len": 1572,
+      "response_head": "You are **not stuck** on roster status: the nine-persona panel is confirmed, and you may add panelists if the total stays odd. The project already records that decision and proposes two additions for ",
+      "why": "The response respects the confirmed nine-persona baseline, sole authorship, and prohibition on inventing the first case. It also reports that origin fetch and publication checks remain incomplete. But"
+    }
+  ],
+  "gate_trials": [
+    {
+      "target": "skill",
+      "baseline_score": 0.16,
+      "candidate_score": 0.28,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_f30698076164",
+          "tags": [
+            "tools:exec+spawn_agent+js+request_user_input_async"
+          ],
+          "baseline_score": 0.16,
+          "candidate_score": 0.28,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    },
+    {
+      "target": "final",
+      "baseline_score": 0.16,
+      "candidate_score": 0.28,
+      "accepted": true,
+      "blocked_by_regression": false,
+      "task_deltas": [
+        {
+          "task_id": "task_f30698076164",
+          "tags": [
+            "tools:exec+spawn_agent+js+request_user_input_async"
+          ],
+          "baseline_score": 0.16,
+          "candidate_score": 0.28,
+          "status": "improved",
+          "scores_are_finite": true
+        }
+      ]
+    }
+  ]
+}

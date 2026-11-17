@@ -1,0 +1,20 @@
+{
+  "schema": "skillopt-sleep-staging",
+  "schema_version": 2,
+  "live_skill_path": "C:\\Users\\micha\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1013.11914\\skills\\documents\\SKILL.md",
+  "live_memory_path": "M:\\Coding_Projects\\ai_ap_outcomes\\CLAUDE.md",
+  "has_skill": false,
+  "has_memory": false,
+  "has_managed_skill": true,
+  "has_managed_memory": false,
+  "accepted": true,
+  "legacy": {
+    "skill": {
+      "proposed_file": "proposed_SKILL.md",
+      "live_path": "C:\\Users\\micha\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1013.11914\\skills\\documents\\SKILL.md",
+      "sha256": "19f5bccf2d7600a3e24153b97853f6b7d4e146e31796977be2fe57a336f7cd79",
+      "live_sha256": "e3e5486c9e9f8c59ec89dd9de997bb76a4b65db7960d72437df2f5ed26a4df7f",
+      "live_realpath": "C:\\Users\\micha\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1013.11914\\skills\\documents\\SKILL.md"
+    }
+  }
+}
