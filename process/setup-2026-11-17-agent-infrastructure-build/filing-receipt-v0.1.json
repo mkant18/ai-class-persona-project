@@ -1,0 +1,68 @@
+{
+  "record_id": "setup-2026-11-17-agent-infrastructure-build",
+  "version": "0.1",
+  "date": "2026-11-17",
+  "timezone": "America/New_York",
+  "record": {
+    "path": "process/setup-2026-11-17-agent-infrastructure-build.md",
+    "sha256": "e7755bcb9375f0f2dbf1294f0287d202d2e30e0e00d42c592130c2dcd2b94646"
+  },
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41b550ccf4a7818bae7ff061d3b43496",
+    "archive_index_url": "https://app.notion.com/p/41b550ccf4a7811ca115cb8a676e2bdf",
+    "frozen_record_readback": true,
+    "native_zip_readback": {
+      "http_status": 200,
+      "bytes": 913679,
+      "sha256": "8b7a902894baf628011ef259622d330da36599b77d68c9895b3af323f4f07b4a"
+    },
+    "base64_segments_readback": 51,
+    "detail": "notion-readback-v0.1.json"
+  },
+  "gitbook_repository": {
+    "status": "published",
+    "branch": "main",
+    "remote": "https://github.com/mkant18/ai-class-persona-project",
+    "base": "5c6d8c9632da3fc68feb2a678450d6a5c24d9167",
+    "content_commit": "47783ca3cf1f56c7f2ab5e3c5713b61ce96406c2",
+    "tree": "8ec4874b0736bd6a34c20574dfcd6dfd00f8c65b",
+    "route": "Authenticated GitHub connector, expected-head fast-forward only",
+    "verification": {
+      "published_files": 162,
+      "raw_git_blob_mismatches": 0,
+      "recursive_tree_truncated": false,
+      "main_compared_identical": true
+    },
+    "receipt_publication": "This separate metadata will be published as a descendant; no recursive self-reference"
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-11-17-agent-infrastructure-build",
+    "reason": "Affected record inaccessible; navigation redirects to inaccessible GitBook administration. No rendered synchronization claim."
+  },
+  "local_checkout": {
+    "head": "8b5e847a61ce83e617116ac860e91b77ddd89f02",
+    "integration": "pending; CLI authentication fails; connector publication does not move local HEAD",
+    "preservation": "No reset, stash, force-push, credential changes or unrelated edits. Generated initial fixture moved non-destructively into task evidence."
+  },
+  "verification": {
+    "primary_doctor": "pass",
+    "fresh_luna_source_export_v02": "pass",
+    "tests_reported": 142,
+    "docker_skips": 4,
+    "actual_fake_journey": "A1/B1/A2 all broker-applied; canaries and durable version-bound handoff verified",
+    "syntax": "pass",
+    "whitespace": "pass",
+    "protected_files_compared": 1158,
+    "protected_files_changed": 0,
+    "secure_refusals": "observed",
+    "project_provider_qualification_generations": 0,
+    "credential_changes": false,
+    "research_discussions": 0,
+    "secure_admission": "blocked",
+    "candidate_factory": "fake-only",
+    "remaining": "Actual gateway OS/tool/egress/credential boundary and exact native/OpenRouter live qualification; no admitted positive boundary probe suite"
+  },
+  "recovery": "Read this receipt before frozen pending filing prose. Reconcile local Git safely when native authentication is available. Retry live GitBook independently. Future production/secure admission requires separate reviewed enforcement and bounded live authorization."
+}
