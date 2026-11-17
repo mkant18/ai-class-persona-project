@@ -2,7 +2,7 @@
 
 Date and timezone: 2026-11-17, America/New_York.
 Kind: revision / decision.
-Status: sync pending.
+Status: frozen content; destination receipt separate.
 Notion parent: https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48
 Notion child URL:
 Last verified sync:
@@ -58,19 +58,19 @@ Limitations, failures, and redactions: none.
 
 ## Filing recovery
 
-Write/read-back result: not attempted; Notion filing pending.
-Pending items and next action: create the Notion child under the established process page, read it back and record the page URL and verification date; then publish through the repository Git Sync route.
+Write/read-back result: Notion deferred per Michael's instruction on 2026-11-17 ("forget Notion for now"); the GitBook-backed repository is the journal of record for this batch. No Notion child created; exact record content remains frozen here and in the repository.
+Pending items and next action: if Notion filing resumes, create the Notion child under the established process page, read it back and record the page URL and verification date.
 
 ## GitBook filing
 
 GitBook record path (process/revision-2026-11-17-ci-removal.md): this file.
-Notion sync: pending
-GitBook repository publication: pending
-Publication commit and remote branch:
+Notion sync: deferred (Michael, 2026-11-17)
+GitBook repository publication: published (commit a73f3a5 on branch main)
+Publication commit and remote branch: a73f3a55a6b7de2c3c1b25c5998ef243e0e24fc9 on main; GitBook checks "GitBook (./docs)" and "GitBook (./process)" both report success on that commit.
 Exact archive paths and SHA-256 manifest: removed workflow content preserved verbatim in this record (SHA-256 a02253126f327a4c7f105f876163d0d8becc15dfed5f3d95ed38d8ca1c932457).
-Navigation entry in process/SUMMARY.md: pending
-Live GitBook verification: pending
+Navigation entry in process/SUMMARY.md: present.
+Live GitBook verification: unavailable; the rendered reader redirects to the GitBook administration app from this environment.
 Verified site URL and check date (if available):
-Destination-specific failures and recovery action: none yet; both destinations pending.
+Destination-specific failures and recovery action: none for GitBook; destination receipt at process/revision-2026-11-17-ci-removal-receipt.json.
 
 Record content and artifact versions are frozen separately from filing receipts; do not embed the record inside itself. Receipts reference the frozen record and publication commit without recursive re-archiving.

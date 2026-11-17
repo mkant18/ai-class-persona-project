@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Record 2026-11-17 evaluation implementation batch](revision-2026-11-17-evaluation-implementations.md)
+  * [GitBook filing receipt](revision-2026-11-17-evaluation-implementations-receipt.json)
 
 * [Standing decisions index](decisions.md)
 
@@ -9,8 +10,10 @@
 * [Chamber01 convergence memo across deadlocked answers](chamber01/convergence-memo.md)
 
 * [Evaluation batch review and swarm cleanup plan](analysis-2026-11-17-evaluation-findings.md)
+  * [GitBook filing receipt](analysis-2026-11-17-evaluation-findings-receipt.json)
 
 * [Removed GitHub Actions CI workflow](revision-2026-11-17-ci-removal.md)
+  * [GitBook filing receipt](revision-2026-11-17-ci-removal-receipt.json)
 
 * [Resolved main conflicts and merged persona agents](revision-2026-11-17-persona-agents-main-merge.md)
 

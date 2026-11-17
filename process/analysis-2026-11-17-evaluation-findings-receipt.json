@@ -1,0 +1,39 @@
+{
+  "record_id": "analysis-2026-11-17-evaluation-findings",
+  "date": "2026-11-17",
+  "timezone": "America/New_York",
+  "notion": {
+    "status": "deferred",
+    "reason": "Michael, 2026-11-17: forget Notion for now; GitBook-backed repository is the project journal. No Notion child created. If Notion filing resumes, share the process parent with the Composio integration and file under the same stable ID."
+  },
+  "gitbook_repository": {
+    "status": "published",
+    "branch": "main",
+    "remote": "https://github.com/mkant18/ai-class-persona-project.git",
+    "commit": "a73f3a55a6b7de2c3c1b25c5998ef243e0e24fc9",
+    "route": "Native git CLI fast-forward push origin main (ae9ef9e..a73f3a5); no force",
+    "verification": "gh api branches/main confirms remote HEAD a73f3a5; gh commit status reports GitBook (./docs) and GitBook (./process) both success on a73f3a5."
+  },
+  "gitbook_checks": [
+    {
+      "context": "GitBook (./docs)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/es99fTzhYYrhRQqm3UV9/~/diff/~/revisions/xaD3fq3448fD8C4w0Dqx/"
+    },
+    {
+      "context": "GitBook (./process)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/spYe5MomsY19s8rgebdP/~/diff/~/revisions/iWFZPw5Yy85n9MDDVeOo/"
+    }
+  ],
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/analysis-2026-11-17-evaluation-findings",
+    "reason": "Rendered reader (mk-hls.gitbook.io) 302/307-redirects to app.gitbook.com administration site, which requires sign-in; no rendered publication verification from this environment."
+  },
+  "verification_summary": {
+    "tests": "227 unittest discover, 4 Docker skips, all pass (CHAMBER_SKIP_DOCKER=1), re-verified after the batch",
+    "scope": "Coordinator review only; no runtime, provider, isolation, chamber-question, persona or CI change; decisions D1-D3 remain reserved for Michael."
+  },
+  "note": "Record content frozen in process/analysis-2026-11-17-evaluation-findings.md; this receipt is metadata only and references the frozen record and publication commit without recursive re-archiving."
+}

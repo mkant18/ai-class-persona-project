@@ -2,7 +2,7 @@
 
 Date and timezone: 2026-11-17, America/New_York.
 Kind: analysis / coordinator review (no runtime, provider, isolation or filing changes).
-Status: sync pending.
+Status: frozen content; destination receipt separate.
 Reviewed range: 12 commits `4131c03..9f6ccaa` on top of base `30f529d`.
 Scope: review of the 2026-11-17 evaluation implementations, comparison against project goals
 (`docs/project-brief.md`, `docs/legal-research-method.md`, `docs/chambers.md`,
@@ -184,6 +184,6 @@ Depends on: Item 1, Item 2, Item 3
 
 ## Filing
 
-Notion sync: pending. GitBook repository publication: pending (this push).
-Live GitBook verification: pending. Navigation: entry in `process/SUMMARY.md`.
-Destination-specific failures and recovery action: none yet; destinations pending.
+Notion sync: deferred (Michael, 2026-11-17 — Notion filing set aside for now). GitBook repository publication: published (commit a73f3a5 on main; GitBook "GitBook (./docs)" and "GitBook (./process)" checks both success on that commit).
+Live GitBook verification: unavailable; the rendered reader redirects to the GitBook administration app from this environment. Navigation: entry in `process/SUMMARY.md`; destination receipt at `process/analysis-2026-11-17-evaluation-findings-receipt.json`.
+Destination-specific failures and recovery action: none for GitBook; Notion deferred.
