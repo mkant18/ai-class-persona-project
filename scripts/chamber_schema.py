@@ -128,6 +128,12 @@ def _filing_receipts_complete(receipts: Any) -> bool:
     return all(_nonempty_str(receipts.get(key)) for key in FILING_RECEIPT_FIELDS)
 
 
+def _instruction_only_authorized(instance: dict) -> bool:
+    return _nonempty_str(instance.get(INSTRUCTION_ONLY_AUTHORIZATION)) or _nonempty_str(
+        instance.get("authorization_ref")
+    )
+
+
 def _run_manifest_contract_errors(instance: Any) -> list[str]:
     if not isinstance(instance, dict):
         return []
@@ -135,11 +141,12 @@ def _run_manifest_contract_errors(instance: Any) -> list[str]:
     claimed = sorted(key for key in SECURITY_CLAIM_KEYS if key in instance)
     if claimed:
         errors.append(f"$: security-claim keys are not allowed: {claimed}")
-    if instance.get("mode") == "instruction-only" and not _nonempty_str(
-        instance.get(INSTRUCTION_ONLY_AUTHORIZATION)
+    if instance.get("mode") == "instruction-only" and not _instruction_only_authorized(
+        instance
     ):
         errors.append(
-            "$: mode instruction-only requires non-empty instruction_only_authorization"
+            "$: mode instruction-only requires non-empty "
+            "instruction_only_authorization or authorization_ref"
         )
     if instance.get("filing_status") == "synced" and not _filing_receipts_complete(
         instance.get(FILING_RECEIPTS)
@@ -205,8 +212,12 @@ def build_run_manifest(
         claimed = sorted(set(extra) & set(SECURITY_CLAIM_KEYS))
         if claimed:
             raise ValueError(f"run manifest must not claim security via keys {claimed}")
-    if mode == "instruction-only" and not _nonempty_str(instruction_only_authorization):
-        raise ValueError("mode instruction-only requires instruction_only_authorization")
+    if mode == "instruction-only" and not _nonempty_str(
+        instruction_only_authorization
+    ) and not (extra and _nonempty_str(extra.get("authorization_ref"))):
+        raise ValueError(
+            "mode instruction-only requires instruction_only_authorization or authorization_ref"
+        )
     if filing_status == "synced" and not _filing_receipts_complete(filing_receipts):
         raise ValueError(
             "filing_status synced requires filing_receipts with notion_readback and git_publication"

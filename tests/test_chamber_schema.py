@@ -119,6 +119,19 @@ class ChamberSchemaTests(unittest.TestCase):
         )
         self.assertEqual(validate_document(SCHEMA_RUN_MANIFEST, allowed), [])
 
+    def test_instruction_only_accepts_authorization_ref_alias(self):
+        via_extra = build_run_manifest(
+            run_id="x",
+            mode="instruction-only",
+            question="Q",
+            extra={"authorization_ref": "michael-2026-10-19-instruction-only-synthetic"},
+        )
+        self.assertEqual(validate_document(SCHEMA_RUN_MANIFEST, via_extra), [])
+        via_advance = dict(via_extra)
+        via_advance.pop("authorization_ref")
+        via_advance["authorization_ref"] = ""
+        self.assertTrue(validate_document(SCHEMA_RUN_MANIFEST, via_advance))
+
     def test_synced_filing_requires_receipts(self):
         manifest = build_run_manifest(run_id="x", mode="protocol", question="Q")
         manifest["filing_status"] = "synced"

@@ -29,11 +29,13 @@ Validate **new** emits at write time with `validate_document`. Do not re-validat
 | Value | Meaning |
 | --- | --- |
 | `protocol` | Broker/software tests without secure worker claim |
-| `instruction-only` | Michael explicitly authorized non-isolated persona trial. New manifests require non-empty `instruction_only_authorization` (a path or decision id). The subset validator has no if/then; `validate_document` enforces this. |
+| `instruction-only` | Michael explicitly authorized non-isolated persona trial. New manifests require a non-empty authorization reference: `instruction_only_authorization` (a path or decision id) or `authorization_ref` (recorded by `scripts.chamber_manual.advance_mode`). The subset validator has no if/then; `validate_document` enforces this. |
 | `non-secure-authorized` | Authorized simulation (e.g. chamber01) |
 | `synthetic` | Infrastructure synthetic fixture |
 
 `legacy_mode_label` preserves human-readable strings from earlier manifests.
+
+`authorization_ref` is an optional run-manifest string recorded by `scripts.chamber_manual.advance_mode` when a manifest is advanced to instruction-only; it satisfies the same authorization requirement as `instruction_only_authorization`. It is not an isolation receipt and does not open secure mode.
 
 ## Filing status
 
