@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Evaluation batch review and swarm cleanup plan](analysis-2026-11-17-evaluation-findings.md)
+
 * [Removed GitHub Actions CI workflow](revision-2026-11-17-ci-removal.md)
 
 * [Resolved main conflicts and merged persona agents](revision-2026-11-17-persona-agents-main-merge.md)
