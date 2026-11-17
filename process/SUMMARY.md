@@ -128,3 +128,4 @@
   * [Exact broker docket](chamber01/run-004/forum/README.md)
   * [Exact archive and reconstruction guide](chamber01-final-archive/README.md)
   * [Verified filing and live-rendering receipt](chamber01-receipt.md)
+- [Persona custom-agent worktree and session handoff](setup-2026-11-17-persona-agent-worktree.md)

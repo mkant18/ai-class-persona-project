@@ -1,0 +1,27 @@
+[
+  {
+    "path": "process/setup-2026-11-17-persona-agent-worktree.md",
+    "sha256": "cfb60c223648a60c211c31154addad197e233a4c62638146aa1c70c5b4187e6d",
+    "git_blob": "88a56da3d7323b80b8385a26ace35c6003c99663"
+  },
+  {
+    "path": "process/setup-2026-11-17-persona-agent-worktree/session-prompt-v0.1.md",
+    "sha256": "e241bebc6950edf21f55f5794da96e0d4170a1d49e94ff9ab84623e2dd056974",
+    "git_blob": "fb36336994eb2ba234c63383f2aece9554d85d55"
+  },
+  {
+    "path": "process/setup-2026-11-17-persona-agent-worktree/prior-task-state-v0.1.md",
+    "sha256": "73dc93a8aaf23417efe461692500867e83c861ce9f3c6dd0ad25337676180ef2",
+    "git_blob": "81346ea9aad130139ec10e21a6ffe3db0469473b"
+  },
+  {
+    "path": "task-state.md",
+    "sha256": "9246fe2c1615d607a7dcecf5579a5a15d1fe60905f77436800a6462f89982ec2",
+    "git_blob": "a26c59f90a311efd2d46139f6d2720766849e9ae"
+  },
+  {
+    "path": "process/SUMMARY.md",
+    "sha256": "3834d3cedd19473b5bad4cfb58681d7290c1925787a0765ed31f75f91719ef29",
+    "git_blob": "f1fd3cb1e3f8b300325a8e410d0aabdeed8956eb"
+  }
+]
