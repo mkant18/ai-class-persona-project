@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Custom-agent architecture and isolation investigation](setup-2026-11-17-agent-architecture.md)
+
 * [Word planning document and Zotero import](revision-2026-10-15-planning-word-zotero.md)
 
 * [AI Outcomes planning document v0.1](revision-2026-10-15-planning-document.md)

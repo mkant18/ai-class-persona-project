@@ -1,0 +1,41 @@
+{
+  "version": "0.1",
+  "base_commit": "8b5e847a61ce83e617116ac860e91b77ddd89f02",
+  "artifacts": [
+    {
+      "path": "process/setup-2026-11-17-agent-architecture.md",
+      "sha256": "f73285fe1aae8a177e7b0cf139b3b6c694a1a6d8fdb21814b3a4b7054276f13b",
+      "bytes": 6456
+    },
+    {
+      "path": "task-state.md",
+      "sha256": "aa456980d2af391b0e37e4060df7c3b2625534c47966ac9abd31bdea68a695b9",
+      "bytes": 2485
+    },
+    {
+      "path": "process/SUMMARY.md",
+      "sha256": "abf3f60e1c3617e0ef9336c1080c842c56fc1d68616b9f18e2997a3fe378be20",
+      "bytes": 9883
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-architecture/architecture-v0.1.md",
+      "sha256": "46fff6772cd172dd6ff712791e01f771a36295398d3458a2a81ed4887879aebf",
+      "bytes": 11275
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-architecture/isolation-exploration-v0.1.md",
+      "sha256": "a045d84f72368628b51dedf9508f6d3221232028f02c9c86bd2e78b653932b08",
+      "bytes": 11805
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-architecture/runtime-exploration-v0.1.md",
+      "sha256": "e14cfb32a6506e282c433d62043f688f5e3b7b4956f01f579f3b737d678a50b1",
+      "bytes": 18907
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-architecture/archive-v0.1.md",
+      "sha256": "ff628bb211372b10a156acad6a22dfb479d30e9059f0d74df42d3ea72b156f98",
+      "bytes": 61338
+    }
+  ]
+}
