@@ -14,10 +14,14 @@ from scripts.project_doctor import (
     check_git,
     check_node,
     check_repository_docs,
+    check_worktree_clean,
     evaluate_tier,
+    main,
     operator_path_next,
     print_human,
+    run_quick_summary,
     run_unittest,
+    scan_process_receipts,
     build_report,
 )
 
@@ -228,6 +232,86 @@ class ProjectDoctorTests(unittest.TestCase):
         self.assertIn("oauth-check --provider codex", text)
         self.assertNotIn("--tier 2", text)
         self.assertNotIn("--provider codex --json --tier", text)
+
+    def test_scan_process_receipts_flags_pending_and_marks_malformed_unknown(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            record_a = root / "process" / "record-a"
+            record_a.mkdir(parents=True)
+            (record_a / "filing-receipts.json").write_text(
+                '{"notion": {"status": "pending readback"}}', encoding="utf-8"
+            )
+            (record_a / "broken-receipts.json").write_text("{", encoding="utf-8")
+            record_b = root / "process" / "record-b"
+            record_b.mkdir()
+            (record_b / "filing-receipts.json").write_text(
+                '{"notion": {"status": "verified"}}', encoding="utf-8"
+            )
+            result = scan_process_receipts(root)
+        self.assertEqual(result["status"], "fail")
+        self.assertEqual(result["detail"]["pending_records"], ["record-a"])
+        self.assertEqual(result["detail"]["unknown_records"], [])
+        self.assertEqual(result["detail"]["records"], 2)
+
+    def test_scan_process_receipts_marks_malformed_only_records_unknown(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            record = root / "process" / "record-x"
+            record.mkdir(parents=True)
+            (record / "filing-receipts.json").write_text("not json", encoding="utf-8")
+            result = scan_process_receipts(root)
+        self.assertEqual(result["status"], "skip")
+        self.assertEqual(result["detail"]["unknown_records"], ["record-x"])
+
+    def test_quick_summary_honors_tier0_docker_skip(self):
+        captured = {}
+
+        def fake_run(command, **kwargs):
+            captured["command"] = command
+            captured["env"] = kwargs["env"]
+            return unittest.mock.Mock(returncode=0, stdout="Ran 1 test", stderr="")
+
+        with patch("scripts.project_doctor.subprocess.run", side_effect=fake_run), patch(
+            "scripts.project_doctor.check_docker",
+            return_value={"name": "docker", "status": "fail", "detail": "docker engine unavailable", "required": False},
+        ), patch(
+            "scripts.project_doctor.check_worktree_clean",
+            return_value={"name": "worktree", "status": "pass", "detail": "clean", "required": False},
+        ):
+            summary = run_quick_summary()
+        self.assertEqual(captured["env"]["CHAMBER_SKIP_DOCKER"], "1")
+        self.assertIn("tests.test_chamber_forum", captured["command"])
+        self.assertEqual(summary["overall"], "pass")
+        labels = [label for label, _status, _detail in summary["lines"]]
+        self.assertEqual(
+            labels,
+            [
+                "unittest (quick subset, CHAMBER_SKIP_DOCKER=1)",
+                "docker daemon",
+                "process filing receipts",
+                "working tree",
+            ],
+        )
+
+    def test_quick_flag_prints_summary_and_exits_on_unittest_status(self):
+        with patch(
+            "scripts.project_doctor.run_unittest",
+            return_value={"name": "unittest", "status": "pass", "required": True},
+        ), patch(
+            "scripts.project_doctor.check_docker",
+            return_value={"name": "docker", "status": "fail", "detail": "docker engine unavailable", "required": False},
+        ), patch(
+            "scripts.project_doctor.check_worktree_clean",
+            return_value={"name": "worktree", "status": "fail", "detail": {"dirty_files": 3, "files": []}, "required": False},
+        ), patch("sys.argv", ["project_doctor", "--quick"]):
+            buffer = io.StringIO()
+            with redirect_stdout(buffer), self.assertRaises(SystemExit) as ctx:
+                main()
+        self.assertEqual(ctx.exception.code, 0)
+        text = buffer.getvalue()
+        self.assertIn("quick health summary", text)
+        self.assertIn("process filing receipts", text)
+        self.assertIn("working tree", text)
 
 
 if __name__ == "__main__":

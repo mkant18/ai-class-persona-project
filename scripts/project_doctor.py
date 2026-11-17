@@ -237,6 +237,138 @@ def check_notion_env() -> dict:
     }
 
 
+FILING_PENDING_MARKERS = ("pending", "unverified")
+
+
+def _filing_status_pending(value) -> bool:
+    if isinstance(value, dict):
+        return any(
+            _filing_status_pending(key) or _filing_status_pending(item)
+            for key, item in value.items()
+        )
+    if isinstance(value, list):
+        return any(_filing_status_pending(item) for item in value)
+    if isinstance(value, str):
+        lowered = value.lower()
+        return any(marker in lowered for marker in FILING_PENDING_MARKERS)
+    return False
+
+
+def scan_process_receipts(root: Path) -> dict:
+    """Lightweight scan of process/ records for pending or unverified filing receipts."""
+    process_dir = root / "process"
+    if not process_dir.is_dir():
+        return {
+            "name": "process_receipts",
+            "status": "skip",
+            "detail": "process/ directory not found",
+            "required": False,
+        }
+    records: dict[str, dict] = {}
+    for path in sorted(process_dir.rglob("*receipts*.json")):
+        if not path.is_file():
+            continue
+        record = path.parent.relative_to(process_dir).as_posix() or "process/"
+        entry = records.setdefault(record, {"receipts": 0, "pending": 0, "unknown": 0})
+        entry["receipts"] += 1
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+            entry["unknown"] += 1
+            continue
+        if _filing_status_pending(data):
+            entry["pending"] += 1
+    pending = sorted(name for name, entry in records.items() if entry["pending"])
+    unknown = sorted(name for name, entry in records.items() if entry["unknown"] and not entry["pending"])
+    if pending:
+        status = "fail"
+    elif unknown:
+        status = "skip"
+    else:
+        status = "pass"
+    detail = {
+        "records": len(records),
+        "receipt_files": sum(entry["receipts"] for entry in records.values()),
+        "pending_records": pending,
+        "unknown_records": unknown,
+    }
+    return {"name": "process_receipts", "status": status, "detail": detail, "required": False}
+
+
+def check_worktree_clean(root: Path) -> dict:
+    if not shutil.which("git"):
+        return {"name": "worktree", "status": "skip", "detail": "git not on PATH", "required": False}
+    completed = subprocess.run(
+        ["git", "status", "--porcelain"],
+        cwd=root,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if completed.returncode != 0:
+        return {
+            "name": "worktree",
+            "status": "skip",
+            "detail": f"git status failed: {(completed.stderr or '').strip()}",
+            "required": False,
+        }
+    dirty = [line for line in (completed.stdout or "").splitlines() if line.strip()]
+    if dirty:
+        status = "fail"
+        detail = {"dirty_files": len(dirty), "files": dirty[:10]}
+    else:
+        status = "pass"
+        detail = "clean"
+    return {"name": "worktree", "status": status, "detail": detail, "required": False}
+
+
+def run_quick_summary() -> dict:
+    root = repo_root()
+    unittest_check = run_unittest(quick=True, tier=0)
+    docker_check = check_docker()
+    receipts = scan_process_receipts(root)
+    worktree = check_worktree_clean(root)
+
+    receipts_detail = receipts.get("detail")
+    if isinstance(receipts_detail, dict):
+        receipt_text = (
+            f"{receipts_detail['records']} records, "
+            f"{receipts_detail['receipt_files']} receipt files"
+        )
+        if receipts_detail["pending_records"]:
+            receipt_text += f"; pending/unverified: {', '.join(receipts_detail['pending_records'])}"
+        if receipts_detail["unknown_records"]:
+            receipt_text += f"; unknown (malformed): {', '.join(receipts_detail['unknown_records'])}"
+    else:
+        receipt_text = str(receipts_detail)
+    worktree_detail = worktree.get("detail")
+    if isinstance(worktree_detail, dict):
+        worktree_text = f"{worktree_detail['dirty_files']} dirty files"
+    else:
+        worktree_text = str(worktree_detail)
+    docker_detail = docker_check.get("detail")
+    docker_text = "reachable" if docker_check.get("status") == "pass" else "unreachable"
+    if isinstance(docker_detail, str):
+        docker_text = docker_detail
+
+    lines = [
+        ("unittest (quick subset, CHAMBER_SKIP_DOCKER=1)", unittest_check["status"], ""),
+        ("docker daemon", docker_check["status"], docker_text),
+        ("process filing receipts", receipts["status"], receipt_text),
+        ("working tree", worktree["status"], worktree_text),
+    ]
+    overall = "pass" if unittest_check["status"] == "pass" else "fail"
+    return {"overall": overall, "lines": lines}
+
+
+def print_quick_summary(summary: dict) -> None:
+    print("Project doctor — quick health summary")
+    for label, status, detail in summary["lines"]:
+        suffix = f": {detail}" if detail else ""
+        print(f"  [{status}] {label}{suffix}")
+    print(f"overall: {summary['overall']}")
+
+
 def check_secure_gate() -> dict:
     return {
         "name": "secure_admission",
@@ -618,7 +750,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="Print JSON report")
     parser.add_argument("--tier", type=int, default=0, choices=(0, 1, 2), help="Required capability tier")
-    parser.add_argument("--quick", action="store_true", help="Run subset of unit tests")
+    parser.add_argument("--quick", action="store_true", help="Print a compact one-screen health summary (unittest quick subset, docker daemon, process filing receipts, working tree); with --json or --write-report, selects the unit-test subset inside the full report instead")
     parser.add_argument("--provider", choices=("codex", "pi"), action="append", help="Route to probe at tier 2; repeat to select multiple routes")
     parser.add_argument("--model", choices=("gpt-6-sol", "gpt-6-luna"), help="Pi model for OAuth probe")
     parser.add_argument(
@@ -644,6 +776,10 @@ def main():
         help="Run safe bootstrap (project-local Codex npm install) before checks",
     )
     args = parser.parse_args()
+    if args.quick and not args.json and not args.write_report:
+        summary = run_quick_summary()
+        print_quick_summary(summary)
+        raise SystemExit(0 if summary["overall"] == "pass" else 1)
     report = build_report(
         args.tier,
         quick=args.quick,
