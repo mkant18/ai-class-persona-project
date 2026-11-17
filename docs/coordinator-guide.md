@@ -52,6 +52,14 @@ Run manifests, stage receipts, and capability reports use versioned JSON under [
 
 Write a filing copy: `--write-report .chamber-runtime/capability-report.json`
 
+## Status dashboards
+
+Three read-only operator commands (no writes, no transport):
+
+- `python -m scripts.claim_disposition process/chamber01/claim-dispositions.md` — human-verification disposition tally
+- `python -m scripts.filing_status` — three-destination filing dashboard over `process/` receipts
+- `python -m scripts.runtime_retention` — stale `.chamber-runtime` store quarantine dry-run (never deletes)
+
 ## Filing
 
 [`docs/notion-process.md`](notion-process.md). Track Notion read-back, GitHub publication, and live GitBook rendering **separately**.

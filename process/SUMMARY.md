@@ -1,5 +1,13 @@
 # Table of contents
 
+* [Record 2026-11-17 evaluation implementation batch](revision-2026-11-17-evaluation-implementations.md)
+
+* [Standing decisions index](decisions.md)
+
+* [Process archive index](ARCHIVE-INDEX.md)
+
+* [Chamber01 convergence memo across deadlocked answers](chamber01/convergence-memo.md)
+
 * [Evaluation batch review and swarm cleanup plan](analysis-2026-11-17-evaluation-findings.md)
 
 * [Removed GitHub Actions CI workflow](revision-2026-11-17-ci-removal.md)

@@ -79,7 +79,7 @@ flowchart TB
     J & C --> RELAY
 
     subgraph CURRENT["Current operational state — 2026-11-17"]
-        S1["✔ 158-test suite: 157 pass;<br/>Docker test fails (engine off)"]
+        S1["✔ 227-test suite: all pass,<br/>4 Docker skips (engine off, auto-skip)"]
         S2["✔ Offline agent chamber runs end-to-end<br/>(main / abstention / deadlock scenarios)"]
         S3["✔ chamber01 completed (non-secure):<br/>4–2–2–1 deadlock, 9 briefs archived"]
         S4["✖ Docker engine currently unavailable"]

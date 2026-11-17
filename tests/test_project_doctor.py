@@ -23,6 +23,7 @@ from scripts.project_doctor import (
     run_unittest,
     scan_process_receipts,
     build_report,
+    print_quick_summary,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -312,6 +313,46 @@ class ProjectDoctorTests(unittest.TestCase):
         self.assertIn("quick health summary", text)
         self.assertIn("process filing receipts", text)
         self.assertIn("working tree", text)
+
+    def test_quick_summary_advisory_lines_do_not_change_overall(self):
+        with patch(
+            "scripts.project_doctor.run_unittest",
+            return_value={"name": "unittest", "status": "pass", "required": True},
+        ), patch(
+            "scripts.project_doctor.check_docker",
+            return_value={"name": "docker", "status": "fail", "detail": "docker engine unavailable", "required": False},
+        ), patch(
+            "scripts.project_doctor.scan_process_receipts",
+            return_value={
+                "name": "process_receipts",
+                "status": "fail",
+                "detail": {
+                    "records": 1,
+                    "receipt_files": 1,
+                    "pending_records": ["record-a"],
+                    "unknown_records": [],
+                },
+                "required": False,
+            },
+        ), patch(
+            "scripts.project_doctor.check_worktree_clean",
+            return_value={"name": "worktree", "status": "pass", "detail": "clean", "required": False},
+        ):
+            summary = run_quick_summary()
+        self.assertEqual(summary["overall"], "pass")
+        statuses = {label: status for label, status, _detail in summary["lines"]}
+        self.assertEqual(statuses["docker daemon"], "advisory-fail")
+        self.assertEqual(statuses["process filing receipts"], "advisory-fail")
+        self.assertEqual(statuses["working tree"], "advisory-pass")
+        self.assertEqual(statuses["unittest (quick subset, CHAMBER_SKIP_DOCKER=1)"], "pass")
+        buffer = io.StringIO()
+        with redirect_stdout(buffer):
+            print_quick_summary(summary)
+        text = buffer.getvalue()
+        self.assertIn("overall (unittest gate): pass", text)
+        self.assertIn("[advisory-fail] docker daemon", text)
+        self.assertIn("[advisory-fail] process filing receipts", text)
+        self.assertIn("advisory checks (do not affect overall):", text)
 
 
 if __name__ == "__main__":

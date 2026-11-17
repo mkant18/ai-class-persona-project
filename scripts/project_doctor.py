@@ -352,21 +352,26 @@ def run_quick_summary() -> dict:
         docker_text = docker_detail
 
     lines = [
-        ("unittest (quick subset, CHAMBER_SKIP_DOCKER=1)", unittest_check["status"], ""),
+        ("unittest (quick subset, CHAMBER_SKIP_DOCKER=1)", unittest_check["status"], "")
+    ]
+    for label, status, detail in [
         ("docker daemon", docker_check["status"], docker_text),
         ("process filing receipts", receipts["status"], receipt_text),
         ("working tree", worktree["status"], worktree_text),
-    ]
+    ]:
+        lines.append((label, f"advisory-{status}", detail))
     overall = "pass" if unittest_check["status"] == "pass" else "fail"
     return {"overall": overall, "lines": lines}
 
 
 def print_quick_summary(summary: dict) -> None:
     print("Project doctor — quick health summary")
-    for label, status, detail in summary["lines"]:
+    print(f"  [{summary['lines'][0][1]}] {summary['lines'][0][0]}")
+    print("advisory checks (do not affect overall):")
+    for label, status, detail in summary["lines"][1:]:
         suffix = f": {detail}" if detail else ""
         print(f"  [{status}] {label}{suffix}")
-    print(f"overall: {summary['overall']}")
+    print(f"overall (unittest gate): {summary['overall']}")
 
 
 def check_secure_gate() -> dict:

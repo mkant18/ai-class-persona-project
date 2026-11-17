@@ -51,10 +51,13 @@ Runtime model (three independent axes — host, model backend, isolation; changi
 - `scripts/agent_qualification.py` — fingerprints implementation/schemas/workflows/host; `probe-host` uses synthetic canaries and loopback HTTP only. Never opens secure admission.
 - `scripts/project_doctor.py` / `project_config.py` — unified preflight and cross-platform operator paths.
 - `scripts/new_process_record.py` — scaffolds a new `process/` record from `templates/process-document.md`.
+- `scripts/claim_disposition.py` — read-only tally of the human-verification disposition register (pending/unparsed listed with locators).
+- `scripts/filing_status.py` — read-only dashboard over `process/` filing receipts for the three tracked destinations (Notion read-back, GitBook repo, live rendering).
+- `scripts/runtime_retention.py` — stale `.chamber-runtime` store quarantine dry-run; `--apply` moves stores to `_quarantine`, never deletes.
 
 ## Build and test commands
 
-Run everything from the repository root. Verified state: the tier-0 suite passes — 162 tests, 4 Docker skips.
+Run everything from the repository root. Verified state: the tier-0 suite passes — 227 tests, 4 Docker skips.
 
 ```bash
 # Test suite (stdlib unittest; set CHAMBER_SKIP_DOCKER=1 if Docker is off)
@@ -63,6 +66,9 @@ CHAMBER_SKIP_DOCKER=1 python -m unittest discover -s tests -v
 # Coordinator preflight (no Docker, Node, or OAuth needed)
 python -m scripts.project_doctor --profile coordinator --json --tier 0
 python -m scripts.project_doctor --write-report .chamber-runtime/capability-report.json --tier 0
+
+# Fast preflight check (tier 0 essentials only)
+python -m scripts.project_doctor --quick
 
 # Offline stage compiler / supervisor / qualification (no inference, each output dir must be fresh)
 python -m scripts.prepare_agent_stage --request tests/fixtures/agent-contract/request-a1.json --artifact-root . --output .chamber-runtime/agent-a1-001
