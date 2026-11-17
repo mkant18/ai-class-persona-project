@@ -1,0 +1,51 @@
+{
+  "record_id": "setup-2026-11-17-agent-infrastructure-plan",
+  "version": "0.1",
+  "date": "2026-11-17",
+  "timezone": "America/New_York",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41b550ccf4a781dba719f3301571f121?pvs=204",
+    "archive_url": "https://app.notion.com/p/41b550ccf4a781fea328f2a91f4911d3?pvs=204",
+    "readback": "Frozen process record, complete exact artifact archive and manifest found in fetched page text; record and archive checks true.",
+    "limitations": "Notion text readback, not filesystem byte identity. Original UTF-8 byte hashes verified in local files and exact remote contents."
+  },
+  "gitbook_repository": {
+    "status": "published",
+    "branch": "main",
+    "content_commit": "18fc806549ac252140e02c3a623cad84084c18c3",
+    "initial_content_commit": "0b53b2725462cd57a0c652af619998d7f85b9f42",
+    "remote": "https://github.com/mkant18/ai-class-persona-project.git",
+    "route": "Authenticated GitHub connector, expected-head fast-forward only",
+    "verification": "All 14 published task files read back; six newline-normalized files corrected and reread exactly. No runtime paths changed.",
+    "receipt_publication": "This metadata is published in a subsequent descendant commit; no recursive self-reference."
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-11-17-agent-infrastructure-plan",
+    "reason": "Affected record inaccessible; navigation redirected to inaccessible administration URL. No GitBook commit statuses returned. No live sync claim."
+  },
+  "local_checkout": {
+    "head": "8b5e847a61ce83e617116ac860e91b77ddd89f02",
+    "integration": "pending; CLI fetch authentication failed; connector publication does not move local HEAD",
+    "preservation": "No reset, stash, force-push or unrelated edits. Prior receipt trailing-whitespace difference preserved."
+  },
+  "verification": {
+    "runtime_changes": false,
+    "credential_changes": false,
+    "inference_calls": 0,
+    "discussions": 0,
+    "secure_admission": "blocked",
+    "protected_files_compared": 1175,
+    "protected_files_changed": 0,
+    "doctor_exit": 1,
+    "tests_run": 74,
+    "errors": 1,
+    "error": "Docker Linux engine pipe absent",
+    "protocol_recovery": "passed",
+    "chamber01_software_self_test": "passed",
+    "diff_check": "passed",
+    "new_artifact_whitespace": "passed"
+  },
+  "recovery": "On next coordinator run reconcile local HEAD safely through native Git authentication; never overwrite current planning files or unrelated work. Retry rendered GitBook separately. Next implementation proposal WP0 then offline WP1, with exact gates in plan. No execution authorization inferred from filing."
+}
