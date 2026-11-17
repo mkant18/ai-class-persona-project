@@ -1,0 +1,63 @@
+{
+  "record_id": "setup-2026-11-17-persona-agent-loops",
+  "date": "2026-11-17",
+  "timezone": "America/New_York",
+  "record": {
+    "path": "process/setup-2026-11-17-persona-agent-loops.md",
+    "sha256": "f7165bdd5eaf0b18df81e55cb00a814eeb5252c10eede8f38428067452a91a93"
+  },
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41b550ccf4a781258eabc4413b9b0466",
+    "record_exact_readback": true,
+    "archive_instructions_exact_readback": true,
+    "archive_download": {
+      "status": 200,
+      "bytes": 1450325,
+      "sha256": "295f1b7a600e1d47f06a4219989c81075225ae0e97e7d7e4fc771cbefc56458d"
+    },
+    "archive_files": 2892
+  },
+  "repository_publication": {
+    "status": "published",
+    "branch": "codex/persona-agent-loops",
+    "content_commit": "9e032bd36237d7cc19a2829f4721fa8997590e9a",
+    "tree": "3d6acfa13cb3b4124f388134fdcab4bcb3676d79",
+    "files": 68,
+    "verification": "Authenticated connector created exact Git tree equal to local staged tree; feature ref advanced with expected-head check and force=false. Local commit object reconstructed with SHA verification, feature branch advanced without changing original checkout."
+  },
+  "gitbook_repository": {
+    "status": "pending-reviewed-main-integration",
+    "main_head_preserved": "9d8e59e06235a6022bd18cd16209bab8a5d4c1e2",
+    "reason": "Michael explicitly requested feature branch publication and main preserved. Exact record/artifacts are published on feature branch; configured Git Sync main is not advanced."
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-11-17-persona-agent-loops",
+    "reason": "Record inaccessible; navigation redirects to inaccessible administration. No rendered synchronization claim."
+  },
+  "verification": {
+    "tier0": "pass",
+    "reported_tests": 162,
+    "docker_skips": 4,
+    "majority_stages": 90,
+    "abstention_stages": 90,
+    "deadlock_stages": 81,
+    "fresh_git_source_export": "same 90-stage event hash",
+    "protected_tracked_files": 1219,
+    "protected_git_changes": 0,
+    "provider_inference_calls": 0,
+    "credential_changes": false,
+    "substantive_discussions": 0,
+    "secure_admission": "blocked",
+    "production_routes": "blocked"
+  },
+  "publication_normalization": {
+    "path": "process/setup-2026-11-17-persona-agent-loops/core-worker-output-v0.1.md",
+    "archive_original_sha256": "431eef5a4fa70c1ebf4ed642c9d66df5fa0b29b053e06adcbeafb88814b65478",
+    "publication_sha256": "36d2afb6eb0dfef4225d144b18abcf56caeae8088c6ed690cadf03346130dd0a",
+    "exact_transform": "rstrip CR/LF bytes at EOF, then append one LF; original exact response remains in ZIP manifest. No output words changed.",
+    "reason": "Required git diff --check rejected a trailing blank line in saved worker output."
+  },
+  "recovery": "No offline implementation gap. Main Git Sync publication requires later reviewed integration; retry live rendering separately. Live providers/gateway isolation need independently authorized qualification. Receipt metadata is published as a descendant; current feature ref identifies it without recursive self-reference."
+}
