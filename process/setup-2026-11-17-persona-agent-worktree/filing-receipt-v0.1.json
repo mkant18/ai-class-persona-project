@@ -1,0 +1,41 @@
+{
+  "record_id": "setup-2026-11-17-persona-agent-worktree",
+  "date": "2026-11-17",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41b550ccf4a781e5a96dea0a2b6e71b0",
+    "readback": "Exact frozen process record, session prompt, prior/current task state, navigation and artifact manifest checked."
+  },
+  "gitbook_repository": {
+    "status": "published",
+    "branch": "main",
+    "content_commit": "90b3fef4b0cbd5971b173e04c44244b0a53c27cc",
+    "route": "Authenticated GitHub connector, fast-forward with expected head; receipt commit descends from content commit."
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "reason": "Inaccessible administration redirect; no live rendering claim."
+  },
+  "worktree": {
+    "path": "M:/Coding_Projects/ai_ap_outcomes/.worktrees/persona-agent-loops",
+    "branch": "codex/persona-agent-loops",
+    "base": "d8386f13c615f70ffe609601fd1384423759a335",
+    "publication": "Both remote branches and clean local feature worktree are to be advanced to the receipt publication; final observed commit is recorded in the coordinator reply and Notion destination note."
+  },
+  "original_checkout": {
+    "head": "8b5e847a61ce83e617116ac860e91b77ddd89f02",
+    "status": "Working files/index preserved; CLI fetch authentication still unavailable. Exact current remote Git objects imported with SHA verification, no credentials changed."
+  },
+  "previous_changes": {
+    "status": "Already present on remote main d8386f1; no unpublished project changes discovered. Line endings and extra trailing historical receipt blank line preserved locally. Unrelated .reticle/.skillopt-sleep/tmp not uploaded."
+  },
+  "verification": {
+    "runtime_changes": false,
+    "inference_calls": 0,
+    "git_diff_check": "passed",
+    "worktree_creation": "passed",
+    "exact_notion_prompt_and_record": "passed",
+    "runtime_tests": "Not rerun: environment/documentation only; earlier results are inherited evidence."
+  }
+}
