@@ -1,0 +1,39 @@
+{
+  "record_id": "setup-2026-11-17-persona-agent-loops",
+  "version": "0.2",
+  "date": "2026-11-17",
+  "supersedes": "v0.1 pending-reviewed-main-integration only; preserves frozen record/artifact evidence",
+  "authorization": "Michael: Please now deal with merge conflicts and merge verything to main.",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41b550ccf4a781258eabc4413b9b0466",
+    "original_exact_record_and_archive": "Verified in v0.1; unchanged; appended main publication update read back in this task"
+  },
+  "gitbook_repository": {
+    "status": "published",
+    "branch": "main",
+    "content_commit": "0d81b192b23f3ffb1739576907699ac05f9fe28d",
+    "feature_ancestor": "3090ed5b0d515325564aefbb1ddffebdd7f63f8a",
+    "merge_record": "process/revision-2026-11-17-persona-agents-main-merge.md"
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/revision-2026-11-17-persona-agents-main-merge",
+    "reason": "Affected record and coordinator guide inaccessible through reader tool after main publication. No rendered synchronization claim."
+  },
+  "secure_admission": "blocked",
+  "production_routes": "blocked",
+  "receipt_publication": "Subsequent main descendant, no force-push. Frozen v0.1 receipt remains historical.",
+  "gitbook_checks": [
+    {
+      "context": "GitBook (./process)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/spYe5MomsY19s8rgebdP/~/diff/~/revisions/q9TAOskzePB9wktPtusl/"
+    },
+    {
+      "context": "GitBook (./docs)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/es99fTzhYYrhRQqm3UV9/~/diff/~/revisions/IOAO7fUwoybg7QobK2qk/"
+    }
+  ]
+}

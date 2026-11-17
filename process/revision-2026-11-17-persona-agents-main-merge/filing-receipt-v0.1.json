@@ -1,0 +1,71 @@
+{
+  "record_id": "revision-2026-11-17-persona-agents-main-merge",
+  "date": "2026-11-17",
+  "timezone": "America/New_York",
+  "record": {
+    "path": "process/revision-2026-11-17-persona-agents-main-merge.md",
+    "sha256": "e22e2e6dbe6ecb4dccbacf09bf208f9deb3cd28c5a79e40f43c5a1a0ed81b825"
+  },
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41b550ccf4a7819fa302d77e0ddc4c74",
+    "record_readback": true,
+    "archive_readme_readback": true,
+    "archive_download": {
+      "status": 200,
+      "bytes": 3248224,
+      "sha256": "e38c2fd343f99e53ec216b0a673da034a3f6b8510b0fd91671368053c9d0527d"
+    }
+  },
+  "gitbook_repository": {
+    "status": "published",
+    "branch": "main",
+    "content_commit": "0d81b192b23f3ffb1739576907699ac05f9fe28d",
+    "tree": "55f0f557a0e23668b3680491b468e41f1bf07d69",
+    "feature_ancestor": "3090ed5b0d515325564aefbb1ddffebdd7f63f8a",
+    "route": "Existing configured main Git Sync route; authenticated connector, expected head, force=false",
+    "verification": "Remote tree exactly equals verified local index; local main and remote main match. Both feature and prior remote main are merge parents."
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/revision-2026-11-17-persona-agents-main-merge",
+    "reason": "Affected record and coordinator guide inaccessible through reader tool after main publication. No rendered synchronization claim."
+  },
+  "history": {
+    "resolved_conflicts": 39,
+    "local_original_head": "2dbeb942855a107e09a15835f7062a9d084b4101",
+    "local_prior_merge": "a66cb18564ceee5f669444a5bb6f18d4f74e4b45",
+    "local_feature_merge": "cc87cf8b1287abdaf5404767f187d910eb40510a",
+    "backup_ref": "codex/main-conflict-preservation-20261117",
+    "bundle": "Inside archive/exact-evidence-v0.1.zip; git bundle verify passed",
+    "retained_existing_main_state_paths": 334,
+    "other_worktrees": "untouched",
+    "reset_stash_force_push": false
+  },
+  "verification": {
+    "software_gate": "pass",
+    "tests_reported": 162,
+    "docker_skips": 4,
+    "operator_stages": 90,
+    "operator_phase": "closed",
+    "recovery": "before-tally restart passed",
+    "source_paths_compared": 58,
+    "source_text_differences_after_LF": 0,
+    "secure_start_exit": 1,
+    "provider_inference_calls": 0,
+    "credential_changes": false
+  },
+  "receipt_publication": "Published in subsequent main descendant; current main ref identifies final receipt/state commit without recursive self-reference.",
+  "gitbook_checks": [
+    {
+      "context": "GitBook (./process)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/spYe5MomsY19s8rgebdP/~/diff/~/revisions/q9TAOskzePB9wktPtusl/"
+    },
+    {
+      "context": "GitBook (./docs)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/es99fTzhYYrhRQqm3UV9/~/diff/~/revisions/IOAO7fUwoybg7QobK2qk/"
+    }
+  ]
+}
