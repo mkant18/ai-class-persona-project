@@ -10,7 +10,40 @@ import tempfile
 import threading
 import time
 
-from scripts.project_config import CODEX_CATALOG_HASH, CODEX_VERSION, resolve_codex_native_binary
+from scripts.project_config import CODEX_CATALOG_HASH, CODEX_VERSION, resolve_codex_native_binary, runtime_dir
+
+
+_NATIVE_STATUS_LOG = "diagnostics/native-status.log"
+_NATIVE_STATUS_ENTRIES = 20
+
+
+def _capture_native_status(result):
+    """Append bounded raw native login-status output for local root-cause diagnosis only.
+
+    Streams stay in the operator-local runtime dir and are never relayed to callers
+    or models. A capture failure never changes the check outcome or parse.
+    """
+    try:
+        path = runtime_dir() / _NATIVE_STATUS_LOG
+        path.parent.mkdir(parents=True, exist_ok=True)
+        entries = []
+        if path.is_file():
+            try:
+                entries = json.loads(path.read_text(encoding="utf-8"))
+            except (ValueError, OSError):
+                entries = []
+        if not isinstance(entries, list):
+            entries = []
+        entries.append({
+            "timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "exitCode": result.returncode,
+            "stdout": result.stdout,
+            "stderr": result.stderr,
+        })
+        entries = entries[-_NATIVE_STATUS_ENTRIES:]
+        path.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    except OSError:
+        return
 
 
 _JS = r"""
@@ -258,6 +291,7 @@ class CodexOAuthGateway:
             )
         except (OSError, subprocess.TimeoutExpired):
             raise GatewayError("native Codex login check unavailable") from None
+        _capture_native_status(result)
         if result.returncode or "Logged in using ChatGPT" not in (
                 result.stdout.splitlines() + result.stderr.splitlines()):
             raise GatewayError("dedicated native ChatGPT OAuth login required")
