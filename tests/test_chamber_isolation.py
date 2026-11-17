@@ -1,5 +1,6 @@
 import os
 import shutil
+import subprocess
 import unittest
 import secrets
 
@@ -11,7 +12,12 @@ def _docker_required() -> bool:
         return False
     if not shutil.which("docker"):
         return False
-    return True
+    try:
+        result = subprocess.run(["docker", "info"], stdout=subprocess.DEVNULL,
+                                stderr=subprocess.DEVNULL, timeout=10)
+    except (FileNotFoundError, subprocess.TimeoutExpired, OSError):
+        return False
+    return result.returncode == 0
 
 
 @unittest.skipUnless(_docker_required(), "Docker unavailable or CHAMBER_SKIP_DOCKER=1")
