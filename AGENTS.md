@@ -44,6 +44,7 @@ Runtime model (three independent axes — host, model backend, isolation; changi
 - `scripts/chamber_gateway.py` — trusted, text-only OAuth model gateway (Codex app-server, Pi SDK). Not an isolation boundary.
 - `scripts/chamber_isolation.py` — packet-only Docker worker transport with launch-bound stdio; no credentials or model calls inside.
 - `scripts/chamber_agents.py` / `chamber_launch.py` — registry-driven deterministic chamber operator (`agent-synthetic` / `agent-recover`); 90 declared agent stages, no inference, no secure admission. The old `synthetic` / `synthetic-branch` CLI routes refuse execution by design.
+- `scripts/chamber_ask.py` — question-driven NON-SECURE live runner (Codex/Pi OAuth gateway) generalized from the frozen `process/chamber01/run_case.py`, with brokered coordinator-side research (`chamber_research.py`, keyless public sources, pluggable) and a 127.0.0.1 metadata-only viewer (`chamber_ask_web/`); bypasses `agent_supervisor`, no secure admission. `--self-test` uses a fake gateway.
 - `scripts/agent_contract.py` / `prepare_agent_stage.py` — pure offline stage-contract compiler producing immutable frozen bundles (exact prompt, canonical dispatch, fingerprints).
 - `scripts/agent_supervisor.py` — durable coordinator-owned supervisor (reservation, dispatch, validation, broker application, accepted handoff; two-attempt format-repair bound).
 - `scripts/persona_agents.py` — strict resolver for the adopted persona registry; every invocation constructs a fresh adapter; personas receive no tools or delegation.

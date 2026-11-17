@@ -91,6 +91,14 @@ python process/chamber01/run_case.py --provider pi --model gpt-6-sol --run-dir r
 
 Historical completed simulation: [process/chamber01.md](../process/chamber01.md). Do not reuse completed run directories; each attempt gets a fresh folder.
 
+## Ask any question (tier 4, live viewer)
+
+```bash
+python -m scripts.chamber_ask "Your complex question" [--sources packet1.md packet2.md] [--provider codex|pi]
+```
+
+Runs the nine-justice chamber (about 100 model calls, up to 45 minutes) through the Codex/Pi OAuth gateway and opens a local page (`http://127.0.0.1:8765/`) showing the phase rail and per-justice progress. **NON-SECURE** simulation: it asks you to type `yes` (or pass `--yes-non-secure`), gets evidence from brokered research (each clerk proposes queries; the coordinator runs them through `scripts/chamber_research.py` on live news, scholarly, government and think-tank sources and gives everyone the same raw, unverified excerpts; `--research-methods a,b` selects methods, `--sources` adds your own files; new methods are plugins, see `scripts/research_methods/README.md`), writes `.chamber-runtime/ask-NNN/` and still needs a `process/` record. The page shows metadata only; read submission text from the run directory. `python -m scripts.chamber_ask --self-test` runs it with a fake gateway.
+
 ## Cursor coordinator
 
 1. Open this repository in Cursor.
