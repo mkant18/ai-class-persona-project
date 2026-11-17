@@ -1,0 +1,72 @@
+{
+  "record_id": "setup-2026-11-17-agent-infrastructure-plan",
+  "version": "0.1",
+  "artifacts": [
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/baseline-task-state-v0.1.md",
+      "bytes": 2964,
+      "sha256": "d1aa41a96353680dfb37ab919fe198d120a119a1a83dac1ddf3a33cfb1a4b96e"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/doctor-console-v0.1.txt",
+      "bytes": 9177,
+      "sha256": "e91146498061a65075c07cce05a13dba2611626a8ec077288a7a7c25b85c7449"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/doctor-v0.1.json",
+      "bytes": 9177,
+      "sha256": "e91146498061a65075c07cce05a13dba2611626a8ec077288a7a7c25b85c7449"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/navigation-v0.1.json",
+      "bytes": 368,
+      "sha256": "54af510a5004650c4a2aabee433a1da7aa6e95975530d3d7f7b14a4f83f549f7"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/observations-v0.1.json",
+      "bytes": 2379,
+      "sha256": "7aa42ad2f9799cbc8d305970b331b7fbd0f120c28275e08d20773fb06e4a93d5"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/plan-v0.1.md",
+      "bytes": 29262,
+      "sha256": "5b6b963146944e73818a7edc498a07afc48d651423c3ed62e95cdbbcbcbd998b"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/protected-baseline-v0.1.json",
+      "bytes": 533,
+      "sha256": "3f078b7af881f80464714b81240c6b5cb6720aac51daf90c2f888f2c3ec07a57"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/remote-freshness-v0.1.json",
+      "bytes": 1079,
+      "sha256": "d240c07363c6f57021abe4699b2a7e629d35906349628527458dc04b2b0ea867"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/request-v0.1.txt",
+      "bytes": 3456,
+      "sha256": "275c4cfb3f5bb94da7e13f397fcbd97c4ac48d48fd7511198dd79d6e67a99c87"
+    },
+    {
+      "path": "task-state.md",
+      "bytes": 2694,
+      "sha256": "818ed89d9e74127a9d2fb6471d31cd9e38acd1179fc4a03f19a1a909edb71a36"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan/archive-v0.1.md",
+      "bytes": 61899,
+      "sha256": "860f5483d49da1b9cf99990468358800f3f8f43caceab02c9322a03bddb9253b"
+    },
+    {
+      "path": "process/setup-2026-11-17-agent-infrastructure-plan.md",
+      "bytes": 6487,
+      "sha256": "fd779c786c97afd024c41fe4373125aafb29ea1f67a4671719f2817c03923231"
+    },
+    {
+      "path": "process/SUMMARY.md",
+      "bytes": 10088,
+      "sha256": "5a49df7e7ec8c0853ba2d1836aed6b3c3086d0b352b1e9d32c5ddf499a135c6a"
+    }
+  ],
+  "receipt_metadata_separate": true
+}

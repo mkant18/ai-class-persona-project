@@ -1,0 +1,8 @@
+{
+  "baseline": "8b5e847a61ce83e617116ac860e91b77ddd89f02",
+  "scope": "tracked implementation, tests, schemas, runtime, persona and chamber01 files; normalized LF hashes",
+  "changed": [],
+  "file_count": 1175,
+  "sorted_path_and_lf_hashes_sha256": "df9acc55b0dc8dd972beee2b305e49941a898e9474b5c80eef1c18aa1de707a8",
+  "method": "Compared every listed tracked file against git show HEAD:path with CRLF normalized to LF; no changed file. Per-file list summarized by digest; source bytes reproducible from baseline commit."
+}

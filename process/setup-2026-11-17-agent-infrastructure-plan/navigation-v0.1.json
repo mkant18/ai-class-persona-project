@@ -1,0 +1,6 @@
+{
+  "path": "process/SUMMARY.md",
+  "operation": "insert after heading and blank line",
+  "inserted_exact": "* [Prioritized agent infrastructure improvement plan](setup-2026-11-17-agent-infrastructure-plan.md)\n  * [Ranked plan and implementation gates](setup-2026-11-17-agent-infrastructure-plan/plan-v0.1.md)\n\n",
+  "prior_published_change_preserved": true
+}

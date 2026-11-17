@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-17",
+  "timezone": "America/New_York",
+  "local_head": "8b5e847a61ce83e617116ac860e91b77ddd89f02",
+  "remote_main": "e86d6f0dec070528715d27ceb66efeb9958afc6b",
+  "cli_fetch": "failed: HTTPS authentication unavailable; no integration",
+  "receipt_comparison": {
+    "trimEqual": true,
+    "jsonEqual": true
+  },
+  "sources": [
+    [
+      "S1",
+      "https://learn.chatgpt.com/docs/auth",
+      "Native subscription and API billing distinct."
+    ],
+    [
+      "S2",
+      "https://learn.chatgpt.com/docs/app-server",
+      "Fresh thread/start distinct from resume/fork; instructionSources reported."
+    ],
+    [
+      "S3",
+      "https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan",
+      "Signed-in plan use of SDK and claude -p is supported; supersedes broad prior caution."
+    ],
+    [
+      "S4",
+      "https://code.claude.com/docs/en/headless",
+      "Bare mode excludes subscription OAuth and retains built-in tools."
+    ],
+    [
+      "S5",
+      "https://code.claude.com/docs/en/cli-reference",
+      "tools empty, strict MCP, safe/restricted modes candidate controls; installed help 2.1.316 confirms flags, no enforcement test."
+    ],
+    [
+      "S6",
+      "https://code.claude.com/docs/en/authentication",
+      "Credential/provider precedence requires effective-route check."
+    ],
+    [
+      "S7",
+      "https://openrouter.ai/docs/guides/routing/provider-selection",
+      "Exact upstream selection, require_parameters and disabled fallback; own API credential."
+    ],
+    [
+      "S8",
+      "https://openrouter.ai/docs/guides/privacy/data-collection",
+      "Upstream data policies separate from local sandbox."
+    ]
+  ],
+  "live_gitbook": {
+    "status": "unavailable",
+    "attempted": [
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-11-17-agent-architecture"
+    ],
+    "reason": "Web tool could not read rendered destination; no live freshness claim"
+  },
+  "limitations": [
+    "No provider auth check, credential read/copy or model call.",
+    "rg launcher failed; tracked-file inventory, scoped PowerShell and Python AST used.",
+    "One initial comparison helper failed on pathlib dictionary keys, corrected with strings/hashes; no file changed.",
+    "No subagents or discussions."
+  ]
+}

@@ -1,5 +1,8 @@
 # Table of contents
 
+* [Prioritized agent infrastructure improvement plan](setup-2026-11-17-agent-infrastructure-plan.md)
+  * [Ranked plan and implementation gates](setup-2026-11-17-agent-infrastructure-plan/plan-v0.1.md)
+
 * [Custom-agent architecture and isolation investigation](setup-2026-11-17-agent-architecture.md)
 
 * [Word planning document and Zotero import](revision-2026-10-15-planning-word-zotero.md)

@@ -1,0 +1,32 @@
+Evaluate where to fix and improve this project’s agent infrastructure, using the existing architecture investigation as your starting point. Produce a concrete, prioritized improvement plan before changing runtime behavior.\
+\
+Read AGENTS.md and the required global harness guide. Then read:\
+\- task-state.md\
+\- process/setup-2026-11-17-agent-architecture.md\
+\- process/setup-2026-11-17-agent-architecture/architecture-v0.1.md\
+\- process/setup-2026-11-17-agent-architecture/filing-receipt-v0.1.json\
+\- docs/coordinator-guide.md and its relevant workflow/security references.\
+\
+The investigation and filing receipts were published through remote main, ending at commit e86d6f0dec070528715d27ceb66efeb9958afc6b. Local HEAD remained at 8b5e847a61ce83e617116ac860e91b77ddd89f02 because Git CLI authentication failed; matching documentation was present locally. Recheck this state. Fetch and integrate safely when possible. Preserve all working changes; do not reset, stash others’ work, overwrite files, or force-push. The GitHub connector previously worked despite broken CLI authentication.\
+\
+Target outcome:\
+Reusable custom agents with distinct workflows, using OpenRouter models alongside supported native Claude or Codex subscription routes. Michael confirmed: every stage starts fresh, with continuity only through explicit, authorized handoffs. Agents communicate solely through planned, enforced channels.\
+\
+Investigate the actual implementation and current official provider interfaces. Treat the prior evaluation as evidence to verify, not an unquestionable specification. Distinguish current functionality, historical receipts, unverified assumptions and proposed changes.\
+\
+Map the best intervention points:\
+1\. Agent definitions versus persona cards and host-specific configurations.\
+2\. Workflow stages, authorized inputs, handoffs and release barriers.\
+3\. Per-agent/per-stage model routing and provider adapters.\
+4\. Context, tool, filesystem, credential and network isolation.\
+5\. Broker authorization, durable recovery and failure handling.\
+6\. Tests, qualification receipts and secure admission.\
+7\. Operator setup and duplicated or conflicting documentation.\
+\
+For each recommended change, identify the concrete problem, affected files/functions, smallest sufficient fix, dependencies and observable acceptance criteria. Explain what to reuse, simplify, replace or remove. Prioritize foundational blockers over convenience features. Avoid speculative frameworks or a broad rewrite.\
+\
+Pay particular attention to the existing Docker worker being a relay while inference runs in the trusted host gateway. Qualify those boundaries separately. Verify subscription-compatible interfaces; do not copy OAuth tokens, invent endpoints, or assume API and subscription access are interchangeable.\
+\
+Preserve the nine adopted persona cards, historical cases, Michael’s sole authorship and existing secure refusal. Do not launch discussions, run paid inference, modify credentials or enable secure mode during this planning task.\
+\
+Deliver a ranked assessment and a dependency-ordered implementation plan with bounded work packages and verification gates. Identify the first useful implementation slice and its exact completion criteria. Record unresolved decisions without asking about choices already confirmed. Save the plan and follow the required Notion/GitBook filing process, reporting destination statuses separately.
