@@ -86,14 +86,38 @@
     {
       "id": "TAP-S2",
       "title": "Stage 2 — Manual reference transport",
-      "column": "backlog",
+      "column": "done",
       "stage": 2,
       "summary": "export-stage / import-stage with validation; Python+Git only synthetic path.",
       "depends_on": [
         "TAP-S1"
       ],
       "gate": "No secure claim from manual transport alone.",
-      "note": "Optional legacy manual transport; current ranked plan reuses broker and frozen offline bundles instead of requiring a second transport framework."
+      "doc": "docs/chamber-manual-transport.md",
+      "note": "Closed 2026-11-17: implementation merged from cursor/tap-s2-manual-transport (scripts/chamber_manual.py, tests/test_chamber_manual.py). Process record: process/setup-2026-10-19-manual-transport.md."
+    },
+    {
+      "id": "TAP-S2-SPEC",
+      "title": "S2: manual transport spec + negative capability",
+      "column": "done",
+      "stage": 2,
+      "summary": "Import/export contract, idempotency aligned with BrokerRuntime, isolation_receipt null, subagent≠transport.",
+      "depends_on": [
+        "TAP-S1"
+      ],
+      "doc": "docs/chamber-manual-transport.md",
+      "note": "Spec written 2026-10-19. Negative capability: manual files are not Cursor subagents and not a secure claim."
+    },
+    {
+      "id": "TAP-S2-CLI",
+      "title": "S2: export-stage / import-stage CLI + tests",
+      "column": "done",
+      "stage": 2,
+      "summary": "Synthetic fixture via files only; coordinator-owned ledger; phase barriers before accept.",
+      "depends_on": [
+        "TAP-S2-SPEC"
+      ],
+      "note": "tests/test_chamber_manual.py. Full suite 65 tests, 4 skipped with CHAMBER_SKIP_DOCKER=1."
     },
     {
       "id": "TAP-S3",

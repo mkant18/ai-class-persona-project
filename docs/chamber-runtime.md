@@ -28,6 +28,8 @@ python -m scripts.chamber_verify --output .chamber-runtime/check-001
 python -m scripts.chamber_worker --secure
 ```
 
+Manual file transport (`python -m scripts.chamber_manual`) exports and imports one phase at a time through this same broker. It is a coordinator file path, not a Cursor subagent and not a secure run. Contract: [manual transport](chamber-manual-transport.md).
+
 The second command runs deterministic fixture actors through a real local broker socket: independent justice thoughts and two clerk notes per chamber, memoranda, shared supplement, three simultaneous argument rounds, frozen candidates, sealed ballots, strict majority, winning author and three separate briefs. It checks store close/reopen and exports exact evidence to a new directory. It invokes no model and supplies no isolation evidence. Existing output directories are never overwritten. The third command deliberately refuses secure invocation with a nonzero exit status. The new operator launcher has build, diagnostics, isolation, gateway and synthetic commands; secure-start still refuses admission. Its synthetic orchestration is not a completed real OAuth case until recorded live evidence passes.
 
 Trusted coordinator API, protocol tests only:

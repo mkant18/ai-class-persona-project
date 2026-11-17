@@ -32,6 +32,7 @@
 
 * [Process records](README.md)
 * [Tool-agnostic platform Stage 1 — portable entry and schemas](setup-2026-10-19-tool-agnostic-stage1.md)
+* [Manual file transport — export-stage and import-stage](setup-2026-10-19-manual-transport.md)
   * [Capability report v1 JSON](setup-2026-10-19-tool-agnostic-stage1/capability-report-v1.json)
   * [Pre-commit quick snapshot (not the audit-fix receipt)](setup-2026-10-19-tool-agnostic-stage1/capability-report-v1-precommit-quick-snapshot.json)
 * [Secure launch computer-setup session prompt](setup-2026-10-15-secure-launch-session-prompt.md)
