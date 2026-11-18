@@ -1,0 +1,45 @@
+{
+  "record_id": "setup-2026-11-18-worktree-cleanup",
+  "date": "2026-11-18",
+  "timezone": "America/New_York",
+  "record": {
+    "path": "process/setup-2026-11-18-worktree-cleanup.md",
+    "sha256": "16deb9822161853ab04060e1b07d3639b7b1213223c486c7203c3c5352d4090b"
+  },
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41c550ccf4a781d789eafe8e789b9321",
+    "readback": "Four exact complete artifact texts matched fetched Notion content: process record, cleanup-result JSON, process navigation and task-state."
+  },
+  "github": {
+    "status": "published",
+    "branch": "main",
+    "content_commit": "922abcd093f72d5ef5406091b4b81e3a57819da1",
+    "verified_paths": [
+      "process/setup-2026-11-18-worktree-cleanup.md",
+      "process/setup-2026-11-18-worktree-cleanup/cleanup-result-v0.1.json",
+      "process/SUMMARY.md",
+      "task-state.md"
+    ],
+    "verification": "Fetched origin/main equals local main; all four affected blobs match."
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-11-18-worktree-cleanup",
+    "reason": "Reader tool returned inaccessible; rendered freshness remains unverified."
+  },
+  "cleanup": {
+    "removed_worktrees": 2,
+    "deleted_archived_branch": "codex/main-conflict-preservation-20261117",
+    "retained_with_unique_work": [
+      "codex/persona-agent-loops",
+      "codex/chamber-visualization"
+    ],
+    "recovery_bundle": ".chamber-runtime/maintenance/worktree-cleanup-20261118-160456/before-cleanup.bundle",
+    "recovery_bundle_verified": true,
+    "historical_tree_repair": "git fetch --refetch origin; subsequent connectivity exit 0"
+  },
+  "new_branch": "Cleaning_Crew-and-Potential_Qs",
+  "new_worktree": "M:/Coding_Projects/ai_ap_outcomes/.worktrees/Cleaning_Crew-and-Potential_Qs",
+  "receipt_publication": "Subsequent main descendant; no recursive self-hash."
+}
