@@ -109,6 +109,27 @@ class ChamberAskTests(unittest.TestCase):
                 server.shutdown()
                 server.server_close()
 
+    def test_short_brief_fails_closed_and_full_briefs_are_recorded(self):
+        class ShortBriefs(ca.Fake):
+            def complete(self, prompt):
+                text, receipt = super().complete(prompt)
+                if json.loads(prompt[:prompt.index('\nFORMATTING')] if '\nFORMATTING' in prompt else prompt)['stage'] in ca.BRIEF_KINDS:
+                    text = json.dumps({'body': 'Position. Mechanism. Strongest objection. Evidence limits. Methods. Too short.'})
+                return text, receipt
+
+        def case(root, gateway):
+            return ca.Case(Path(root), gateway, 'Q', ca.NO_EVIDENCE, session={'provider': 'codex', 'model': None},
+                           software_test=True, researcher=ca.fake_research)
+        os.chdir(ca.REPO)
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(ValueError):
+                case(Path(d) / 'short', ShortBriefs('majority')).run()
+            ok = case(Path(d) / 'full', ca.Fake('majority'))
+            ok.run()
+            filings = json.loads((ok.path / 'result.json').read_text())['filings']
+            self.assertEqual(len(filings), 9)
+            self.assertTrue(all(f['ballot_chars'] and f['brief_chars'] >= ca.SEPARATE_CAP // 2 for f in filings.values()))
+
 
 if __name__ == '__main__':
     unittest.main()

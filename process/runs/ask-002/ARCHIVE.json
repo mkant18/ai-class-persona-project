@@ -485,5 +485,10 @@
   },
   "github_repository": "pending",
   "notion_readback": "pending",
-  "live_gitbook_rendering": "pending"
+  "live_gitbook_rendering": "pending",
+  "generated": {
+    "README.md": "07f896d6e349ac6b3df9a94cad359564fb443decb39fc3dbd12723eb36d65365",
+    "report.md": "3457afb556d510ad0a8d696da1f7ee9acf5f8786661c6a913b9fdba18474d9e1",
+    "process-record.md": "38020b0ed53c6dd74fa64e81c1e5eff64d42011eb123fd3e297d441893b4c17d"
+  }
 }

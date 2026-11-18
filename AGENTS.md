@@ -54,6 +54,7 @@ Runtime model (three independent axes — host, model backend, isolation; changi
 - `scripts/new_process_record.py` — scaffolds a new `process/` record from `templates/process-document.md`.
 - `scripts/claim_disposition.py` — read-only tally of the human-verification disposition register (pending/unparsed listed with locators).
 - `scripts/filing_status.py` — read-only dashboard over `process/` filing receipts for the three tracked destinations (Notion read-back, GitBook repo, live rendering).
+- `scripts/archive_run.py` — archives finished `.chamber-runtime/ask-*` runs to `process/runs/` (private GitHub → GitBook Git Sync), verifies bytes on `origin`, then moves local copies to `_quarantine` and purges after a grace period. Dry-run by default; Notion and live-rendering stay `pending`.
 - `scripts/runtime_retention.py` — stale `.chamber-runtime` store quarantine dry-run; `--apply` moves stores to `_quarantine`, never deletes.
 
 ## Build and test commands
