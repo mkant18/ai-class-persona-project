@@ -17,3 +17,13 @@ process/setup-2026-11-17-agent-infrastructure-build/** -text whitespace=cr-at-eo
 process/setup-2026-11-17-agent-infrastructure-plan/** -text whitespace=cr-at-eol
 process/runs/** -text
 process/setup-2026-11-17-run-library-design/** -text whitespace=cr-at-eol
+process/setup-2026-11-18-run-library-implementation/** -text whitespace=cr-at-eol
+process/run-editions/** -text whitespace=cr-at-eol
+scripts/run_library.py text eol=lf
+scripts/run_library_web.py text eol=lf
+scripts/run_bundle.py text eol=lf
+scripts/run_receipts.py text eol=lf
+# Generated Markdown hard breaks and exact unified-diff evidence are intentional.
+process/run-editions/**/report.md whitespace=-blank-at-eol,cr-at-eol
+process/setup-2026-11-18-run-library-implementation/evidence-model/**/report.md whitespace=-blank-at-eol,cr-at-eol
+process/setup-2026-11-18-run-library-implementation/implementation-diff-v0.1.patch -diff

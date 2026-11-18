@@ -64,6 +64,8 @@ Three read-only operator commands (no writes, no transport):
 
 ## Filing
 
+Completed archive reading and future storage: [run library](chamber-run-library.md). Use the offline static edition rather than expanding the metadata-only live status viewer. Human claim disposition and run-filing confirmation remain separate.
+
 [`docs/notion-process.md`](notion-process.md). Track Notion read-back, GitHub publication, and live GitBook rendering **separately**.
 
 ## Roadmap and board

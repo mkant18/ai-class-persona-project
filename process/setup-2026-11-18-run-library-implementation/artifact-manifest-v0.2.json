@@ -1,0 +1,509 @@
+{
+  "version": "run-library-implementation-artifacts-v0.2",
+  "base_commit": "2a0bdf088d9b7ecbcb5a357b56e28e0506cb8d29",
+  "scope": "exact current-task files; existing canonical sources remain at recorded Git base and preservation inventory",
+  "exclusions": "this manifest has no self-hash; ZIP, delivery metadata and independent receipts are outside recursive scope",
+  "files": {
+    ".gitattributes": {
+      "sha256": "62f75d11aec66388ab9f88add7582d5db215de7550e2a73cba58c8cf5ab6e5b0",
+      "bytes": 1584,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "AGENTS.md": {
+      "sha256": "20adb187e1abe57b75e92e90fb5f28904d1cc91877349eacc083426396ce572a",
+      "bytes": 16902,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "Open-Run-Library.cmd": {
+      "sha256": "207a0015f264d0230b0ba46ccb1c8f0eae4978c19188b067de2077165de4f552",
+      "bytes": 252,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "README.md": {
+      "sha256": "02a654519c8a95f263cc069ba22a346780261fd4b5a3a8d3e9ba944fc20b8ffc",
+      "bytes": 3039,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "docs/SUMMARY.md": {
+      "sha256": "c7562c62edf457819b6f43e19a1e1e01604e217febbc786eadef017bea8daf43",
+      "bytes": 1289,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "docs/chamber-run-library.md": {
+      "sha256": "97f642cf3d69625aa54115a92de00843d201a65bf32e31c848bb8db84f571cae",
+      "bytes": 4742,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "docs/coordinator-guide.md": {
+      "sha256": "5c51b19c620b660a0f6629648c6e174c2be153a52e46453f17cc304b21e1fc85",
+      "bytes": 5553,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/SUMMARY.md": {
+      "sha256": "b988fa8338c234f26b72644af74424a2ed905f59d209a2d27d911e2ffbdcbb8a",
+      "bytes": 11682,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/run-editions/ask-002/v1/edition-manifest.json": {
+      "sha256": "bf322c2e26a4b4f6afa43d79121d368c8f9dcbd378c3ad57f536f301d669037f",
+      "bytes": 2494,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/run-editions/ask-002/v1/report.md": {
+      "sha256": "4278e56977eae4a8994e48845526b9c96dab4681731f9fc63b1dbbb6372e8bc3",
+      "bytes": 42721,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation.md": {
+      "sha256": "0ad9c7de11c4d8b07dc07d416e1a33ca25608cb71f84c77b015b051d5b0f4c85",
+      "bytes": 9877,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/baseline-tests-v0.1.txt": {
+      "sha256": "c592fafd2e9a73103e3361faa78e8db6bbb7111d0edb04097d101fcb882d9cde",
+      "bytes": 2928,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/brief-archive-v0.1.md": {
+      "sha256": "3236e13ac8c918ebcc38483061c309c30c5c37c12ce73f1dca4cd44ae81a2a34",
+      "bytes": 2812,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/brief-integrated-verification-v0.1.md": {
+      "sha256": "8f95ae577fd75b139c590c9595d21cf333386adad0777ab260899ce9c6b16d10",
+      "bytes": 2166,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/brief-model-v0.1.md": {
+      "sha256": "f12512999d87de137e6b9e1a0e76a11121b63403490d6f7e80aacea5c802df20",
+      "bytes": 1606,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/brief-reader-v0.1.md": {
+      "sha256": "7537d8aa364a9aaba2cd94462992782664178872055a6672bf183f4fa8a63e69",
+      "bytes": 2191,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/brief-review-v0.1.md": {
+      "sha256": "be9f8936da3f3f9f8be9746e830fedbd8591becb22f2a46d1d13e57639090e89",
+      "bytes": 1255,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/browser-acceptance-v0.1.json": {
+      "sha256": "9ff11cde8bcaf8f85b1812b02a574ef984517e7bbce5597477de07776d03f660",
+      "bytes": 825,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/coordinator-integration-v0.1.md": {
+      "sha256": "ae8ac8de4d5219186700aec6180ac216056fd3c9ea0602a2a8a087a4c0f78302",
+      "bytes": 3830,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/dispatches-v0.1.json": {
+      "sha256": "38ed7aedb696d1f96e4ee851cd43bd87a4ad8b59b1e0b006653d95077efdbb84",
+      "bytes": 831,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/dispatches-v0.2.json": {
+      "sha256": "067ade88d0a5725098c5ba2c392eaa4f02a0bac8e935efb19d8d5aec03c032e0",
+      "bytes": 1251,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/doctor-during-concurrent-edits-v0.1.json": {
+      "sha256": "994b74139769d4dcfaafe62c854db9a3a36e724d5bf538bf4cdd6387727de769",
+      "bytes": 8576,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/archive-mutated-by-fault-test.json": {
+      "sha256": "35db6d8b812fd6e2c0a2a95719e087b19eb127bf9bf9ba25253cab10b921f616",
+      "bytes": 62906,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/edition-v1-before-final-freeze/edition-manifest.json": {
+      "sha256": "449073b8f0da6538ff9ec363e55dfe4623e52dd08b0ba49ad3148fec152c4576",
+      "bytes": 2215,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/edition-v1-before-final-freeze/report.md": {
+      "sha256": "44e12d9c1398cbcd963c647a101133e39c96aaa7f97e633177f465e7cbd2afab",
+      "bytes": 42716,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/edition-v1-before-final-model/edition-manifest.json": {
+      "sha256": "7b107556d12973a74bed63cb3665d1cdedc24313d881e49fea1d6fe8b6bd2cf9",
+      "bytes": 2215,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/edition-v1-before-final-model/report.md": {
+      "sha256": "44e12d9c1398cbcd963c647a101133e39c96aaa7f97e633177f465e7cbd2afab",
+      "bytes": 42716,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/edition-v1-before-source-write-recheck/edition-manifest.json": {
+      "sha256": "449073b8f0da6538ff9ec363e55dfe4623e52dd08b0ba49ad3148fec152c4576",
+      "bytes": 2215,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/edition-v1-before-source-write-recheck/report.md": {
+      "sha256": "44e12d9c1398cbcd963c647a101133e39c96aaa7f97e633177f465e7cbd2afab",
+      "bytes": 42716,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/edition-v1-pre-final/edition-manifest.json": {
+      "sha256": "2e437a7ec6be3b8d4a12ec1c85e8c66aa15ddebecbe32dbd85bdc326b650f6ea",
+      "bytes": 2177,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/evidence-model/edition-v1-pre-final/report.md": {
+      "sha256": "18d33a857e129e2747903477fc2d4689daab5942bc86b8ed5ac03046e74ab358",
+      "bytes": 42688,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/exact-engineering-messages-v0.1.json": {
+      "sha256": "37bd4a40fb08ee6098de695cdf9c443f9b55d496e70858b1801fea3ec0758552",
+      "bytes": 37824,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/exact-engineering-messages-v0.2.json": {
+      "sha256": "945517d6a2febf8dd4187b3ee798d877b6d063c3aeb67f502cd2bda0c9217d03",
+      "bytes": 44307,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/final-doctor-v0.1.json": {
+      "sha256": "078d2f3e0190239ddaa30a0f5cfc8f382ea3be3d80768bc759f906b1d7082b8e",
+      "bytes": 9843,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/final-suite-v0.1.txt": {
+      "sha256": "77faace641062f9f348b5bdeb9b6060732a8b6b2e45ef4095ca7751e4ee4be49",
+      "bytes": 47539,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/full-reader-inventory-v0.1.json": {
+      "sha256": "1ffde74eadcf1bdf0678eb5a98141e8eee1294cc2b02137738adddf634d30f6e",
+      "bytes": 204212,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/full-reader-v0.1.tar.xz": {
+      "sha256": "136e9abe2b4fe90b78c68333afacf253705901469bafe2644b30ea7580efce5d",
+      "bytes": 494976,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/gitbook-access-v0.1.json": {
+      "sha256": "3c325daf391da8841b1c27fd6f4c759045d6a40a2f72e8a5410c5ab1362ecc13",
+      "bytes": 308,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/handoff-archive-v0.1.md": {
+      "sha256": "4c037fa0d5341a86e6618a191394459b7189457502cc8d8b9dbd24a9cc4e281a",
+      "bytes": 3657,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/handoff-model-v0.1.md": {
+      "sha256": "3f7d21edd1a7c5e7879456d80cd028169f2fd474c3da11a0f7f1c77e242207da",
+      "bytes": 6229,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/handoff-model-v0.2.md": {
+      "sha256": "3b85afc3f64fd0a59bcfc6627b4426eccb7235bd5d78e251e2f97621c0ceb34e",
+      "bytes": 7562,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/handoff-reader-v0.1.md": {
+      "sha256": "4ed8e6242c854e1f32a0dfdb60cfe98dd8a3d9251ff7f0bb4546a4a86e3b9b9e",
+      "bytes": 4059,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/handoff-reader-v0.2.md": {
+      "sha256": "0157ec352dd4a917684451ed191eb9548625acfe18e3ed31578c03fe6b4c2e45",
+      "bytes": 2866,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/handoff-reader-v0.3.md": {
+      "sha256": "51c4ab29c0ede95288a65301b59639a46c1f28b9c07af905ea4c4cccf06c3e62",
+      "bytes": 1682,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/implementation-contract-v0.1.md": {
+      "sha256": "a28bd52a2e8229239bc238653f20ea4e0eb9bf2c0b7c65db07d8a0869b271041",
+      "bytes": 5766,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/implementation-diff-v0.1.patch": {
+      "sha256": "914549cbc18302136665062e368d7e8fafb423d21a1bb2a3ee42e0bd37632fe9",
+      "bytes": 86570,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification-v0.1.md": {
+      "sha256": "f21c974cf3e5d3a543f0e5f1e40ce2b1aecebe72ebca576ea85fc9144199de19",
+      "bytes": 6945,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/compile-final-v0.1.txt": {
+      "sha256": "a9f58776a09b5dac438049683f24bf85764e0ff8e7455952456165c68c158627",
+      "bytes": 13,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/focused-tests-final-v0.1.txt": {
+      "sha256": "7428316db41398a4aef4753e44d94f21a6b25784c0bb0c928dce774642f38cca",
+      "bytes": 14017,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/hashes-and-source-state-final-v0.1.txt": {
+      "sha256": "d01ab66e1b4dd9ad08f1a16cd1ea088d7d9b82deae88efa4b9091fb8901dcec3",
+      "bytes": 1272,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/model-cli-v0.1.txt": {
+      "sha256": "a9f58776a09b5dac438049683f24bf85764e0ff8e7455952456165c68c158627",
+      "bytes": 13,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/model-cli-with-source-commit-v0.1.txt": {
+      "sha256": "a9f58776a09b5dac438049683f24bf85764e0ff8e7455952456165c68c158627",
+      "bytes": 13,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/output-integrity-v0.1.txt": {
+      "sha256": "19a1ad62c0c11ec604e9f1f574c92f0ac5a339212abdb27d2817c0116211372d",
+      "bytes": 388,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/reader-cli-v0.1.txt": {
+      "sha256": "ec5bca5a59d7cc8e35e9053a7450eda925286bb91abb9e17d7bd28b6c043dfdd",
+      "bytes": 120,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/reader-cli-with-source-commit-v0.1.txt": {
+      "sha256": "975e17c6b739786e7ed911c7f6a610cdfc46500a13d9b701b5db3fb21f3f1c02",
+      "bytes": 126,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/reader-tests-final-v0.1.txt": {
+      "sha256": "1e5177eefe18debff0eb4f5e278c90a3696d6fb6609f7f7b9026b059a273950e",
+      "bytes": 933,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/integrated-verification/verify_outputs.py": {
+      "sha256": "ad087dff3a6242262e5cea0ea62afcf02da77106d8c2555afdc93202a492657e",
+      "bytes": 3425,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/archive-lifecycle-v0.1.md": {
+      "sha256": "0982e6655fa3beee795d3eff04c522789ab4bb7eb99c0c6c6a34b0a4923ba8a2",
+      "bytes": 6175,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/cli-first-success-transcript.txt": {
+      "sha256": "407baffaad43b09b6578a717bf38b5869ad1dc57ae2e1a9d36935d0139ed0b9c",
+      "bytes": 384,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/cli-repeat-identical-command.txt": {
+      "sha256": "c06e17f15cc057486eae9d2b0b614185f619ed6a6ff883733f9adbdde7244dc2",
+      "bytes": 230,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/cli-repeat-identical-output.txt": {
+      "sha256": "5ec06cc21f2574bf727595aa1314ffdb2b454f70260c1c482c6001b0504b53d7",
+      "bytes": 123,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/cli-repeat-identical-transcript.txt": {
+      "sha256": "6ead9738edfb899a49ceb1abf6d52fcc167428180e785a29d0508b76124b506c",
+      "bytes": 443,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/cli-repeat-no-source-output.txt": {
+      "sha256": "a027d90944d987b464f651c2ede8681b58a7a556d7e08e1058b921899d023b48",
+      "bytes": 15,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/fixture-archive-manifest.json": {
+      "sha256": "0c6eed1fb666720a3fbff587ee246553bf6bfc3afcdf7476844033f67a6ed2d1",
+      "bytes": 3543,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/focused-tests-exit.txt": {
+      "sha256": "48bc90f1041a900b3f6a23eafb76551a7e18ca95d6c34349e63e8add787600f9",
+      "bytes": 35,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/focused-tests-output.txt": {
+      "sha256": "2e1b788e983100462b3d1b2d4fdc2b20ad871b473522512fda59b568d7442661",
+      "bytes": 4731,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/independent-restore-output.json": {
+      "sha256": "dd4dd5c29a253cf66cbe9b411ee71b435dab145c17d7ed144d73941aa3b34b9b",
+      "bytes": 534,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/source-inventory.json": {
+      "sha256": "b1ad3da4ec6c9520ec6564a94f370d6383bcee9b06b2ab8eb0c0becad6ea916e",
+      "bytes": 1825,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/lifecycle-fixture/verify_remote_fixture.py": {
+      "sha256": "cb2dd77a5622b93cdec52e45e0d7ed0e3f36dffad0808ff7f1805128205e10db",
+      "bytes": 3859,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/notion-write-attempt-v0.1.json": {
+      "sha256": "b0c1daec9b4d122e6c1cecf256ff9b5c444a40d5e70ba2b7701f830e5ac92377",
+      "bytes": 401,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/portable-restoration-v0.1.json": {
+      "sha256": "d4a02895721df7f6997e28e255786f4e0d696f93bf191e38dcc9a2ab14da07cd",
+      "bytes": 188,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/preflight-final/forum/README.md": {
+      "sha256": "c9bbe38678409ac7fd09c78c2a3693afde92b007dcb145a7ca3bf50f1047ab00",
+      "bytes": 16496,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/preflight-final/forum/events.json": {
+      "sha256": "e5a4fd7cb1f14e26aba8e8d04cc1c0b795a71c89eb5962d2998d3c940408d195",
+      "bytes": 16230,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/preflight-final/operations.jsonl": {
+      "sha256": "07b9821c4c7f07b5bd482c8acc995d4c603c58ee65c7898057cab472c581468c",
+      "bytes": 51525,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/preflight-final/transport-receipts.jsonl": {
+      "sha256": "8c34088ffb05ce09f7023cda67a616686ca51016eb972dbfb041bc5ae0372c53",
+      "bytes": 47229,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/preflight-final/verification.json": {
+      "sha256": "db34c65b835ef350c98b541c52160e604c4de17b7a1a0df8c57095cbdca11eb3",
+      "bytes": 64353,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/preservation-baseline-v0.1.json": {
+      "sha256": "0fcf2ccdfe675e542a5b4b42dde0d54063d56c1b8ee65703171b8c7037c0736d",
+      "bytes": 98091,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/preservation-final-v0.1.json": {
+      "sha256": "929cf049b79e201fa1f7a336c9f7d86550a243877209fe0928f2c840bda2e0b9",
+      "bytes": 128,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/publication-format-addendum-v0.1.md": {
+      "sha256": "592cbad990a8b72065de33f16a0381ff86c2bc300d5223a3ad98ea4301d18fd9",
+      "bytes": 1223,
+      "purpose": "Publication formatting addendum; exact preservation rationale"
+    },
+    "process/setup-2026-11-18-run-library-implementation/reader-build-manifest-v0.1.json": {
+      "sha256": "61be1142c72df435fbcdb2d1bb59195ba579b865de58822d04ddb8806cef0ff1",
+      "bytes": 274841,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/reader-containment-repair-tests-v0.1.txt": {
+      "sha256": "bc6f66fc8cb24a56ab499077cd7ddab0785a1dc41fc470c8a22abc762391a500",
+      "bytes": 102,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/receipt-verification-v0.1.txt": {
+      "sha256": "6819a25d73df0d2262dc314a1399829727e4212ddf5427af44662f3cb5c099bd",
+      "bytes": 151,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/receipt-verification-v0.2.txt": {
+      "sha256": "cc49c89349c047406be1bcd7950334320b2fc0b4da489045bdf11aaf8df59f71",
+      "bytes": 152,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/repository-privacy-v0.1.json": {
+      "sha256": "ddf9a9bbe937a6ec16a43800513f94441f216c7506da94592bd22355d085902e",
+      "bytes": 195,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/request-v0.1.md": {
+      "sha256": "0ce21f782f6a928563265f5f77868f2117002fcb0de955ad3c1e1e1747cb0e95",
+      "bytes": 735,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "process/setup-2026-11-18-run-library-implementation/review-luna-v0.1.md": {
+      "sha256": "cc418f174fa5dab89610ed1a678fdafa3684d7cf87b511f7396f1e9985e76c0b",
+      "bytes": 11295,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "schemas/run-filing-receipt-v1.schema.json": {
+      "sha256": "e935eea0e4cf17a5e43b0c2650811e07ac9597693169ba112abac48499e23480",
+      "bytes": 1599,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "scripts/archive_run.py": {
+      "sha256": "7578875d1153de12f0f30c39fb196c42a1130fcda73734446de25d963e474744",
+      "bytes": 40422,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "scripts/filing_status.py": {
+      "sha256": "ea72e14ee01b605200b6240cbdf24cb97ebcaccc797e6ac0edea802339a4532b",
+      "bytes": 10034,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "scripts/run_bundle.py": {
+      "sha256": "cc877b509854518146002f2b946daefbed323f3db2ad7b2d50b45a231af11d07",
+      "bytes": 10867,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "scripts/run_library.py": {
+      "sha256": "eeaafaab88700ce96ad057df3932a41472778fcfe12ce459d827c14892674cb8",
+      "bytes": 37713,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "scripts/run_library_assets/library.css": {
+      "sha256": "da782cc7c6d8172caac1ec03b9f8520c87c42af8c77a4552fa72fb0f47c5acc8",
+      "bytes": 4278,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "scripts/run_library_web.py": {
+      "sha256": "dd0e3aa26d4187051729cc832304f6b49e67f5174235a1c14b8ebb71872dc1ae",
+      "bytes": 26816,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "scripts/run_receipts.py": {
+      "sha256": "9f769ec965e840622b2173a31b9cbdc4c63186e84d764728f0d09ec7c898ff1e",
+      "bytes": 11267,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "task-state.md": {
+      "sha256": "d8e09ef3f3852b1c0958c7f18934eceb271a03a11bfcb28360a4f53edae5a90d",
+      "bytes": 3908,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "tests/test_archive_run.py": {
+      "sha256": "c47dc94c9b14ef8013a6671218f2c48b2542d3a5216e19397d8c6087eca0e891",
+      "bytes": 14475,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "tests/test_run_bundle.py": {
+      "sha256": "74082965cb2678962c88aa137a9dc6b2645450620dc0ef7713d28bc7397efaf5",
+      "bytes": 4125,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "tests/test_run_library.py": {
+      "sha256": "26a7c34ecbd201e608036eda3f4e19b0cba616e563bdcbf3ebc8e79d368cb5d6",
+      "bytes": 15656,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "tests/test_run_library_web.py": {
+      "sha256": "39e24e165a7cdb1f38c8f3adc1c99dc48ef8a27db2398831a44e7c17f72f7fe6",
+      "bytes": 10776,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    },
+    "tests/test_run_receipts.py": {
+      "sha256": "086e40022a1a3c8f08451495e1e56fe420c4306f93f9e2f54cc2d839f5004e77",
+      "bytes": 7342,
+      "purpose": "implementation/test/method or exact task evidence; see process record and worker Methods"
+    }
+  },
+  "supersedes": "v0.1 current-source snapshot only; original archive remains retained"
+}

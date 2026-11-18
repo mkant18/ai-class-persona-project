@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "members": 817,
+  "target": ".chamber-runtime/run-library/portable-restored-v1",
+  "checks": "full extracted bytes and paths match the inventory; no UI launch"
+}

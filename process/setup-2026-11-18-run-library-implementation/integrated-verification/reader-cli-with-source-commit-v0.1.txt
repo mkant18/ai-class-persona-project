@@ -1,0 +1,2 @@
+{"output": ".chamber-runtime\\run-library\\integrated-reader-ask-002-final", "run_id": "ask-002", "files": 816}
+exit_code=0

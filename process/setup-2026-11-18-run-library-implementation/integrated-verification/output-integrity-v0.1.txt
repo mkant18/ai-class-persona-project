@@ -1,0 +1,11 @@
+{
+  "protected_baseline_files": 686,
+  "protected_baseline_mismatches": 0,
+  "model_hashes": 481,
+  "model_text_roundtrip": "canonical Markdown bytes match generated model entry point",
+  "html_rendered_files_verified": 816,
+  "html_source_text_hashes": 302,
+  "store_paths_in_edition": 0,
+  "print_question_warning_commit_event_ids_citation_appendix": "present"
+}
+exit_code=0

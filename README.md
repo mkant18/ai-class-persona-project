@@ -13,6 +13,7 @@ Study U.S. legal services through **2035**, with a **2030 checkpoint**: who perf
 | [Chamber protocol](docs/chambers.md) | Structured argument and recommendations subordinate to evidence review. |
 | [Writing](writing/README.md) | Versioned plans, scenario comparisons and manuscript under Michael's control. |
 | [Process records](process/README.md) | Exact requests, prompts, outputs, changes, checks and separate filing receipts. |
+| [Offline run library](docs/chamber-run-library.md) | Complete paired ballots/briefs; [Windows launcher](Open-Run-Library.cmd). NON-SECURE simulation, not a finding; browser acceptance separately pending. |
 | [Coordinator hub](docs/coordinator-guide.md) | Tool-agnostic entry, permissions, preflight, roadmap Kanban. |
 | [Operator setup](docs/getting-started.md) | Cross-platform bootstrap, `project_doctor` tiers, Docker/OAuth/chamber01 runs. |
 

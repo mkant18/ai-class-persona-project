@@ -1,5 +1,8 @@
 # Table of contents
 
+* [Run-library implementation and verification](setup-2026-11-18-run-library-implementation.md)
+* [ask-002 corrected reading edition](run-editions/ask-002/v1/report.md)
+
 * [Run-library implementation session prompt with Luna](setup-2026-11-18-run-library-implementation-handoff.md)
 
 * [Record 2026-11-17 evaluation implementation batch](revision-2026-11-17-evaluation-implementations.md)

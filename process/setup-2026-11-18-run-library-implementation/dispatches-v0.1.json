@@ -1,0 +1,25 @@
+{
+  "requested_model": "gpt-6-luna",
+  "fork_turns": "none",
+  "availability": "collaboration.spawn_agent accepted exact requested model; no substitution",
+  "agents": [
+    {
+      "id": "/root/luna_review",
+      "type": "worker",
+      "initial_brief": "brief-review-v0.1.md",
+      "implementation_followup": "brief-model-v0.1.md",
+      "note": "Review completed before implementation follow-up; same Luna child retained."
+    },
+    {
+      "id": "/root/luna_reader",
+      "type": "worker",
+      "brief": "brief-reader-v0.1.md"
+    },
+    {
+      "id": "/root/luna_archive",
+      "type": "worker",
+      "brief": "brief-archive-v0.1.md"
+    }
+  ],
+  "restrictions": "Engineering collaborators share workspace, not isolated research personas; disjoint ownership; coordinator publication/filing."
+}

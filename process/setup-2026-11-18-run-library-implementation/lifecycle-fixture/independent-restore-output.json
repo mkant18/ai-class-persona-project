@@ -1,0 +1,12 @@
+{
+  "fixture_id": "ask-fixture-20261118",
+  "remote_commit": "77f25824caf1b152059bf27739d57dc77118f725",
+  "remote_paths": 10,
+  "archive_files": 10,
+  "raw_members": 10,
+  "bundle_sha256": "37cffb85163c011468675cfc72fd03ab0320a2398fb2f3c3c51ca5a055168911",
+  "restored_path": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\run-library-fixture-archive-v01-20261118\\independent-restored-final",
+  "restored_vs_inventory": "exact",
+  "quarantine_vs_inventory": "exact",
+  "remote_blobs_vs_archive_tree": "exact"
+}

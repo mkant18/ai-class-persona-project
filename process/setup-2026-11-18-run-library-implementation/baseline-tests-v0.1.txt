@@ -1,0 +1,62 @@
+.........................................................................C:\Python314\Lib\tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 404: 'Not Found'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+..................ssss.........................................................................................................................................................
+----------------------------------------------------------------------
+Ran 248 tests in 33.571s
+
+OK (skipped=4)
+ready  ask-101
+dry-run: nothing changed; pass --apply to archive, publish, verify and clear
+ready  ask-100
+moved  ask-100 -> _quarantine
+ready  ask-105
+moved  ask-105 -> _quarantine
+purged ask-105__1795020480 (older than 0 days)
+
+skip   ask-102: state='running' (not complete/failed/error)
+runtime retention scan (APPLY)  v1.0.0
+root: C:\Users\micha\AppData\Local\Temp\tmpi76345mu
+stores: 4 total, 3 classified, 1 unclassified, 8 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  agents-20261105                                       2 B  2026-11-16 11:48:28  agents
+  codex-old                                             2 B  2026-08-20 12:48:28  unclassified
+  gateway-20261101                                      2 B  2026-10-19 12:48:28  gateway
+  gateway-20261116                                      2 B  2026-11-17 11:48:28  gateway
+
+quarantine plan:
+  kind 'gateway': keep gateway-20261116 (2026-11-17 11:48)
+    -> gateway-20261101 (2 B) : QUARANTINE
+
+summary: 1 older receipt(s), 1 quarantine candidate(s)
+moved: gateway-20261101 -> C:\Users\micha\AppData\Local\Temp\tmpi76345mu\_quarantine\gateway-20261101
+apply: moved 1 store(s) into C:\Users\micha\AppData\Local\Temp\tmpi76345mu\_quarantine
+runtime retention scan (APPLY)  v1.0.0
+root: C:\Users\micha\AppData\Local\Temp\tmpuf8jbd71
+stores: 1 total, 1 classified, 0 unclassified, 2 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  gateway-20261116                                      2 B  2026-11-17 11:48:28  gateway
+
+quarantine plan:
+  no store shares its kind with another store; nothing to quarantine
+
+summary: 0 older receipt(s), 0 quarantine candidate(s)
+apply: nothing eligible to move
+runtime retention scan (DRY-RUN)  v1.0.0
+root: C:\Users\micha\AppData\Local\Temp\tmpcypnxp1f
+stores: 2 total, 2 classified, 0 unclassified, 4 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  gateway-20261101                                      2 B  2026-10-19 12:48:28  gateway
+  gateway-20261116                                      2 B  2026-11-17 11:48:28  gateway
+
+quarantine plan:
+  kind 'gateway': keep gateway-20261116 (2026-11-17 11:48)
+    -> gateway-20261101 (2 B) : QUARANTINE
+
+summary: 1 older receipt(s), 1 quarantine candidate(s)
+dry-run: re-run with --apply to move the candidate(s) into _quarantine

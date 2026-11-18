@@ -1,0 +1,29 @@
+{
+  "reader_index": ".chamber-runtime/run-library/integrated-reader-ask-002-final/index.html",
+  "restored_index": ".chamber-runtime/run-library/portable-restored-v1/index.html",
+  "native_launcher": "Open-Run-Library.cmd",
+  "native_command": ".\\Open-Run-Library.cmd",
+  "browser_acceptance": "blocked by current-URL confidence refusal; HTML not visibly opened; no bypass",
+  "phone_delivery": "local only; hosting separate",
+  "reader_build_manifest_sha256": "61be1142c72df435fbcdb2d1bb59195ba579b865de58822d04ddb8806cef0ff1",
+  "portable_reader": {
+    "path": "process/setup-2026-11-18-run-library-implementation/full-reader-v0.1.tar.xz",
+    "sha256": "136e9abe2b4fe90b78c68333afacf253705901469bafe2644b30ea7580efce5d",
+    "members": 817,
+    "restored_roundtrip": "passed"
+  },
+  "exact_implementation_zip": {
+    "path": "process/setup-2026-11-18-run-library-implementation/exact-artifacts-v0.1.zip",
+    "sha256": "0b738d4b321d5ad7a89f70660342d2a1e78021a2130b4081be4008aed24de163",
+    "bytes": 973769,
+    "members": 100
+  },
+  "artifact_manifest_sha256": "eaf095ccb03602a3dcc8fd05c73efb735222f2e3dd46e2746fd44a9ba762df77",
+  "protected_files_unchanged": 686,
+  "tests": {
+    "full_suite": 302,
+    "docker_skips": 4,
+    "independent_focused": 96,
+    "doctor": "tier0 quick overall passed"
+  }
+}

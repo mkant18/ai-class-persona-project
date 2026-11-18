@@ -1,0 +1,5 @@
+command: python -m scripts.archive_run --root .chamber-runtime/run-library-fixture-archive-v01-20261118/archive-root --repo .chamber-runtime/run-library-fixture-archive-v01-20261118/repo --glob ask-fixture-* --min-age-min 0 --apply
+captured output on repeat with the same inventory restored from quarantine:
+ready  ask-fixture-20261118
+moved  ask-fixture-20261118 -> _quarantine\ask-fixture-20261118__1795022312 (archive reused)
+exit code: 0

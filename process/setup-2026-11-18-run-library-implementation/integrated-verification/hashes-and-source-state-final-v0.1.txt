@@ -1,0 +1,15 @@
+Command: Get-FileHash -Algorithm SHA256 (final model, HTML, and canonical Markdown artifacts)
+
+Algorithm Hash                                                             Path
+--------- ----                                                             ----
+SHA256    4278E56977EAE4A8994E48845526B9C96DAB4681731F9FC63B1DBBB6372E8BC3 M:\Coding_Projects\ai_ap_outcomes\.chamber-runtime\run-library\integrated-model-ask-002-final\report.md
+SHA256    BF322C2E26A4B4F6AFA43D79121D368C8F9DCBD378C3AD57F536F301D669037F M:\Coding_Projects\ai_ap_outcomes\.chamber-runtime\run-library\integrated-model-ask-002-final\edition-manifest.json
+SHA256    61BE1142C72DF435FBCDB2D1BB59195BA579B865DE58822D04DDB8806CEF0FF1 M:\Coding_Projects\ai_ap_outcomes\.chamber-runtime\run-library\integrated-reader-ask-002-final\build-manifest.json
+SHA256    4278E56977EAE4A8994E48845526B9C96DAB4681731F9FC63B1DBBB6372E8BC3 M:\Coding_Projects\ai_ap_outcomes\process\run-editions\ask-002\v1\report.md
+SHA256    BF322C2E26A4B4F6AFA43D79121D368C8F9DCBD378C3AD57F536F301D669037F M:\Coding_Projects\ai_ap_outcomes\process\run-editions\ask-002\v1\edition-manifest.json
+
+
+Command: git status --short -- process/runs/ask-002
+(no changes)
+Command: python -c collect_receipts(Path('.'), 'ask-002')
+[]

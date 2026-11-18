@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent run filing attestation v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "record_path",
+    "record_sha256",
+    "archive_sha256",
+    "edition_id",
+    "destination",
+    "status",
+    "attempt_id",
+    "checked_at_utc",
+    "checked_by",
+    "evidence",
+    "supersedes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "run-filing-receipt-v1"
+    },
+    "destination": {
+      "enum": [
+        "notion_readback",
+        "github_repository",
+        "live_gitbook_rendering"
+      ]
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "attempted",
+        "verified",
+        "failed",
+        "unavailable"
+      ]
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "object"
+    },
+    "human_confirmation": {
+      "type": "object"
+    },
+    "record_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "archive_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "human_confirmation"
+        ]
+      }
+    }
+  ],
+  "description": "scripts.run_receipts performs additional pure content, exact destination evidence, path, supersession and conflict validation. This schema does not itself establish verification."
+}

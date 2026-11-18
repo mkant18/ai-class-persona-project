@@ -18,6 +18,8 @@ import argparse
 import json
 from pathlib import Path
 
+from scripts.run_receipts import collect_receipts, validate_receipt
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
 COL_RECORD = 52
@@ -149,6 +151,29 @@ def collect(process_dir: Path) -> list[dict]:
                 "live": None,
             })
             continue
+        schema = data.get("schema_version")
+        if (isinstance(schema, str) and schema.startswith("run-filing-receipt-")) or path.parent.parent.name == "run-receipts":
+            # Structured run receipts never pass through legacy substring heuristics.
+            issues = validate_receipt(data, REPO_ROOT)
+            run_id = data.get("run_id")
+            if isinstance(run_id, str):
+                try:
+                    scoped = collect_receipts(REPO_ROOT, run_id)
+                    matching = next((r for r in scoped if Path(r["path"]) == path.absolute()), None)
+                    if matching:
+                        issues = matching["issues"]
+                except (OSError, ValueError, TypeError) as exc:
+                    issues.append(str(exc))
+            status = "pending" if issues else data["status"]
+            columns = {"notion_readback": "notion", "github_repository": "repository", "live_gitbook_rendering": "live"}
+            row = dict(record=str(run_id or path.stem), path=str(rel), malformed=None,
+                       notion=None, repository=None, live=None,
+                       issues=issues, compatibility="strict run receipt")
+            column = columns.get(data.get("destination")) if isinstance(data.get("destination"), str) else None
+            if column:
+                row[column] = status
+            rows.append(row)
+            continue
         rows.append({
             "record": _record_name(path, data),
             "path": str(rel),
@@ -156,6 +181,7 @@ def collect(process_dir: Path) -> list[dict]:
             "notion": _notion_status(data),
             "repository": _repository_status(data),
             "live": _live_gitbook_status(data),
+            "compatibility": "legacy evidence; unvalidated declaration",
         })
     return rows
 
@@ -179,11 +205,14 @@ def report(rows: list[dict]) -> str:
                 + f"{row['path']} ({row['malformed']})"
             )
             continue
+        legacy = row.get("compatibility", "").startswith("legacy")
+        def display(value):
+            return ("legacy: " + value) if legacy and value else (value or "unknown")
         lines.append(
             _clip(row["record"], COL_RECORD)
-            + _clip(row["notion"] or "unknown", COL_STATUS)
-            + _clip(row["repository"] or "unknown", COL_STATUS)
-            + _clip(row["live"] or "unknown", COL_STATUS)
+            + _clip(display(row["notion"]), COL_STATUS)
+            + _clip(display(row["repository"]), COL_STATUS)
+            + _clip(display(row["live"]), COL_STATUS)
             + row["path"]
         )
 
@@ -198,7 +227,7 @@ def report(rows: list[dict]) -> str:
                 ("GitBook repository publication", row["repository"]),
                 ("live GitBook rendering", row["live"]),
             )
-            if row["malformed"] is not None or _bucket(value) != BUCKET_OK
+            if row["malformed"] is not None or row.get("compatibility", "").startswith("legacy") or value != "verified"
         ]
         if not gaps:
             continue
@@ -212,6 +241,7 @@ def report(rows: list[dict]) -> str:
         f"{len(rows)} receipt(s) scanned; {pending_total} record(s) with a pending, "
         f"unknown or unreadable destination."
     )
+    lines.append("Legacy statuses are unvalidated declarations, not current attestations; structured run receipts require exact content evidence and human confirmation.")
     return "\n".join(lines)
 
 

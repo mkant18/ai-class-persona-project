@@ -1,0 +1,8 @@
+{
+  "stable_id": "setup-2026-11-18-run-library-implementation",
+  "page_id": "41c550cc-f4a7-8126-9d3d-e0c68a6a8b2d",
+  "url": "https://app.notion.com/p/41c550ccf4a781269d3de0c68a6a8b2d",
+  "status": "created; exact final content and artifacts pending read-back",
+  "operation": "notion_create_pages",
+  "retry_rule": "Fetch this existing child before any retry; do not duplicate stable ID."
+}

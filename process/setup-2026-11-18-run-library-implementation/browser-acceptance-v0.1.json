@@ -1,0 +1,10 @@
+{
+  "status": "blocked",
+  "checked_on": "2026-11-18",
+  "surface": "mcp__cua_repl",
+  "inventory": "Browsers: Error: The browser access host is unavailable",
+  "result": "Computer Use has been stopped for this turn because it could not determine the current browser URL on Windows with enough confidence to enforce policy.",
+  "actions": "Stopped Computer Use and recorded completion. No alternate automation path used.",
+  "unverified": ["actual file URL offline journey", "keyboard navigation", "320px layout", "200% zoom", "light/dark browser rendering", "print preview/PDF", "usable viewer visibly opened"],
+  "recovery": "Use an authorized browser surface that can establish its current URL; then run the saved acceptance journey. Native launcher and local files may be delivered without asserting observed opening."
+}

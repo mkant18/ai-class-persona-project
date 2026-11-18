@@ -54,12 +54,14 @@ Runtime model (three independent axes — host, model backend, isolation; changi
 - `scripts/new_process_record.py` — scaffolds a new `process/` record from `templates/process-document.md`.
 - `scripts/claim_disposition.py` — read-only tally of the human-verification disposition register (pending/unparsed listed with locators).
 - `scripts/filing_status.py` — read-only dashboard over `process/` filing receipts for the three tracked destinations (Notion read-back, GitBook repo, live rendering).
-- `scripts/archive_run.py` — archives finished `.chamber-runtime/ask-*` runs to `process/runs/` (private GitHub → GitBook Git Sync), verifies bytes on `origin`, then moves local copies to `_quarantine` and purges after a grace period. Dry-run by default; Notion and live-rendering stay `pending`.
+- `scripts/archive_run.py` — archives finished `.chamber-runtime/ask-*` runs to `process/runs/` (private GitHub → GitBook Git Sync), verifies bytes on `origin`, then moves local copies to `_quarantine`. Purge is a separate explicit action with a minimum grace period. Dry-run by default; Notion and live-rendering stay `pending`.
+- `scripts/run_library.py` / `run_library_web.py` — validated read-only v1 model, corrected Markdown and static offline paired reader; no inference or live status API expansion. See `docs/chamber-run-library.md`; actual browser acceptance remains separately recorded.
+- `scripts/run_bundle.py` / `run_receipts.py` — future v2 tar.xz member validation/restoration and independent content-scoped append-only filing attestations. Human run-filing confirmation stays required; legacy receipt strings cannot attest verification. Existing archives remain unchanged. Archive quarantine and explicit guarded purge are separate actions.
 - `scripts/runtime_retention.py` — stale `.chamber-runtime` store quarantine dry-run; `--apply` moves stores to `_quarantine`, never deletes.
 
 ## Build and test commands
 
-Run everything from the repository root. Verified state: the tier-0 suite passes — 227 tests, 4 Docker skips.
+Run everything from the repository root. Verified state: the tier-0 suite passes — 302 tests, 4 Docker skips (2026-11-18 run-library implementation).
 
 ```bash
 # Test suite (stdlib unittest; set CHAMBER_SKIP_DOCKER=1 if Docker is off)

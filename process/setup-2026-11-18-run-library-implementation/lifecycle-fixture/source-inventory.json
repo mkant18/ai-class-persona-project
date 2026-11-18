@@ -1,0 +1,61 @@
+{
+  "run_id": "ask-fixture-20261118",
+  "format_version": 2,
+  "bundle": {
+    "path": "evidence.tar.xz",
+    "sha256": "37cffb85163c011468675cfc72fd03ab0320a2398fb2f3c3c51ca5a055168911",
+    "size": 856
+  },
+  "source_inventory": [
+    {
+      "path": "forum/events.json",
+      "sha256": "da209a67f62a1a0929c2b54330878faa74a78f544ce988b454bd4a410a66fa9a",
+      "size": 324
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "0966098ced377363661dc33556246e747aaa9a3c30eb747a9765c94a455fcf49",
+      "size": 96
+    },
+    {
+      "path": "research/log.json",
+      "sha256": "e0312bd2c12eddcf07c6d7ccb4a2ea3e377ab2406b2bca01767e3a899816a833",
+      "size": 30
+    },
+    {
+      "path": "research/packet.json",
+      "sha256": "56f575b731e97c4c24f6a6d3065a1f5fcf36eeec231583852f9a9feb005a6900",
+      "size": 27
+    },
+    {
+      "path": "result.json",
+      "sha256": "ca6c80c3d4a9b15a4b4517c32a5d53f8d7f7dfa967525b2bba478c36f5c8e562",
+      "size": 102
+    },
+    {
+      "path": "stages/fixture-stage/attempt-1.txt",
+      "sha256": "5796376d3b0757b6a1eb36a97b3f851d96f399d1bd7c4a61ae40a9a589ba9e37",
+      "size": 27
+    },
+    {
+      "path": "stages/fixture-stage/prompt.txt",
+      "sha256": "e7ba3493118621e17f9cd1a152f2ed74d4849c2d952af41bcef1f650f867d9b5",
+      "size": 21
+    },
+    {
+      "path": "stages/fixture-stage/raw.bin",
+      "sha256": "5b67fc778b067e90ba58cc6b058f2295d0e48f1e8a23651a78b73ec256d8eb49",
+      "size": 5
+    },
+    {
+      "path": "status.json",
+      "sha256": "7844f67b65af1c295545ce365346de1338a75943049260e369e9666fecef275b",
+      "size": 186
+    },
+    {
+      "path": "store/operations.jsonl",
+      "sha256": "4336198d4134ff9fd01df107f6b72f056d4b60509792f1824de121f65849aaeb",
+      "size": 43
+    }
+  ]
+}

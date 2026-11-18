@@ -1,0 +1,54 @@
+test_inventory_detects_source_mutation (tests.test_run_bundle.RunBundleTests.test_inventory_detects_source_mutation) ... ok
+test_inventory_rejects_symlink (tests.test_run_bundle.RunBundleTests.test_inventory_rejects_symlink) ... ok
+test_pack_requires_fresh_destination (tests.test_run_bundle.RunBundleTests.test_pack_requires_fresh_destination) ... ok
+test_pack_restore_exact_inventory (tests.test_run_bundle.RunBundleTests.test_pack_restore_exact_inventory) ... ok
+test_rejects_noncanonical_paths (tests.test_run_bundle.RunBundleTests.test_rejects_noncanonical_paths) ... ok
+test_restore_rejects_traversal_symlink_duplicate_and_partial_members (tests.test_run_bundle.RunBundleTests.test_restore_rejects_traversal_symlink_duplicate_and_partial_members) ... ok
+test_unpack_hash_tampering_fails (tests.test_run_bundle.RunBundleTests.test_unpack_hash_tampering_fails) ... ok
+test_archive_apply_does_not_implicitly_purge_quarantine (tests.test_archive_run.ArchiveRunTests.test_archive_apply_does_not_implicitly_purge_quarantine) ... ok
+test_archive_repeat_is_exact_and_conflict_fails_closed (tests.test_archive_run.ArchiveRunTests.test_archive_repeat_is_exact_and_conflict_fails_closed) ... ok
+test_clear_boundary_mutation_retains_source_path (tests.test_archive_run.ArchiveRunTests.test_clear_boundary_mutation_retains_source_path) ... ok
+test_corrupted_remote_blob_fails_hash_check (tests.test_archive_run.ArchiveRunTests.test_corrupted_remote_blob_fails_hash_check) ... ok
+test_credential_content_and_filename_abort_and_keep_run (tests.test_archive_run.ArchiveRunTests.test_credential_content_and_filename_abort_and_keep_run) ... ok
+test_deadlocked_partial_run_is_archived_as_partial (tests.test_archive_run.ArchiveRunTests.test_deadlocked_partial_run_is_archived_as_partial) ... ok
+test_dry_run_changes_nothing (tests.test_archive_run.ArchiveRunTests.test_dry_run_changes_nothing) ... ok
+test_failed_push_keeps_local_run (tests.test_archive_run.ArchiveRunTests.test_failed_push_keeps_local_run) ... ok
+test_full_cycle_archives_pushes_restores_and_quarantines (tests.test_archive_run.ArchiveRunTests.test_full_cycle_archives_pushes_restores_and_quarantines) ... ok
+test_missing_remote_blob_retains_quarantined_copy_on_revalidation (tests.test_archive_run.ArchiveRunTests.test_missing_remote_blob_retains_quarantined_copy_on_revalidation) ... ok
+test_modern_key_forms_and_runtime_credential_names_are_refused (tests.test_archive_run.ArchiveRunTests.test_modern_key_forms_and_runtime_credential_names_are_refused) ... ok
+test_purge_is_separate_and_enforces_minimum_grace (tests.test_archive_run.ArchiveRunTests.test_purge_is_separate_and_enforces_minimum_grace) ... ok
+test_purge_requires_receipt_remote_match_and_applies_only_to_fixture (tests.test_archive_run.ArchiveRunTests.test_purge_requires_receipt_remote_match_and_applies_only_to_fixture) ... ok
+test_remote_verification_failure_returns_nonzero_and_keeps_source (tests.test_archive_run.ArchiveRunTests.test_remote_verification_failure_returns_nonzero_and_keeps_source) ... ok
+test_report_derives_roster_gaps_and_exposes_duplicate_events (tests.test_archive_run.ArchiveRunTests.test_report_derives_roster_gaps_and_exposes_duplicate_events) ... ok
+test_running_run_is_never_touched (tests.test_archive_run.ArchiveRunTests.test_running_run_is_never_touched) ... ok
+test_source_mutation_after_archive_prevents_quarantine (tests.test_archive_run.ArchiveRunTests.test_source_mutation_after_archive_prevents_quarantine) ... ok
+test_source_mutation_during_snapshot_keeps_source (tests.test_archive_run.ArchiveRunTests.test_source_mutation_during_snapshot_keeps_source) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 51.482s
+
+OK
+ready  ask-107
+moved  ask-107 -> _quarantine\ask-107__1795022235 (archive created)
+no runs found
+ready  ask-106
+moved  ask-106 -> _quarantine\ask-106__1795022238 (archive created)
+ready  ask-112
+moved  ask-112 -> _quarantine\ask-112__1795022246 (archive created)
+ready  ask-103
+moved  ask-103 -> _quarantine\ask-103__1795022253 (archive created)
+ready  ask-101
+dry-run: nothing changed; pass --apply to archive, publish, verify and quarantine
+ready  ask-100
+moved  ask-100 -> _quarantine\ask-100__1795022259 (archive created)
+ready  ask-111
+moved  ask-111 -> _quarantine\ask-111__1795022264 (archive created)
+ready  ask-108
+moved  ask-108 -> _quarantine\ask-108__1795022270 (archive created)
+ready  ask-110
+moved  ask-110 -> _quarantine\ask-110__1795022273 (archive created)
+ready  ask-116
+KEEP   ask-116: remote blob bytes differ: report.md
+skip   ask-102: state='running' (not settled/terminal)
+ready  ask-109
+KEEP   ask-109: source inventory changed

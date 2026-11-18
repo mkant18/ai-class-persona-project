@@ -1,0 +1,126 @@
+test_accepted_output_must_match_parsed_completion (tests.test_run_library.RunLibraryTests.test_accepted_output_must_match_parsed_completion) ... ok
+test_actual_archive_inventory_and_broker_consistency (tests.test_run_library.RunLibraryTests.test_actual_archive_inventory_and_broker_consistency) ... ok
+test_argument_stage_result_must_link_exact_broker_post (tests.test_run_library.RunLibraryTests.test_argument_stage_result_must_link_exact_broker_post) ... ok
+test_bounded_format_retry_prompt_suffix (tests.test_run_library.RunLibraryTests.test_bounded_format_retry_prompt_suffix) ... ok
+test_brief_kind_must_agree_with_ballot (tests.test_run_library.RunLibraryTests.test_brief_kind_must_agree_with_ballot) ... ok
+test_broker_ballot_event_must_match_tally_payload (tests.test_run_library.RunLibraryTests.test_broker_ballot_event_must_match_tally_payload) ... ok
+test_conflicting_tally_fails_after_updated_source_hash (tests.test_run_library.RunLibraryTests.test_conflicting_tally_fails_after_updated_source_hash) ... ok
+test_detached_ballot_must_match_broker_event (tests.test_run_library.RunLibraryTests.test_detached_ballot_must_match_broker_event) ... ok
+test_detached_brief_must_match_broker_event (tests.test_run_library.RunLibraryTests.test_detached_brief_must_match_broker_event) ... ok
+test_duplicate_event_id_fails_after_updated_source_hash (tests.test_run_library.RunLibraryTests.test_duplicate_event_id_fails_after_updated_source_hash) ... ok
+test_duplicate_json_keys_fail_visibly (tests.test_run_library.RunLibraryTests.test_duplicate_json_keys_fail_visibly) ... ok
+test_edition_requires_fresh_destination_and_records_transform_hashes (tests.test_run_library.RunLibraryTests.test_edition_requires_fresh_destination_and_records_transform_hashes) ... ok
+test_forum_hash_must_match_result (tests.test_run_library.RunLibraryTests.test_forum_hash_must_match_result) ... ok
+test_hash_mismatch_fails_with_locator (tests.test_run_library.RunLibraryTests.test_hash_mismatch_fails_with_locator) ... ok
+test_markdown_contains_each_exact_ballot_and_brief (tests.test_run_library.RunLibraryTests.test_markdown_contains_each_exact_ballot_and_brief) ... ok
+test_missing_inventory_member_fails_visibly (tests.test_run_library.RunLibraryTests.test_missing_inventory_member_fails_visibly) ... ok
+test_source_mutation_during_load_is_detected (tests.test_run_library.RunLibraryTests.test_source_mutation_during_load_is_detected) ... ok
+test_traversal_inventory_path_is_rejected (tests.test_run_library.RunLibraryTests.test_traversal_inventory_path_is_rejected) ... ok
+test_escaped_untrusted_text_and_exact_citation_link_label (tests.test_run_library_web.RunLibraryWebTests.test_escaped_untrusted_text_and_exact_citation_link_label) ... ok
+test_every_ballot_and_brief_is_visible_as_literal_text (tests.test_run_library_web.RunLibraryWebTests.test_every_ballot_and_brief_is_visible_as_literal_text) ... ok
+test_exact_research_spans_and_prompts_are_rendered (tests.test_run_library_web.RunLibraryWebTests.test_exact_research_spans_and_prompts_are_rendered) ... ok
+test_fresh_build_hashes_and_source_immutability (tests.test_run_library_web.RunLibraryWebTests.test_fresh_build_hashes_and_source_immutability) ... ok
+test_static_routes_have_local_assets_and_no_remote_code (tests.test_run_library_web.RunLibraryWebTests.test_static_routes_have_local_assets_and_no_remote_code) ... ok
+test_inventory_detects_source_mutation (tests.test_run_bundle.RunBundleTests.test_inventory_detects_source_mutation) ... ok
+test_inventory_rejects_symlink (tests.test_run_bundle.RunBundleTests.test_inventory_rejects_symlink) ... ok
+test_pack_requires_fresh_destination (tests.test_run_bundle.RunBundleTests.test_pack_requires_fresh_destination) ... ok
+test_pack_restore_exact_inventory (tests.test_run_bundle.RunBundleTests.test_pack_restore_exact_inventory) ... ok
+test_rejects_noncanonical_paths (tests.test_run_bundle.RunBundleTests.test_rejects_noncanonical_paths) ... ok
+test_restore_rejects_traversal_symlink_duplicate_and_partial_members (tests.test_run_bundle.RunBundleTests.test_restore_rejects_traversal_symlink_duplicate_and_partial_members) ... ok
+test_unpack_hash_tampering_fails (tests.test_run_bundle.RunBundleTests.test_unpack_hash_tampering_fails) ... ok
+test_archive_apply_does_not_implicitly_purge_quarantine (tests.test_archive_run.ArchiveRunTests.test_archive_apply_does_not_implicitly_purge_quarantine) ... ok
+test_archive_repeat_is_exact_and_conflict_fails_closed (tests.test_archive_run.ArchiveRunTests.test_archive_repeat_is_exact_and_conflict_fails_closed) ... ok
+test_clear_boundary_mutation_retains_source_path (tests.test_archive_run.ArchiveRunTests.test_clear_boundary_mutation_retains_source_path) ... ok
+test_corrupted_remote_blob_fails_hash_check (tests.test_archive_run.ArchiveRunTests.test_corrupted_remote_blob_fails_hash_check) ... ok
+test_credential_content_and_filename_abort_and_keep_run (tests.test_archive_run.ArchiveRunTests.test_credential_content_and_filename_abort_and_keep_run) ... ok
+test_deadlocked_partial_run_is_archived_as_partial (tests.test_archive_run.ArchiveRunTests.test_deadlocked_partial_run_is_archived_as_partial) ... ok
+test_dry_run_changes_nothing (tests.test_archive_run.ArchiveRunTests.test_dry_run_changes_nothing) ... ok
+test_failed_push_keeps_local_run (tests.test_archive_run.ArchiveRunTests.test_failed_push_keeps_local_run) ... ok
+test_full_cycle_archives_pushes_restores_and_quarantines (tests.test_archive_run.ArchiveRunTests.test_full_cycle_archives_pushes_restores_and_quarantines) ... ok
+test_missing_remote_blob_retains_quarantined_copy_on_revalidation (tests.test_archive_run.ArchiveRunTests.test_missing_remote_blob_retains_quarantined_copy_on_revalidation) ... ok
+test_modern_key_forms_and_runtime_credential_names_are_refused (tests.test_archive_run.ArchiveRunTests.test_modern_key_forms_and_runtime_credential_names_are_refused) ... ok
+test_purge_is_separate_and_enforces_minimum_grace (tests.test_archive_run.ArchiveRunTests.test_purge_is_separate_and_enforces_minimum_grace) ... ok
+test_purge_requires_receipt_remote_match_and_applies_only_to_fixture (tests.test_archive_run.ArchiveRunTests.test_purge_requires_receipt_remote_match_and_applies_only_to_fixture) ... ok
+test_remote_verification_failure_returns_nonzero_and_keeps_source (tests.test_archive_run.ArchiveRunTests.test_remote_verification_failure_returns_nonzero_and_keeps_source) ... ok
+test_report_derives_roster_gaps_and_exposes_duplicate_events (tests.test_archive_run.ArchiveRunTests.test_report_derives_roster_gaps_and_exposes_duplicate_events) ... ok
+test_running_run_is_never_touched (tests.test_archive_run.ArchiveRunTests.test_running_run_is_never_touched) ... ok
+test_source_mutation_after_archive_prevents_quarantine (tests.test_archive_run.ArchiveRunTests.test_source_mutation_after_archive_prevents_quarantine) ... ok
+test_source_mutation_during_snapshot_keeps_source (tests.test_archive_run.ArchiveRunTests.test_source_mutation_during_snapshot_keeps_source) ... ok
+test_append_is_exclusive_and_readback_exact (tests.test_run_receipts.ReceiptTests.test_append_is_exclusive_and_readback_exact) ... ok
+test_conflicting_attempts_require_explicit_supersession (tests.test_run_receipts.ReceiptTests.test_conflicting_attempts_require_explicit_supersession) ... ok
+test_duplicate_json_status_cannot_attest (tests.test_run_receipts.ReceiptTests.test_duplicate_json_status_cannot_attest) ... ok
+test_edition_scope_and_manifest_coverage_required (tests.test_run_receipts.ReceiptTests.test_edition_scope_and_manifest_coverage_required) ... ok
+test_exact_destination_evidence_required (tests.test_run_receipts.ReceiptTests.test_exact_destination_evidence_required) ... ok
+test_machine_cannot_confirm_run_filings (tests.test_run_receipts.ReceiptTests.test_machine_cannot_confirm_run_filings) ... ok
+test_malformed_typed_fields_are_pending_without_crash (tests.test_run_receipts.ReceiptTests.test_malformed_typed_fields_are_pending_without_crash) ... ok
+test_new_attempt_can_invalidate_prior_success (tests.test_run_receipts.ReceiptTests.test_new_attempt_can_invalidate_prior_success) ... ok
+test_stale_hash_cannot_keep_verification (tests.test_run_receipts.ReceiptTests.test_stale_hash_cannot_keep_verification) ... ok
+test_structured_dashboard_never_uses_substring_heuristic (tests.test_run_receipts.ReceiptTests.test_structured_dashboard_never_uses_substring_heuristic) ... ok
+test_unknown_schema_and_traversal_refused (tests.test_run_receipts.ReceiptTests.test_unknown_schema_and_traversal_refused) ... ok
+test_unknown_write_and_missing_confirmation_stay_pending (tests.test_run_receipts.ReceiptTests.test_unknown_write_and_missing_confirmation_stay_pending) ... ok
+test_matching_is_case_insensitive (tests.test_filing_status.BucketTests.test_matching_is_case_insensitive) ... ok
+test_negative_wins_over_positive (tests.test_filing_status.BucketTests.test_negative_wins_over_positive) ... ok
+test_none_is_unknown (tests.test_filing_status.BucketTests.test_none_is_unknown) ... ok
+test_positive_words (tests.test_filing_status.BucketTests.test_positive_words) ... ok
+test_unrecognized_text_is_unknown (tests.test_filing_status.BucketTests.test_unrecognized_text_is_unknown) ... ok
+test_collect_over_synthetic_process_dir (tests.test_filing_status.CollectTests.test_collect_over_synthetic_process_dir) ... ok
+test_malformed_json_produces_malformed_row (tests.test_filing_status.CollectTests.test_malformed_json_produces_malformed_row) ... ok
+test_non_object_json_is_malformed (tests.test_filing_status.CollectTests.test_non_object_json_is_malformed) ... ok
+test_non_receipt_files_are_ignored (tests.test_filing_status.CollectTests.test_non_receipt_files_are_ignored) ... ok
+test_report_marks_malformed_row_pending (tests.test_filing_status.CollectTests.test_report_marks_malformed_row_pending) ... ok
+test_live_gitbook_dict (tests.test_filing_status.LiveGitBookStatusTests.test_live_gitbook_dict) ... ok
+test_live_gitbook_string (tests.test_filing_status.LiveGitBookStatusTests.test_live_gitbook_string) ... ok
+test_no_evidence_is_none (tests.test_filing_status.LiveGitBookStatusTests.test_no_evidence_is_none) ... ok
+test_snake_case_variants (tests.test_filing_status.LiveGitBookStatusTests.test_snake_case_variants) ... ok
+test_camelcase_boolean_false (tests.test_filing_status.NotionStatusTests.test_camelcase_boolean_false) ... ok
+test_camelcase_boolean_true (tests.test_filing_status.NotionStatusTests.test_camelcase_boolean_true) ... ok
+test_camelcase_string (tests.test_filing_status.NotionStatusTests.test_camelcase_string) ... ok
+test_free_text_notion_dict (tests.test_filing_status.NotionStatusTests.test_free_text_notion_dict) ... ok
+test_free_text_notion_string (tests.test_filing_status.NotionStatusTests.test_free_text_notion_string) ... ok
+test_no_evidence_is_none (tests.test_filing_status.NotionStatusTests.test_no_evidence_is_none) ... ok
+test_notion_record_string_is_archived (tests.test_filing_status.NotionStatusTests.test_notion_record_string_is_archived) ... ok
+test_parts_all_exact (tests.test_filing_status.NotionStatusTests.test_parts_all_exact) ... ok
+test_parts_any_readback (tests.test_filing_status.NotionStatusTests.test_parts_any_readback) ... ok
+test_parts_no_readback (tests.test_filing_status.NotionStatusTests.test_parts_no_readback) ... ok
+test_record_with_dash_is_archived (tests.test_filing_status.NotionStatusTests.test_record_with_dash_is_archived) ... ok
+test_snake_case_booleans (tests.test_filing_status.NotionStatusTests.test_snake_case_booleans) ... ok
+test_record_id_wins (tests.test_filing_status.RecordNameTests.test_record_id_wins) ... ok
+test_stable_id_then_case_then_stem (tests.test_filing_status.RecordNameTests.test_stable_id_then_case_then_stem) ... ok
+test_no_evidence_is_none (tests.test_filing_status.RepositoryStatusTests.test_no_evidence_is_none) ... ok
+test_publication_string_is_clipped_to_eight_chars (tests.test_filing_status.RepositoryStatusTests.test_publication_string_is_clipped_to_eight_chars) ... ok
+test_repository_published_boolean (tests.test_filing_status.RepositoryStatusTests.test_repository_published_boolean) ... ok
+test_status_dict_under_repository (tests.test_filing_status.RepositoryStatusTests.test_status_dict_under_repository) ... ok
+test_status_string_under_gitbook_repository (tests.test_filing_status.RepositoryStatusTests.test_status_string_under_gitbook_repository) ... ok
+test_status_under_repository_publication (tests.test_filing_status.RepositoryStatusTests.test_status_under_repository_publication) ... ok
+test_top_level_status_mentioning_publication (tests.test_filing_status.RepositoryStatusTests.test_top_level_status_mentioning_publication) ... ok
+test_top_level_status_without_publication_is_ignored (tests.test_filing_status.RepositoryStatusTests.test_top_level_status_without_publication_is_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 96 tests in 93.682s
+
+OK
+ready  ask-107
+moved  ask-107 -> _quarantine\ask-107__1795022679 (archive created)
+no runs found
+ready  ask-106
+moved  ask-106 -> _quarantine\ask-106__1795022682 (archive created)
+ready  ask-112
+moved  ask-112 -> _quarantine\ask-112__1795022689 (archive created)
+ready  ask-103
+moved  ask-103 -> _quarantine\ask-103__1795022695 (archive created)
+ready  ask-101
+dry-run: nothing changed; pass --apply to archive, publish, verify and quarantine
+ready  ask-100
+moved  ask-100 -> _quarantine\ask-100__1795022702 (archive created)
+ready  ask-111
+moved  ask-111 -> _quarantine\ask-111__1795022706 (archive created)
+ready  ask-108
+moved  ask-108 -> _quarantine\ask-108__1795022713 (archive created)
+ready  ask-110
+moved  ask-110 -> _quarantine\ask-110__1795022716 (archive created)
+ready  ask-116
+KEEP   ask-116: remote blob bytes differ: report.md
+skip   ask-102: state='running' (not settled/terminal)
+ready  ask-109
+KEEP   ask-109: source inventory changed
+exit_code=0
