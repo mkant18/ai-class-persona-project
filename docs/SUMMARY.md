@@ -10,6 +10,7 @@
 * [Confirmed jury and proposed additions](panel-coverage.md)
 * [Documentation reading and presentation guide](reading-guide.md)
 * [Chamber series and secure forum boundaries](chambers.md)
+* [Chamber run library design — proposal v0.1](chamber-run-library-design-v0.1.md)
 * [Chamber runtime, invocation and security blockers](chamber-runtime.md)
 * [Manual file transport (not secure, not a subagent)](chamber-manual-transport.md)
 * [Chamber startup, provider selection and operator commands](chamber-operator.md)

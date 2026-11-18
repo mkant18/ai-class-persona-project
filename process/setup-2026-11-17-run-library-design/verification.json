@@ -1,0 +1,56 @@
+{
+  "mockup_versions": {
+    "mockup": {
+      "four_complete_source_texts": "exact match",
+      "internal_links_and_assets": "pass"
+    },
+    "mockup-v0.2": {
+      "four_complete_source_texts": "exact match",
+      "internal_links_and_assets": "pass"
+    }
+  },
+  "text_and_boundary_contrast": {
+    "light": {
+      "text_contrast": {
+        "#202723 on #f3f1ea": 13.5,
+        "#202723 on #fcfbf7": 14.74,
+        "#56625c on #f3f1ea": 5.64,
+        "#56625c on #fcfbf7": 6.15,
+        "#315c4a on #f3f1ea": 6.73,
+        "#315c4a on #fcfbf7": 7.35,
+        "#873f31 on #f3f1ea": 6.67,
+        "#873f31 on #fcfbf7": 7.28
+      },
+      "strip_contrast": 9.42,
+      "control_boundary_contrast": {
+        "#f3f1ea": 3.37,
+        "#fcfbf7": 3.68
+      },
+      "filled_button_text_contrast": 6.73
+    },
+    "dark": {
+      "text_contrast": {
+        "#eeeede on #131d18": 14.73,
+        "#eeeede on #1d2a23": 12.73,
+        "#b5c2b7 on #131d18": 9.34,
+        "#b5c2b7 on #1d2a23": 8.07,
+        "#bed7b6 on #131d18": 11.17,
+        "#bed7b6 on #1d2a23": 9.65,
+        "#efb1a3 on #131d18": 9.44,
+        "#efb1a3 on #1d2a23": 8.16
+      },
+      "strip_contrast": 9.42,
+      "control_boundary_contrast": {
+        "#131d18": 6.35,
+        "#1d2a23": 5.49
+      },
+      "filled_button_text_contrast": 11.17
+    }
+  },
+  "wireframes_visual_review": "opened all three v0.1 and all three v0.2 PNGs; corrected first reader overflow and re-opened",
+  "html_browser_review": "blocked by Computer Use current-browser-URL confidence check; no bypass attempted",
+  "responsive_keyboard_print_browser_checks": "not performed; design acceptance gates only",
+  "archived_source_unchanged": true,
+  "no_system_implementation": "scripts/, tests/, schemas/, personas/, agents/, rounds/ unchanged",
+  "initial_link_probe_correction": "CSS assets were initially treated as page anchors; checker corrected to accept existing CSS files"
+}

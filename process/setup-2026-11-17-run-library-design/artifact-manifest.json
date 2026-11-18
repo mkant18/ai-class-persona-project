@@ -1,0 +1,127 @@
+{
+  "format": "design-task-artifact-manifest-v1",
+  "base_commit": "b5ad1038d8cea9164606958b22551f122342c6db",
+  "files": {
+    "docs/chamber-run-library-design-v0.1.md": {
+      "sha256": "10a08544597e80e5251ec938c77ecad4058b0e9e46659a2b051ea286f905e391",
+      "bytes": 39794
+    },
+    "process/setup-2026-11-17-run-library-design.md": {
+      "sha256": "2e731e42e4819672be3831d3769c84a2f04e075e0234b546e7686eb554f000c8",
+      "bytes": 7595
+    },
+    "docs/SUMMARY.md": {
+      "sha256": "0d4a21d7c16570b08c4dda742a9c7e588c381506e22b294a88575778f26992be",
+      "bytes": 1230
+    },
+    "process/SUMMARY.md": {
+      "sha256": "21e1a2c4a1a079f88f5d0ee4a7e0e500080241892cf2c88d622af2ba0cb31f37",
+      "bytes": 11399
+    },
+    "task-state.md": {
+      "sha256": "ebb4e597079e1f447891fa676c471971f95e9fadec007d0b63dee882f5c63997",
+      "bytes": 1972
+    },
+    "process/setup-2026-11-17-run-library-design/inspection.json": {
+      "sha256": "15dd7eb3bbf4b0f8bddd6e97ab79b79788dca6948a8dac8d770475af0a24f4aa",
+      "bytes": 66793
+    },
+    "process/setup-2026-11-17-run-library-design/mockup/evidence.html": {
+      "sha256": "aca3d892b1f5a22cb2f2510f9263da001f2726f57232a65e6fce478bc7800d52",
+      "bytes": 6539
+    },
+    "process/setup-2026-11-17-run-library-design/mockup/overview.html": {
+      "sha256": "9e17b03f22d3fa34f5fa33f2b106f1cc598a5910187a9210c1dec5adf4941c51",
+      "bytes": 4016
+    },
+    "process/setup-2026-11-17-run-library-design/mockup/reader.html": {
+      "sha256": "f0799d7ac2996e90192004af9a3352dce9412154c45fdb62d396597fece4bbb0",
+      "bytes": 12567
+    },
+    "process/setup-2026-11-17-run-library-design/mockup/style.css": {
+      "sha256": "fca2e561acd6b93e19eeee237c11c4c420cb12db21ede14367c15e4219fac699",
+      "bytes": 5724
+    },
+    "process/setup-2026-11-17-run-library-design/mockup/wireframe-evidence-dark.png": {
+      "sha256": "49d05d01d406b194827d1e27b00d2380c64f0601ebc8dd0d293a3a5724190ae5",
+      "bytes": 135647
+    },
+    "process/setup-2026-11-17-run-library-design/mockup/wireframe-overview.png": {
+      "sha256": "a72b0808fe5f7f769f632993532d34fd62fc03dee4359ab33394af739e2cb1e8",
+      "bytes": 126220
+    },
+    "process/setup-2026-11-17-run-library-design/mockup/wireframe-reader.png": {
+      "sha256": "fd5dd9f4d1ab4019b52d4870e2249acb2b67be85a3c4df36e0477838026b93c9",
+      "bytes": 138505
+    },
+    "process/setup-2026-11-17-run-library-design/mockup-v0.2/evidence.html": {
+      "sha256": "87a03ecf6b9cc5d655adf5c4fb04b9d229726144e5ba683b8269f95a2b168bef",
+      "bytes": 6590
+    },
+    "process/setup-2026-11-17-run-library-design/mockup-v0.2/overview.html": {
+      "sha256": "65eeb58fd0d8dfdad6689907ac58a21588ac86057a265d0e65b2c073ae59b48b",
+      "bytes": 4429
+    },
+    "process/setup-2026-11-17-run-library-design/mockup-v0.2/reader.html": {
+      "sha256": "05095e46b4f18ca317b132bfca741fb52acb532858ad45926ec290d60fb70396",
+      "bytes": 12695
+    },
+    "process/setup-2026-11-17-run-library-design/mockup-v0.2/style.css": {
+      "sha256": "c55db452712be57a02401eaa48778d8f4854d0db1ffe0e6a9fde804c9146c517",
+      "bytes": 4589
+    },
+    "process/setup-2026-11-17-run-library-design/mockup-v0.2/wireframe-evidence-dark.png": {
+      "sha256": "b60f4a0d356627ca256dab89ab05c47ed2203441ec1fd20b799a251863873a2e",
+      "bytes": 138684
+    },
+    "process/setup-2026-11-17-run-library-design/mockup-v0.2/wireframe-overview.png": {
+      "sha256": "7d13d635cf854f6b80e108598c216b301a0f7ef90a4c58688c884a6ebb15d6f0",
+      "bytes": 134077
+    },
+    "process/setup-2026-11-17-run-library-design/mockup-v0.2/wireframe-reader.png": {
+      "sha256": "d9523fbb67dcfe394379c8d7f8b7c05b30fb1dd5974b58999dcbef697d10b836",
+      "bytes": 158224
+    },
+    "process/setup-2026-11-17-run-library-design/preflight/forum/events.json": {
+      "sha256": "e5a4fd7cb1f14e26aba8e8d04cc1c0b795a71c89eb5962d2998d3c940408d195",
+      "bytes": 16230
+    },
+    "process/setup-2026-11-17-run-library-design/preflight/forum/README.md": {
+      "sha256": "c9bbe38678409ac7fd09c78c2a3693afde92b007dcb145a7ca3bf50f1047ab00",
+      "bytes": 16496
+    },
+    "process/setup-2026-11-17-run-library-design/preflight/operations.jsonl": {
+      "sha256": "07b9821c4c7f07b5bd482c8acc995d4c603c58ee65c7898057cab472c581468c",
+      "bytes": 51525
+    },
+    "process/setup-2026-11-17-run-library-design/preflight/transport-receipts.jsonl": {
+      "sha256": "8c34088ffb05ce09f7023cda67a616686ca51016eb972dbfb041bc5ae0372c53",
+      "bytes": 47229
+    },
+    "process/setup-2026-11-17-run-library-design/preflight/verification.json": {
+      "sha256": "db34c65b835ef350c98b541c52160e604c4de17b7a1a0df8c57095cbdca11eb3",
+      "bytes": 64353
+    },
+    "process/setup-2026-11-17-run-library-design/request.md": {
+      "sha256": "b8762f0d1b4f03c4731bd33420fcb362009562f2e0b0fce5f2a379ee468c4e1c",
+      "bytes": 5091
+    },
+    "process/setup-2026-11-17-run-library-design/source-inputs.json": {
+      "sha256": "242aa877992fc286ce970e29e2538ccd84a38d3104fc880cd52f719b3c55381a",
+      "bytes": 3522
+    },
+    "process/setup-2026-11-17-run-library-design/verification.json": {
+      "sha256": "b49728609b4d11b6da742f2cf9dad87bfe86b373066aca23825b5042c75da148",
+      "bytes": 1986
+    },
+    "process/setup-2026-11-17-run-library-design/visual-review.md": {
+      "sha256": "355aa5d027d23ef04a1726af89d644993777e534411fbfac27ba176013bef81e",
+      "bytes": 2379
+    }
+  },
+  "excludes": [
+    "this manifest self-hash",
+    "ZIP containing this manifest",
+    "later filing receipts and transport metadata"
+  ]
+}
