@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Worktree cleanup and Cleaning Crew branch](setup-2026-11-18-worktree-cleanup.md)
+
 * [Run-library implementation and verification](setup-2026-11-18-run-library-implementation.md)
 * [ask-002 corrected reading edition](run-editions/ask-002/v1/report.md)
 
