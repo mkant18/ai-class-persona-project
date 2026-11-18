@@ -151,3 +151,5 @@
 - [Persona custom-agent worktree and session handoff](setup-2026-11-17-persona-agent-worktree.md)
 
 * [Chamber run archive](runs/README.md)
+
+* [Full-brief policy and run archive/clear system](revision-2026-11-17-full-briefs-and-run-archive.md)
