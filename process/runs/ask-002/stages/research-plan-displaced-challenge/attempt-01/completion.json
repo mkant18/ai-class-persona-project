@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"2026 United States BigLaw Cravath associate leverage costly AI reasoning compute junior associate hiring training billing client demand\",\"2025 2026 United States law firm generative AI expensive inference costs associate task substitution apprenticeship billable hour economics study\",\"2024 2026 United States Am Law 100 associates per equity partner junior hiring attrition AI spending inference cost per legal matter\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 90490,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

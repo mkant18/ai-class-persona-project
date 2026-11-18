@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"2025 2026 United States Am Law 100 firms generative AI inference costs associate billable hours partner-to-associate leverage fixed-fee matters\",\"2025 2026 United States legal profession studies generative AI reasoning cost versus junior associate review time accuracy complex legal research\",\"2025 2026 United States law firm surveys AI spending per matter associate utilization partner-to-associate ratio and client fees\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 89534,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

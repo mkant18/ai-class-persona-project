@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Cravath-style leverage—partner returns from supervised associate work—would likely become more selective, not disappear. Large firms could gain market power while employing fewer juniors. That distinction is a conditional inference, not a measured outcome [S32].\\n\\nMechanism: Cheap editing leaves substantive work with lawyers. Firms would buy expensive inference when its verified value exceeds compute and review costs; associates would do the remaining work and check consequential outputs. Firms are building systems around their expertise [R16, opening passage]. The reported account of ABA Opinion 512 says AI efficiencies should benefit clients through reduced fees [R09, Fees]. I propose testing portable tools and governed legal-information commons so smaller providers have usable entry and exit—not just nominal access [disruptors-C103/C105]. Their effectiveness is not in source.\\n\\nStrongest objection: Costly inference may preserve the existing pyramid: associates could remain cheaper than AI, and hourly billing may survive [R18, abstract]. Alternatively, clients may bring more work in-house [R23, quoted passage]. Neither possibility establishes the resulting staffing mix.\\n\\nEvidence limits: The extreme compute split is hypothetical; current leaders reportedly are not bracing for massive price hikes [R31, What You Need to Know]. Matter-level costs, associate ratios, verified quality and smaller-provider access under this split are not in source. Compare those outcomes before claiming disruption.\\n\\nMethods: disruptors/v0.1; argument/round 1; supplied packet v0.2; saw released prior messages, no same-round peers; assumed persistent costly inference, with firm outcomes unknown; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 453214,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

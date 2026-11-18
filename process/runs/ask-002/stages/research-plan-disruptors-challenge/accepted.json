@@ -1,0 +1,20 @@
+{
+  "actor": "disruptors-challenge",
+  "stage": "research-plan",
+  "value": {
+    "queries": [
+      "2026 US Am Law firms Cravath associate leverage expensive AI reasoning inference pricing junior associate work",
+      "2025 2026 US state bar ethics guidance law firms generative AI inference costs supervision fee billing junior associates",
+      "2025 2026 US legal industry data associate-to-partner ratios AI inference spending billable hours Am Law 100"
+    ]
+  },
+  "operation": "detached-artifact",
+  "params": {
+    "queries": [
+      "2026 US Am Law firms Cravath associate leverage expensive AI reasoning inference pricing junior associate work",
+      "2025 2026 US state bar ethics guidance law firms generative AI inference costs supervision fee billing junior associates",
+      "2025 2026 US legal industry data associate-to-partner ratios AI inference spending billable hours Am Law 100"
+    ]
+  },
+  "result": null
+}

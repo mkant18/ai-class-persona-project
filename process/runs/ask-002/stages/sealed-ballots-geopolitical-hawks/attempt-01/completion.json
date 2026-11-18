@@ -1,0 +1,23 @@
+{
+  "text": "{\"answer\":\"answer-humanists\",\"body\":\"Position: I select answer-humanists and nominate humanists as winning author. It answers the leverage question conditionally while distinguishing firm success, billable hours and a viable junior training pathway [S65].\\n\\nMechanism: Cheap style tools leave substantive lawyer work; firms would buy deep inference only where its full cost beats supervised associate work. The reported ABA guidance limits simply billing clients for AI costs or hours saved [R09, Fees]. The candidate adds a consequential test: juniors must develop independent judgment, not merely check fluent output [R05, abstract; R21, What You Need to Know].\\n\\nStrongest objection: Expensive inference may leave associates cheaper and preserve substantial partner–associate leverage; hourly billing may survive [R18, abstract]. I accept this rival. Billing’s survival alone does not establish unchanged staffing or competence [S65].\\n\\nEvidence limits: The durable price split and its effect on matter costs, staffing ratios and retained skills are not in source. Current leaders reportedly do not anticipate massive price hikes [R31, What You Need to Know]. My initial view emphasized strategic compute pooling [S6]; I now give more weight to apprenticeship because pooled firm advantage need not preserve associate leverage. Comparable matter records showing sustained junior hours, margins and independent competence would move me toward preservation.\\n\\nMethods: geopolitical-hawks/v0.1; ballot/round 3; supplied packet v0.2 and released transcript and frozen candidates seen; stipulated price split assumed, firm outcomes unknown; no tools; isolation unverified.\",\"nomination\":\"humanists\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 638175,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

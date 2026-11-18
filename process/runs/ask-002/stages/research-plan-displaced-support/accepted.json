@@ -1,0 +1,20 @@
+{
+  "actor": "displaced-support",
+  "stage": "research-plan",
+  "value": {
+    "queries": [
+      "2026 US BigLaw Cravath associate leverage costly AI legal reasoning inference pricing junior associate staffing training",
+      "2025 2026 US law firms generative AI inference compute costs junior associate billable hours apprenticeship empirical study",
+      "2026 US law firm associate-to-partner ratios AI adoption junior associate hiring and training NALP statistics"
+    ]
+  },
+  "operation": "detached-artifact",
+  "params": {
+    "queries": [
+      "2026 US BigLaw Cravath associate leverage costly AI legal reasoning inference pricing junior associate staffing training",
+      "2025 2026 US law firms generative AI inference compute costs junior associate billable hours apprenticeship empirical study",
+      "2026 US law firm associate-to-partner ratios AI adoption junior associate hiring and training NALP statistics"
+    ]
+  },
+  "result": null
+}

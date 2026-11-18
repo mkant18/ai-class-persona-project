@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The strongest rival to a shrinking associate pyramid is adaptation: firms may keep junior lawyers for verification, training and client work while reserving expensive inference for matters that justify it. The stipulated compute split alone does not establish which tasks or revenues disappear. [R18 abstract; R21 page-text]\\n\\nMechanism: If deep inference is costly, a firm can route routine work to inexpensive tools and pay for deeper analysis selectively. Lawyers still have to check outputs; training may change rather than vanish. This is an inference, not an observed staffing outcome. [R03 page-text; R21 page-text; R56 abstract]\\n\\nStrongest objection: Clients may refuse to fund either repetitive associate hours or costly AI when faster delivery is possible. The packet’s account of ABA Opinion 512 says AI efficiencies should benefit clients through reduced fees; a corporate counsel describes doing as much as possible in-house with AI before assigning outside work. That could compress the billable base supporting leverage even if supervision remains necessary. [R09 page-text; R23 page-text]\\n\\nEvidence limits: An abstract argues hourly billing can survive [R18], while a vendor release reports rising billable time [R39 page-text]; neither tests this extreme compute-price scenario or establishes causation. The packet gives no matter-level inference costs, client willingness to pay, associate task mix, or longitudinal leverage ratios: not in source. Rising Am Law 100 revenue in fiscal 2025 does not resolve a hypothetical future shock. [R27 page-text]\\n\\nMethods: builders/v0.1; clerk-note/round 1; supplied packet v0.2 and identity documents only; assumed the question’s compute bifurcation, with staffing and pricing gaps noted; no tools or peer outputs seen; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 291267,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

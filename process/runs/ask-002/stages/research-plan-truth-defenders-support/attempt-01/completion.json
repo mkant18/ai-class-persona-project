@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"Cravath New York 2026 law firm generative AI inference costs associate leverage partner billing client verification\",\"United States 2026 ABA ethics guidance generative AI legal fees client disclosure supervision expensive inference associate work\",\"United States 2026 Am Law 100 associate-to-partner ratios generative AI spending realization rates research and document review\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 89307,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The strongest rival to a collapsing Cravath leverage model is adaptation: expensive deep inference may become a scarce, supervised input to associate work rather than replace associates. This is a conditional inference, not an observed outcome.\\n\\nMechanism: Firms could reserve deep AI for high-value matters while juniors perform cheaper preparation, verification and client-facing work. Supervision and training remain valuable: AI-generated fluency alone does not establish learning [R05, abstract], and legal AI efficiencies should benefit clients through reduced fees [R09, Fees]. Established firms may also build systems around their own expertise [R16, page-text]. Whether those advantages outweigh compute costs is not in source.\\n\\nStrongest objection: The rival understates substitution. If costly inference still replaces many billed junior hours, clients may refuse to pay for the old staffing pyramid; a reported in-house counsel expects to do as much as possible with AI before assigning outside matters [R23, page-text]. The argument that hourly billing can survive AI [R18, abstract] is a competing thesis, not evidence that junior leverage survives. Retaining juniors solely to preserve hours would also risk sacrificing development and client value.\\n\\nEvidence limits: Recent Am Law 100 revenue growth [R27, page-text] and continuing junior AI training [R21, page-text] establish neither AI causation nor future staffing ratios. The packet supplies no firm-level compute costs, matter margins, associate-to-partner trends under the proposed price split, or tests of juniors’ retained independent judgment. The bifurcation itself is hypothetical.\\n\\nMethods: Humanists/v0.1; initial clerk-note/round 1; supplied packet v0.2 and identity documents only; assumed expensive local inference, with pricing and learning gaps; no tools or peer outputs seen; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 294541,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

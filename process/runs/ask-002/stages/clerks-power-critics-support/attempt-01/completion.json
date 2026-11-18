@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: If deep reasoning becomes expensive while basic AI stays cheap, Cravath-style leverage may persist but shift: fewer hours for routine associate work, with advantage accruing to firms able to finance, supervise and distribute costly reasoning. This is a conditional inference, not an observed outcome.\\n\\nMechanism: Expensive compute could make access to advanced tools a firm-level bottleneck. Large firms already build systems around their own expertise [R16], while legal AI vendors face computing costs and possible consumption pricing [R31]. A firm that can spread those costs across matters may preserve leverage through controlled infrastructure and associate verification rather than sheer junior hours. But clients may resist paying for time AI saves: the reported account of ABA Opinion 512 says efficiencies should benefit clients through reduced fees [R09]. Who can inspect outputs, challenge errors and switch providers matters as much as who can buy compute; that priority is the designed power-critics v0.1 commitment, not a finding about current firms.\\n\\nStrongest objection: Costly AI might strengthen, not thin, the existing model if supervision requires substantial associate work and hourly billing remains sticky [R18]. Conversely, clients bringing more work in-house with AI would weaken firm leverage [R23]. Signals defeating the infrastructure-advantage pathway would include affordable switching, effective client-side alternatives, falling associate demand without replacement verification work, or costs that firms cannot recover. Their prevalence is not in source.\\n\\nEvidence limits: The expensive-local-compute split is hypothetical. The packet provides no firm-level compute costs, matter-level margins, causal staffing estimates or proof of provider lock-in. [R31] reports leaders were not then bracing for massive rate hikes.\\n\\nMethods: power-critics/v0.1; initial clerk-note/round 1; supplied common packet v0.2 and identity texts only; no peer outputs seen; hypothetical cost split and listed gaps; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 303244,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

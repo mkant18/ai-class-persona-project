@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"2026 US BigLaw Cravath associate leverage expensive AI reasoning inference costs junior associate work law firm billing\",\"2026 ABA US law firm generative AI supervision confidentiality delegation deep reasoning tools associate review obligations\",\"2026 US Am Law 100 associates per equity partner leverage ratio AI spending inference costs realization rates\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 85067,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

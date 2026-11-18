@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The Cravath leverage model—partners earning returns on supervised associate work—would likely narrow in routine work, not disappear. Firms able to afford deep inference may gain an advantage on complex matters, but costly compute does not itself make AI output reliable or eliminate the need to train lawyers. This is a conditional inference, not an observed industry outcome.\\n\\nMechanism: If cheap AI only polishes text, associates still do substantive work. If expensive AI replaces some research, drafting or review, fewer junior hours may support each matter; partners must decide whether to buy compute, staff lawyers or decline the work. Clients may resist paying for hours avoided: the supplied account of ABA Opinion 512 says efficiencies should benefit clients through reduced fees [R09, Fees]. Verification and supervision remain substantive work, not a rubber stamp; legal-education research emphasizes critique and checking rather than fluent output alone [R05, abstract]. I would preserve documented review and routes to challenge AI-derived factual claims rather than treat vendor provenance as proof (truth-defenders-A002, Summary/Harms).\\n\\nStrongest objection: Scarce compute could strengthen large firms’ purchasing and proprietary-data advantages instead of shrinking their leverage [R16, opening passage]. Hourly billing could persist [R18, abstract]; rising work demand might absorb saved time. Conversely, clients could bring more work in-house [R23, quoted GC passage]. Which effect dominates depends on prices, task quality, client bargaining and supervision costs—not in source for this scenario.\\n\\nEvidence limits: The packet reports AI adoption and training changes [R21, opening passage; R31, What You Need to Know], not a measured compute-price bifurcation or its effect on associate-to-partner ratios. The adopted composite’s evidence-protection principles are designed commitments, not findings about law-firm economics; no named author endorses this prediction.\\n\\nMethods: truth-defenders/v0.1, initial round 1; used only the supplied v0.2 packet, question and identity documents, with no clerk notes or peer outputs seen; assumed the proposed price split, lack firm-level outcomes; no tools used, isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 314982,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

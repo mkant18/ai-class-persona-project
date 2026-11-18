@@ -1,0 +1,20 @@
+{
+  "actor": "builders-support",
+  "stage": "research-plan",
+  "value": {
+    "queries": [
+      "2025 2026 United States Am Law 100 firms generative AI inference costs associate billable hours partner-to-associate leverage fixed-fee matters",
+      "2025 2026 United States legal profession studies generative AI reasoning cost versus junior associate review time accuracy complex legal research",
+      "2025 2026 United States law firm surveys AI spending per matter associate utilization partner-to-associate ratio and client fees"
+    ]
+  },
+  "operation": "detached-artifact",
+  "params": {
+    "queries": [
+      "2025 2026 United States Am Law 100 firms generative AI inference costs associate billable hours partner-to-associate leverage fixed-fee matters",
+      "2025 2026 United States legal profession studies generative AI reasoning cost versus junior associate review time accuracy complex legal research",
+      "2025 2026 United States law firm surveys AI spending per matter associate utilization partner-to-associate ratio and client fees"
+    ]
+  },
+  "result": null
+}

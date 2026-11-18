@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Under the stipulated cost split, Cravath-style partner leverage from associate work may narrow, not disappear. Expensive inference could also preserve substantial junior work. Neither outcome is measured [S31].\\n\\nMechanism: Cheap editing leaves substantive tasks with lawyers. Firms would compare deep AI’s compute and verification costs with supervised associate work, buying it selectively. Where it replaces billed hours, the supplied account of ABA Opinion 512 says consenting clients should benefit from efficiencies through reduced fees [R09]. Where it does not, associates may continue working and learning. Protect consequential supervised training and give associates a voice in redesign, without preserving every task merely to sustain billing [displaced-C105].\\n\\nStrongest objection: Large firms may spread AI costs across matters and retain associates for review; hourly billing may persist [R18, abstract]. Conversely, clients may do more internally before engaging firms [R23]. Firm strength would not itself prove that the associate pyramid survives.\\n\\nEvidence limits: The lasting price split, matter-level costs, staffing ratios and training outcomes are not in source. Reported training changes demonstrate adaptation, not successful apprenticeship [R21]; current leaders reportedly do not expect massive AI price hikes [R31]. Audited hiring, skill and client-cost comparisons could change this view.\\n\\nMethods: displaced/v0.1; argument/round 1; supplied packet v0.2; released question, prior messages and identity seen, same-round peers unseen; hypothetical prices and missing outcomes; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 448190,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

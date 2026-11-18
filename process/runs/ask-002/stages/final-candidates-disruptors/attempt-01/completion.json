@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Assuming a durable split between cheap style tools and expensive deep inference, Cravath-style leverage—partner returns from supervised associate work—would likely become more selective, not disappear. Large firms could prosper even with fewer junior hours. The staffing outcome is an inference, not in source [S32, S42].\\n\\nMechanism: Style checking leaves substantive work with lawyers. For each matter, firms would compare deep inference plus security and verification costs with supervised associate work. Where AI replaces billed hours, clients may receive savings: a report on ABA Opinion 512 says efficiencies should benefit consenting clients through reduced fees and limits billing extraordinary AI costs [R09, Fees]. Firms are building systems around their expertise [R16, opening passage], but returns are not established. I would test portable tools and governed legal-information commons for smaller providers; usable entry, not nominal openness, is the designed priority [disruptors-C103/C105].\\n\\nStrongest objection: Expensive inference may leave associates cheaper and indispensable for review and training, preserving much of the pyramid. Hourly billing may survive [R18, abstract], though that does not establish unchanged staffing. Alternatively, clients may move work in-house [R23, quoted counsel passage]. Concentrated compute could strengthen incumbent firms while weakening associate leverage; none of these mechanisms is established under this scenario.\\n\\nEvidence limits: Current firm leaders reportedly do not anticipate massive consumption-price hikes [R31, What You Need to Know]. The stipulated split, comparative matter costs, verified quality, associate-to-partner ratios and practical provider exit are not in source. Audited matters showing sustained profitable junior work would favor preservation; verified substitution without offsetting demand would favor contraction. Affordable switching with comparable outcomes would strengthen the entry case; persistent compute barriers would weaken it.\\n\\nMethods: disruptors/v0.1; candidate/round 3; supplied packet v0.2 and released transcript seen; durable split assumed, firm outcomes missing; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 540373,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

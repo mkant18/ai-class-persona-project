@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: My initial view is that the Cravath leverage model—partners earning from supervised associate work—would narrow, not disappear. If deep AI is expensive while cheap tools only polish text, firms cannot assume that replacing junior hours with AI improves margins. The question is who can afford deep inference, who captures its savings, and who can challenge its output. This is an inference, not a finding in the packet.\\n\\nMechanism: Firms may reserve costly AI for consequential work, retain associates for work that still needs legal judgment, and charge for the resulting service rather than machine time. Clients may resist paying for hours not worked: the supplied account of ABA Opinion 512 says AI efficiencies should benefit clients and extraordinary tool costs require their knowledge and consent [R09]. If access to compute, proprietary data and distribution concentrates, large firms could gain a new form of leverage while clients and smaller firms lose practical exit routes; the supplied competition-authority source card identifies these as risks, not violations [power-critics-A002]. I would require inspectable work, human accountability and credible switching options.\\n\\nStrongest objection: Expensive inference could strengthen incumbents able to spread costs across matters, while continued supervision and training sustain junior hiring. An abstract argues hourly billing may survive or thrive [R18]; reports describe firms building systems on their own expertise and changing associate training [R16, R21]. Rival explanation: client demand, matter mix or pricing power—not compute cost—may drive staffing changes.\\n\\nEvidence limits: The bifurcation and its price threshold are hypothetical, not in source. The packet gives no causal estimate of associate displacement or firm-level compute margins. Reports of rising billable activity [R39] do not isolate AI’s effect. I would change my view if comparable matter-level evidence showed durable junior-hour growth, verified client savings and effective switching despite costly inference—or instead showed systematic exclusion and unchallengeable outputs.\\n\\nMethods: power-critics/v0.1; initial round 1; supplied v0.2 packet and identity documents only; no clerk or peer outputs seen; hypothetical compute split, causal gaps noted; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 315509,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

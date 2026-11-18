@@ -1,0 +1,20 @@
+{
+  "actor": "power-critics-challenge",
+  "stage": "research-plan",
+  "value": {
+    "queries": [
+      "2026 US large law firms Cravath associate leverage generative AI premium reasoning compute costs vendor contracts client billing",
+      "2025 2026 ABA US law firms generative AI ethics client confidentiality vendor lock-in switching costs reasoning models",
+      "2026 US Am Law 100 associate-to-partner ratios AI adoption inference spending realization rates billable hours"
+    ]
+  },
+  "operation": "detached-artifact",
+  "params": {
+    "queries": [
+      "2026 US large law firms Cravath associate leverage generative AI premium reasoning compute costs vendor contracts client billing",
+      "2025 2026 ABA US law firms generative AI ethics client confidentiality vendor lock-in switching costs reasoning models",
+      "2026 US Am Law 100 associate-to-partner ratios AI adoption inference spending realization rates billable hours"
+    ]
+  },
+  "result": null
+}

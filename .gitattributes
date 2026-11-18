@@ -15,3 +15,4 @@ process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json text eol=lf
 # Frozen historical process artifacts retain published bytes across checkouts.
 process/setup-2026-11-17-agent-infrastructure-build/** -text whitespace=cr-at-eol
 process/setup-2026-11-17-agent-infrastructure-plan/** -text whitespace=cr-at-eol
+process/runs/** -text

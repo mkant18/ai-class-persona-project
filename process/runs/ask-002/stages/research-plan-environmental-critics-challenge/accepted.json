@@ -1,0 +1,20 @@
+{
+  "actor": "environmental-critics-challenge",
+  "stage": "research-plan",
+  "value": {
+    "queries": [
+      "2026 US large law firms Cravath associate leverage AI reasoning inference costs client billing partner-to-associate ratios",
+      "2026 US law firms ABA ethics guidance generative AI fees disclosure of expensive reasoning inference and allocation of compute costs to clients",
+      "2026 US legal AI inference energy and water per complex legal task versus junior associate hours lifecycle cost and data-center location"
+    ]
+  },
+  "operation": "detached-artifact",
+  "params": {
+    "queries": [
+      "2026 US large law firms Cravath associate leverage AI reasoning inference costs client billing partner-to-associate ratios",
+      "2026 US law firms ABA ethics guidance generative AI fees disclosure of expensive reasoning inference and allocation of compute costs to clients",
+      "2026 US legal AI inference energy and water per complex legal task versus junior associate hours lifecycle cost and data-center location"
+    ]
+  },
+  "result": null
+}

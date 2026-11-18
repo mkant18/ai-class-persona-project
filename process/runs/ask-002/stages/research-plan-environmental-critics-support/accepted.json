@@ -1,0 +1,20 @@
+{
+  "actor": "environmental-critics-support",
+  "stage": "research-plan",
+  "value": {
+    "queries": [
+      "2026 US Cravath law firms expensive AI reasoning inference costs associate leverage billing and junior lawyer staffing",
+      "2026 US law firm generative AI procurement lifecycle electricity water accounting per legal research task versus basic proofreading",
+      "2026 US law firms AI inference cost per matter associate hours billed and data center electricity use by workload"
+    ]
+  },
+  "operation": "detached-artifact",
+  "params": {
+    "queries": [
+      "2026 US Cravath law firms expensive AI reasoning inference costs associate leverage billing and junior lawyer staffing",
+      "2026 US law firm generative AI procurement lifecycle electricity water accounting per legal research task versus basic proofreading",
+      "2026 US law firms AI inference cost per matter associate hours billed and data center electricity use by workload"
+    ]
+  },
+  "result": null
+}

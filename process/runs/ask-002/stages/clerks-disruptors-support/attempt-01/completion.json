@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: If deep inference becomes costly while basic AI remains cheap, Cravath-style leverage may weaken for routine associate work without disappearing. That is a conditional inference, not an observed outcome.\\n\\nMechanism: Clients may resist paying associate hours for work done quickly with basic tools; the ABA ethics summary says AI efficiencies should benefit clients through reduced fees [R09, Fees]. Firms able to finance deep inference, supervise outputs and package expertise could instead concentrate complex work; firms are reportedly building systems around their own knowledge [R16, opening passage]. The composite’s priority is usable entry and provider exit, not openness in name alone [disruptors-C101–C103]. Portable tools and governed legal-information commons might let smaller providers compete, but expensive compute could make them dependent on dominant vendors. Evidence that this improves access or shifts market share is not in source.\\n\\nStrongest objection: Deep work still needs human judgment and verification; costly AI may reinforce elite firms’ capital and client advantages rather than displace leverage. Hourly billing may survive [R18, abstract], and a vendor-linked report projects rising billable time [R39, opening passage]. Defeating signals for the entry pathway would be sustained compute-price barriers, weak portability, and clients continuing to buy incumbent-supervised teams rather than alternative providers; the packet does not measure these together.\\n\\nEvidence limits: The compute bifurcation is hypothetical. No supplied comparison establishes AI costs, associate margins, client switching or causal effects on Cravath staffing. [R29] discusses GPU rental, not legal inference costs; [R49] reports vendor reach, not usable exit.\\n\\nMethods: Disruptors/v0.1; clerk-note/round 1; supplied common packet v0.2 and identity texts only; hypothetical cost split and stated gaps; no tools or peer outputs seen; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 298182,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

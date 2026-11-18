@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The strongest rival to a prediction that expensive deep AI will collapse Cravath-style associate leverage is adaptation: firms could reserve costly inference for high-stakes work while associates perform verification, client work and supervised judgment. Survival of hourly billing is argued, not demonstrated, in [R18, abstract]; reported increases in billable time [R39, page-text] and Am Law 100 revenue [R27, page-text] resist any claim that leverage has already collapsed.\\n\\nMechanism: If deep inference is expensive, its price may limit substitution for associate work; firms might instead route tasks by difficulty, review outputs and change training. Adaptive routing appears in a legal-reasoning competition [R56, abstract], and Latham reports revising junior training [R21, page-text]. Neither establishes that this staffing model is profitable. My designed controllability priority favors constrained permissions and review for consequential uses (safety-community-C101/C105); it is a recommendation, not a market finding.\\n\\nStrongest objection: Even costly inference could replace enough junior drafting and research to shrink the pyramid, while clients retain savings rather than paying for displaced hours. [R08, abstract] describes automation applications; the account of ABA Opinion 512 says efficiencies should benefit clients through reduced fees [R09, page-text]. Existing revenue growth could reflect demand, rates or other factors rather than durable leverage; its cause is not in source.\\n\\nEvidence limits: No supplied comparison of inference cost against associate cost, task-level substitution, client pricing or future partner-to-associate ratios. [R39] is a vendor release, not a causal test; [R18] is an argument. The stipulated compute-price bifurcation is hypothetical, not established by [R31, page-text].\\n\\nMethods: safety-community/v0.1; clerk-note/round 1; supplied common packet v0.2 and identity texts only; assumed the question’s bifurcation, with cost and staffing gaps noted; no tools or peer outputs seen; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 306107,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

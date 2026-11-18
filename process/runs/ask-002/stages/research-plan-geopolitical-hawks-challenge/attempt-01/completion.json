@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"United States 2026 Cravath law firm associate leverage AI inference costs premium legal research client billing news\",\"United States 2025 2026 ABA law practice AI confidentiality cloud inference vendor dependence client data regulatory guidance\",\"United States 2026 Am Law 100 associate-to-partner ratios AI spending inference costs and billable hours legal industry survey\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 86214,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

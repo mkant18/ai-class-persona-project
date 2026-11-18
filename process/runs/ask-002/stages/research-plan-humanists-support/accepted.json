@@ -1,0 +1,20 @@
+{
+  "actor": "humanists-support",
+  "stage": "research-plan",
+  "value": {
+    "queries": [
+      "Cravath New York 2026 law firm associate leverage expensive AI reasoning compute costs client billing junior training",
+      "ABA United States 2025 2026 generative AI ethics guidance lawyer supervision junior associate competence AI-assisted legal reasoning",
+      "NALP United States 2025 2026 associate-to-partner ratios attrition training hours Am Law firms generative AI adoption"
+    ]
+  },
+  "operation": "detached-artifact",
+  "params": {
+    "queries": [
+      "Cravath New York 2026 law firm associate leverage expensive AI reasoning compute costs client billing junior training",
+      "ABA United States 2025 2026 generative AI ethics guidance lawyer supervision junior associate competence AI-assisted legal reasoning",
+      "NALP United States 2025 2026 associate-to-partner ratios attrition training hours Am Law firms generative AI adoption"
+    ]
+  },
+  "result": null
+}

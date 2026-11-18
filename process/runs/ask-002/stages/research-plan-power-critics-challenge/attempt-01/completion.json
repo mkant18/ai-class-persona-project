@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"2026 US large law firms Cravath associate leverage generative AI premium reasoning compute costs vendor contracts client billing\",\"2025 2026 ABA US law firms generative AI ethics client confidentiality vendor lock-in switching costs reasoning models\",\"2026 US Am Law 100 associate-to-partner ratios AI adoption inference spending realization rates billable hours\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 89293,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"Cravath New York 2026 law firm associate leverage expensive AI reasoning compute costs client billing junior training\",\"ABA United States 2025 2026 generative AI ethics guidance lawyer supervision junior associate competence AI-assisted legal reasoning\",\"NALP United States 2025 2026 associate-to-partner ratios attrition training hours Am Law firms generative AI adoption\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 88892,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

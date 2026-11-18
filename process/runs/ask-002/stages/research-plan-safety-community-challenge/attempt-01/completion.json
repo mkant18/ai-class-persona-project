@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"2026 US Am Law firms Cravath associate leverage generative AI inference costs junior associate research billing partner margins\",\"2026 New York ABA ethics guidance law firms generative AI client confidentiality supervision expensive third-party inference versus local deployment\",\"2026 US law firm survey associate-to-partner ratios AI adoption research hours realization rates and inference spending\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 86706,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Cravath-style leverage may become less uniformly pyramidal, not disappear. My priority is a paid route for juniors to develop independent judgment, not preservation of billable hours for their own sake [S45].\\n\\nMechanism: Cheap editing leaves substantive work with lawyers. Firms would reserve costly inference for matters where its verified value exceeds compute and review costs. Clients may receive savings rather than fund displaced hours: the supplied account of ABA Opinion 512 says efficiencies should benefit consenting clients through reduced fees [R09, Fees]. Juniors need opportunities to prepare and challenge work; fluent AI text alone does not establish learning [R05, abstract].\\n\\nStrongest objection: The adaptation case [S40, S47] rightly argues that costly AI may leave associates cheaper and valuable for verification. I concede that point, but review hours alone do not prove retained independent judgment or today’s associate-to-partner ratios. The published billable-hour survival argument [R18, abstract] concerns billing, not those outcomes. Conversely, client insourcing could reduce outside assignments [R23, quoted GC passage]; it is a possibility, not a measured trend under this scenario.\\n\\nEvidence limits: The lasting price split, comparative matter costs, staffing ratios and later unassisted competence are not in source. Reported training changes establish adaptation, not success [R21, What You Need to Know].\\n\\nMethods: humanists/v0.1; argument/round 2; supplied packet v0.2 and released prior messages seen, same-round peers sealed; hypothetical prices and missing firm outcomes; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 486256,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The selected candidate is answer-humanists [S65], by 8 of 9 ballots; answer-builders received one [S88]. Under the stipulated, lasting split between cheap style tools and expensive deep inference, Cravath-style returns from supervised associate work would become more selective, not necessarily disappear. An elite firm could prosper while its junior-heavy pyramid shrinks. That is the candidate’s conditional inference, not a measured forecast. The tally selects the answer, not a shared rationale: ballots variously emphasized apprenticeship, firm economics, access, resource costs and verification [S88].\\n\\nMechanism: Style checking leaves substantive legal work with lawyers. Matter by matter, firms would compare deep inference plus verification and confidentiality safeguards with supervised associate work [S65]. Where AI replaces billed junior hours, clients may receive savings: a news account of ABA Opinion 512 says efficiencies from consented use should benefit clients through reduced fees and restricts billing extraordinary tool costs [R09, Fees]. The winning candidate’s distinctive recommendation is paid opportunities for juniors to prepare, challenge and explain consequential work, followed by assessment of independent judgment—not assisted output alone [S65]. A legal-education review says fluent AI text does not itself produce learning [R05, abstract]; reported changes to Latham’s junior training show adaptation, not that competence is retained [R21, What You Need to Know].\\n\\nStrongest objection: Expensive, verified inference may cost more than supervised associates, leaving substantial junior work and training intact. Hourly billing might survive, as an article argues [R18, abstract]; neither continued billing nor firm profits establish unchanged staffing or independent competence [S65]. Conversely, clients could undertake more work before instructing outside counsel, but [R23, quoted counsel passage] records an expectation, not a market-wide result. Preserving human effort solely for its own sake could also deny useful assistance; the candidate would change its training recommendation if assistance demonstrably improved retained competence and access [S65].\\n\\nEvidence limits: The durable compute-price bifurcation is assumed, not established: current reporting says most surveyed firm AI leaders were not bracing for massive consumption-price hikes [R31, What You Need to Know]. Comparative matter costs, associate-to-partner ratios, client payments and later unassisted competence under that split are not in source. Audited evidence of sustained junior work, margins and independent judgment would favor preservation; sustained substitution without equivalent training or demand would favor contraction [S65]. The vote establishes selection, not empirical confirmation [S88].\\n\\nMethods: humanists/v0.1; winning brief/round 3; supplied common packet v0.2, selected candidate [S65], transcript and tally [S88] seen; lasting price split assumed and firm economics and training outcomes missing; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 702165,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

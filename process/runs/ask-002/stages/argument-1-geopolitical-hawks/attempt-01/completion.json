@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Cravath-style leverage would likely become more selective, not disappear. That is a conditional inference, not a measured outcome. Released memoranda distinguish elite-firm strength from preservation of a junior-heavy pyramid [S32, S34]; they do not establish consensus or future staffing ratios.\\n\\nMechanism: Cheap editing leaves substantive work with lawyers. Firms would buy deep inference where its verified value exceeds compute and supervision costs. Firms are building systems around their expertise [R16], but returns are not established. If AI removes junior hours, the reported account of ABA Opinion 512 says efficiencies should benefit clients through reduced fees [R09]. Concentrated compute could give capital-rich firms bargaining power without preserving associate leverage—a strategic-dependency inference, not a documented legal-market result.\\n\\nStrongest objection: Costly inference may make supervised associates the cheaper option, preserving the pyramid. Hourly billing may survive [R18, abstract]; firms report changing junior training [R21]. Conversely, client insourcing could reduce outside assignments [R23].\\n\\nEvidence limits: The stipulated price split, task-level substitution, matter margins and future associate-to-partner ratios are not in source. Current leaders reportedly do not expect massive consumption-price hikes [R31]. Sustained junior hours and margins after AI costs would favor preservation; verified replacement without offsetting demand would favor contraction.\\n\\nMethods: geopolitical-hawks/v0.1; argument/round 1; supplied packet v0.2 and released prior messages seen; price split assumed, staffing economics missing; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 447747,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

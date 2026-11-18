@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"2026 US Am Law 100 firms Cravath associate leverage expensive AI inference pricing impact on junior associate billable work\",\"2026 US law firm ethics ABA AI guidance client billing for costly generative AI inference and attorney verification duties\",\"2025 2026 US large law firms associate-to-partner ratios AI spending per matter and junior associate billable hours\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 90285,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

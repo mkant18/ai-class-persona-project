@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The Cravath leverage model—partners earning from teams of associates—would likely narrow, not disappear. Cheap style tools leave most substantive work with lawyers; costly deep inference is worth buying selectively. Firms should preserve paid routes into legal judgment rather than treat a smaller junior class as an automatic efficiency gain. This is an inference, not a measured outcome.\\n\\nMechanism: If deep AI replaces research and drafting hours, fewer junior hours may support each partner, while compute, verification and supervision become significant costs. Clients may resist paying for time saved: the account of ABA Opinion 512 says efficiencies should benefit clients through reduced fees [R09, Fees]. Firms could instead sell supervised outcomes, but associates need consequential work and feedback to become senior lawyers. Latham’s reported training changes show adaptation, not that apprenticeship is secure [R21, What You Need to Know]. My recommendation is to give associates a voice in task redesign, protect supervised training and fund transitions from gains retained by firms.\\n\\nStrongest objection: Expensive inference may favor large firms able to spread its cost, strengthening their client relationships and leverage; hourly billing may also persist [R18, abstract]. Protecting every junior task could raise prices and restrict access. The better test is whether redesigned work sustains skills and livelihoods, not whether old hours survive.\\n\\nEvidence limits: The compute-price bifurcation is the question’s hypothetical, not an established forecast. Current consumption-pricing reporting says firm AI leaders are not bracing for massive rate hikes [R31, What You Need to Know]. Neither the future associate-to-partner ratio nor legal training outcomes are established in source. I would change my view if matter-level evidence showed sustained junior hiring, verified skill development and shared client savings despite expensive inference—or strengthen transition requirements if those deteriorated.\\n\\nMethods: Displaced/v0.1, initial round 1; used the supplied common packet and identity documents only; assumed the stated compute split, noted missing firm-level outcomes; no tools or peer outputs; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 307757,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

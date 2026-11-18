@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The Cravath leverage model—partners earning from teams of associates—would likely narrow, not disappear. If deep AI is costly, firms may reserve it for consequential work while associates still perform and verify much of the rest. My designed disruptor preference is to keep that expensive capability contestable, not assume either incumbents or startups deserve it.\\n\\nMechanism: Cheap style tools barely change substantive staffing. Costly reasoning creates a choice: buy inference when it saves more than supervised associate time, or use people. Large firms may spread procurement and verification costs across clients; smaller practices may compete through shared infrastructure and portable tools. The latter is a proposal, not an observed result. Firms are building systems around their own expertise [R16]; reported consumption-pricing concerns do not yet establish massive rate hikes [R31]. Client resistance to billing time saved could constrain retained margins [R09].\\n\\nStrongest objection: Expensive compute and supervision may reinforce incumbents rather than disrupt them; confidential data, reliability and professional accountability make nominally open tools insufficient. Conversely, sticky hourly billing could preserve leverage despite efficiency gains [R18]. A rival explanation for a thinner associate tier is changing client demand, not compute cost alone. I would revise toward durable incumbent leverage if verified matter-level costs and outcomes showed large firms consistently outperforming accessible alternatives; toward disruption if smaller providers achieved comparable verified results with portable, affordable infrastructure.\\n\\nEvidence limits: The compute-price bifurcation is hypothetical, not in source. No supplied result measures its effect on Cravath staffing, matter economics or access. R16 and R31 are excerpts, R18 an abstract; none proves the forecast. Open weights alone do not eliminate resource dependencies [power-critics-A001, indexed material analysis].\\n\\nMethods: disruptors/v0.1; initial/round 1; supplied common packet v0.2 and identity texts only; assumed costly local inference, with pricing and staffing gaps; no tools or peer outputs; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 306077,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

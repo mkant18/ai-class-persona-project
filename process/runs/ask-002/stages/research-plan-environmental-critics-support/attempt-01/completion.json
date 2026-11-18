@@ -1,0 +1,23 @@
+{
+  "text": "{\"queries\":[\"2026 US Cravath law firms expensive AI reasoning inference costs associate leverage billing and junior lawyer staffing\",\"2026 US law firm generative AI procurement lifecycle electricity water accounting per legal research task versus basic proofreading\",\"2026 US law firms AI inference cost per matter associate hours billed and data center electricity use by workload\"]}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 83688,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

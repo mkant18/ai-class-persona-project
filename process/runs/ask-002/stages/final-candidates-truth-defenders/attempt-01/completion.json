@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: Under the stipulated, lasting split between cheap style tools and expensive deep inference, Cravath-style partner returns from associate work may become more selective, not disappear. A strong firm need not retain a junior-heavy pyramid [S42, S58]. This is an inference, not a measured forecast.\\n\\nMechanism: Style tools leave substantive work with lawyers. On each matter, firms would compare the full cost of inference, verification and confidentiality safeguards with supervised associate work. Where AI replaces billed junior hours, clients may receive some savings: the supplied account of ABA Opinion 512 says efficiencies should benefit consenting clients through reduced fees [R09, Fees]. Preserve documented, contestable review of consequential legal claims; provenance alone does not establish accuracy [truth-defenders-A002, Summary/Harms].\\n\\nStrongest objection: Expensive inference may leave associates cheaper and indispensable for judgment, verification and training; hourly billing may survive [R18, abstract; S47]. I concede this could preserve substantial junior work, though billing’s survival does not prove unchanged staffing ratios. Alternatively, a counsel expects more work to be done in-house before engaging outside firms [R23, quoted passage]. That expectation is not a market-wide outcome.\\n\\nEvidence limits: The lasting price split, comparative matter costs, verified quality, client payments and future associate-to-partner ratios are not in source. Current reporting says firm AI leaders generally do not anticipate massive rate hikes [R31, What You Need to Know]. Audited matter comparisons showing sustained junior work, skills and margins would favor preservation; verified substitution without offsetting demand would favor contraction. Neither signal is established here.\\n\\nMethods: truth-defenders/v0.1; candidate/round 3; supplied common packet v0.2; saw the question, identity texts and released rounds 1–2, not same-round peers; assumed the price split with firm outcomes unknown; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 538156,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}

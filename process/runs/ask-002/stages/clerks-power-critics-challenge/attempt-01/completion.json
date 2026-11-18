@@ -1,0 +1,23 @@
+{
+  "text": "{\"body\":\"Position: The strongest rival to a collapsing Cravath leverage model is adaptation: expensive deep AI may favor firms able to pool its costs, supervise its use and sell trusted judgment. The packet does not establish that this will happen.\\n\\nMechanism: If deep inference is scarce, large firms could spread fixed costs across matters while associates verify outputs and handle work AI cannot replace. Firms are building systems around their own expertise [R16], and Latham is revising associate training [R21]. An article argues hourly billing can survive AI [R18]; that is an argument, not an observed outcome. As a designed power-critics concern, pooled compute may also deepen dependence on vendors and limit clients’ practical ability to exit or contest decisions; application to this market is inference [power-critics-A001, indexed Main; power-critics-A002, competition-risk sections].\\n\\nStrongest objection: Clients may refuse to fund saved hours: the reported ABA guidance says AI efficiencies should benefit clients through reduced fees [R09, Fees]. If deep work needs fewer juniors, cost-sharing need not preserve associate leverage. Yet a vendor’s reported 2026 figures show rising billable time, not its disappearance [R39]; neither that association nor strong 2025 Am Law 100 revenue growth [R27] tests the stipulated expensive-compute future.\\n\\nEvidence limits: No source supplies firm-level compute costs, associate-to-partner ratios under this bifurcation, or causal estimates of client demand: not in source. The packet consists of excerpts, snippets and abstracts; [R39] is a vendor release.\\n\\nMethods: power-critics/v0.1; initial clerk-note/round 1; supplied v0.2 packet and identity texts only; saw the question, not another clerk’s note; treated the compute split as hypothetical and noted missing cost data; no tools; isolation unverified.\"}",
+  "gateway": {
+    "provider": "openai",
+    "model": "gpt-6-sol",
+    "auth": "chatgpt",
+    "endpoint": "https://chatgpt.com/backend-api/",
+    "catalogSha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+    "tools": 0,
+    "instructionSources": 0,
+    "mcpServers": 0,
+    "environments": 0,
+    "freshThread": true,
+    "modelCatalogCount": 1,
+    "toolSurfaceEvidence": "catalog-and-source",
+    "completionStatus": "completed",
+    "transportBytes": 301398,
+    "transportLimitBytes": 16000000,
+    "itemTypes": [
+      "agentMessage"
+    ]
+  }
+}
