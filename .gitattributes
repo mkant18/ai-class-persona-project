@@ -16,3 +16,4 @@ process/setup-2026-10-15-secure-runtime/sol/native-text-catalog.json text eol=lf
 process/setup-2026-11-17-agent-infrastructure-build/** -text whitespace=cr-at-eol
 process/setup-2026-11-17-agent-infrastructure-plan/** -text whitespace=cr-at-eol
 process/runs/** -text
+process/setup-2026-11-17-run-library-design/** -text whitespace=cr-at-eol
