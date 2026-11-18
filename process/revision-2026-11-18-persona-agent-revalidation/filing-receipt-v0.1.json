@@ -1,0 +1,89 @@
+{
+  "record_id": "revision-2026-11-18-persona-agent-revalidation",
+  "date": "2026-11-18",
+  "timezone": "America/New_York",
+  "record": {
+    "path": "process/revision-2026-11-18-persona-agent-revalidation.md",
+    "sha256": "4c0e6e8ebb2bc4d7dffe625d67d6868b3ddcb3b194492d49a44d9c236ed09d7c"
+  },
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41c550ccf4a781358b4fd3caa799b262",
+    "record_exact": true,
+    "manifest_exact": true,
+    "downloaded_parts": 3,
+    "all_part_bytes_match": true,
+    "evidence": "notion-readback-v0.1.json"
+  },
+  "repository": {
+    "status": "published",
+    "branch": "codex/persona-agent-loops",
+    "content_commit": "2886daee1b8c502ededed5424a265d24ef266bf8",
+    "verified_files": 75,
+    "raw_byte_mismatches": 0,
+    "force_push": false
+  },
+  "gitbook_main_sync": {
+    "status": "pending",
+    "reason": "User requested feature branch only; configured main Git Sync needs later reviewed integration. Main and other worktrees untouched."
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "reason": "Process records redirect to inaccessible GitBook administration; method page inaccessible. No rendered sync claim."
+  },
+  "archive": {
+    "original_sha256": "c53352470c51b9d9b4344f3e89a554255ff94a526fd0e3f45cae3b8207a0f21f",
+    "original_bytes": 82298222,
+    "payload_sha256": "0bb63d1262a8d234f72afd2d13d0973d283adc5afa8a692a576904a6d9c48d87",
+    "payload_bytes": 42967380,
+    "method": "concatenate fixed-order payload pieces, LZMA decompress, verify original ZIP and every member",
+    "parts": [
+      {
+        "file": "delivery-part-001.zip",
+        "member": "payload.part-001",
+        "bytes": 15733667,
+        "sha256": "f3e66608eb3f039444d8a3c4531b140fc4f7ddf592e8bd0ca37d33c1a55683c4"
+      },
+      {
+        "file": "delivery-part-002.zip",
+        "member": "payload.part-002",
+        "bytes": 15733667,
+        "sha256": "68578ab45c8cc707963b4d2eb79b36c58860e13c2025210c17aecb544d2a61c4"
+      },
+      {
+        "file": "delivery-part-003.zip",
+        "member": "payload.part-003",
+        "bytes": 11515127,
+        "sha256": "1a4375827c82ae07beb19dde2e8a40e1c57036bc902d6a70fbb7b14c0ab504d1"
+      }
+    ]
+  },
+  "verification": {
+    "tests": 251,
+    "docker_skips": 4,
+    "scenarios": {
+      "majority": 90,
+      "abstention": 90,
+      "deadlock": 81
+    },
+    "recovery_replay": "pass; zero redispatch",
+    "protected_tracked_paths_unchanged": 1642,
+    "provider_inference_calls": 0,
+    "credential_changes": false,
+    "substantive_discussions": 0,
+    "secure_admission": "blocked",
+    "production_routes": "blocked"
+  },
+  "post_freeze_metadata": {
+    "note": "Exact command outputs and Markdown hard breaks triggered staged whitespace diagnostics. Scoped .gitattributes preserves frozen output bytes and the relocated historical regression fixture; no runtime source changed.",
+    "files": [
+      ".gitattributes",
+      "publication-docs-v0.1.json",
+      "notion-readback-v0.1.json",
+      "publication-readback-v0.1.json"
+    ],
+    "packaging": "Original ZIP preserved byte-for-byte through three lossless delivery parts; restore command verified all 4271 members. Node FormData unavailable before any network request; native HTTPS multipart then succeeded once per part."
+  },
+  "remaining": "Separate gateway/OS/tool/credential/egress and exact provider/account/privacy qualification under separate authorization; reviewed main integration for GitBook."
+}

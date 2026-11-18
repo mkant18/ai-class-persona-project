@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "page_url": "https://app.notion.com/p/41c550ccf4a781358b4fd3caa799b262?pvs=204",
+  "record_still_exact": true,
+  "files": {
+    "filing-receipt-v0.1.json": true,
+    "publication-readback-v0.1.json": true,
+    "notion-readback-v0.1.json": true,
+    "publication-docs-v0.1.json": true,
+    ".gitattributes": true
+  },
+  "crlf_metadata_byte_proof": {
+    "base64": "eyJuYW1lIjogInJlcG9zaXRvcnlfZG9jcyIsICJzdGF0dXMiOiAicGFzcyIsICJkZXRhaWwiOiAiY2Fub25pY2FsIGNvb3JkaW5hdG9yIGVudHJ5IHBhdGhzIHByZXNlbnQiLCAicmVxdWlyZWQiOiB0cnVlfQ0K",
+    "sha256": "1048c7ffbfc32672793b975cb323161d942a83de145fc8e21287ae2482fe0a9f"
+  },
+  "scope": "Exact receipt text read back. publication-docs JSON code-block EOLs normalize in Notion; additional base64 plus hash preserves its exact original bytes."
+}
