@@ -1,0 +1,50 @@
+{
+  "schema_version": "design-filing-receipt-v1",
+  "record_path": "process/setup-2026-11-17-run-library-design.md",
+  "record_sha256": "2e731e42e4819672be3831d3769c84a2f04e075e0234b546e7686eb554f000c8",
+  "checked_at_utc": "2026-11-18T01:06:01.887765+00:00",
+  "checked_by": "Codex coordinator; no human run-filing confirmation inferred",
+  "notion": {
+    "status": "verified exact task attachment and content read-back",
+    "url": "https://app.notion.com/p/41c550ccf4a781079721c7fd23ea82a9",
+    "attachment_bytes": 839247,
+    "attachment_sha256": "98d6a0e3f7f03dcef5284dbedc64103b1dc8154773b93a16c6eb31de261bdb82",
+    "attachment_members": 30,
+    "all_design_sections_read_back": true,
+    "note": "Rendered Notion Markdown is a reading derivative. Exact original file bytes are in the downloaded and hashed ZIP."
+  },
+  "repository": {
+    "status": "published; all manifest file bytes, manifest and ZIP verified on fetched origin/main",
+    "commit": "e96639b1caa123976abb4e0d4a9d224882d3039d",
+    "branch": "origin/main",
+    "initial_commit": "be650eb",
+    "correction": "Initial publication normalized nine new evidence files. Added scoped -text attribute and recommitted their original bytes; no force push or old run edit."
+  },
+  "live_gitbook": {
+    "status": "pending; unavailable",
+    "attempted_urls": [
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/methods/chamber-run-library-design-v0.1",
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-11-17-run-library-design"
+    ],
+    "result": "Reader URLs inaccessible; initial process index redirected to administration. No rendered content/navigation verification."
+  },
+  "late_change": {
+    "path": ".gitattributes",
+    "exact_added_line": "process/setup-2026-11-17-run-library-design/** -text whitespace=cr-at-eol",
+    "current_file_sha256": "856f9cb1e29ce1b9c05ffdb9d774065193e2cf126f2be448615aa78fc34778fa",
+    "reason": "Preserve exact new design evidence bytes in the same form as verified Notion task ZIP; no prior attribute changed."
+  },
+  "verification_limits": [
+    "HTML browser control stopped at URL confidence guard; no bypass",
+    "Three current PNG wireframes inspected; responsive/keyboard/print behavior remains unverified",
+    "Run ask-002 archive-time filing flags remain untouched/pending",
+    "No viewer/storage/runtime system implemented; approval remains required"
+  ],
+  "filing_attempt_notes": [
+    "Notion attachment upload used stdlib Node https after FormData was unavailable; first failed attempt issued no HTTP request.",
+    "Notion replace_content required new_str; validation error issued no write; retried with required argument.",
+    "Notion Markdown parser treated <stable-record-id> as literal text; exact source preserved in ZIP.",
+    "Notion image placeholders replaced with uploaded current PNGs; exact source PNGs also in ZIP."
+  ],
+  "next_action": "Michael reviews design/decisions; retry live GitBook rendering independently. No system implementation before approval."
+}

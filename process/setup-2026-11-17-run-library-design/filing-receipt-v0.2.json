@@ -1,0 +1,59 @@
+{
+  "schema_version": "design-filing-receipt-v1",
+  "version": "0.2",
+  "record_path": "process/setup-2026-11-17-run-library-design.md",
+  "record_sha256": "2e731e42e4819672be3831d3769c84a2f04e075e0234b546e7686eb554f000c8",
+  "checked_on": "2026-11-18",
+  "timezone": "America/New_York",
+  "checked_at_utc": "2026-11-18T16:20:19Z",
+  "checked_by": "Codex coordinator; no human run-filing confirmation inferred",
+  "supersedes": "filing-receipt-v0.1.json for fresh destination checks only; frozen design, artifacts and earlier receipt preserved",
+  "authorization": "User requested: Please continue the work you were doing. Continued pending filing from task-state; no approval of runtime/system implementation inferred.",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41c550ccf4a781079721c7fd23ea82a9",
+    "reading_derivative_sections_verified": 13,
+    "attachment_download": {
+      "status": 200,
+      "bytes": 839247,
+      "sha256": "98d6a0e3f7f03dcef5284dbedc64103b1dc8154773b93a16c6eb31de261bdb82"
+    },
+    "exact_content_scope": "All exact original file bytes retained in verified ZIP; native Notion Markdown is a reading derivative."
+  },
+  "repository": {
+    "status": "published",
+    "branch": "origin/main",
+    "frozen_source_commit": "e96639b1caa123976abb4e0d4a9d224882d3039d",
+    "verified_manifest_files": 29,
+    "zip_members": 30,
+    "manifest_blob": "44c02d2883bab12917238f560cd4a2d16f1c4f39",
+    "all_manifest_working_and_origin_blobs_match": true,
+    "receipt_publication": "This receipt and final handoff are published as a main descendant; current remote main identifies publication without recursive hashing."
+  },
+  "gitbook_checks": [
+    {
+      "commit": "e96639b1caa123976abb4e0d4a9d224882d3039d",
+      "context": "GitBook (./process)",
+      "status": "success",
+      "url": "https://app.gitbook.com/s/spYe5MomsY19s8rgebdP/~/diff/~/revisions/8xk8Lv8pcyKjNL02ZJoj/"
+    }
+  ],
+  "live_gitbook": {
+    "status": "unavailable",
+    "attempted_urls": [
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/methods/chamber-run-library-design-v0.1",
+      "https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-11-17-run-library-design"
+    ],
+    "result": "Affected reader pages inaccessible again on continuation; successful repository/Git Sync checks do not prove rendered content/navigation."
+  },
+  "verification_limits": [
+    "No system implementation before Michael approves the design; steps 1-6 remain proposals, hosting is separate.",
+    "Prior HTML browser control stopped at URL-confidence policy; restriction preserved, no bypass.",
+    "No new runtime tests were needed for receipt-only changes; no current runtime/provider/OS qualification claim.",
+    "ask-002, historical artifacts, adopted personas and frozen design bytes unchanged; no discussion/model call or credential change."
+  ],
+  "next_action": "Michael reviews design and explicitly adopts or revises decisions before implementation. Retry live GitBook rendering independently.",
+  "publication_attempt_notes": [
+    "Final native git freshness fetch encountered one DNS resolution failure ('Could not resolve host: github.com'). Connector confirmed unchanged main; immediate native retry succeeded. No credentials or network settings changed."
+  ]
+}
