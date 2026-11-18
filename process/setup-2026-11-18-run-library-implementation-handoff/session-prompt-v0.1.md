@@ -1,0 +1,29 @@
+Work in M:/Coding_Projects/ai_ap_outcomes.
+
+Review docs/chamber-run-library-design-v0.1.md against the current repository, then implement steps 1–6 using Luna engineering sub-agents. This prompt authorizes the scoped implementation, verification, required filing and normal project publication. Continue through delivery; do not stop at another plan or ask again whether to begin authorized work. Hosting remains separate.
+
+Read AGENTS.md, C:/Users/micha/.codex/harness-tools.md, task-state.md, docs/coordinator-guide.md, docs/gitbook-metadata.md and docs/notion-process.md. Check cwd, branch, HEAD, remote freshness and unsaved work. Reconcile incoming main safely. Preserve concurrent edits, other worktrees and credentials. Development stays in this existing M: project; no reset, stashing others' work or force-push.
+
+Read the complete design, process/setup-2026-11-17-run-library-design.md, its request, inspection, verification, visual review, artifact manifest and latest filing receipt. Inspect mockup-v0.2/ and preserve earlier mockups. Inspect actual process/runs/ask-002/ evidence; inherited reports and wireframes are not current runtime proof.
+
+Review assumptions, reuse opportunities, data-loss/privacy risks, browser capability restrictions and acceptance gaps. Inspect chamber_ask.py, chamber_research.py, archive_run.py, runtime_retention.py, filing_status.py, claim_disposition.py, broker/export contracts and relevant tests. Save a short implementation contract with ownership, data flow, invariants, existing bounded repair policy and observable gates. Resolve routine choices yourself; ask only about material scope changes while continuing independent authorized work.
+
+Implement dependency-ordered slices, reusing existing modules and Python stdlib:
+1. Validated read-only inventory/model for ask-002; missing, duplicate or conflicting data fails visibly.
+2. New corrected Markdown reading edition; preserve the original report and explain its missing-filings limitation.
+3. Static offline reading edition: run list, overview, all nine whole ballots beside whole briefs, selected-author-first order, persistent dissent shortcut, timeline, research, stage/prompt provenance and filing status. List ordinary process records separately. No truncated text or invented completeness.
+4. Versioned tar.xz storage/inventory and safe remote round-trip verification for future archives. Preserve canonical ask-002, historical rounds, frozen records and adopted cards byte-for-byte; no bulk migration or deletion.
+5. Template-complete filing records and independent append-only receipts with compatibility handling. Unknown writes, stale hashes and missing required human confirmation stay pending. No substring heuristic may attest verification.
+6. Exercise the real archive→remote verification→quarantine entry point on already-finished authorized data in a disposable working copy or clearly labelled finished-run fixture. Verify restoration and repeat invocation; never start a discussion or purge real evidence to satisfy this gate.
+
+Use the recommended initial choices: offline HTML plus canonical GitBook Markdown, future private-git tar.xz bundles, complete paired reading, corrected derived reports and independent receipts. Keep live status monitoring separate. Michael remains sole author. Preserve human claim disposition, run-filing confirmation and archived pending flags. No hosted deployment, sharing changes, paid project-provider inference, new discussion, persona adoption, manuscript conclusions, credential changes or secure/production enablement.
+
+Use actual gpt-6-luna engineering children with fork_turns="none", exact briefs saved before dispatch, disjoint file ownership and centralized integration. Luna previously worked despite omission from the advertised model list: check actual availability. If rejected, retain the error and request an alternate model while continuing independent coordinator work; never silently substitute. Tell builders they share a workspace, must preserve others' edits, and are not isolated research personas. Require Methods/filing handoffs. Batch against available concurrency and include independent integrated verification; do not invent agent-session caps or zero-repair approval interruptions.
+
+Verify real entry points and the actual ask-002 reader. Recheck source hashes/counts, full texts and broker-derived links instead of hardcoding inherited counts. Exercise justice→dissent→R09/S65→back→exact prompt offline. Inspect keyboard access, 320px layout, 200% zoom, light/dark and print. Respect the recorded browser URL-confidence refusal: use an authorized surface that establishes the current URL, never bypass a refusal or substitute PNG wireframes for browser acceptance. Keep blocked checks explicit while finishing independent gates.
+
+Test mutation races, missing/partial blobs, secrets, traversal, symlink/junction escapes, failed push, quarantine containment, ambiguous filing and missing human confirmation using disposable fault fixtures. Run current tier-0 checks appropriate to changes. Offline/mock passes never qualify providers or isolation.
+
+Maintain one task-state.md and exact versioned briefs, outputs, diffs, commands and evidence. Finish each slice through integration and verification. File matching stable-ID records in Notion and process/; verify Notion content/attachments and fetched remote bytes. Publish through the existing Git Sync route without force. Track repository publication, Notion read-back and rendered GitBook separately; unavailable rendering stays pending.
+
+Finish with the usable viewer opened through an authorized entry point, explicit native launch command/link, verified results, destination receipts and exact remaining gates. Local paths/loopback are not phone delivery. If one boundary blocks a gate, complete independently testable work and report the precise gap without claiming full acceptance.

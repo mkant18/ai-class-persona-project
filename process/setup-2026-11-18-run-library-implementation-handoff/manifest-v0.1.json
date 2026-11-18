@@ -1,0 +1,28 @@
+{
+  "record_id": "setup-2026-11-18-run-library-implementation-handoff",
+  "base_commit": "31b3262a902f5eb0e0ea64612e85587aa0f26681",
+  "serialization": "UTF-8 LF",
+  "files": [
+    {
+      "path": "process/setup-2026-11-18-run-library-implementation-handoff.md",
+      "sha256": "1576e1690067e07e195ef4fb0585033220d36251558be28a02d79e3f0de57b23",
+      "bytes": 2917
+    },
+    {
+      "path": "process/setup-2026-11-18-run-library-implementation-handoff/session-prompt-v0.1.md",
+      "sha256": "de3823e2e1682cb23bd8e3bc2865e399ebbab96e2173688a58cac7a08a45b557",
+      "bytes": 5941
+    },
+    {
+      "path": "task-state.md",
+      "sha256": "adcbfeabae97443d8abaa4442584a95e41f7780949cd206f1b5d235b8ceee133",
+      "bytes": 3099
+    },
+    {
+      "path": "process/SUMMARY.md",
+      "sha256": "de6ae08415c4c01a6bfd48289eb33ffac96f5875d96a70ef462f363d8dff04aa",
+      "bytes": 11512
+    }
+  ],
+  "excluded": "Manifest and subsequent destination receipt are separate to avoid recursive hashing."
+}

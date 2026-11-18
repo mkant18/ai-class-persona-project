@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Run-library implementation session prompt with Luna](setup-2026-11-18-run-library-implementation-handoff.md)
+
 * [Record 2026-11-17 evaluation implementation batch](revision-2026-11-17-evaluation-implementations.md)
   * [GitBook filing receipt](revision-2026-11-17-evaluation-implementations-receipt.json)
 
