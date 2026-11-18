@@ -1,0 +1,3 @@
+command=python -m scripts.chamber_launch agent-recover --output .chamber-runtime/revalidation-luna-20261118-02/launch
+exit=0
+expected=0

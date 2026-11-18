@@ -1,0 +1,3 @@
+command=python -m scripts.chamber_launch agent-synthetic --output .chamber-runtime/revalidation-luna-20261118-02/launch --fault before-tally
+exit=1
+expected=1

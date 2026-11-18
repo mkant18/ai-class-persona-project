@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "record_exact": true,
+  "manifest_exact": true,
+  "files": [
+    {
+      "file": "delivery-part-001.zip",
+      "bytes": 15733667,
+      "sha256": "f3e66608eb3f039444d8a3c4531b140fc4f7ddf592e8bd0ca37d33c1a55683c4",
+      "match": true
+    },
+    {
+      "file": "delivery-part-002.zip",
+      "bytes": 15733667,
+      "sha256": "68578ab45c8cc707963b4d2eb79b36c58860e13c2025210c17aecb544d2a61c4",
+      "match": true
+    },
+    {
+      "file": "delivery-part-003.zip",
+      "bytes": 11515127,
+      "sha256": "1a4375827c82ae07beb19dde2e8a40e1c57036bc902d6a70fbb7b14c0ab504d1",
+      "match": true
+    }
+  ],
+  "original_zip_sha256": "c53352470c51b9d9b4344f3e89a554255ff94a526fd0e3f45cae3b8207a0f21f",
+  "page_url": "https://app.notion.com/p/41c550ccf4a781358b4fd3caa799b262?pvs=204",
+  "scope": "Frozen record and manifest exact text; all three Notion-downloaded delivery parts byte-identical. Local delivery restoration verifies original ZIP and every source member."
+}

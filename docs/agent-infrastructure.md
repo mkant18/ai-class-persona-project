@@ -25,6 +25,15 @@ python -m scripts.chamber_launch agent-synthetic --output .chamber-runtime/agent
 python -m scripts.chamber_launch agent-recover --output .chamber-runtime/agents-001
 ```
 
+The user-facing `scripts.chamber_ask` entry selects the same runtime with
+`--agent-synthetic --output <fresh directory>` or `--agent-recover --output <existing directory>`.
+Its `--self-test` also runs the registry-driven chamber. The former question/live
+path bypassed the supervisor and now refuses before authentication, source reads,
+research, viewer launch or provider construction. Retired `Case`/viewer helpers
+were moved into `tests/legacy_chamber_ask.py`; the active operator exposes no direct
+gateway runner. Test injection and software labels are not admission boundaries.
+Historical cases and archived full-brief policies remain unchanged.
+
 The first command runs nine initial submissions, eighteen independent clerk
 assignments, nine memoranda, nine candidates, three simultaneous argument rounds,
 nine sealed ballots, tally, winning brief and eight separate briefs: 90 declared

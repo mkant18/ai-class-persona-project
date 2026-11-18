@@ -1,0 +1,11 @@
+Work in M:\Coding_Projects\ai_ap_outcomes\.worktrees\persona-agent-loops on branch codex/persona-agent-loops.
+
+Read AGENTS.md, the required global harness guide, and process/setup-2026-11-17-persona-agent-worktree/session-prompt-v0.1.md. Execute that handoff through implementation and verification.
+
+Goal: make all nine adopted personas reusable custom agents with explicit workflows and bounded agent loops, then route the complete chamber system through those agents using the real operator entry point.
+
+Reuse the existing compiler, supervisor, provider adapters and broker. Every stage and invocation starts fresh; continuity passes only through explicit authorized handoffs. Preserve adopted cards, historical cases, Michael's sole authorship and secure refusal.
+
+Consider JEV or CDM components where measured benefits justify them; discover their actual interfaces and meaning before choosing them. Use Luna engineering scouts/builders for useful independent work. Verify the complete deterministic chamber workflow, recovery, routing, budgets, release barriers and denied leakage paths.
+
+No paid inference, credential changes, substantive discussion or enabling unqualified secure/production routes. Follow required dual filing.

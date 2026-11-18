@@ -78,11 +78,13 @@ Exit code `0` means the selected tier passed. JSON lists each check and suggeste
 | 1 | Container boundary | `python -m scripts.chamber_launch build` then `verify-isolation` |
 | 2 | Selected route auth/path inspection (explicit repeatable `--provider`; no generation) | `project_doctor --tier 2 --provider codex` |
 | 3 | Complete registry-driven deterministic chamber (operator command, not a `--tier` value) | `python -m scripts.chamber_launch agent-synthetic --output .chamber-runtime/agents-001` (offline; no model calls) |
-| 4 | Nine-justice case (operator command, not a `--tier` value) | `python process/chamber01/run_case.py` (creates next `run-NNN`; **NON-SECURE**) |
+| 4 | Historical nine-justice case interface, separately authorized and **NON-SECURE** | `process/chamber01/run_case.py` is preserved history; it is not the current custom-agent operator or live qualification |
 
 Deep operator commands, recovery, and receipts: [chamber-operator.md](chamber-operator.md). Secure case admission remains **blocked** until existing evidence gates pass; `secure-start` exits nonzero by design.
 
-## chamber01 new run (tier 4)
+## Historical chamber01 driver (tier 4)
+
+These commands document the preserved historical interface. They bypass the current custom-agent supervisor; use the registry-driven operator below for infrastructure verification. A new case requires separate authorization and provider/gateway qualification.
 
 ```bash
 python process/chamber01/run_case.py --provider codex
@@ -91,13 +93,15 @@ python process/chamber01/run_case.py --provider pi --model gpt-6-sol --run-dir r
 
 Historical completed simulation: [process/chamber01.md](../process/chamber01.md). Do not reuse completed run directories; each attempt gets a fresh folder.
 
-## Ask any question (tier 4, live viewer)
+## Registry-driven chamber operator (offline)
 
 ```bash
-python -m scripts.chamber_ask "Your complex question" [--sources packet1.md packet2.md] [--provider codex|pi]
+python -m scripts.chamber_ask --agent-synthetic --output .chamber-runtime/agents-001
+python -m scripts.chamber_ask --agent-recover --output .chamber-runtime/agents-001
+python -m scripts.chamber_ask --self-test
 ```
 
-Runs the nine-justice chamber (about 100 model calls, up to 45 minutes) through the Codex/Pi OAuth gateway and opens a local page (`http://127.0.0.1:8765/`) showing the phase rail and per-justice progress. **NON-SECURE** simulation: it asks you to type `yes` (or pass `--yes-non-secure`), gets evidence from brokered research (each clerk proposes queries; the coordinator runs them through `scripts/chamber_research.py` on live news, scholarly, government and think-tank sources and gives everyone the same raw, unverified excerpts; `--research-methods a,b` selects methods, `--sources` adds your own files; new methods are plugins, see `scripts/research_methods/README.md`), writes `.chamber-runtime/ask-NNN/` and still needs a `process/` record. The page shows metadata only; read submission text from the run directory. `--provider openrouter --model <exact id> --upstream <provider>` uses an OpenRouter key from the `OPENROUTER_API_KEY` environment variable (never an argument) through the candidate adapter: pay-per-token, pinned route with no fallback, ZDR requested but unverified; spend is shown on the page. `python -m scripts.chamber_ask --self-test` runs it with a fake gateway.
+These commands use the same nine adopted definitions, frozen compiler, durable supervisor and broker as `chamber_launch agent-synthetic` / `agent-recover`. The complete deterministic fixture exercises independent preparation, three argument rounds, sealed ballots, tally and winning/separate briefs without inference. New runs accept a complete fake-only `--routes` map and optional `--scenario abstention|deadlock` or `--fault before-tally`; recovery uses its frozen manifest. Question, source, provider, research and viewer flags cannot be mixed into this route. Former question-driven live execution refuses before any authentication, source read, research, viewer or provider side effect. Retired `Case`/viewer helpers are test fixtures under `tests/legacy_chamber_ask.py`; the active operator exposes no direct gateway runner. Historical runs and `process/chamber01/run_case.py` remain preserved. Live provider and gateway qualification, plus separate case authorization, remain required. No secure or production admission follows from these tests.
 
 ## Cursor coordinator
 

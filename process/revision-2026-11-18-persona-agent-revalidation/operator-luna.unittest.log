@@ -1,0 +1,30 @@
+test_all_nine_personas_resolve_exact_adopted_card_and_workflow (tests.test_persona_agents.PersonaAgentRegistryTests.test_all_nine_personas_resolve_exact_adopted_card_and_workflow) ... ok
+test_card_tampering_and_invalid_loop_policy_fail_closed (tests.test_persona_agents.PersonaAgentRegistryTests.test_card_tampering_and_invalid_loop_policy_fail_closed) ... ok
+test_forum_preflight_accepts_every_initial_and_clerk_stage (tests.test_persona_agents.PersonaAgentRegistryTests.test_forum_preflight_accepts_every_initial_and_clerk_stage) ... ok
+test_lf_and_crlf_card_exports_resolve_to_identical_git_serialization (tests.test_persona_agents.PersonaAgentRegistryTests.test_lf_and_crlf_card_exports_resolve_to_identical_git_serialization) ... ok
+test_unknown_persona_stage_actor_and_version_fail_closed (tests.test_persona_agents.PersonaAgentRegistryTests.test_unknown_persona_stage_actor_and_version_fail_closed) ... ok
+test_budget_is_durable_and_cannot_be_raised_on_recovery (tests.test_chamber_agents.ChamberAgentFailureTests.test_budget_is_durable_and_cannot_be_raised_on_recovery) ... ok
+test_forged_authorized_view_and_actor_spoof_refused_before_adapter (tests.test_chamber_agents.ChamberAgentFailureTests.test_forged_authorized_view_and_actor_spoof_refused_before_adapter) ... ok
+test_live_routes_and_unknown_agent_stage_rejected_before_execution (tests.test_chamber_agents.ChamberAgentFailureTests.test_live_routes_and_unknown_agent_stage_rejected_before_execution) ... ok
+test_prepared_and_broker_applied_interruptions_resume_without_duplicate_effect (tests.test_chamber_agents.ChamberAgentFailureTests.test_prepared_and_broker_applied_interruptions_resume_without_duplicate_effect) ... ok
+test_retired_cli_cannot_bypass_registry_or_start_a_provider (tests.test_chamber_agents.ChamberAgentFailureTests.test_retired_cli_cannot_bypass_registry_or_start_a_provider) ... ok
+test_unknown_outcome_never_retries_after_operator_restart (tests.test_chamber_agents.ChamberAgentFailureTests.test_unknown_outcome_never_retries_after_operator_restart) ... ok
+setUpClass (tests.test_chamber_agents.ChamberAgentJourneyTests) ... ERROR
+
+======================================================================
+ERROR: setUpClass (tests.test_chamber_agents.ChamberAgentJourneyTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\.worktrees\persona-agent-loops\tests\test_chamber_agents.py", line 33, in setUpClass
+    cls.result = run_chamber_agents(cls.path, resume=True)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\.worktrees\persona-agent-loops\scripts\chamber_agents.py", line 271, in run_chamber_agents
+    run = ChamberAgents(output, **kwargs)
+  File "M:\Coding_Projects\ai_ap_outcomes\.worktrees\persona-agent-loops\scripts\chamber_agents.py", line 91, in __init__
+    raise ValueError("Recovery source/registry/manifest changed; preserve artifacts")
+ValueError: Recovery source/registry/manifest changed; preserve artifacts
+
+----------------------------------------------------------------------
+Ran 11 tests in 64.796s
+
+FAILED (errors=1)
