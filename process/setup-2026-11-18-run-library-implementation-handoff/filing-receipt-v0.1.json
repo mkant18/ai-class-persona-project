@@ -1,0 +1,45 @@
+{
+  "record_id": "setup-2026-11-18-run-library-implementation-handoff",
+  "checked_at_utc": "2026-11-18T16:36:37Z",
+  "timezone": "America/New_York",
+  "record_path": "process/setup-2026-11-18-run-library-implementation-handoff.md",
+  "record_sha256": "1576e1690067e07e195ef4fb0585033220d36251558be28a02d79e3f0de57b23",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41c550ccf4a781e3b95ed14dcf4aef47",
+    "exact_file_readbacks": 4,
+    "manifest_readback": true
+  },
+  "repository": {
+    "status": "published",
+    "branch": "main",
+    "content_commit": "8b91ca77e8c47df41e4c449a01eba24a52d41a6b",
+    "exact_fetched_manifest_files": 4,
+    "manifest_exact": true,
+    "receipt_publication": "Subsequent main descendant; current remote main identifies final receipt publication without recursive hashing."
+  },
+  "gitbook_checks": [
+    {
+      "context": "GitBook (./process)",
+      "state": "success",
+      "target_url": "https://app.gitbook.com/s/spYe5MomsY19s8rgebdP/~/diff/~/revisions/AQnNaaSP6US3O17ezytI/"
+    }
+  ],
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/setup-2026-11-18-run-library-implementation-handoff",
+    "reason": "Affected record inaccessible; process index redirects to inaccessible administration. No rendered synchronization claim."
+  },
+  "scope": {
+    "prompt_preparation_only": true,
+    "implementation_started": false,
+    "luna_children_spawned": 0,
+    "project_provider_calls": 0,
+    "credential_changes": false,
+    "hosting_authorized": false
+  },
+  "limitations": [
+    "Initial large shell write was rejected before execution with reason 'blocked by policy'; purpose-built file-only patch completed the authorized handoff without approval/configuration changes.",
+    "No runtime test pass claimed: only prompt, process metadata and handoff changed. New session must run its own implementation gates."
+  ]
+}
