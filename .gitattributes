@@ -5,6 +5,7 @@ workflows/chamber-personas-v1.json text eol=lf
 scripts/agent_contract.py text eol=lf
 scripts/agent_supervisor.py text eol=lf
 scripts/chamber_agents.py text eol=lf
+scripts/chamber_ask.py text eol=lf
 scripts/chamber_launch.py text eol=lf
 scripts/chamber_runtime.py text eol=lf
 scripts/persona_agents.py text eol=lf
@@ -27,3 +28,8 @@ scripts/run_receipts.py text eol=lf
 process/run-editions/**/report.md whitespace=-blank-at-eol,cr-at-eol
 process/setup-2026-11-18-run-library-implementation/evidence-model/**/report.md whitespace=-blank-at-eol,cr-at-eol
 process/setup-2026-11-18-run-library-implementation/implementation-diff-v0.1.patch -diff
+# Preserve exact command output and Markdown hard breaks in this frozen record.
+process/revision-2026-11-18-persona-agent-revalidation/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+process/revision-2026-11-18-persona-agent-revalidation.md -text
+tests/legacy_chamber_ask.py text eol=lf whitespace=-blank-at-eof
+tests/test_chamber_ask.py text eol=lf

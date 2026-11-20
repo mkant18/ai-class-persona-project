@@ -44,7 +44,7 @@ Runtime model (three independent axes — host, model backend, isolation; changi
 - `scripts/chamber_gateway.py` — trusted, text-only OAuth model gateway (Codex app-server, Pi SDK). Not an isolation boundary.
 - `scripts/chamber_isolation.py` — packet-only Docker worker transport with launch-bound stdio; no credentials or model calls inside.
 - `scripts/chamber_agents.py` / `chamber_launch.py` — registry-driven deterministic chamber operator (`agent-synthetic` / `agent-recover`); 90 declared agent stages, no inference, no secure admission. The old `synthetic` / `synthetic-branch` CLI routes refuse execution by design.
-- `scripts/chamber_ask.py` — question-driven NON-SECURE live runner (Codex/Pi OAuth gateway, or the OpenRouter candidate adapter via `--provider openrouter` with the key from `OPENROUTER_API_KEY`, still unqualified) generalized from the frozen `process/chamber01/run_case.py`, with brokered coordinator-side research (`chamber_research.py`, keyless public sources, pluggable) and a 127.0.0.1 metadata-only viewer (`chamber_ask_web/`); bypasses `agent_supervisor`, no secure admission. `--self-test` uses a fake gateway.
+- `scripts/chamber_ask.py` — operator alias for the registry/supervisor workflow: `--agent-synthetic --output <fresh directory>` and `--agent-recover --output <existing directory>`. `--self-test` exercises that same runtime. Former live/question execution refuses before authentication, research or provider construction. Retired `Case`/viewer helpers live under `tests/legacy_chamber_ask.py` as regression fixtures, outside the active operator.
 - `scripts/agent_contract.py` / `prepare_agent_stage.py` — pure offline stage-contract compiler producing immutable frozen bundles (exact prompt, canonical dispatch, fingerprints).
 - `scripts/agent_supervisor.py` — durable coordinator-owned supervisor (reservation, dispatch, validation, broker application, accepted handoff; two-attempt format-repair bound).
 - `scripts/persona_agents.py` — strict resolver for the adopted persona registry; every invocation constructs a fresh adapter; personas receive no tools or delegation.
@@ -61,7 +61,7 @@ Runtime model (three independent axes — host, model backend, isolation; changi
 
 ## Build and test commands
 
-Run everything from the repository root. Verified state: the tier-0 suite passes — 302 tests, 4 Docker skips (2026-11-18 run-library implementation).
+Run everything from the repository root. Test count: pending re-verification after 2026-11-19 integration. Current test counts and skipped boundaries belong in the dated verification receipt; rerun tier 0 rather than relying on historical counts.
 
 ```bash
 # Test suite (stdlib unittest; set CHAMBER_SKIP_DOCKER=1 if Docker is off)

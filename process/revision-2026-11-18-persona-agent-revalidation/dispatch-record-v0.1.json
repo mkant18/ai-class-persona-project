@@ -1,0 +1,22 @@
+{
+  "model_requested": "gpt-6-luna",
+  "tool_acceptance": "All three engineering spawns accepted this requested model despite its omission from the advertised list; not an independent service model or billing attestation.",
+  "fork_turns": "none",
+  "engineering_only": true,
+  "isolated_persona_workers": false,
+  "workers": [
+    {"agent": "/root/operator_scout", "brief": "scout-brief-v0.1.txt", "initial_message": "Execute the frozen engineering scout brief at M:/Coding_Projects/ai_ap_outcomes/.worktrees/persona-agent-loops/process/revision-2026-11-18-persona-agent-revalidation/scout-brief-v0.1.txt. Report concrete findings and exact filing handoff. No runtime edits.", "followup_brief": "final-review-brief-v0.1.txt", "followup_message": "Execute read-only final frozen review brief process/revision-2026-11-18-persona-agent-revalidation/final-review-brief-v0.1.txt in same worktree. Runtime stable, final tests running: no source edits or test reruns. Save final-review-output-v0.1.md with exact inspected hashes and concrete blockers only."},
+    {"agent": "/root/operator_verifier", "brief": "verification-brief-v0.1.txt", "initial_message": "Execute frozen engineering verification brief M:/Coding_Projects/ai_ap_outcomes/.worktrees/persona-agent-loops/process/revision-2026-11-18-persona-agent-revalidation/verification-brief-v0.1.txt. Use fresh paths only. Save exact evidence and filing handoff. No runtime edits."},
+    {"agent": "/root/operator_builder", "brief": "builder-brief-v0.1.txt", "initial_message": "Execute frozen builder brief M:/Coding_Projects/ai_ap_outcomes/.worktrees/persona-agent-loops/process/revision-2026-11-18-persona-agent-revalidation/builder-brief-v0.1.txt. Ownership chamber_ask.py/tests/test_chamber_ask.py and builder report only. Preserve all other files. Parent handles docs, full verification and filing."}
+  ],
+  "coordinator_dispositions": [
+    "Reuse the existing nine definitions, bounded supervisor/compiler and broker; do not rebuild completed baseline.",
+    "Reject question/live bypass entirely in current operator; no legacy-live escape hatch. Scout advisory alternative preserved, not adopted.",
+    "Self-test and agent run/recovery modes must be mutually exclusive; parser errors exit 2, runtime faults exit 1.",
+    "Runtime source edits invalidate all-script source hashes; preserve source-mutation refusal evidence, then rerun on stable source rather than weakening recovery binding.",
+    "Remote main advanced from e96639b to 31b3262 with run-library filing receipts and overlapping task-state only. No code/requirement drift; preserve both state histories and publish feature branch without main merge.",
+    "No JEV retained without target-domain measured improvement; CDM remains undefined in checked sources.",
+    "Coordinator alone archives and files; shared-workspace Luna engineers do not qualify isolated persona execution."
+  ],
+  "limits": "Frozen briefs and exact final reports are retained; engineering status messages are summarized by dispositions, not represented as a full verbatim transcript. No drafting persona, provider qualification call, credentials change or substantive case was launched."
+}

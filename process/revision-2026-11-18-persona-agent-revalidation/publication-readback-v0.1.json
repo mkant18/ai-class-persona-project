@@ -1,0 +1,385 @@
+{
+  "status": "verified",
+  "branch": "codex/persona-agent-loops",
+  "commit": "2886daee1b8c502ededed5424a265d24ef266bf8",
+  "remote_ref": "2886daee1b8c502ededed5424a265d24ef266bf8",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "16de8d6cfa37245714f764f1a39246b44f3e987e261dfa186e13555e85140c78",
+      "bytes": 1347
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "997e293558b8acf193f5036fcf9a4e957c04c521142a325ecae9ce3e111fb302",
+      "bytes": 16211
+    },
+    {
+      "path": "docs/agent-infrastructure.md",
+      "sha256": "fb459760399a2dfd4de3a4a7eac1a1685c67e40aa266a43a2ea661e74dca5a45",
+      "bytes": 15077
+    },
+    {
+      "path": "docs/coordinator-guide.md",
+      "sha256": "17248ef82821b894dc6d6898c89eccecaf6db5694e2f7605f2f421bed0a265c4",
+      "bytes": 5454
+    },
+    {
+      "path": "docs/getting-started.md",
+      "sha256": "cc4054d105b1b55005ab88b67076266441df44ff833bcb25bf357e62197c447d",
+      "bytes": 7078
+    },
+    {
+      "path": "process/SUMMARY.md",
+      "sha256": "43e10aa24545ff9f4ad96ebae2c9a68eef889a12906f5c22a99c5dca9c192b84",
+      "bytes": 11512
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation.md",
+      "sha256": "4c0e6e8ebb2bc4d7dffe625d67d6868b3ddcb3b194492d49a44d9c236ed09d7c",
+      "bytes": 8496
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/agents-input-v0.1.md",
+      "sha256": "0e3dfa239efa4b9a4d61e95d3009a111199d3307b3daf020838f4ddfd51ebf8f",
+      "bytes": 16324
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/archive-build-v0.1.log",
+      "sha256": "75afbf9e201fb9fb8ea4dd148b1942c9977a033b1b1bf9015f6f3ce31ba9279c",
+      "bytes": 176
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/archive-task-v0.1.py",
+      "sha256": "bc8cddf2629da1f0b14f61aff60d5ad273d2815c7bf86a7e9ab997b77482baba",
+      "bytes": 2916
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/archive/README.md",
+      "sha256": "7a54b09642623f8a60d42e864a965c673b2437874e02ab592375ca48e69227d1",
+      "bytes": 1463
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/archive/delivery-manifest-v0.1.json",
+      "sha256": "f0d2de37116582869b4454f353ad8c01c2c170eea74ac0b440bb885c523c0d6f",
+      "bytes": 953
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/archive/delivery-part-001.zip",
+      "sha256": "f3e66608eb3f039444d8a3c4531b140fc4f7ddf592e8bd0ca37d33c1a55683c4",
+      "bytes": 15733667
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/archive/delivery-part-002.zip",
+      "sha256": "68578ab45c8cc707963b4d2eb79b36c58860e13c2025210c17aecb544d2a61c4",
+      "bytes": 15733667
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/archive/delivery-part-003.zip",
+      "sha256": "1a4375827c82ae07beb19dde2e8a40e1c57036bc902d6a70fbb7b14c0ab504d1",
+      "bytes": 11515127
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/archive/manifest-v0.1.json",
+      "sha256": "c2d0920558b03a98cffac94858b856612ee54cb9dfc8ba35ccec2b75aa696846",
+      "bytes": 1052216
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/builder-brief-v0.1.txt",
+      "sha256": "349b5e2d3cf6f2fac43738fdfbb3377fda10f418987dcd9f4b56113983fa9f54",
+      "bytes": 2317
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/builder-output-v0.1.md",
+      "sha256": "57e9d83cd0eec1296cd3e3fb63ce5800927ea44f96aaa1e8a174c0faeb4e1038",
+      "bytes": 3030
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/claude-help-v0.1.txt",
+      "sha256": "c32fb74292c66107a6908bd126750c26525159797df0202762ac2f3ad89cfabf",
+      "bytes": 22657
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/cleanup-brief-v0.1.txt",
+      "sha256": "b948cc2bdde3fdc93086669433b26a3fa5251ee59f080bfeddca7d30ef2d296b",
+      "bytes": 1829
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/cleanup-output-v0.1.md",
+      "sha256": "279495dc605cd5576310f1a2ea9769265e7c440c82dc7f861669180577203c58",
+      "bytes": 3096
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/codex-app-server-help-v0.1.txt",
+      "sha256": "feff883f572d61b6f9adee22e4991a9ec5c887a4b107b0897d23475cd870413c",
+      "bytes": 3796
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/compression-v0.1.log",
+      "sha256": "712c2acf9146f49e4d293a2a9370b375bd1c681468cf7ac51f5b9e0cfa25bad4",
+      "bytes": 218
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/delivery-build-v0.1.log",
+      "sha256": "44b291d448c033191ae72e8b376b0edd4776f46534967e5d1f4dee1e8e9521e4",
+      "bytes": 992
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/delivery-roundtrip-v0.1.log",
+      "sha256": "7854b44939c3de93678c3f33660cb1bbaa82b2f72c9c80f278ac5049c66dcda9",
+      "bytes": 264
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/dispatch-record-v0.1.json",
+      "sha256": "77fefbee292786d080e4d1ccead291ce9717de8c9db2e2c18058565bc0fa65fa",
+      "bytes": 3185
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/doctor-before-v0.1.json",
+      "sha256": "aaf47afc6964b3cb1442bf21f05883857a7a42aa5b648a2dcf6134d5acbbd57f",
+      "bytes": 9549
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/doctor-before-v0.1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/doctor-final-v0.1.json",
+      "sha256": "5193899ab308b79cea9d1be936863329d633c6124e0b3eab2e3851cc00352f19",
+      "bytes": 9549
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/doctor-final-v0.1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/doctor-final-v0.2.json",
+      "sha256": "05125f2bb51365c782707fc9a7b69f651fed764310ab81e32cc66480348dc717",
+      "bytes": 9550
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/doctor-final-v0.2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/final-review-brief-v0.1.txt",
+      "sha256": "9d2948e5c4e00cd8d6ed3f006df913e26df34f82c32337d90247bb3bcbbd3a06",
+      "bytes": 1046
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/final-review-output-v0.1.md",
+      "sha256": "eeea14c68399be37dd44297d5679a26433e56625411d24c5190e9bbd3d2ddbe3",
+      "bytes": 3701
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/harness-input-v0.1.md",
+      "sha256": "192b965727f9c6c8a9a0d056045a3f8581fafa617fae9f5a8e4a48d41803f69f",
+      "bytes": 1371
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/implementation-contract-v0.1.md",
+      "sha256": "3118c207aa73a394ee8a08286d87bac57a10c6cf6579d02288fcdaed268bd038",
+      "bytes": 2989
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/interface-review-v0.1.md",
+      "sha256": "a4be73f897fe2e93c4c099dc4dd16b36c48908dbd6144ca0fc43978916860bc6",
+      "bytes": 3866
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-fault.result.txt",
+      "sha256": "61578dc51f984755d36f614689c1e8622aa802f604554cd00089311b82979a67",
+      "bytes": 160
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-fault.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-fault.stdout.txt",
+      "sha256": "a7fa659abf6ed354592de4ab02ebc8220b89d74b971908087828cd6efa27223e",
+      "bytes": 128
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-recover.result.txt",
+      "sha256": "e6b426ad2019e508f728811aee0ca20079632b4780d19cbaea57c3b05620b0c3",
+      "bytes": 137
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-recover.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-recover.stdout.txt",
+      "sha256": "74b105bf54826b6b8adaa7253178c63ef4b18489a2c218957722ddd5fe928061",
+      "bytes": 6051
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-replay.result.txt",
+      "sha256": "e6b426ad2019e508f728811aee0ca20079632b4780d19cbaea57c3b05620b0c3",
+      "bytes": 137
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-replay.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/launcher-luna-final-replay.stdout.txt",
+      "sha256": "1f8a4dbf258f31d2aeb0e7919f9f099b637482a84d1f6f7fafd685b5db3c8a62",
+      "bytes": 6051
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/notion-readback-v0.1.json",
+      "sha256": "7a6751586a9f94272b2191999210c8d5f493542d73c3361d7e39555b7c228da9",
+      "bytes": 999
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/operator-final-v0.1.log",
+      "sha256": "54937599bc23dae47942b2c3642778d3300de9b484c7a7c3a095c4d781764ce8",
+      "bytes": 239
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/operator-final-v0.2.log",
+      "sha256": "6974bdb3f1e1177d40c59b4d6bf3162a422d7a9e4397a07f7ec1aec49ef6b95a",
+      "bytes": 243
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/operator-luna-final.unittest.exit.txt",
+      "sha256": "2095d5302e465922147e220c0389f7a923ea0c1509a23097f04b3c220798aef8",
+      "bytes": 8
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/operator-luna-final.unittest.log",
+      "sha256": "34e7d96693be70b8f6c813d16cefeaeac093f6775b69bc41acc331ccabc08fac",
+      "bytes": 3006
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/operator-luna.exit.txt",
+      "sha256": "faafbbd3cf095ad2bb8d04e84ced62fc7635cb3e6763f723a6c81806843d83cb",
+      "bytes": 9
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/operator-luna.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/operator-luna.unittest.exit.txt",
+      "sha256": "5dae72a737750057776cc6551d222d7a5b70e71940b313cd2fc9a1aca1f4a9f4",
+      "bytes": 8
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/operator-luna.unittest.log",
+      "sha256": "71478c106319882d1f344f823f08cbdbb9a4f776d2588c2492a62afc3c673219",
+      "bytes": 3217
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/package-delivery-v0.1.py",
+      "sha256": "2e81ad274bb3f146c121dd6f129c8a697b1a2e0e2ee41467057575fe4a9f80a4",
+      "bytes": 2073
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/pre-cleanup-chamber_ask-v0.1.py",
+      "sha256": "3aa924910849307a0b67a7ce7d44854312e6405b10054a603b438e52a3c55d70",
+      "bytes": 33596
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/pre-cleanup-test_chamber_ask-v0.1.py",
+      "sha256": "0b9b9c87fdda6b5265ba2653cd8d9700cb20f02c2b67652e3ed4221ce7250424",
+      "bytes": 10244
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/prior-task-state-v0.1.md",
+      "sha256": "c7bdc5e2110eefa30cdda06fc25459df823099b0b1727b824e2eb40df1f9edd8",
+      "bytes": 1985
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/publication-docs-v0.1.json",
+      "sha256": "1048c7ffbfc32672793b975cb323161d942a83de145fc8e21287ae2482fe0a9f",
+      "bytes": 120
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/request-v0.1.txt",
+      "sha256": "781b5821b40f9a7afd756d69d4ba14df62b3649a30cf1ba6c119cdab31cddac2",
+      "bytes": 1237
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/restore-archive-v0.1.py",
+      "sha256": "bb0afdb0f573ae81d49f09fcba92d92fec07e0c2bb03b6a4c4494c5d19ba30b3",
+      "bytes": 1480
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/review-disposition-v0.1.md",
+      "sha256": "41b8a5efd059308033432dd5a39f3ea0a097301a78248c0b1351a89c579e286d",
+      "bytes": 2400
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/scout-brief-v0.1.txt",
+      "sha256": "a962348390bf342692559f982472fb96e5541a059677f3ddd1e23310a409c521",
+      "bytes": 1291
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/scout-output-v0.1.md",
+      "sha256": "6c0da5e82fb401f9f562061a16c1488dcd5cd7ce9530d99baca50bc525a9574e",
+      "bytes": 5782
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/verification-brief-v0.1.txt",
+      "sha256": "cf55d6cdd7192b3c238546f3902ba7f8223727258ea438a9291e15b4835ef5ca",
+      "bytes": 1222
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/verification-output-v0.1.md",
+      "sha256": "57c4110a9a2c182abf791e8582ab9ddfb2c8e27809079980cd72c59e929850dd",
+      "bytes": 8075
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/verification-summary-v0.1.json",
+      "sha256": "da70cecb3970d0c5969e1b84d9d782a2715df2c134f7932fd4a562b48ccbb566",
+      "bytes": 28730
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/verify-operator-luna-v0.1.py",
+      "sha256": "1cd1fdee6510a110ef0ad043e8762c27dc21e3edd1331eb93cfaea39545d1461",
+      "bytes": 4285
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/verify-operator-v0.1.py",
+      "sha256": "fa21a096de1ade1d5efa246d97a7f2ec5fd6897fe160807e10f0f1c8dfd1c8b8",
+      "bytes": 3619
+    },
+    {
+      "path": "process/revision-2026-11-18-persona-agent-revalidation/verify-operator-v0.2.py",
+      "sha256": "780d8ae3ac276ef132b1b29e5f674576603460444f5792468591be14bc6fd1ee",
+      "bytes": 3625
+    },
+    {
+      "path": "scripts/chamber_ask.py",
+      "sha256": "dc1992338255bb40d64681c7c121a9ef2dea447b81aa658ccf5efd8140af47b7",
+      "bytes": 5090
+    },
+    {
+      "path": "task-state.md",
+      "sha256": "fd754284cff18feef982be38a13f1dbbbb5ccab606406be40b8bf9788c3f64f1",
+      "bytes": 2994
+    },
+    {
+      "path": "tests/legacy_chamber_ask.py",
+      "sha256": "fff9433b5d4283c0185a8e333fe621f1bb471fdf0cf63418d7b8e4891244eef4",
+      "bytes": 29080
+    },
+    {
+      "path": "tests/test_chamber_ask.py",
+      "sha256": "357e2729214598678da3f613f871cdc801c717399dfb69d74fe3c9235e6c1f97",
+      "bytes": 10859
+    }
+  ],
+  "raw_byte_mismatches": 0,
+  "force_push": false
+}
