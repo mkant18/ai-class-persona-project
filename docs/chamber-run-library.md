@@ -10,7 +10,7 @@ On Windows, run [Open-Run-Library.cmd](../Open-Run-Library.cmd) to build a fresh
 python -m scripts.run_library_web --output .chamber-runtime/run-library/my-edition
 ```
 
-Open the resulting `index.html` locally. Ordinary relative links work without network access or JavaScript; no server, CDN, font service or project-provider call is needed. Full vote explanations and briefs are paired, with selected-author and dissent shortcuts. Research references identify captured excerpts; statement references identify broker events. Neither is human verification. The exact prompts, attempts and broker linkage are available through provenance pages. The live status server remains metadata-only and separate.
+Open the resulting `index.html` locally. Ordinary relative links work without network access or JavaScript; no server, CDN, font service or project-provider call is needed. Full vote explanations and briefs are paired, with selected-author and dissent shortcuts. Research references identify captured excerpts; statement references identify broker events. Neither is human verification. The exact prompts, attempts and broker linkage are available through provenance pages. The former metadata-only live status server was retired with the question runner on 2026-11-19 (P02) and refuses; it is not a substitute reader.
 
 The [corrected ask-002 Markdown edition](../process/run-editions/ask-002/v1/report.md) derives completeness from observed broker events. Historical `result.json` lacks `filings`; the original report's claim about predating a policy is unsupported. Its original report, archive inventory and archive-time pending flags remain unchanged. Rebuilds use fresh directories; a changed source/transform creates a new edition.
 

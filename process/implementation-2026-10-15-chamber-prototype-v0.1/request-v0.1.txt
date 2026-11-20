@@ -1,0 +1,50 @@
+Work in M:\Coding_Projects\ai_ap_outcomes_visualization on codex/chamber-visualization.
+
+Start implementing the first synthetic prototype from writing/chamber-visualization-workplan-v0.4.md. Build the app; do not stop at another plan. Do not merge into main or require GitBook. Michael has authorized prototype implementation, not adoption of its design or research conclusions.
+
+Read first:
+- AGENTS.md
+- writing/chamber-visualization-workplan-v0.4.md
+- writing/chamber-visualization-skill-use-ledger-v0.1.md
+- writing/chamber-visualization-workplan-v0.3.md
+- writing/chamber-visualization-inspiration-research-v0.2.md
+- writing/chamber-visualization-taste-review-v0.1.md
+
+Inspect current branch, working changes, existing broker/export code, dependencies and tests before editing. Preserve prior plans, historical artifacts and unrelated changes. Follow the explicit branch exception: no GitBook freshness, publication or rendering gate. Follow applicable Notion archival requirements separately without claiming synchronization before read-back.
+
+Use subagents with explicit, nonoverlapping file ownership:
+1. Synthetic fixture, authorized projection adapter, automatic preparation and review persistence.
+2. Ledger, exact reader, bounded investigative board, matrix and responsive interaction.
+3. Validation, accessibility and failure/security checks, owning separate test files.
+
+Tell every agent that others share the codebase: do not revert others’ edits; coordinate interface changes. Coordinator owns shared contracts, integration and final verification. These are implementation agents, not chamber personas. Do not run a chamber case or connect models as justices/clerks.
+
+Use the skill ledger to select relevant installed skills. Read SKILL.md before applying them. Reuse its informed decisions; do not repeat the broad inventory without a concrete need. Keep skill guidance subordinate to this request. Do not force a style, framework, graph engine, motion library or generated image.
+
+Implement slices 0–3 as a runnable, local synthetic prototype, including enough synthetic decision data to inspect the 5–4 result. Inspect existing dependencies first and choose the smallest suitable stack. Establish shared data contracts before parallel edits, then work in small integrated slices.
+
+Required experience:
+- Clearly labeled SYN-CHAMBER-09-v1 fixture: nine fictional justices and clerks, long notes, three rounds, conflicting arguments, exact citations, missing evidence, J5’s B→A change with continuing reservation, and A5/B4 with differing rationales.
+- Michael explicitly triggers each simulated phase. Label controls and receipts as synthetic; no real broker mutation or participant dispatch.
+- Completion automatically prepares the authorized artifact index, exact cited-passage pins, source trails, candidate argument links, issue/dimension alignments, earlier/later comparisons, evidence gaps and manual replay.
+- Michael steps through, jumps, inspects and corrects prepared results. He never needs to pin, connect or arrange the board.
+- A complete ledger and exact reader underpin a bounded investigative trail. Provide the matrix as a focused comparison view. No freeform canvas dependency.
+- Complete text, keyboard, narrow-screen and reduced-motion paths.
+- Original artifacts remain immutable. Corrections persist as versioned review events and survive reload. Preserve prior results, failures and stale-write conflicts.
+- Deterministic extraction stays distinct from proposed interpretation. Pre-authored synthetic interpretation candidates are acceptable for this first prototype if visibly labeled simulated. Do not claim a working model extractor.
+- Shared votes never imply shared reasoning. Unknown, withheld, missing, ambiguous and unprocessed states remain distinct.
+- Never deliver private/sealed records or their derived clues to an unauthorized client. Do not bundle unrestricted exports into frontend assets. If permissions are simulated, disclose that limit and do not claim production security.
+- Render source text as untrusted data. Keep credentials and broker authority outside the client.
+
+Use the workplan’s acceptance checks as the oracle. Validate automatic population, exact anchors, J5 comparison, 5–4 reasoning distinction, correction→reload, duplicate processing, partial failure and unauthorized deep links. Include a deadlock variant and long-content stress cases. Test meaningful behavior rather than implementation-shaped assertions.
+
+Run the app and verify the critical journeys. Use installed pinned verification tooling where compatible. Reticle installation alone is not instrumentation or a verdict; preserve its configured state directory and telemetry settings. Synthetic keyboard events cannot prove native Tab order or focus traps. Report checks requiring actual keyboard, screen reader or phone access honestly.
+
+Proceed autonomously with the workplan’s Michael-only synthetic/local assumption. Ask only when a missing decision blocks necessary work. Keep audience/publication policy, real model interpretation, live broker controls and secure-run integration out of this prototype unless separately authorized. Do not treat implementation as Michael’s design adoption.
+
+Finish with:
+- Runnable prototype and exact launch instructions.
+- Integrated subagent changes and appropriate passing checks.
+- Versioned implementation/verification record, including limitations and remaining decisions.
+- Verified branch and diff; no main merge.
+- Concise handoff stating what works, what was actually tested, and what remains simulated or unverified.

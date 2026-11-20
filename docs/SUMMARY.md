@@ -2,7 +2,7 @@
 
 * [Workflow](README.md)
 * [Coordinator guide (tool-agnostic entry)](coordinator-guide.md)
-* [Worktree integration plan — awaiting review](worktree-merge-plan-v0.1.md)
+* [Worktree integration plan — steps 1–3 executed, 4–6 pending](worktree-merge-plan-v0.1.md)
 * [Current agent infrastructure and qualification](agent-infrastructure.md)
 * [Chamber artifact schemas](chamber-artifacts.md)
 * [Platform Kanban](orchestration/kanban.md)
@@ -16,6 +16,8 @@
 * [Chamber runtime, invocation and security blockers](chamber-runtime.md)
 * [Manual file transport (not secure, not a subagent)](chamber-manual-transport.md)
 * [Chamber startup, provider selection and operator commands](chamber-operator.md)
+* [Chamber specialist workflow plan v0.1 (imported, offline)](chamber-specialist-workflow-plan-v0.1.md)
+* [Chamber specialist implementation handoff (historical)](chamber-specialist-implementation-handoff.md)
 * [OAuth model gateway and launch plan](chamber-oauth-launch.md)
 * [GitBook project metadata and freshness](gitbook-metadata.md)
 * [Persona design](persona-design.md)

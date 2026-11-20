@@ -1,0 +1,707 @@
+[
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "agentic-tdd",
+    "Path": "C:/Users/micha/.agents/skills/agentic-tdd/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "audit-my-app",
+    "Path": "C:/Users/micha/.agents/skills/audit-my-app/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "baseline-ui",
+    "Path": "C:/Users/micha/.agents/skills/baseline-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "chisle",
+    "Path": "C:/Users/micha/.agents/skills/chisle/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "chisle-audit",
+    "Path": "C:/Users/micha/.agents/skills/chisle-audit/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "chisle-help",
+    "Path": "C:/Users/micha/.agents/skills/chisle-help/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "chisle-review",
+    "Path": "C:/Users/micha/.agents/skills/chisle-review/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "code-security",
+    "Path": "C:/Users/micha/.agents/skills/code-security/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "composio",
+    "Path": "C:/Users/micha/.agents/skills/composio/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "create-design-md",
+    "Path": "C:/Users/micha/.agents/skills/create-design-md/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "debug-broken-ui",
+    "Path": "C:/Users/micha/.agents/skills/debug-broken-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "design-system-compliance",
+    "Path": "C:/Users/micha/.agents/skills/design-system-compliance/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "drive-desktop-app",
+    "Path": "C:/Users/micha/.agents/skills/drive-desktop-app/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "false-green-tests",
+    "Path": "C:/Users/micha/.agents/skills/false-green-tests/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "fix-what-i-pointed-at",
+    "Path": "C:/Users/micha/.agents/skills/fix-what-i-pointed-at/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "fixing-accessibility",
+    "Path": "C:/Users/micha/.agents/skills/fixing-accessibility/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "fixing-metadata",
+    "Path": "C:/Users/micha/.agents/skills/fixing-metadata/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "fixing-motion-performance",
+    "Path": "C:/Users/micha/.agents/skills/fixing-motion-performance/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "gepeto",
+    "Path": "C:/Users/micha/.agents/skills/gepeto/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "improve-ui",
+    "Path": "C:/Users/micha/.agents/skills/improve-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "install-and-verify",
+    "Path": "C:/Users/micha/.agents/skills/install-and-verify/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "install-anti-slop",
+    "Path": "C:/Users/micha/.agents/skills/install-anti-slop/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "llm-security",
+    "Path": "C:/Users/micha/.agents/skills/llm-security/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "pinokio",
+    "Path": "C:/Users/micha/.agents/skills/pinokio/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "playwright-cli",
+    "Path": "C:/Users/micha/.agents/skills/playwright-cli/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "replay-user-flows",
+    "Path": "C:/Users/micha/.agents/skills/replay-user-flows/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "reticle",
+    "Path": "C:/Users/micha/.agents/skills/reticle/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "reverse-engineer-anything",
+    "Path": "C:/Users/micha/.agents/skills/reverse-engineer-anything/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "semgrep",
+    "Path": "C:/Users/micha/.agents/skills/semgrep/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "skill-inspector",
+    "Path": "C:/Users/micha/.agents/skills/skill-inspector/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "test-error-states",
+    "Path": "C:/Users/micha/.agents/skills/test-error-states/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "typesafe-ai",
+    "Path": "C:/Users/micha/.agents/skills/typesafe-ai/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "ui-skills-root",
+    "Path": "C:/Users/micha/.agents/skills/ui-skills-root/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-cli-run",
+    "Path": "C:/Users/micha/.agents/skills/verify-cli-run/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-form-validation",
+    "Path": "C:/Users/micha/.agents/skills/verify-form-validation/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-keyboard-access",
+    "Path": "C:/Users/micha/.agents/skills/verify-keyboard-access/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-language-switch",
+    "Path": "C:/Users/micha/.agents/skills/verify-language-switch/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-login-logout",
+    "Path": "C:/Users/micha/.agents/skills/verify-login-logout/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-optimistic-update",
+    "Path": "C:/Users/micha/.agents/skills/verify-optimistic-update/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-pagination",
+    "Path": "C:/Users/micha/.agents/skills/verify-pagination/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-ui-change",
+    "Path": "C:/Users/micha/.agents/skills/verify-ui-change/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.agents/skills",
+    "Skill": "verify-unattended",
+    "Path": "C:/Users/micha/.agents/skills/verify-unattended/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "academic-research-suite",
+    "Path": "C:/Users/micha/.codex/skills/academic-research-suite/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "agentic-tdd",
+    "Path": "C:/Users/micha/.codex/skills/agentic-tdd/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "animate",
+    "Path": "C:/Users/micha/.codex/skills/animate/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "animate-expo",
+    "Path": "C:/Users/micha/.codex/skills/animate-expo/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "animation-vocabulary",
+    "Path": "C:/Users/micha/.codex/skills/animation-vocabulary/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "api-security-testing",
+    "Path": "C:/Users/micha/.codex/skills/api-security-testing/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "apple-design",
+    "Path": "C:/Users/micha/.codex/skills/apple-design/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "application-security-testing",
+    "Path": "C:/Users/micha/.codex/skills/application-security-testing/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "arc",
+    "Path": "C:/Users/micha/.codex/skills/arc/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ask-sonner",
+    "Path": "C:/Users/micha/.codex/skills/ask-sonner/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "audit-my-app",
+    "Path": "C:/Users/micha/.codex/skills/audit-my-app/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "baseline-ui",
+    "Path": "C:/Users/micha/.codex/skills/baseline-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "brandkit",
+    "Path": "C:/Users/micha/.codex/skills/brandkit/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "break-ui",
+    "Path": "C:/Users/micha/.codex/skills/break-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "chisle",
+    "Path": "C:/Users/micha/.codex/skills/chisle/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "chisle-audit",
+    "Path": "C:/Users/micha/.codex/skills/chisle-audit/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "chisle-help",
+    "Path": "C:/Users/micha/.codex/skills/chisle-help/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "chisle-review",
+    "Path": "C:/Users/micha/.codex/skills/chisle-review/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "chrome-extensions",
+    "Path": "C:/Users/micha/.codex/skills/chrome-extensions/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ci-security-scanning-with-strix",
+    "Path": "C:/Users/micha/.codex/skills/ci-security-scanning-with-strix/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "code-security",
+    "Path": "C:/Users/micha/.codex/skills/code-security/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "create-design-md",
+    "Path": "C:/Users/micha/.codex/skills/create-design-md/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "debug-broken-ui",
+    "Path": "C:/Users/micha/.codex/skills/debug-broken-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "design-system-compliance",
+    "Path": "C:/Users/micha/.codex/skills/design-system-compliance/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "design-taste-frontend",
+    "Path": "C:/Users/micha/.codex/skills/design-taste-frontend/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "design-taste-frontend-v1",
+    "Path": "C:/Users/micha/.codex/skills/design-taste-frontend-v1/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "drive-desktop-app",
+    "Path": "C:/Users/micha/.codex/skills/drive-desktop-app/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "emil-design-eng",
+    "Path": "C:/Users/micha/.codex/skills/emil-design-eng/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "event-trip-research",
+    "Path": "C:/Users/micha/.codex/skills/event-trip-research/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "false-green-tests",
+    "Path": "C:/Users/micha/.codex/skills/false-green-tests/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "find-animation-opportunities",
+    "Path": "C:/Users/micha/.codex/skills/find-animation-opportunities/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "find-security-vulnerabilities-in-code",
+    "Path": "C:/Users/micha/.codex/skills/find-security-vulnerabilities-in-code/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "fix-security-vulnerabilities-with-strix",
+    "Path": "C:/Users/micha/.codex/skills/fix-security-vulnerabilities-with-strix/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "fix-what-i-pointed-at",
+    "Path": "C:/Users/micha/.codex/skills/fix-what-i-pointed-at/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "fixing-accessibility",
+    "Path": "C:/Users/micha/.codex/skills/fixing-accessibility/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "fixing-metadata",
+    "Path": "C:/Users/micha/.codex/skills/fixing-metadata/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "fixing-motion-performance",
+    "Path": "C:/Users/micha/.codex/skills/fixing-motion-performance/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "full-output-enforcement",
+    "Path": "C:/Users/micha/.codex/skills/full-output-enforcement/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gpt-taste",
+    "Path": "C:/Users/micha/.codex/skills/gpt-taste/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gsap-core",
+    "Path": "C:/Users/micha/.codex/skills/gsap-core/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gsap-frameworks",
+    "Path": "C:/Users/micha/.codex/skills/gsap-frameworks/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gsap-performance",
+    "Path": "C:/Users/micha/.codex/skills/gsap-performance/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gsap-plugins",
+    "Path": "C:/Users/micha/.codex/skills/gsap-plugins/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gsap-react",
+    "Path": "C:/Users/micha/.codex/skills/gsap-react/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gsap-scrolltrigger",
+    "Path": "C:/Users/micha/.codex/skills/gsap-scrolltrigger/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gsap-timeline",
+    "Path": "C:/Users/micha/.codex/skills/gsap-timeline/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "gsap-utils",
+    "Path": "C:/Users/micha/.codex/skills/gsap-utils/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "high-end-visual-design",
+    "Path": "C:/Users/micha/.codex/skills/high-end-visual-design/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "image-to-code",
+    "Path": "C:/Users/micha/.codex/skills/image-to-code/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "imagegen-frontend-mobile",
+    "Path": "C:/Users/micha/.codex/skills/imagegen-frontend-mobile/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "imagegen-frontend-web",
+    "Path": "C:/Users/micha/.codex/skills/imagegen-frontend-web/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "img2threejs",
+    "Path": "C:/Users/micha/.codex/skills/img2threejs/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "impeccable",
+    "Path": "C:/Users/micha/.codex/skills/impeccable/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "improve-animations",
+    "Path": "C:/Users/micha/.codex/skills/improve-animations/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "improve-ui",
+    "Path": "C:/Users/micha/.codex/skills/improve-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "industrial-brutalist-ui",
+    "Path": "C:/Users/micha/.codex/skills/industrial-brutalist-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "install-and-verify",
+    "Path": "C:/Users/micha/.codex/skills/install-and-verify/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "install-anti-slop",
+    "Path": "C:/Users/micha/.codex/skills/install-anti-slop/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "llm-security",
+    "Path": "C:/Users/micha/.codex/skills/llm-security/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "managed-pentesting-with-strix",
+    "Path": "C:/Users/micha/.codex/skills/managed-pentesting-with-strix/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "minimalist-ui",
+    "Path": "C:/Users/micha/.codex/skills/minimalist-ui/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "mobile-native",
+    "Path": "C:/Users/micha/.codex/skills/mobile-native/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "owasp-top-10-testing",
+    "Path": "C:/Users/micha/.codex/skills/owasp-top-10-testing/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "penetration-testing-with-strix",
+    "Path": "C:/Users/micha/.codex/skills/penetration-testing-with-strix/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "pick-ui-library",
+    "Path": "C:/Users/micha/.codex/skills/pick-ui-library/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ponytail",
+    "Path": "C:/Users/micha/.codex/skills/ponytail/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ponytail-audit",
+    "Path": "C:/Users/micha/.codex/skills/ponytail-audit/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ponytail-debt",
+    "Path": "C:/Users/micha/.codex/skills/ponytail-debt/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ponytail-gain",
+    "Path": "C:/Users/micha/.codex/skills/ponytail-gain/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ponytail-help",
+    "Path": "C:/Users/micha/.codex/skills/ponytail-help/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ponytail-review",
+    "Path": "C:/Users/micha/.codex/skills/ponytail-review/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "preline-mcp",
+    "Path": "C:/Users/micha/.codex/skills/preline-mcp/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "preline-theme-generator",
+    "Path": "C:/Users/micha/.codex/skills/preline-theme-generator/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "prototype",
+    "Path": "C:/Users/micha/.codex/skills/prototype/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "redesign-existing-projects",
+    "Path": "C:/Users/micha/.codex/skills/redesign-existing-projects/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "replay-user-flows",
+    "Path": "C:/Users/micha/.codex/skills/replay-user-flows/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "reticle",
+    "Path": "C:/Users/micha/.codex/skills/reticle/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "review-animations",
+    "Path": "C:/Users/micha/.codex/skills/review-animations/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "semgrep",
+    "Path": "C:/Users/micha/.codex/skills/semgrep/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "skill-inspector",
+    "Path": "C:/Users/micha/.codex/skills/skill-inspector/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "skillopt-sleep",
+    "Path": "C:/Users/micha/.codex/skills/skillopt-sleep/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "solvely-humanize-email",
+    "Path": "C:/Users/micha/.codex/skills/solvely-humanize-email/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "stitch-design-taste",
+    "Path": "C:/Users/micha/.codex/skills/stitch-design-taste/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "supabase",
+    "Path": "C:/Users/micha/.codex/skills/supabase/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "supabase-postgres-best-practices",
+    "Path": "C:/Users/micha/.codex/skills/supabase-postgres-best-practices/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "test-error-states",
+    "Path": "C:/Users/micha/.codex/skills/test-error-states/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "ui-skills-root",
+    "Path": "C:/Users/micha/.codex/skills/ui-skills-root/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-cli-run",
+    "Path": "C:/Users/micha/.codex/skills/verify-cli-run/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-form-validation",
+    "Path": "C:/Users/micha/.codex/skills/verify-form-validation/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-keyboard-access",
+    "Path": "C:/Users/micha/.codex/skills/verify-keyboard-access/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-language-switch",
+    "Path": "C:/Users/micha/.codex/skills/verify-language-switch/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-login-logout",
+    "Path": "C:/Users/micha/.codex/skills/verify-login-logout/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-optimistic-update",
+    "Path": "C:/Users/micha/.codex/skills/verify-optimistic-update/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-pagination",
+    "Path": "C:/Users/micha/.codex/skills/verify-pagination/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-ui-change",
+    "Path": "C:/Users/micha/.codex/skills/verify-ui-change/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "verify-unattended",
+    "Path": "C:/Users/micha/.codex/skills/verify-unattended/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "watch",
+    "Path": "C:/Users/micha/.codex/skills/watch/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "web-app-penetration-testing",
+    "Path": "C:/Users/micha/.codex/skills/web-app-penetration-testing/SKILL.md"
+  },
+  {
+    "Root": "C:/Users/micha/.codex/skills",
+    "Skill": "write-swift",
+    "Path": "C:/Users/micha/.codex/skills/write-swift/SKILL.md"
+  }
+]

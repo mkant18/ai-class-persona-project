@@ -33,3 +33,8 @@ process/revision-2026-11-18-persona-agent-revalidation/** -text whitespace=cr-at
 process/revision-2026-11-18-persona-agent-revalidation.md -text
 tests/legacy_chamber_ask.py text eol=lf whitespace=-blank-at-eof
 tests/test_chamber_ask.py text eol=lf
+# Imported 2026-11-19 from the specialists and visualization worktrees; keep exact source bytes.
+agents/support-routes-v1.json -text
+process/implementation-2026-10-15-chamber-prototype-v0.1/** -text whitespace=cr-at-eol
+process/revision-2026-10-15-chamber-visualization-workplan-v0.4/** -text whitespace=cr-at-eol
+prototype/** -text

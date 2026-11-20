@@ -1,0 +1,239 @@
+{
+  "stable_id": "implementation-2026-10-15-chamber-prototype-v0.1",
+  "date": "2026-10-15",
+  "timezone": "America/New_York",
+  "notion": {
+    "status": "verified",
+    "parent_id": "3fa550cc-f4a7-8178-8081-fe7541679462",
+    "url": "https://app.notion.com/p/3fa550ccf4a781788081fe7541679462",
+    "inputs": [
+      {
+        "part": 1,
+        "id": "3fa550cc-f4a7-811d-aef3-d25d4d701161",
+        "url": "https://app.notion.com/p/3fa550ccf4a7811daef3d25d4d701161?pvs=204",
+        "properties": {
+          "title": "Exact inputs v0.1 — part 1"
+        }
+      },
+      {
+        "part": 2,
+        "id": "3fa550cc-f4a7-810a-a51a-fe756b5cdd24",
+        "url": "https://app.notion.com/p/3fa550ccf4a7810aa51afe756b5cdd24?pvs=204",
+        "properties": {
+          "title": "Exact inputs v0.1 — part 2"
+        }
+      },
+      {
+        "part": 3,
+        "id": "3fa550cc-f4a7-811c-b4a1-c37a07058129",
+        "url": "https://app.notion.com/p/3fa550ccf4a7811cb4a1c37a07058129?pvs=204",
+        "properties": {
+          "title": "Exact inputs v0.1 — part 3"
+        }
+      },
+      {
+        "part": 4,
+        "id": "3fa550cc-f4a7-817d-b5c1-fdc83b056f16",
+        "url": "https://app.notion.com/p/3fa550ccf4a7817db5c1fdc83b056f16?pvs=204",
+        "properties": {
+          "title": "Exact inputs v0.1 — part 4"
+        }
+      },
+      {
+        "part": 5,
+        "id": "3fa550cc-f4a7-81b3-b6d9-cf7ead91f067",
+        "url": "https://app.notion.com/p/3fa550ccf4a781b3b6d9cf7ead91f067?pvs=204",
+        "properties": {
+          "title": "Exact inputs v0.1 — part 5"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "part": 1,
+        "id": "3fa550cc-f4a7-81ea-b49a-c458c8667347",
+        "url": "https://app.notion.com/p/3fa550ccf4a781eab49ac458c8667347?pvs=204",
+        "properties": {
+          "title": "Exact implementation and verification v0.1 — part 1"
+        }
+      },
+      {
+        "part": 2,
+        "id": "3fa550cc-f4a7-81fa-af09-cea1dffe6098",
+        "url": "https://app.notion.com/p/3fa550ccf4a781faaf09cea1dffe6098?pvs=204",
+        "properties": {
+          "title": "Exact implementation and verification v0.1 — part 2"
+        }
+      },
+      {
+        "part": 3,
+        "id": "3fa550cc-f4a7-81ad-8d21-d26374e71fa5",
+        "url": "https://app.notion.com/p/3fa550ccf4a781ad8d21d26374e71fa5?pvs=204",
+        "properties": {
+          "title": "Exact implementation and verification v0.1 — part 3"
+        }
+      },
+      {
+        "part": 4,
+        "id": "3fa550cc-f4a7-81d5-b56b-ee75625b8e3d",
+        "url": "https://app.notion.com/p/3fa550ccf4a781d5b56bee75625b8e3d?pvs=204",
+        "properties": {
+          "title": "Exact implementation and verification v0.1 — part 4"
+        }
+      },
+      {
+        "part": 5,
+        "id": "3fa550cc-f4a7-810e-8152-fba46e5e5d5f",
+        "url": "https://app.notion.com/p/3fa550ccf4a7810e8152fba46e5e5d5f?pvs=204",
+        "properties": {
+          "title": "Exact implementation and verification v0.1 — part 5"
+        }
+      },
+      {
+        "part": 6,
+        "id": "3fa550cc-f4a7-81af-923b-db4c60b6c99e",
+        "url": "https://app.notion.com/p/3fa550ccf4a781af923bdb4c60b6c99e?pvs=204",
+        "properties": {
+          "title": "Exact implementation and verification v0.1 — part 6"
+        }
+      },
+      {
+        "part": 7,
+        "id": "3fa550cc-f4a7-810d-8168-e8d266d1bd09",
+        "url": "https://app.notion.com/p/3fa550ccf4a7810d8168e8d266d1bd09?pvs=204",
+        "properties": {
+          "title": "Exact implementation and verification v0.1 — part 7"
+        }
+      }
+    ],
+    "screenshots": {
+      "page_url": "https://app.notion.com/p/3fa550ccf4a78113a81fe18e445ecf6d",
+      "exact_attachment_readback": true
+    },
+    "input_readbacks": [
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 1,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 2,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 3,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 4,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 5,
+          "verified": true
+        }
+      }
+    ],
+    "output_readbacks": [
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 1,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 2,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 3,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 4,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 5,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 6,
+          "verified": true
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "part": 7,
+          "verified": true
+        }
+      }
+    ],
+    "parent_summary_readback": true
+  },
+  "git": {
+    "branch": "codex/chamber-visualization",
+    "base": "47e8525bd6f71d7fac2979d0e06650a327e833fa",
+    "implementation": "local uncommitted; pre-existing staged plans preserved",
+    "main_merge": false,
+    "push": false
+  },
+  "gitbook": {
+    "freshness": "excluded by Michael",
+    "repository_publication": "excluded by Michael",
+    "live_rendering": "excluded; not checked"
+  },
+  "validation": {
+    "full_suite": "45 passed in 21.064s",
+    "browser": "13 checks passed in 6.251s; Chromium 156.0.8078.4",
+    "final_ui_delta": "Unrelated comparisons no longer open J5; owner syntax/browser link-scope proof passed after main browser run",
+    "archive_source_hashes": "33 exact source/input entries matched current bytes",
+    "whitespace": "git diff --check and all new code trailing-whitespace checks passed",
+    "reticle": "No verdict; init incompatible with package-free server, manual SDK pairing refused, lease reported CSP restriction. State dir and telemetry untouched; leases released."
+  },
+  "limitations": [
+    "Synthetic local audience labels, not authentication/production security",
+    "No real broker, model extractor, participant dispatch, secure run or design adoption",
+    "Native keyboard/screenreader/phone/zoom and Michael comprehension remain unverified",
+    "Prior projection bytes retained server-side; UI shows metadata history and current exact sources",
+    "Initial exact prompt archive saved after dispatch; contract saved before",
+    "Routine interface/status coordination summarized; initial and revision task prompts/final outputs archived",
+    "Unused temporary Notion binary upload preparation abandoned; no bytes uploaded; capability metadata omitted",
+    "Notion summary first insert used unsupported parameter and returned 400; corrected content parameter succeeded and fresh readback verified"
+  ],
+  "launch": {
+    "cwd": "M:\\Coding_Projects\\ai_ap_outcomes_visualization",
+    "command": "python prototype/server.py",
+    "url": "http://127.0.0.1:8765",
+    "active_demo": "completed synthetic standard attempt with test review overlay; new --data-dir PATH starts unprocessed fixture"
+  }
+}

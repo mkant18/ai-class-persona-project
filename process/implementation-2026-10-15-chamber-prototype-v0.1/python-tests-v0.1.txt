@@ -1,0 +1,60 @@
+test_abstention_does_not_reduce_denominator_deadlock (test_chamber_forum.ChamberTests.test_abstention_does_not_reduce_denominator_deadlock) ... ok
+test_ballots_sealed_majority_author_and_briefs (test_chamber_forum.ChamberTests.test_ballots_sealed_majority_author_and_briefs) ... ok
+test_identity_channels_blindness_and_barriers (test_chamber_forum.ChamberTests.test_identity_channels_blindness_and_barriers) ... ok
+test_same_round_arguments_sealed_and_previous_round_released (test_chamber_forum.ChamberTests.test_same_round_arguments_sealed_and_previous_round_released) ... ok
+test_secure_mode_fails_closed (test_chamber_forum.ChamberTests.test_secure_mode_fails_closed) ... ok
+test_shared_supplement_requires_equal_response_opportunity (test_chamber_forum.ChamberTests.test_shared_supplement_requires_equal_response_opportunity) ... ok
+test_credential_redaction_and_phase_session_rotation (test_chamber_runtime.RuntimeTests.test_credential_redaction_and_phase_session_rotation) ... ok
+test_local_transport_binds_session_not_claimed_actor (test_chamber_runtime.RuntimeTests.test_local_transport_binds_session_not_claimed_actor) ... ok
+test_malformed_transport_rejection_is_durable_without_raw_secret (test_chamber_runtime.RuntimeTests.test_malformed_transport_rejection_is_durable_without_raw_secret) ... ok
+test_pre_rename_store_fails_closed_without_migration (test_chamber_runtime.RuntimeTests.test_pre_rename_store_fails_closed_without_migration) ... ok
+test_rejection_recovery_and_idempotency (test_chamber_runtime.RuntimeTests.test_rejection_recovery_and_idempotency) ... ok
+test_secure_mode_blocked_before_case_creation (test_chamber_runtime.RuntimeTests.test_secure_mode_blocked_before_case_creation) ... ok
+test_unfinished_intent_recovered_and_write_failure_poisoned (test_chamber_runtime.RuntimeTests.test_unfinished_intent_recovered_and_write_failure_poisoned) ... ok
+test_export_failure_has_durable_failure_receipt (test_chamber_security_review.HarnessSecurityReviewTests.test_export_failure_has_durable_failure_receipt) ... ok
+test_unexpected_transport_response_is_archived (test_chamber_security_review.HarnessSecurityReviewTests.test_unexpected_transport_response_is_archived) ... ok
+test_closed_store_owner_cannot_keep_writing (test_chamber_security_review.RuntimeSecurityReviewTests.test_closed_store_owner_cannot_keep_writing) ... ok
+test_durability_failure_blocks_further_operations (test_chamber_security_review.RuntimeSecurityReviewTests.test_durability_failure_blocks_further_operations) ... ok
+test_idempotent_read_result_cannot_be_mutated (test_chamber_security_review.RuntimeSecurityReviewTests.test_idempotent_read_result_cannot_be_mutated) ... ok
+test_invalid_session_does_not_corrupt_recovery (test_chamber_security_review.RuntimeSecurityReviewTests.test_invalid_session_does_not_corrupt_recovery) ... ok
+test_issued_session_cannot_be_archived_as_body (test_chamber_security_review.RuntimeSecurityReviewTests.test_issued_session_cannot_be_archived_as_body) ... ok
+test_issued_session_cannot_be_archived_as_request_id (test_chamber_security_review.RuntimeSecurityReviewTests.test_issued_session_cannot_be_archived_as_request_id) ... ok
+test_malformed_transport_requests_are_rejected (test_chamber_security_review.RuntimeSecurityReviewTests.test_malformed_transport_requests_are_rejected) ... ok
+test_phase_captured_retry_does_not_gain_later_context (test_chamber_security_review.RuntimeSecurityReviewTests.test_phase_captured_retry_does_not_gain_later_context) ... ok
+test_prior_phase_session_cannot_read_after_transition (test_chamber_security_review.RuntimeSecurityReviewTests.test_prior_phase_session_cannot_read_after_transition) ... ok
+test_reopened_runtime_rejects_other_issued_session_in_body (test_chamber_security_review.RuntimeSecurityReviewTests.test_reopened_runtime_rejects_other_issued_session_in_body) ... ok
+test_reopened_runtime_rejects_prefixed_session_token (test_chamber_security_review.RuntimeSecurityReviewTests.test_reopened_runtime_rejects_prefixed_session_token) ... ok
+test_two_live_store_owners_cannot_corrupt_journal (test_chamber_security_review.RuntimeSecurityReviewTests.test_two_live_store_owners_cannot_corrupt_journal) ... ok
+test_actor_name_is_not_a_credential (test_chamber_security_review.SecurityReviewTests.test_actor_name_is_not_a_credential) ... ok
+test_body_cannot_elevate_identity_or_phase (test_chamber_security_review.SecurityReviewTests.test_body_cannot_elevate_identity_or_phase) ... ok
+test_candidate_cannot_bypass_simultaneous_argument_seal (test_chamber_security_review.SecurityReviewTests.test_candidate_cannot_bypass_simultaneous_argument_seal) ... ok
+test_cross_chamber_research_read_and_write_denied (test_chamber_security_review.SecurityReviewTests.test_cross_chamber_research_read_and_write_denied) ... ok
+test_every_non_protocol_mode_stays_blocked (test_chamber_security_review.SecurityReviewTests.test_every_non_protocol_mode_stays_blocked) ... ok
+test_every_pin_matches_immutable_scalar_text_and_hash (test_chamber_viewer.FixtureTests.test_every_pin_matches_immutable_scalar_text_and_hash) ... ok
+test_full_stress_fixture_and_stable_identity (test_chamber_viewer.FixtureTests.test_full_stress_fixture_and_stable_identity) ... ok
+test_http_mutation_boundary_and_sealed_direct_url (test_chamber_viewer.HTTPTests.test_http_mutation_boundary_and_sealed_direct_url) ... ok
+test_malformed_http_and_stale_prepare_are_rejected (test_chamber_viewer.HTTPTests.test_malformed_http_and_stale_prepare_are_rejected) ... ok
+test_answer_majority_does_not_create_common_rationale (test_chamber_viewer.StoreTests.test_answer_majority_does_not_create_common_rationale) ... ok
+test_correction_reload_history_immutable_original_and_stale_conflict (test_chamber_viewer.StoreTests.test_correction_reload_history_immutable_original_and_stale_conflict) ... ok
+test_deadlock_is_separate_attempt_with_full_denominator (test_chamber_viewer.StoreTests.test_deadlock_is_separate_attempt_with_full_denominator) ... ok
+test_every_barrier_filters_before_delivery_and_direct_access (test_chamber_viewer.StoreTests.test_every_barrier_filters_before_delivery_and_direct_access) ... ok
+test_explicit_phase_completion_idempotence_and_restart (test_chamber_viewer.StoreTests.test_explicit_phase_completion_idempotence_and_restart) ... ok
+test_failed_disk_write_is_not_acknowledged_and_retry_preserves_reviews (test_chamber_viewer.StoreTests.test_failed_disk_write_is_not_acknowledged_and_retry_preserves_reviews) ... ok
+test_no_adapter_only_canaries_in_any_raw_projection (test_chamber_viewer.StoreTests.test_no_adapter_only_canaries_in_any_raw_projection) ... ok
+test_partial_anchor_and_interpretation_failures_remain_honest (test_chamber_viewer.StoreTests.test_partial_anchor_and_interpretation_failures_remain_honest) ... ok
+test_reprocess_reuses_ids_retains_old_generation_and_rejects_late_job (test_chamber_viewer.StoreTests.test_reprocess_reuses_ids_retains_old_generation_and_rejects_late_job) ... FAIL
+
+======================================================================
+FAIL: test_reprocess_reuses_ids_retains_old_generation_and_rejects_late_job (test_chamber_viewer.StoreTests.test_reprocess_reuses_ids_retains_old_generation_and_rejects_late_job)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes_visualization\tests\test_chamber_viewer.py", line 225, in test_reprocess_reuses_ids_retains_old_generation_and_rejects_late_job
+    self.assertEqual(after, self.store.projection())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'cas[778484 chars]s': [], 'decision': None} != {'cas[778484 chars]s': [{'status': 'stale preparation rejected; n[156 chars]None}
+Diff is 1302656 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 45 tests in 21.910s
+
+FAILED (failures=1)

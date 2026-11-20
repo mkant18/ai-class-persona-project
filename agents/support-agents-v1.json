@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "roles": {
+    "cleaning-crew": {
+      "voting": false,
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "instruction": "Edit prose and structure. Preserve operative answers, figures, negations, attribution, citations, uncertainty, votes, unresolved objections and separate views. Reference only supplied sources. Flag possible drift and missing evidence."
+    },
+    "original-author": {
+      "voting": false,
+      "instruction": "Review only your own full original and edited brief. Check fidelity to the operative answer, source citations, qualifications, attribution, reasoning and vote. Accept or request revision with specific reasons."
+    },
+    "potential-questions": {
+      "voting": false,
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "final_effort": "high",
+      "instruction": "Develop focused questions that could alter the analysis. Link questions to exact supplied source locators and flag unresolved research needs. You cannot browse, freeze the case query or launch another case."
+    }
+  }
+}

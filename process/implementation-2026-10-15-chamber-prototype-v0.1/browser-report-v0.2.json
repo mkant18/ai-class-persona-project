@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "browser": "156.0.8078.4",
+  "device": {
+    "hostname": "MKs_PC",
+    "os": "Windows_NT 10.0.26300",
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+    "node": "v22.21.0"
+  },
+  "timings_ms": {
+    "six_phase_durable_preparation": 297.2299,
+    "search": 9.561699999999973,
+    "reader_open": 73.83129999999994,
+    "manual_replay_next": 34.541800000000194
+  },
+  "checks": [
+    "Phase completion populates 54,000-word fixture and prepared records; ballots stay sealed.",
+    "Exact reader displays hostile fixture text literally; no injected DOM.",
+    "All 27 browser passage highlights match exact quotes, including astral Unicode, CRLF and non-first repeated anchor.",
+    "Reload exposes current corrected overlay plus retained superseded original; reviewed-only limits trail while unreviewed count remains visible.",
+    "Prepared J5 comparison/source gap → correction → reload/history persists without changing original annotation.",
+    "Forced review HTTP 503 shows error, retains draft, leaves durable state unchanged; retry acknowledges actual server save. Mock removed.",
+    "Competing real API write yields visible 409; refresh reconciles history and retains browser draft.",
+    "Regenerate UI preserves previous manifest and durable review history.",
+    "Ledger retains controls without page overflow at 1440/1024/768/390/320 CSS px.",
+    "Explicit release displays A5/B4 result with full denominator and reasoning caveat.",
+    "Final matrix retains J5 cost reservation, J1 rationale and J3 narrow scope after brief publication.",
+    "Separate deadlock attempt renders A4/B4/approved abstention with no winner.",
+    "Partial retry stays honestly partial, reuses frozen manifest and never advances phase."
+  ],
+  "limitations": [
+    "Synthetic browser key events do not establish native keyboard focus order.",
+    "No real screen reader, human comprehension, mobile virtual keyboard or production security verification.",
+    "No real broker or model integration; local synthetic adapter only."
+  ]
+}

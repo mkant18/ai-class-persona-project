@@ -1,5 +1,14 @@
 # Table of contents
 
+* [Worktree integration into main (plan steps 1–3)](revision-2026-11-19-worktree-integration.md)
+
+* [Chamber-wide specialist routing and support agents (imported, offline)](setup-2026-11-18-chamber-specialists.md)
+
+* [Synthetic chamber prototype v0.1 — implementation and verification](implementation-2026-10-15-chamber-prototype-v0.1.md)
+
+* [Chamber visualization workplan v0.4 — proposed implementation plan](revision-2026-10-15-chamber-visualization-workplan-v0.4.md)
+  * [Verification and filing receipt](revision-2026-10-15-chamber-visualization-workplan-v0.4-receipt.md)
+
 * [Worktree integration plan, core decisions and review stop](revision-2026-11-19-main-consolidation.md)
 
 * [Worktree cleanup and Cleaning Crew branch](setup-2026-11-18-worktree-cleanup.md)

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "editorial": {
+    "edit": "cleaning-crew",
+    "author-review": "original-author",
+    "revise": "cleaning-crew",
+    "second-author-review": "original-author",
+    "publication_approval": "Michael"
+  },
+  "questions": {
+    "before": {"min": 1, "max": 10},
+    "round-1": {"min": 3, "max": 3},
+    "round-2": {"min": 3, "max": 3},
+    "after": {"min": 0, "max": 10}
+  }
+}

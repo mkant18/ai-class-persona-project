@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "notes": "Prices are local policy bounds based on provider catalog observations. Context and output are conservative implementation bounds. All model routes remain candidates.",
+  "routes": [
+    {
+      "id": "code",
+      "model": "deterministic",
+      "upstream": "local",
+      "interface": "code",
+      "billing": "local",
+      "profile": "default",
+      "tier": 0,
+      "kinds": [
+        "deterministic"
+      ],
+      "scopes": [
+        "public",
+        "case-common",
+        "case-private"
+      ],
+      "context_tokens": 64000,
+      "output_tokens": 8000,
+      "input_micros_per_million_tokens": null,
+      "output_micros_per_million_tokens": null
+    },
+    {
+      "id": "extract",
+      "model": "scaledown/extract",
+      "upstream": "ScaleDown",
+      "interface": "extract",
+      "billing": "openrouter",
+      "profile": "default",
+      "tier": 1,
+      "kinds": [
+        "extract"
+      ],
+      "scopes": [
+        "public",
+        "case-common",
+        "case-private"
+      ],
+      "context_tokens": 16000,
+      "output_tokens": 2000,
+      "input_micros_per_million_tokens": 40000,
+      "output_micros_per_million_tokens": 0,
+      "credential_env": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "jev",
+      "model": "typesafe/jev-1.14",
+      "upstream": "TypeSafe",
+      "interface": "decisions",
+      "billing": "openrouter",
+      "profile": "default",
+      "tier": 1,
+      "kinds": [
+        "relevance",
+        "suitability",
+        "semantic-flag",
+        "candidate-score",
+        "ballot-decision"
+      ],
+      "scopes": [
+        "public",
+        "case-common",
+        "case-private"
+      ],
+      "context_tokens": 16000,
+      "output_tokens": 2000,
+      "input_micros_per_million_tokens": 42000,
+      "output_micros_per_million_tokens": 0,
+      "credential_env": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "classify",
+      "model": "scaledown/classify-1",
+      "upstream": "ScaleDown",
+      "interface": "decisions",
+      "billing": "openrouter",
+      "profile": "classify",
+      "tier": 1,
+      "kinds": [
+        "relevance",
+        "suitability",
+        "semantic-flag",
+        "candidate-score"
+      ],
+      "scopes": [
+        "public",
+        "case-common",
+        "case-private"
+      ],
+      "context_tokens": 16000,
+      "output_tokens": 2000,
+      "input_micros_per_million_tokens": 40000,
+      "output_micros_per_million_tokens": 0,
+      "credential_env": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "summarize",
+      "model": "scaledown/summarize",
+      "upstream": "ScaleDown",
+      "interface": "summarize",
+      "billing": "openrouter",
+      "profile": "default",
+      "tier": 1,
+      "kinds": [
+        "archive-preview"
+      ],
+      "scopes": [
+        "public",
+        "case-common"
+      ],
+      "context_tokens": 16000,
+      "output_tokens": 2000,
+      "input_micros_per_million_tokens": 40000,
+      "output_micros_per_million_tokens": 0,
+      "credential_env": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "ling-paid",
+      "model": "inclusionai/ling-3.0-flash",
+      "upstream": "Novita",
+      "interface": "text",
+      "billing": "openrouter",
+      "profile": "ling-paid",
+      "tier": 2,
+      "kinds": [
+        "query-expansion",
+        "question-candidates",
+        "clerk-prose"
+      ],
+      "scopes": [
+        "public",
+        "case-common"
+      ],
+      "context_tokens": 32000,
+      "output_tokens": 4000,
+      "input_micros_per_million_tokens": 21000,
+      "output_micros_per_million_tokens": 63000,
+      "credential_env": "OPENROUTER_API_KEY",
+      "escalates_to": "sonnet-clerk"
+    },
+    {
+      "id": "ling-free",
+      "model": "inclusionai/ling-3.2-flash:free",
+      "upstream": "Ant Digital",
+      "interface": "text",
+      "billing": "openrouter",
+      "profile": "ling-free",
+      "tier": 2,
+      "kinds": [
+        "query-expansion",
+        "question-candidates",
+        "clerk-prose"
+      ],
+      "scopes": [
+        "public",
+        "case-common"
+      ],
+      "context_tokens": 32000,
+      "output_tokens": 4000,
+      "input_micros_per_million_tokens": 0,
+      "output_micros_per_million_tokens": 0,
+      "credential_env": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "sonnet-clerk",
+      "model": "claude-sonnet-5-5",
+      "upstream": "Anthropic",
+      "interface": "native-text",
+      "billing": "subscription",
+      "profile": "ling-paid",
+      "tier": 3,
+      "kinds": [
+        "clerk-prose"
+      ],
+      "scopes": [
+        "public",
+        "case-common"
+      ],
+      "context_tokens": 32000,
+      "output_tokens": 4000,
+      "input_micros_per_million_tokens": null,
+      "output_micros_per_million_tokens": null,
+      "effort": "medium"
+    },
+    {
+      "id": "sonnet-edit",
+      "model": "claude-sonnet-5-5",
+      "upstream": "Anthropic",
+      "interface": "native-text",
+      "billing": "subscription",
+      "profile": "default",
+      "tier": 3,
+      "kinds": [
+        "edit"
+      ],
+      "scopes": [
+        "public",
+        "case-common",
+        "case-private"
+      ],
+      "context_tokens": 32000,
+      "output_tokens": 8000,
+      "input_micros_per_million_tokens": null,
+      "output_micros_per_million_tokens": null,
+      "effort": "medium"
+    },
+    {
+      "id": "sol-questions",
+      "model": "gpt-6.2-sol",
+      "upstream": "OpenAI",
+      "interface": "native-text",
+      "billing": "subscription",
+      "profile": "default",
+      "tier": 3,
+      "kinds": [
+        "question-development"
+      ],
+      "scopes": [
+        "public",
+        "case-common"
+      ],
+      "context_tokens": 32000,
+      "output_tokens": 4000,
+      "input_micros_per_million_tokens": null,
+      "output_micros_per_million_tokens": null,
+      "effort": "medium"
+    },
+    {
+      "id": "sol-agenda",
+      "model": "gpt-6.2-sol",
+      "upstream": "OpenAI",
+      "interface": "native-text",
+      "billing": "subscription",
+      "profile": "default",
+      "tier": 3,
+      "kinds": [
+        "final-agenda"
+      ],
+      "scopes": [
+        "public",
+        "case-common"
+      ],
+      "context_tokens": 32000,
+      "output_tokens": 4000,
+      "input_micros_per_million_tokens": null,
+      "output_micros_per_million_tokens": null,
+      "effort": "high"
+    },
+    {
+      "id": "haiku-ballot",
+      "model": "claude-haiku-5-5",
+      "upstream": "Anthropic",
+      "interface": "native-text",
+      "billing": "subscription",
+      "profile": "default",
+      "tier": 3,
+      "kinds": [
+        "ballot-rationale"
+      ],
+      "scopes": [
+        "case-private"
+      ],
+      "context_tokens": 32000,
+      "output_tokens": 4000,
+      "input_micros_per_million_tokens": null,
+      "output_micros_per_million_tokens": null,
+      "effort": "low",
+      "escalates_to": "luna-ballot"
+    },
+    {
+      "id": "luna-ballot",
+      "model": "gpt-6-luna",
+      "upstream": "OpenAI",
+      "interface": "native-text",
+      "billing": "subscription",
+      "profile": "default",
+      "tier": 4,
+      "kinds": [
+        "ballot-rationale"
+      ],
+      "scopes": [
+        "case-private"
+      ],
+      "context_tokens": 32000,
+      "output_tokens": 4000,
+      "input_micros_per_million_tokens": null,
+      "output_micros_per_million_tokens": null,
+      "effort": "low"
+    }
+  ]
+}
