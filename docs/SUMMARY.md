@@ -2,6 +2,7 @@
 
 * [Workflow](README.md)
 * [Coordinator guide (tool-agnostic entry)](coordinator-guide.md)
+* [Worktree integration plan — awaiting review](worktree-merge-plan-v0.1.md)
 * [Current agent infrastructure and qualification](agent-infrastructure.md)
 * [Chamber artifact schemas](chamber-artifacts.md)
 * [Platform Kanban](orchestration/kanban.md)

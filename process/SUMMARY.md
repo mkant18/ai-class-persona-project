@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Worktree integration plan, core decisions and review stop](revision-2026-11-19-main-consolidation.md)
+
 * [Worktree cleanup and Cleaning Crew branch](setup-2026-11-18-worktree-cleanup.md)
 
 * [Run-library implementation and verification](setup-2026-11-18-run-library-implementation.md)

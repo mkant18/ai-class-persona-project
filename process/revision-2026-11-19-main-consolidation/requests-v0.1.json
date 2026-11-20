@@ -1,0 +1,6 @@
+{
+  "original": "Please commit all of the current work to the main and push to GitHub. Please also then prepare a test for running the next test run, and confirm to me a list of all of the agents that are currently planned and, separately, another list of those that are actually deployed on this repo.",
+  "worktrees": "Include all three worktrees",
+  "steering": "If you don't mind, can you please create a plan to merge all of the work trees together so that they're able to be adequately connected and all merged into the main (based on the most recent branches and work trees taking precedence and priority where they diverge)? For core decisions, please record them in a core decisions file, and I will have a sort of smarter agent review those later on.",
+  "controlling_answer": "Stop at the plan for review"
+}

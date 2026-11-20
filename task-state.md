@@ -1,9 +1,11 @@
-# Current task — worktree cleanup and Cleaning Crew branch
+# Current task — worktree integration plan awaiting review
 
-2026-11-18 America/New_York. Requested stale branch/worktree cleanup and new branch/worktree. Branch normalized to Cleaning_Crew-and-Potential_Qs because spaces are invalid Git ref characters. No discussion, inference, persona revision or implementation requested.
+2026-11-19 America/New_York. Michael requested all three worktrees be included, with the most recent relevant work taking precedence, and a core-decisions file for a stronger reviewer. He explicitly selected **stop at the plan for review**. Do not commit, push, implement connections or launch a hearing during this review stop.
 
-Verified: removed two clean merged detached worktrees; archived all refs in a verified local bundle before deleting the historical conflict-recovery branch. Git fetch --refetch repaired seven missing historical tree objects; connectivity check passed. New clean worktree: M:/Coding_Projects/ai_ap_outcomes/.worktrees/Cleaning_Crew-and-Potential_Qs.
+Delivered: docs/worktree-merge-plan-v0.1.md (inventory, precedence, connection gaps, merge sequence, next synthetic run and separate agent statuses) and CORE_DECISIONS.md (confirmed constraints C01–C08, proposals P01–P08 and reviewer questions). Process record: process/revision-2026-11-19-main-consolidation.md; exact inspection/read-back/partial-test evidence adjacent. Prior main/persona/specialist task-state versions preserved there.
 
-Preserved: codex/persona-agent-loops (two unmerged commits and runtime data), visualization branch/worktree (uncommitted work). Local recovery bundle and complete inventory: .chamber-runtime/maintenance/worktree-cleanup-20261118-160456/. No ignored data published or deleted.
+Verified baseline: HEAD and fetched origin/main both 94e7099df02e5e7ba626b59cfda664767fcfa4b0. Persona feature 4486e30 has two unmerged commits; specialist branch 94e7099 has uncommitted modules; visualization branch 47e8525 has staged/unstaged/untracked prototype work. Source worktrees and nightly SkillOpt staging remain untouched.
 
-Record: process/setup-2026-11-18-worktree-cleanup.md; exact before/after evidence and external filing receipt adjacent. Next: finish destination receipts, publish record through main, fast-forward new worktree and verify clean branch. Prior run-library implementation and its unresolved browser/hosting/filing acceptance remain recorded in process/setup-2026-11-18-run-library-implementation.md; cleanup does not resolve those gaps.
+A merge preview started before the review stop was aborted. All 73 imported files were hash-checked against originals and moved to .chamber-runtime/maintenance/merge-preview-20261119. No unresolved merge remains. The candidate suite recorded 51 passes then stalled at its first archive test; its own process was stopped, exit -1 and partial log retained. No full-suite pass, model calls or live qualification is claimed.
+
+Next: reviewer examines CORE_DECISIONS P01–P08 and the plan. Await Michael lifting the review stop before execution. Notion/GitHub/live-rendering receipts are independent; GitHub publication is intentionally deferred. Historical library/browser/provider gaps remain unresolved.

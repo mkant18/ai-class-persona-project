@@ -1,0 +1,38 @@
+{
+  "record_id": "revision-2026-11-19-main-consolidation",
+  "date": "2026-11-19",
+  "timezone": "America/New_York",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/41e550ccf4a78110af5bf2b293ca652b?pvs=204",
+    "page_id": "41e550cc-f4a7-8110-af5b-f2b293ca652b",
+    "attachment_id": "41e550cc-f4a7-81f2-88e6-00b2910864b8",
+    "exact_archive_readback": "all file contents and hashes structurally identical",
+    "file_count": 20
+  },
+  "github": {
+    "status": "deferred-by-user-review-stop",
+    "branch": "main",
+    "head": "94e7099df02e5e7ba626b59cfda664767fcfa4b0",
+    "commit_created": false,
+    "push_performed": false
+  },
+  "gitbook_live": {
+    "status": "pending",
+    "reason": "Plan is unpublished; commit/push intentionally deferred"
+  },
+  "review": {
+    "status": "awaiting-review",
+    "decision_file": "CORE_DECISIONS.md",
+    "proposals": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08"
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+[
+  {
+    "source": "specialists",
+    "path": "agents/support-agents-v1.json"
+  },
+  {
+    "source": "specialists",
+    "path": "agents/support-routes-v1.json"
+  },
+  {
+    "source": "specialists",
+    "path": "docs/chamber-specialist-implementation-handoff.md"
+  },
+  {
+    "source": "specialists",
+    "path": "docs/chamber-specialist-workflow-plan-v0.1.md"
+  },
+  {
+    "source": "specialists",
+    "path": "process/setup-2026-11-18-chamber-specialists.md"
+  },
+  {
+    "source": "specialists",
+    "path": "scripts/evidence_index.py"
+  },
+  {
+    "source": "specialists",
+    "path": "scripts/specialist_adapters.py"
+  },
+  {
+    "source": "specialists",
+    "path": "scripts/specialist_routing.py"
+  },
+  {
+    "source": "specialists",
+    "path": "scripts/support_agents.py"
+  },
+  {
+    "source": "specialists",
+    "path": "tests/test_evidence_index.py"
+  },
+  {
+    "source": "specialists",
+    "path": "tests/test_support_agents.py"
+  },
+  {
+    "source": "specialists",
+    "path": "workflows/brief-maintenance-v1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/agent-handoffs-v0.1.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/agent-validation-v0.1.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-board-v0.1.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-board-v0.1.png.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-board-v0.2.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-board-v0.2.png.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-decision-v0.1.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-decision-v0.1.png.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-decision-v0.2.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-decision-v0.2.png.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-j5-comparison-v0.1.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-j5-comparison-v0.1.png.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-j5-comparison-v0.2.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-j5-comparison-v0.2.png.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-report-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-report-v0.2.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/dispatches-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/filing-receipt-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/final-browser-v0.2/browser-board-v0.1.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/final-browser-v0.2/browser-decision-v0.1.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/final-browser-v0.2/browser-j5-comparison-v0.1.png"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/final-browser-v0.2/browser-report-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/followup-prompts-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-01-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-02-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-03-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-04-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-05-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-01-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-02-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-03-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-04-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-05-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-06-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-07-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/python-tests-v0.1.txt"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/python-tests-v0.2.txt"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/python-tests-v0.3.txt"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/request-v0.1.txt"
+  },
+  {
+    "source": "visualization",
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/validation-unittest-v0.1.txt"
+  },
+  {
+    "source": "visualization",
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4-receipt.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/accessibility-review-v0.1.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/automation-review-v0.1.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/dispatch-record-v0.1.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/experience-review-v0.1.md"
+  },
+  {
+    "source": "visualization",
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/local-skill-inventory-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/registry-inventory-v0.1.json"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/CONTRACT.md"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/README.md"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/browser-checks.cjs"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/fixture.py"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/server.py"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/store.py"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/web/app.js"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/web/index.html"
+  },
+  {
+    "source": "visualization",
+    "path": "prototype/web/style.css"
+  },
+  {
+    "source": "visualization",
+    "path": "tests/test_chamber_viewer.py"
+  },
+  {
+    "source": "visualization",
+    "path": "writing/chamber-visualization-skill-use-ledger-v0.1.md"
+  },
+  {
+    "source": "visualization",
+    "path": "writing/chamber-visualization-workplan-v0.4.md"
+  }
+]

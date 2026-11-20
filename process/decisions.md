@@ -4,6 +4,10 @@ Index of decisions awaiting Michael (sole author). Nothing here is decided by co
 
 ## Open decisions
 
+### Worktree integration choices — awaiting review
+
+The [core decisions ledger](../CORE_DECISIONS.md) separates confirmed constraints from proposals P01–P08. The [merge plan](../docs/worktree-merge-plan-v0.1.md) covers precedence, connection gaps, the next test and planned versus registered agents. Michael selected plan-only review on 2026-11-19; no commit or push follows before that stop is lifted. These proposals do not resolve D1–D3 below.
+
 ### D1 — Writer role assignments — open / awaiting Michael
 
 Whether and how writer roles are assigned in chamber runs (who writes briefs, candidates or exchange pieces, and how writers are selected). Currently no writer assignment is authorized; all nine adopted personas act as jurors only.

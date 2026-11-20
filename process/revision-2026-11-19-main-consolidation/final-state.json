@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-19",
+  "timezone": "America/New_York",
+  "head": "94e7099df02e5e7ba626b59cfda664767fcfa4b0",
+  "origin_main": "94e7099df02e5e7ba626b59cfda664767fcfa4b0",
+  "merge_in_progress": false,
+  "unresolved_conflicts": [],
+  "implementation_changes": [],
+  "source_files_rechecked": 73,
+  "missing_planning_links": [],
+  "diff_check_exit": 0,
+  "tests": {
+    "status": "interrupted",
+    "passed_before_stall": 51,
+    "exit": -1,
+    "stalled_at": "test_archive_apply_does_not_implicitly_purge_quarantine"
+  },
+  "worktrees": {
+    "main": {
+      "head": "94e7099df02e5e7ba626b59cfda664767fcfa4b0",
+      "branch": "main",
+      "status": "M .skillopt-sleep/staging/.latest\n M docs/SUMMARY.md\n M process/SUMMARY.md\n M process/decisions.md\n M task-state.md\n?? .skillopt-sleep/staging/20261119-025023/\n?? .skillopt-sleep/staging/20261119-025911/\n?? .skillopt-sleep/staging/20261119-030322/\n?? .skillopt-sleep/staging/20261119-030620/\n?? .skillopt-sleep/staging/20261119-033715/\n?? .skillopt-sleep/staging/20261119-033947/\n?? .skillopt-sleep/staging/20261119-034407/\n?? .skillopt-sleep/staging/20261119-034641/\n?? .skillopt-sleep/staging/20261119-034847/\n?? .skillopt-sleep/staging/20261119-041040/\n?? .skillopt-sleep/staging/20261119-041801/\n?? .skillopt-sleep/staging/20261119-042107/\n?? .skillopt-sleep/staging/20261119-042741/\n?? .skillopt-sleep/staging/20261119-043149/\n?? .skillopt-sleep/staging/20261119-044104-2/\n?? .skillopt-sleep/staging/20261119-044104/\n?? CORE_DECISIONS.md\n?? docs/worktree-merge-plan-v0.1.md\n?? process/revision-2026-11-19-main-consolidation.md\n?? process/revision-2026-11-19-main-consolidation/"
+    },
+    "specialists": {
+      "head": "94e7099df02e5e7ba626b59cfda664767fcfa4b0",
+      "branch": "Cleaning_Crew-and-Potential_Qs",
+      "status": "M task-state.md\n?? agents/support-agents-v1.json\n?? agents/support-routes-v1.json\n?? docs/chamber-specialist-implementation-handoff.md\n?? docs/chamber-specialist-workflow-plan-v0.1.md\n?? process/setup-2026-11-18-chamber-specialists.md\n?? scripts/evidence_index.py\n?? scripts/specialist_adapters.py\n?? scripts/specialist_routing.py\n?? scripts/support_agents.py\n?? tests/test_evidence_index.py\n?? tests/test_support_agents.py\n?? workflows/brief-maintenance-v1.json"
+    },
+    "persona": {
+      "head": "4486e308ccf96c0f4a04524e5ccd1cb977bb93e6",
+      "branch": "codex/persona-agent-loops",
+      "status": ""
+    },
+    "visualization": {
+      "head": "47e8525bd6f71d7fac2979d0e06650a327e833fa",
+      "branch": "codex/chamber-visualization",
+      "status": "M .gitignore\n M process/SUMMARY.md\n A process/revision-2026-10-15-chamber-visualization-workplan-v0.4-receipt.md\n A process/revision-2026-10-15-chamber-visualization-workplan-v0.4.md\n A process/revision-2026-10-15-chamber-visualization-workplan-v0.4/accessibility-review-v0.1.md\n A process/revision-2026-10-15-chamber-visualization-workplan-v0.4/automation-review-v0.1.md\n A process/revision-2026-10-15-chamber-visualization-workplan-v0.4/dispatch-record-v0.1.md\n A process/revision-2026-10-15-chamber-visualization-workplan-v0.4/experience-review-v0.1.md\n A process/revision-2026-10-15-chamber-visualization-workplan-v0.4/local-skill-inventory-v0.1.json\n A process/revision-2026-10-15-chamber-visualization-workplan-v0.4/registry-inventory-v0.1.json\n A writing/chamber-visualization-skill-use-ledger-v0.1.md\n A writing/chamber-visualization-workplan-v0.4.md\n?? process/implementation-2026-10-15-chamber-prototype-v0.1.md\n?? process/implementation-2026-10-15-chamber-prototype-v0.1/\n?? prototype/\n?? tests/test_chamber_viewer.py"
+    }
+  }
+}

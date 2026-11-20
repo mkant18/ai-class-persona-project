@@ -1,0 +1,15 @@
+[
+  "agents/support-agents-v1.json",
+  "agents/support-routes-v1.json",
+  "docs/chamber-specialist-implementation-handoff.md",
+  "docs/chamber-specialist-workflow-plan-v0.1.md",
+  "process/setup-2026-11-18-chamber-specialists.md",
+  "scripts/evidence_index.py",
+  "scripts/specialist_adapters.py",
+  "scripts/specialist_routing.py",
+  "scripts/support_agents.py",
+  "task-state.md",
+  "tests/test_evidence_index.py",
+  "tests/test_support_agents.py",
+  "workflows/brief-maintenance-v1.json"
+]

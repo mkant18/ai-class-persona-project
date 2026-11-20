@@ -1,0 +1,440 @@
+[
+  {
+    "path": "agents/support-agents-v1.json",
+    "source": "specialists",
+    "sha256": "cd186880418cf949720c7533120aab10d2f4543ee0948433d194f808b265c0ea",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\agents\\support-agents-v1.json"
+  },
+  {
+    "path": "agents/support-routes-v1.json",
+    "source": "specialists",
+    "sha256": "32fbc44d31ca7798d72df3f05fc31309c25fffe89ef53face4c71e8b603a7e36",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\agents\\support-routes-v1.json"
+  },
+  {
+    "path": "docs/chamber-specialist-implementation-handoff.md",
+    "source": "specialists",
+    "sha256": "b1710ca5eb89d7c7c4f38c55ef4ef621899fb7f6d1ad4261c104e8d4fa1f6d30",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\docs\\chamber-specialist-implementation-handoff.md"
+  },
+  {
+    "path": "docs/chamber-specialist-workflow-plan-v0.1.md",
+    "source": "specialists",
+    "sha256": "929670f71b2068e2130663a85090352a2a86672d54d9bc475aaa1e4ac519f86c",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\docs\\chamber-specialist-workflow-plan-v0.1.md"
+  },
+  {
+    "path": "process/setup-2026-11-18-chamber-specialists.md",
+    "source": "specialists",
+    "sha256": "ed6ba5b322bdc4f2ca57412199b8b27fa7144f93d4a4ff2d32bf23b3c8d854cc",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\setup-2026-11-18-chamber-specialists.md"
+  },
+  {
+    "path": "scripts/evidence_index.py",
+    "source": "specialists",
+    "sha256": "c2d58721c87340ab4d8d393ea028725c6c8ac1ba1c067573576d0e51f0cf9932",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\scripts\\evidence_index.py"
+  },
+  {
+    "path": "scripts/specialist_adapters.py",
+    "source": "specialists",
+    "sha256": "a40e12815fe31fe0c3bd9769e9a8cbc43cad994bb3dacf93ce47342fa2b01892",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\scripts\\specialist_adapters.py"
+  },
+  {
+    "path": "scripts/specialist_routing.py",
+    "source": "specialists",
+    "sha256": "262ca15954430586d63a129d94a58d8af7e51fe03d699947fc4dffb2c78b3719",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\scripts\\specialist_routing.py"
+  },
+  {
+    "path": "scripts/support_agents.py",
+    "source": "specialists",
+    "sha256": "35b503f7219fceb7a0a83280a8f47f718e8aa21b1a0c672c159f39a885cf3741",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\scripts\\support_agents.py"
+  },
+  {
+    "path": "tests/test_evidence_index.py",
+    "source": "specialists",
+    "sha256": "7e0e169595253e537ad81154d6d1d2b791c505a8d1d1944c2ff2cbbb16321898",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\tests\\test_evidence_index.py"
+  },
+  {
+    "path": "tests/test_support_agents.py",
+    "source": "specialists",
+    "sha256": "4313755f977c8a158aa6ceb8572b2b078a78dfe8d94d8ccc3a0a07758d875afc",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\tests\\test_support_agents.py"
+  },
+  {
+    "path": "workflows/brief-maintenance-v1.json",
+    "source": "specialists",
+    "sha256": "7dddc701daf058cd88dd1999604fca097fbb787b3c1eb0b23dc8aafd57d7c86b",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\workflows\\brief-maintenance-v1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1.md",
+    "source": "visualization",
+    "sha256": "0650b4aa13420d5a3420d33809cd78ae5109bd033837533347f36cddfc2e00e1",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1.md"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/agent-handoffs-v0.1.md",
+    "source": "visualization",
+    "sha256": "cba10dd9cf9a9420084920fcfe3210168d7c689108371c5981e8cff43ecfc416",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\agent-handoffs-v0.1.md"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/agent-validation-v0.1.md",
+    "source": "visualization",
+    "sha256": "efeb70c15fbf7935344892f8e973234be0ca1cdc70c2b6462955904641ac4fcf",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\agent-validation-v0.1.md"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-board-v0.1.png",
+    "source": "visualization",
+    "sha256": "9ada871356ce86e4d766dca9b410180f967447dc32820a099ccf7cef8f55d028",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-board-v0.1.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-board-v0.1.png.json",
+    "source": "visualization",
+    "sha256": "9f33b370f8fbad2a519e9e700581a9cf1d9de07caedb06cec9ef0c4f5e1ad195",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-board-v0.1.png.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-board-v0.2.png",
+    "source": "visualization",
+    "sha256": "3be7b85a5c3ca1aa67af4759e0017cc076442b86ca092b6410a9be9106f6b9ec",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-board-v0.2.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-board-v0.2.png.json",
+    "source": "visualization",
+    "sha256": "b5573470b1758fa90613ca07ca02abf591d6aaf1e6fd93d11b744331d7b3af8a",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-board-v0.2.png.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-decision-v0.1.png",
+    "source": "visualization",
+    "sha256": "db0fc5b0a456c0cde043e3637be8c09ea37ef88ac174526e80846a423c19500a",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-decision-v0.1.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-decision-v0.1.png.json",
+    "source": "visualization",
+    "sha256": "9c096c2c7ae30032893e3ff7b902f5a9525e44194883b98529266d0132917c6c",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-decision-v0.1.png.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-decision-v0.2.png",
+    "source": "visualization",
+    "sha256": "db0fc5b0a456c0cde043e3637be8c09ea37ef88ac174526e80846a423c19500a",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-decision-v0.2.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-decision-v0.2.png.json",
+    "source": "visualization",
+    "sha256": "29760fc511b77248ee3673a41d5afc7b8ba70e4a944b140e2a6085824a9a76b1",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-decision-v0.2.png.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-j5-comparison-v0.1.png",
+    "source": "visualization",
+    "sha256": "dfbd1705174600204750f76056f59f71b1d6cf9725ea60a547e5d24888ffbee7",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-j5-comparison-v0.1.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-j5-comparison-v0.1.png.json",
+    "source": "visualization",
+    "sha256": "a2e22582c94670f02cc0d9ff1af32ebf3d0dd4511a1f90a0828af7783650d3ec",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-j5-comparison-v0.1.png.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-j5-comparison-v0.2.png",
+    "source": "visualization",
+    "sha256": "02435a7ff8a535fc7df8f5fbaf7049446d8d487d37268c519e804bad3cd9500a",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-j5-comparison-v0.2.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-j5-comparison-v0.2.png.json",
+    "source": "visualization",
+    "sha256": "7a380c5cb4ed4251527f35316f02063ee36ff155d24f0970851ce8bc827e928f",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-j5-comparison-v0.2.png.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-report-v0.1.json",
+    "source": "visualization",
+    "sha256": "088b33e8e91ea7c3a5719a2bfb921eefa27b7cf633f36c6be310f5a000a27ae6",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-report-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/browser-report-v0.2.json",
+    "source": "visualization",
+    "sha256": "fa63eebba6dd3b24172bc1d3e5c4dc32a39dba1490eb11222a43ab4cd774df96",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\browser-report-v0.2.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/dispatches-v0.1.json",
+    "source": "visualization",
+    "sha256": "251f89c2517a1f910dc24d45e213126b980689870a01d60baaf3e5d8bb65b395",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\dispatches-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/filing-receipt-v0.1.json",
+    "source": "visualization",
+    "sha256": "edb8f728fed5b1b690f9daf7b526f67199eddf711d32cf3e0a266126969939a3",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\filing-receipt-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/final-browser-v0.2/browser-board-v0.1.png",
+    "source": "visualization",
+    "sha256": "1f44895b5a8318be0e3cd2780d8d5de86c259dcc8fcbf4f1750b7a53692420bb",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\final-browser-v0.2\\browser-board-v0.1.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/final-browser-v0.2/browser-decision-v0.1.png",
+    "source": "visualization",
+    "sha256": "db0fc5b0a456c0cde043e3637be8c09ea37ef88ac174526e80846a423c19500a",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\final-browser-v0.2\\browser-decision-v0.1.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/final-browser-v0.2/browser-j5-comparison-v0.1.png",
+    "source": "visualization",
+    "sha256": "02435a7ff8a535fc7df8f5fbaf7049446d8d487d37268c519e804bad3cd9500a",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\final-browser-v0.2\\browser-j5-comparison-v0.1.png"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/final-browser-v0.2/browser-report-v0.1.json",
+    "source": "visualization",
+    "sha256": "3446d58ba711ddd0b43135ff719edf48f7b6ee48b64beb6317558e8a3d9cff3f",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\final-browser-v0.2\\browser-report-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/followup-prompts-v0.1.json",
+    "source": "visualization",
+    "sha256": "1b34f963869a417bc31710da909d211fb316a1c82a528a29090e6b7e8320a913",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\followup-prompts-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-01-v0.1.json",
+    "source": "visualization",
+    "sha256": "d424e2f7c13294cc4b164e92a4072d92607b315220604b9fafca229ec1daf62d",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\inputs-part-01-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-02-v0.1.json",
+    "source": "visualization",
+    "sha256": "b329b9cd4657ea92ec260e749b29819ce6a93a53b23740ec39b2ef4570b8ba2f",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\inputs-part-02-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-03-v0.1.json",
+    "source": "visualization",
+    "sha256": "d1859c39d9df59c3b7ac477f61af0f47d7103970ba700efa27ad12edb46f5083",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\inputs-part-03-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-04-v0.1.json",
+    "source": "visualization",
+    "sha256": "7385f2d20f75db8bc5e8e849dea3515b31a66a2e1b763602bd97539849f10629",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\inputs-part-04-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/inputs-part-05-v0.1.json",
+    "source": "visualization",
+    "sha256": "f01be9f9ca1ef96d48587e6b9ff7001b09d94b3cf2c6bdbe169f95f20aeb1cfe",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\inputs-part-05-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-01-v0.1.json",
+    "source": "visualization",
+    "sha256": "d4035e221488c5c50d25f918457fcc8254a1f31eedfc80f1f0baff493919bd88",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\outputs-part-01-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-02-v0.1.json",
+    "source": "visualization",
+    "sha256": "9c2a6fa8b9dbbca2b60b9d722d764bfaf902a519d23fff2550b2a613dcad0bfd",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\outputs-part-02-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-03-v0.1.json",
+    "source": "visualization",
+    "sha256": "5a6230c38b328579814ee5696d7605417ec21f059ac58aa5e09312ca35d26c46",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\outputs-part-03-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-04-v0.1.json",
+    "source": "visualization",
+    "sha256": "e8fbe3cc0335dffbf3e8a242275f13f45020792e522f30a6b24e110b280d3ff9",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\outputs-part-04-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-05-v0.1.json",
+    "source": "visualization",
+    "sha256": "6be0a6d3e4949a0f99a38ba53a851fbc16414546e61a00c9bce5713a120d6e23",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\outputs-part-05-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-06-v0.1.json",
+    "source": "visualization",
+    "sha256": "084d602e4859a906c6bccc4407edc5b615cafe7fedb41accde17fb99100afd7d",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\outputs-part-06-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/outputs-part-07-v0.1.json",
+    "source": "visualization",
+    "sha256": "3bd886dcc603f255e44d715176b8c58eaaf79fbe51bcd90bdfbbd0934a739ae5",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\outputs-part-07-v0.1.json"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/python-tests-v0.1.txt",
+    "source": "visualization",
+    "sha256": "e6a450aeb1b80adc294578eadac101d3e4b8cb1ef8c6c6cd10f29c5835fdb8ae",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\python-tests-v0.1.txt"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/python-tests-v0.2.txt",
+    "source": "visualization",
+    "sha256": "5aac311ce4451a76fe764ded5035a570cef580969efd6a6e178da02bec002d87",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\python-tests-v0.2.txt"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/python-tests-v0.3.txt",
+    "source": "visualization",
+    "sha256": "7abafbae2696c07f25f0ec30cd4c455af03e260472f0e84b5b26c7e95487a008",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\python-tests-v0.3.txt"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/request-v0.1.txt",
+    "source": "visualization",
+    "sha256": "6807e50c8794711708723151368afca859518b82d637bf78ac8ff71cbf143278",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\request-v0.1.txt"
+  },
+  {
+    "path": "process/implementation-2026-10-15-chamber-prototype-v0.1/validation-unittest-v0.1.txt",
+    "source": "visualization",
+    "sha256": "1e22ecb915a22ccfea51451a33e3b9db5ccc2942a05f00302ad30a5c3a1a9885",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\implementation-2026-10-15-chamber-prototype-v0.1\\validation-unittest-v0.1.txt"
+  },
+  {
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4-receipt.md",
+    "source": "visualization",
+    "sha256": "3a5410bd46cf8d462800997afe329b9dc1587b7273d835e11f83e2ba1c0a7c55",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\revision-2026-10-15-chamber-visualization-workplan-v0.4-receipt.md"
+  },
+  {
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4.md",
+    "source": "visualization",
+    "sha256": "9de48cae69c3191d6d32c95558952a2059cc089085e681aeaec01031a5df963e",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\revision-2026-10-15-chamber-visualization-workplan-v0.4.md"
+  },
+  {
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/accessibility-review-v0.1.md",
+    "source": "visualization",
+    "sha256": "32dde05e5d053e8169bfd9f6887771a9480ea5656726a0b4fb491bbe91cd5054",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\revision-2026-10-15-chamber-visualization-workplan-v0.4\\accessibility-review-v0.1.md"
+  },
+  {
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/automation-review-v0.1.md",
+    "source": "visualization",
+    "sha256": "7111e7e6b69f8a766a51132ea4237f638d682ef1652e411e6b9afa241b48fbfc",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\revision-2026-10-15-chamber-visualization-workplan-v0.4\\automation-review-v0.1.md"
+  },
+  {
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/dispatch-record-v0.1.md",
+    "source": "visualization",
+    "sha256": "d076d95a4f2a91624a68bea8a3fc52c4b4f1357f810836ca0b1a4b8a350fa698",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\revision-2026-10-15-chamber-visualization-workplan-v0.4\\dispatch-record-v0.1.md"
+  },
+  {
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/experience-review-v0.1.md",
+    "source": "visualization",
+    "sha256": "c3defc809bc6b45c35243bec8f6e1152bf900d26569ee6ff014fa3f23c78aae9",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\revision-2026-10-15-chamber-visualization-workplan-v0.4\\experience-review-v0.1.md"
+  },
+  {
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/local-skill-inventory-v0.1.json",
+    "source": "visualization",
+    "sha256": "2603a755e98ceac50a8441543a24d9b89e14aa50e4222dc29019669cae1aec67",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\revision-2026-10-15-chamber-visualization-workplan-v0.4\\local-skill-inventory-v0.1.json"
+  },
+  {
+    "path": "process/revision-2026-10-15-chamber-visualization-workplan-v0.4/registry-inventory-v0.1.json",
+    "source": "visualization",
+    "sha256": "3124cb252f839cccd5a3b9329bdc099a1b4cb44fa52ed36e34552620aaec6da3",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\process\\revision-2026-10-15-chamber-visualization-workplan-v0.4\\registry-inventory-v0.1.json"
+  },
+  {
+    "path": "prototype/CONTRACT.md",
+    "source": "visualization",
+    "sha256": "96e2ca7509c0c95bc603546615ad640d07e9146e496e7e2054f9f16f05c5e376",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\CONTRACT.md"
+  },
+  {
+    "path": "prototype/README.md",
+    "source": "visualization",
+    "sha256": "a1d462aabeb85a5f7ad731c0e80a22b02474c74c3d0c547730851e342e35b0d3",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\README.md"
+  },
+  {
+    "path": "prototype/browser-checks.cjs",
+    "source": "visualization",
+    "sha256": "bc4a7f9a1f8997444ecfb52aadb50f314a39dcdebb29318dd64b9b0c32c48d97",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\browser-checks.cjs"
+  },
+  {
+    "path": "prototype/fixture.py",
+    "source": "visualization",
+    "sha256": "6da63d25768637fde88b91ef9976197306592a7a8628d7d3db9bad63a10cfb6f",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\fixture.py"
+  },
+  {
+    "path": "prototype/server.py",
+    "source": "visualization",
+    "sha256": "79cac7521b1e839bb21c88688ea3d459d905537ba00cf3e05fb3cc12e58b0cba",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\server.py"
+  },
+  {
+    "path": "prototype/store.py",
+    "source": "visualization",
+    "sha256": "7b96d80fb9cecdefc083348b7fd3b24592459f9334148ecda0242700f182bcde",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\store.py"
+  },
+  {
+    "path": "prototype/web/app.js",
+    "source": "visualization",
+    "sha256": "bd87dde72f441c2d20f5179b1279dba7fe1c8183d293b13063da3a7862320e7b",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\web\\app.js"
+  },
+  {
+    "path": "prototype/web/index.html",
+    "source": "visualization",
+    "sha256": "94a87a9ff957291a8113462a6b1ea225537732f2e05eed5a67b924c73aaf8969",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\web\\index.html"
+  },
+  {
+    "path": "prototype/web/style.css",
+    "source": "visualization",
+    "sha256": "172af0bdf12b838d156105928198cc49b2012c99cc777165f836300b61c358fa",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\prototype\\web\\style.css"
+  },
+  {
+    "path": "tests/test_chamber_viewer.py",
+    "source": "visualization",
+    "sha256": "b0876261a4aca34dce19838ebbe9c09a59795009f07c547bb8ae1d9bbc591787",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\tests\\test_chamber_viewer.py"
+  },
+  {
+    "path": "writing/chamber-visualization-skill-use-ledger-v0.1.md",
+    "source": "visualization",
+    "sha256": "9fcf7c13a5124f19603b6c42d897564c03fa7175997294b6cd13b125c0ace081",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\writing\\chamber-visualization-skill-use-ledger-v0.1.md"
+  },
+  {
+    "path": "writing/chamber-visualization-workplan-v0.4.md",
+    "source": "visualization",
+    "sha256": "c65e5917adde2425c06fe1063d3b3d79c4f9f299567ddcef216b5dd52ca5704a",
+    "preview": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\maintenance\\merge-preview-20261119\\writing\\chamber-visualization-workplan-v0.4.md"
+  }
+]
