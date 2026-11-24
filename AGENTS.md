@@ -71,7 +71,7 @@ CHAMBER_SKIP_DOCKER=1 python -m unittest discover -s tests -v
 python -m scripts.project_doctor --profile coordinator --json --tier 0
 python -m scripts.project_doctor --write-report .chamber-runtime/capability-report.json --tier 0
 
-# Fast preflight check (tier 0 essentials only)
+# Preflight with bounded unittest subset; explicit tier/provider/fix options still apply
 python -m scripts.project_doctor --quick
 
 # Offline stage compiler / supervisor / qualification (no inference, each output dir must be fresh)

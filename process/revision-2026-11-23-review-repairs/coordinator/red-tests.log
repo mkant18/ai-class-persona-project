@@ -1,0 +1,359 @@
+test_unlogged_substantive_edit_is_rejected_and_retained (tests.test_support_agents.SupportStoreTests.test_unlogged_substantive_edit_is_rejected_and_retained) ... FAIL
+test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) ... 
+  test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) (original='same same') ... FAIL
+  test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) (original='aaaa') ... FAIL
+  test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) (original='Original') ... FAIL
+test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) ... 
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://localhost./secret') ... FAIL
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://[::ffff:127.0.0.1]/secret') ... FAIL
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://0x7f000001/secret') ... FAIL
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://2130706433/') ... ERROR
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://127.1/') ... ERROR
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://0177.0.0.1/') ... ERROR
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://x.localhost/') ... FAIL
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://x.local/') ... FAIL
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://user:password@public.example/') ... FAIL
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://public.example:99999/') ... FAIL
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://[broken/') ... ERROR
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://public.example/\r\nX: x') ... FAIL
+  test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='file:///tmp/x') ... ERROR
+
+======================================================================
+ERROR: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://2130706433/')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Python314\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 1003, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socket.py", line 876, in create_connection
+    raise error("getaddrinfo returns an empty list")
+OSError: getaddrinfo returns an empty list
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 33, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    research._get(url)
+    ~~~~~~~~~~~~~^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_research.py", line 57, in _get
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Python314\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 1350, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error getaddrinfo returns an empty list>
+
+======================================================================
+ERROR: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://127.1/')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Python314\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 1003, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socket.py", line 876, in create_connection
+    raise error("getaddrinfo returns an empty list")
+OSError: getaddrinfo returns an empty list
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 33, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    research._get(url)
+    ~~~~~~~~~~~~~^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_research.py", line 57, in _get
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Python314\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 1350, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error getaddrinfo returns an empty list>
+
+======================================================================
+ERROR: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://0177.0.0.1/')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Python314\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Python314\Lib\http\client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 1003, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socket.py", line 876, in create_connection
+    raise error("getaddrinfo returns an empty list")
+OSError: getaddrinfo returns an empty list
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 33, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    research._get(url)
+    ~~~~~~~~~~~~~^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_research.py", line 57, in _get
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Python314\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 1350, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error getaddrinfo returns an empty list>
+
+======================================================================
+ERROR: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://[broken/')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+                     ~~~~~~~~~~~~~~~~~~^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_research.py", line 67, in _safe_url
+    p = urllib.parse.urlparse(url)
+  File "C:\Python314\Lib\urllib\parse.py", line 395, in urlparse
+    scheme, netloc, url, params, query, fragment = _urlparse(url, scheme, allow_fragments)
+                                                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\parse.py", line 400, in _urlparse
+    scheme, netloc, url, query, fragment = _urlsplit(url, scheme, allow_fragments)
+                                           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\parse.py", line 523, in _urlsplit
+    raise ValueError("Invalid IPv6 URL")
+ValueError: Invalid IPv6 URL
+
+======================================================================
+ERROR: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='file:///tmp/x')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Python314\Lib\urllib\request.py", line 1471, in open_local_file
+    stats = os.stat(localfile)
+FileNotFoundError: [WinError 2] The system cannot find the file specified: '\\tmp\\x'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 33, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    research._get(url)
+    ~~~~~~~~~~~~~^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_research.py", line 57, in _get
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Python314\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 1481, in open_local_file
+    raise URLError(exp, exp.filename)
+urllib.error.URLError: <urlopen error [WinError 2] The system cannot find the file specified: '\\tmp\\x'>
+
+======================================================================
+FAIL: test_unlogged_substantive_edit_is_rejected_and_retained (tests.test_support_agents.SupportStoreTests.test_unlogged_substantive_edit_is_rejected_and_retained)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_support_agents.py", line 122, in test_unlogged_substantive_edit_is_rejected_and_retained
+    with self.assertRaisesRegex(ValueError, "complete edited text"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) (original='same same')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_support_agents.py", line 153, in test_ambiguous_and_unanchored_ledger_spans_fail
+    with self.subTest(original=original), self.assertRaisesRegex(ValueError, "unambiguous"):
+                                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) (original='aaaa')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_support_agents.py", line 153, in test_ambiguous_and_unanchored_ledger_spans_fail
+    with self.subTest(original=original), self.assertRaisesRegex(ValueError, "unambiguous"):
+                                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) (original='Original')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_support_agents.py", line 153, in test_ambiguous_and_unanchored_ledger_spans_fail
+    with self.subTest(original=original), self.assertRaisesRegex(ValueError, "unambiguous"):
+                                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://localhost./secret')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://[::ffff:127.0.0.1]/secret')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://0x7f000001/secret')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://x.localhost/')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://x.local/')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://user:password@public.example/')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://public.example:99999/')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) (url='http://public.example/\r\nX: x')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 30, in test_local_aliases_and_malformed_urls_are_not_fetchable
+    self.assertFalse(research._safe_url(url))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.436s
+
+FAILED (failures=12, errors=5)

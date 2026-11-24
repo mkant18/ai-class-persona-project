@@ -1,0 +1,27 @@
+test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) ... ok
+test_archived_final_agenda_preserves_missing_phase_history (tests.test_support_agents.SupportStoreTests.test_archived_final_agenda_preserves_missing_phase_history) ... ok
+test_each_author_prompt_is_fresh_and_own_brief_only (tests.test_support_agents.SupportStoreTests.test_each_author_prompt_is_fresh_and_own_brief_only) ... ok
+test_excess_questions_and_unbacked_source_refs_fail (tests.test_support_agents.SupportStoreTests.test_excess_questions_and_unbacked_source_refs_fail) ... ok
+test_failed_attempt_is_preserved_and_never_sent_twice (tests.test_support_agents.SupportStoreTests.test_failed_attempt_is_preserved_and_never_sent_twice) ... ok
+test_full_review_and_revision_invalidates_prior_approval (tests.test_support_agents.SupportStoreTests.test_full_review_and_revision_invalidates_prior_approval) ... ok
+test_ledger_deletion_is_applied_exactly (tests.test_support_agents.SupportStoreTests.test_ledger_deletion_is_applied_exactly) ... ok
+test_ledger_reconstructs_ordered_edits_and_anchored_insertions (tests.test_support_agents.SupportStoreTests.test_ledger_reconstructs_ordered_edits_and_anchored_insertions) ... ok
+test_protected_negation_and_required_exact_citations (tests.test_support_agents.SupportStoreTests.test_protected_negation_and_required_exact_citations) ... ok
+test_questions_have_phase_limits_and_human_dispositions (tests.test_support_agents.SupportStoreTests.test_questions_have_phase_limits_and_human_dispositions) ... ok
+test_source_tampering_is_detected_on_reopen (tests.test_support_agents.SupportStoreTests.test_source_tampering_is_detected_on_reopen) ... ok
+test_unlogged_substantive_edit_is_rejected_and_retained (tests.test_support_agents.SupportStoreTests.test_unlogged_substantive_edit_is_rejected_and_retained) ... ok
+test_https_keeps_original_hostname_for_tls (tests.test_chamber_research.ResearchBoundaryTests.test_https_keeps_original_hostname_for_tls) ... ok
+test_local_aliases_and_malformed_urls_are_not_fetchable (tests.test_chamber_research.ResearchBoundaryTests.test_local_aliases_and_malformed_urls_are_not_fetchable) ... ok
+test_private_or_mixed_dns_answers_refuse_before_connection (tests.test_chamber_research.ResearchBoundaryTests.test_private_or_mixed_dns_answers_refuse_before_connection) ... ok
+test_public_fetch_pins_socket_address_and_preserves_host (tests.test_chamber_research.ResearchBoundaryTests.test_public_fetch_pins_socket_address_and_preserves_host) ... ok
+test_redirect_to_local_service_is_never_followed (tests.test_chamber_research.ResearchBoundaryTests.test_redirect_to_local_service_is_never_followed) ... C:\Python314\Lib\tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'Found'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_transient_retry_stays_bounded_and_rechecks_public_resolution (tests.test_chamber_research.ResearchBoundaryTests.test_transient_retry_stays_bounded_and_rechecks_public_resolution) ... C:\Python314\Lib\tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 503: 'Unavailable'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.908s
+
+OK

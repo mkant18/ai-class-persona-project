@@ -1,0 +1,89 @@
+{
+  "checkpoint": "surfaces",
+  "commit": "a1c24438d32235d7662323811c3110d674eb8350",
+  "remote": "origin/main",
+  "status": "verified",
+  "changed_blobs": [
+    {
+      "path": "docs/chamber-manual-transport.md",
+      "sha256": "f95a98d96eb50890a1ba58ac94d01faa88c50215f19352eed73d1cebf7d56d6f",
+      "size": 9639
+    },
+    {
+      "path": "docs/getting-started.md",
+      "sha256": "37dc7a87275ea0cff6ad4732370cc395979b4f7e61ec2f8334df264678ececad",
+      "size": 7756
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/checkpoint-runtime.json",
+      "sha256": "771c92e4fabdcc47c5d29a49e51fac0b32522680a26874cd05dcc52c5925de7b",
+      "size": 2547
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/surfaces/final-tests.log",
+      "sha256": "f8d61e152a8cd94f858e7abea09a8c58b096a85afa06c7b9061711f4eba9a705",
+      "size": 5339
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/surfaces/green.log",
+      "sha256": "942d6022625f6b4d476728efb000dab085902bd72a8e177954b7a29eb85edeab",
+      "size": 5339
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/surfaces/implementation.md",
+      "sha256": "e9a2338bbbbe8bfac05ea24e0783ab7fef2a93894f5685e9766f3588c95fb173",
+      "size": 2352
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/surfaces/independent-review.md",
+      "sha256": "fe1f41185d8ef49eb4cf31c97eb9e7fbfc5e437cf8dcb41b1d545845a6ee46a8",
+      "size": 2222
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/surfaces/independent-tests.log",
+      "sha256": "513bbc9d7707170ed863f0597316874760b9f7b7e89ef189e86c9aff376fd501",
+      "size": 5339
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/surfaces/npm-version.json",
+      "sha256": "2dfd6ba8c3bcd8b3475e1490ebd8975f937ea5ba7ce7dcf72302daad17cd0e31",
+      "size": 242
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/surfaces/red.log",
+      "sha256": "f20e04dc9ee9cc323ae1678b55fc811ab55c5727b9dcfe41bdb581410b4ef958",
+      "size": 15441
+    },
+    {
+      "path": "scripts/bootstrap_codex.py",
+      "sha256": "aed128c9f5f8264b25de1b088b276c66b3ef6454cbbbbfafa95b3fba21ebaa31",
+      "size": 3720
+    },
+    {
+      "path": "scripts/chamber_manual.py",
+      "sha256": "ac078b15140732fe46091420b207e6cbaf728b5b5a9413c51029f36a694d6530",
+      "size": 18586
+    },
+    {
+      "path": "scripts/project_doctor.py",
+      "sha256": "bceb9b34601d3ae75b2a48ec1d2def1d3d7a48abb5f0b450b2c455a893e5b8c5",
+      "size": 27634
+    },
+    {
+      "path": "tests/test_bootstrap_codex.py",
+      "sha256": "f01bea7f32662983e89157a2e03877d07916a7972816bff57f58f85bb943e757",
+      "size": 2804
+    },
+    {
+      "path": "tests/test_chamber_manual.py",
+      "sha256": "77c30d4f3f3d10f06b0e0e9b21fbb495755983d217b3df2f054679ba0289d551",
+      "size": 16681
+    },
+    {
+      "path": "tests/test_project_doctor.py",
+      "sha256": "642852f4645d9deef8a1aa5a01700c6ddcb0e2c7f76af32f8c7fc94f78765085",
+      "size": 18573
+    }
+  ],
+  "scope": "Exact committed bytes, including declared Git text filters; not live GitBook rendering."
+}

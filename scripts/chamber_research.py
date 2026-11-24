@@ -4,7 +4,9 @@ Trust boundary: this runs in the coordinator process, never in a worker. Clerks 
 query strings; results are RAW excerpts (title, URL, date, text) admitted identically to every
 participant as a common packet. Excerpts are unverified, not full text, and not
 human-dispositioned; a missing result means not found, not absent. Only http(s) URLs to
-non-IP, non-localhost hosts are fetched. The generic User-Agent carries no operator contact
+domain names resolving entirely to public addresses are fetched. Connections are pinned to
+those addresses, with original-host TLS verification; proxies and redirects are not used.
+The generic User-Agent carries no operator contact
 details. Every query, per-method failure and exclusion (with reason) is logged.
 
 Methods (default set): scholarly = openalex, crossref, arxiv, europepmc;
@@ -25,13 +27,15 @@ with chamber_ask --research-methods a,b. A method that raises is logged and skip
 must be raw source text, never model-written summaries.
 """
 import importlib.util
+import http.client
+import ipaddress
 import json
 import re
+import socket
 import threading
 import time
 import urllib.error
 import urllib.parse
-import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
@@ -51,12 +55,35 @@ TRACKING = re.compile(r'^(utm_|fbclid|gclid|ocid|ref$|cmpid|mc_)', re.I)
 
 
 def _get(url, data=None, timeout=TIMEOUT):
+    if not _safe_url(url):
+        raise ValueError('unsafe research URL')
+    parsed = urllib.parse.urlsplit(url)
+    host = parsed.hostname.rstrip('.').encode('idna').decode('ascii').lower()
+    port = parsed.port or (443 if parsed.scheme == 'https' else 80)
     for attempt in range(3):  # retry transient throttling/outages with backoff
         try:
-            req = urllib.request.Request(url, data=data, headers={'User-Agent': UA})
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read(MAX_BYTES).decode(r.headers.get_content_charset() or 'utf-8', 'replace')
+            addresses = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM, proto=socket.IPPROTO_TCP)
+            if not addresses or any(not _public_address(row[4][0]) for row in addresses):
+                raise ValueError('research host must resolve only to public addresses')
+            connection_type = http.client.HTTPSConnection if parsed.scheme == 'https' else http.client.HTTPConnection
+            connection = connection_type(host, port, timeout=timeout)
+            # Keep Host and TLS hostname verification while connecting the validated
+            # numeric sockaddr directly. No DNS rebinding or ambient proxy routing.
+            connection._create_connection = lambda *args, **kwargs: _connect_public(addresses, timeout)
+            try:
+                path = urllib.parse.urlunsplit(('', '', parsed.path or '/', parsed.query, ''))
+                headers = {'User-Agent': UA, 'Connection': 'close'}
+                if data is not None:
+                    headers['Content-Type'] = 'application/x-www-form-urlencoded'
+                connection.request('POST' if data is not None else 'GET', path, body=data, headers=headers)
+                with connection.getresponse() as response:
+                    if not 200 <= response.status < 300:
+                        raise urllib.error.HTTPError(url, response.status, response.reason, response.headers, None)
+                    return response.read(MAX_BYTES).decode(response.headers.get_content_charset() or 'utf-8', 'replace')
+            finally:
+                connection.close()
         except urllib.error.HTTPError as exc:
+            exc.close()
             if exc.code not in (429, 500, 502, 503) or attempt == 2:
                 raise
             time.sleep(1.5 * (attempt + 1))
@@ -64,9 +91,42 @@ def _get(url, data=None, timeout=TIMEOUT):
 
 
 def _safe_url(url):
-    p = urllib.parse.urlparse(url)
-    host = p.hostname or ''
-    return p.scheme in ('http', 'https') and host not in ('', 'localhost') and not re.fullmatch(r'[\d.:]+|\[.*\]', host)
+    """Cheap syntax gate; _get also resolves and pins every actual connection."""
+    if not isinstance(url, str) or any(ord(char) <= 32 or ord(char) == 127 for char in url):
+        return False
+    try:
+        parsed = urllib.parse.urlsplit(url)
+        host = (parsed.hostname or '').rstrip('.').encode('idna').decode('ascii').lower()
+        labels = host.split('.')
+        return (parsed.scheme in ('http', 'https') and parsed.username is None and parsed.password is None
+                and (parsed.port is None or 1 <= parsed.port <= 65535)
+                and len(host) <= 253 and len(labels) >= 2
+                and labels[-1] not in {'localhost', 'local', 'internal'}
+                and not all(label.isdecimal() for label in labels)
+                and all(re.fullmatch(r'[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?', label) for label in labels))
+    except (ValueError, UnicodeError):
+        return False
+
+
+def _public_address(value):
+    address = ipaddress.ip_address(value)
+    return address.is_global and not address.is_multicast and not address.is_reserved
+
+
+def _connect_public(addresses, timeout):
+    last_error = None
+    for family, kind, protocol, _, address in addresses:
+        sock = None
+        try:
+            sock = socket.socket(family, kind, protocol)
+            sock.settimeout(timeout)
+            sock.connect(address)
+            return sock
+        except OSError as exc:
+            if sock is not None:
+                sock.close()
+            last_error = exc
+    raise last_error or OSError('no public research address available')
 
 
 def _canon(url):

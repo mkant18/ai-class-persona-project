@@ -130,14 +130,19 @@ def _edition(result, source_brief, base):
     _text(updated)
     if updated != base and not result["ledger"]:
         raise ValueError("Changed text requires an edit ledger")
+    reconstructed = base
     for row in _rows(result["ledger"]):
         _shape(row, "before after reason")
         _text(row["reason"])
         before, after = row["before"], row["after"]
         if not isinstance(before, str) or not isinstance(after, str) or before == after:
             raise ValueError("Edition ledger must describe a changed span")
-        if before not in base or after not in updated:
-            raise ValueError("Edit ledger spans must match the respective editions")
+        start = reconstructed.find(before)
+        if not before or start < 0 or reconstructed.find(before, start + 1) >= 0:
+            raise ValueError("Edit ledger requires an unambiguous nonempty before span")
+        reconstructed = reconstructed[:start] + after + reconstructed[start + len(before):]
+    if reconstructed != updated:
+        raise ValueError("Edit ledger must reconstruct the complete edited text")
     for concern in _rows(result["concerns"]):
         _text(concern)
     for passage in source_brief["protected"]:
@@ -380,8 +385,11 @@ class SupportStore:
             stage, self.workflow["editorial"][stage], author, packet,
             '{"text": string, "ledger": [{"before": exact prior span, "after": exact edited span, '
             '"reason": string}], "concerns": [string], "citations": [{"id": string, "locator": string}]}. '
-            "Use an empty before or after span for a pure insertion or deletion. Preserve required citations "
-            "and exact protected passages. An unchanged edition may use an empty ledger.",
+            "Apply ledger rows in order: each nonempty before span must occur exactly once in the "
+            "text produced by preceding rows. Replacing each before span with after must reconstruct "
+            "the complete returned text. Include unique surrounding context for insertions or repeated "
+            "phrases; use an empty after span for deletion. Preserve required citations and exact "
+            "protected passages. An unchanged edition may use an empty ledger.",
             complete, accept,
         )
 

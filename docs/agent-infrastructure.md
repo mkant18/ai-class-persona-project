@@ -196,6 +196,8 @@ coordinator process and never enter model prompts or publishable receipts.
 
 ## Independent qualification gates
 
+The separate `support_agents` editorial store validates every proposed edition by applying its ledger rows in order. Each `before` span must be nonempty and unique in the text at that step; use surrounding context to anchor insertions or repeated phrases. An empty `after` deletes the span. The reconstructed text must equal the entire proposed edition, including whitespace. Existing citation and protected-passage checks still apply. Rejected raw outputs remain inspectable; accepting an edit does not grant author approval or qualify a provider.
+
 `agent_qualification` fingerprints implementation, schemas, workflow/agent and
 host definitions, native catalog and supplied dependency/image/execution-policy
 identifiers. It records relay, inference gateway and provider controls separately.

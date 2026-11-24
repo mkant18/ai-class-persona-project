@@ -114,6 +114,52 @@ class SupportStoreTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "changed original"):
             SupportStore(self.root).snapshot()
 
+    def test_unlogged_substantive_edit_is_rejected_and_retained(self):
+        self.add_brief("author-a")
+        result = edition(after=ORIGINAL.replace("sample", "study").replace(
+            "The hiring outlook is unclear.", "Hiring will double by 2027."))
+        result["ledger"] = [{"before": "sample", "after": "study", "reason": "Wording"}]
+        with self.assertRaisesRegex(ValueError, "complete edited text"):
+            self.store.edit("author-a", completion(result))
+        state = SupportStore(self.root).snapshot()
+        self.assertEqual(state["briefs"]["author-a"]["editions"], [])
+        attempt, = state["attempts"].values()
+        self.assertEqual(attempt["status"], "rejected")
+        self.assertEqual(json.loads(attempt["output"]), result)
+
+    def test_ledger_reconstructs_ordered_edits_and_anchored_insertions(self):
+        self.add_brief("author-a")
+        updated = ORIGINAL.replace("sample", "study example").replace("unclear", "uncertain")
+        result = edition(after=updated)
+        result["ledger"] = [
+            {"before": "sample", "after": "study sample", "reason": "Clarify scope"},
+            {"before": "study sample", "after": "study example", "reason": "Revise inserted wording"},
+            {"before": "unclear", "after": "uncertain", "reason": "Wording"},
+        ]
+        digest = self.store.edit("author-a", completion(result))
+        entry, = self.store.snapshot()["briefs"]["author-a"]["editions"]
+        self.assertEqual(entry["sha256"], digest)
+        self.assertEqual(entry["content"]["edition"]["text"], updated)
+
+    def test_ambiguous_and_unanchored_ledger_spans_fail(self):
+        for index, (original, updated, before, after) in enumerate((
+            ("same same", "new same", "same", "new"),
+            ("aaaa", "ba", "aaa", "b"),
+            ("Original", "New Original", "", "New "),
+        )):
+            author = str(index)
+            self.store.add_brief(author, original, [SOURCE])
+            result = edition(before=original, after=updated)
+            result["ledger"] = [{"before": before, "after": after, "reason": "Edit"}]
+            with self.subTest(original=original), self.assertRaisesRegex(ValueError, "unambiguous"):
+                self.store.edit(author, completion(result))
+
+    def test_ledger_deletion_is_applied_exactly(self):
+        self.add_brief("author-a")
+        result = edition(after=ORIGINAL.replace("sample ", ""))
+        result["ledger"] = [{"before": "sample ", "after": "", "reason": "Remove repetition"}]
+        self.store.edit("author-a", completion(result))
+
     def test_failed_attempt_is_preserved_and_never_sent_twice(self):
         self.add_brief("author-a")
 
