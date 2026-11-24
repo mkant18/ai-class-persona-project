@@ -9,18 +9,24 @@
     "archive_sha256": "ab47cbd055d39c553901f3d6240569944f129545c948d96875e7b060b0084c5a"
   },
   "github": {
-    "status": "pending",
-    "branch": "main"
+    "status": "published",
+    "branch": "main",
+    "commit": "042d642f99b8d2c6cfcb45fefb332c1cd7ddb26a",
+    "refreshed_remote_equal": true,
+    "all_task_paths_equal_on_origin_main": true
   },
   "gitbook_live": {
     "status": "pending",
     "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
-    "reason": "HTTP 500 redirect to authenticated app.gitbook.com; inaccessible through web tool"
+    "reason": "HTTP 500 redirect to authenticated app.gitbook.com; inaccessible through web tool",
+    "affected_page_check": "Affected record URL also inaccessible on 2026-11-24; no rendered freshness claimed."
   },
   "checks": {
     "git_diff_check": "pass",
     "local_document_links": "pass",
-    "tier0_preflight": "running; not claimed passed"
+    "tier0_preflight": "FAIL: sandboxed full unittest subprocess timed out after 600 seconds; doctor exited 1. No current suite pass claimed. Documentation links and diff checks passed; runtime unchanged.",
+    "preflight_evidence": "process/revision-2026-11-24-supervisor-feedback/preflight-failure.txt",
+    "scope_limit": "No runtime repair or broader tests undertaken for this documentation-only task. Prior release acceptance remains historical evidence."
   },
   "scope": "Documentation proposal only; no runtime change or persona dispatch."
 }

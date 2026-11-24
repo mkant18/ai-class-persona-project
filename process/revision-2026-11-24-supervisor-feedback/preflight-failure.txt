@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\project_doctor.py", line 809, in <module>
+    main()
+    ~~~~^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\project_doctor.py", line 784, in main
+    report = build_report(
+        args.tier,
+    ...<5 lines>...
+        profile=args.profile,
+    )
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\project_doctor.py", line 679, in build_report
+    checks.append(run_unittest(quick, tier))
+                  ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\project_doctor.py", line 519, in run_unittest
+    completed = subprocess.run(
+        command,
+    ...<5 lines>...
+        env=env,
+    )
+  File "C:\Python314\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 1220, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 1644, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Python314\\python.exe', '-m', 'unittest', 'discover', '-s', 'tests', '-v']' timed out after 600 seconds
