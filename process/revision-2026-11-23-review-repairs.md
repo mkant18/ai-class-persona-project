@@ -37,7 +37,11 @@ The Windows retention correction required an external lifecycle-lock registry wh
 
 Preliminary real CLI run completed 90 deterministic stages, zero inference calls. Recovery then refused source drift while retention was still being edited, correctly preserving the original run. Exact inputs/outputs are retained in operator-before-final-locking.tar.xz; final creation/recovery uses a fresh directory after source freeze. Initial integrated-test wrapper lacked the repository import path and failed to import all test modules; its diagnostics are retained under runner-import-failed-* and the wrapper was corrected before rerunning. These are not passing acceptance results.
 
-Published and fetched implementation checkpoints: runtime `5aa87d9`, surfaces `a1c2443`, coordinator `7ac951d`. Each checkpoint receipt includes changed committed blob sizes and SHA-256 values. Plan checkpoint: `4120ad2`.
+Published and fetched implementation checkpoints: runtime `5aa87d9`, surfaces `a1c2443`, coordinator `7ac951d`, archive/retention `8a81d08`. Each checkpoint receipt includes changed committed blob sizes and SHA-256 values. Plan checkpoint: `4120ad2`.
+
+Final archive/ownership affected suite: 86 passed, no skips. Independent final subset: eight passed, no skips; no remaining blocking finding within the explicit maintenance contract. A final injected close-error correction ensures external ownership is released even when internal cleanup fails, while retaining the original constructor error. The full suite had already imported the preceding snapshot; the 86-test affected rerun covers the final cleanup change separately.
+
+Final source operator journey passed: fresh nine-agent, 90-stage deterministic CLI creation followed by recovery returned identical results and left every persisted run byte unchanged. Zero provider inference calls. Exact run archive was independently read and every member hash checked. See final-lock-cleanup/operator-journey.json and final-operator-evidence.tar.xz in that directory. The earlier passing operator run is separately retained. Coordinator quick tier-zero preflight passed; its receipt records the then-current committed head and checked working implementation. Full suite remains in progress.
 
 Notion record: https://app.notion.com/p/422550ccf4a7810b88b6fe7a9309dd0b. Exact-content archive and read-back pending final checks.
 GitBook repository publication: checkpoint receipts follow.

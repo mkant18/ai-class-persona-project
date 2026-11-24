@@ -1,0 +1,499 @@
+test_agent_broker_recovery (unittest.loader._FailedTest.test_agent_broker_recovery) ... ERROR
+test_agent_contract (unittest.loader._FailedTest.test_agent_contract) ... ERROR
+test_agent_qualification (unittest.loader._FailedTest.test_agent_qualification) ... ERROR
+test_agent_supervisor (unittest.loader._FailedTest.test_agent_supervisor) ... ERROR
+test_archive_run (unittest.loader._FailedTest.test_archive_run) ... ERROR
+test_bootstrap_codex (unittest.loader._FailedTest.test_bootstrap_codex) ... ERROR
+test_chamber_agents (unittest.loader._FailedTest.test_chamber_agents) ... ERROR
+test_chamber_ask (unittest.loader._FailedTest.test_chamber_ask) ... ERROR
+test_chamber_forum (unittest.loader._FailedTest.test_chamber_forum) ... ERROR
+test_chamber_gateway (unittest.loader._FailedTest.test_chamber_gateway) ... ERROR
+test_chamber_isolation (unittest.loader._FailedTest.test_chamber_isolation) ... ERROR
+test_chamber_launch (unittest.loader._FailedTest.test_chamber_launch) ... ERROR
+test_chamber_manual (unittest.loader._FailedTest.test_chamber_manual) ... ERROR
+test_chamber_research (unittest.loader._FailedTest.test_chamber_research) ... ERROR
+test_chamber_runtime (unittest.loader._FailedTest.test_chamber_runtime) ... ERROR
+test_chamber_schema (unittest.loader._FailedTest.test_chamber_schema) ... ERROR
+test_chamber_security_review (unittest.loader._FailedTest.test_chamber_security_review) ... ERROR
+test_chamber_viewer (unittest.loader._FailedTest.test_chamber_viewer) ... ERROR
+test_claim_disposition (unittest.loader._FailedTest.test_claim_disposition) ... ERROR
+test_evidence_index (unittest.loader._FailedTest.test_evidence_index) ... ERROR
+test_filing_status (unittest.loader._FailedTest.test_filing_status) ... ERROR
+test_persona_agents (unittest.loader._FailedTest.test_persona_agents) ... ERROR
+test_project_doctor (unittest.loader._FailedTest.test_project_doctor) ... ERROR
+test_provider_adapters (unittest.loader._FailedTest.test_provider_adapters) ... ERROR
+test_run_bundle (unittest.loader._FailedTest.test_run_bundle) ... ERROR
+test_run_library (unittest.loader._FailedTest.test_run_library) ... ERROR
+test_run_library_web (unittest.loader._FailedTest.test_run_library_web) ... ERROR
+test_run_receipts (unittest.loader._FailedTest.test_run_receipts) ... ERROR
+test_runtime_retention (unittest.loader._FailedTest.test_runtime_retention) ... ERROR
+test_support_agents (unittest.loader._FailedTest.test_support_agents) ... ERROR
+
+======================================================================
+ERROR: test_agent_broker_recovery (unittest.loader._FailedTest.test_agent_broker_recovery)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_agent_broker_recovery
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_agent_broker_recovery.py", line 5, in <module>
+    from scripts.chamber_runtime import BrokerRuntime
+ModuleNotFoundError: No module named 'scripts.chamber_runtime'
+
+
+======================================================================
+ERROR: test_agent_contract (unittest.loader._FailedTest.test_agent_contract)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_agent_contract
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_agent_contract.py", line 10, in <module>
+    from scripts.agent_contract import (
+    ...<7 lines>...
+    )
+ModuleNotFoundError: No module named 'scripts.agent_contract'
+
+
+======================================================================
+ERROR: test_agent_qualification (unittest.loader._FailedTest.test_agent_qualification)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_agent_qualification
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_agent_qualification.py", line 7, in <module>
+    from scripts.agent_qualification import (
+        REQUIRED, blank_receipt, evaluate_receipt, implementation_fingerprint, probe_host,
+    )
+ModuleNotFoundError: No module named 'scripts.agent_qualification'
+
+
+======================================================================
+ERROR: test_agent_supervisor (unittest.loader._FailedTest.test_agent_supervisor)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_agent_supervisor
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_agent_supervisor.py", line 11, in <module>
+    from scripts.agent_contract import prepare_bundle
+ModuleNotFoundError: No module named 'scripts.agent_contract'
+
+
+======================================================================
+ERROR: test_archive_run (unittest.loader._FailedTest.test_archive_run)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_archive_run
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 11, in <module>
+    from scripts.archive_run import QUARANTINE, archive, purge, sweep, verified
+ModuleNotFoundError: No module named 'scripts.archive_run'
+
+
+======================================================================
+ERROR: test_bootstrap_codex (unittest.loader._FailedTest.test_bootstrap_codex)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_bootstrap_codex
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_bootstrap_codex.py", line 7, in <module>
+    from scripts import bootstrap_codex
+ImportError: cannot import name 'bootstrap_codex' from 'scripts' (unknown location)
+
+
+======================================================================
+ERROR: test_chamber_agents (unittest.loader._FailedTest.test_chamber_agents)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_agents
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_agents.py", line 10, in <module>
+    from scripts.agent_contract import compile_request, fingerprint
+ModuleNotFoundError: No module named 'scripts.agent_contract'
+
+
+======================================================================
+ERROR: test_chamber_ask (unittest.loader._FailedTest.test_chamber_ask)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_ask
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_ask.py", line 14, in <module>
+    from scripts import chamber_ask as ca
+ImportError: cannot import name 'chamber_ask' from 'scripts' (unknown location)
+
+
+======================================================================
+ERROR: test_chamber_forum (unittest.loader._FailedTest.test_chamber_forum)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_forum
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_forum.py", line 6, in <module>
+    from scripts.chamber_forum import Forum
+ModuleNotFoundError: No module named 'scripts.chamber_forum'
+
+
+======================================================================
+ERROR: test_chamber_gateway (unittest.loader._FailedTest.test_chamber_gateway)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_gateway
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_gateway.py", line 10, in <module>
+    from scripts.chamber_gateway import CodexOAuthGateway, GatewayError, OAuthGateway
+ModuleNotFoundError: No module named 'scripts.chamber_gateway'
+
+
+======================================================================
+ERROR: test_chamber_isolation (unittest.loader._FailedTest.test_chamber_isolation)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_isolation
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_isolation.py", line 7, in <module>
+    from scripts.chamber_isolation import DockerWorker, IsolationError, build_image, verify_isolation
+ModuleNotFoundError: No module named 'scripts.chamber_isolation'
+
+
+======================================================================
+ERROR: test_chamber_launch (unittest.loader._FailedTest.test_chamber_launch)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_launch
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_launch.py", line 7, in <module>
+    from scripts.chamber_launch import parse_output, save, SyntheticRun, ROSTER, select_session, session_gateway
+ModuleNotFoundError: No module named 'scripts.chamber_launch'
+
+
+======================================================================
+ERROR: test_chamber_manual (unittest.loader._FailedTest.test_chamber_manual)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_manual
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 11, in <module>
+    from scripts.chamber_manual import (
+    ...<5 lines>...
+    )
+ModuleNotFoundError: No module named 'scripts.chamber_manual'
+
+
+======================================================================
+ERROR: test_chamber_research (unittest.loader._FailedTest.test_chamber_research)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_research
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_research.py", line 9, in <module>
+    from scripts import chamber_research as research
+ImportError: cannot import name 'chamber_research' from 'scripts' (unknown location)
+
+
+======================================================================
+ERROR: test_chamber_runtime (unittest.loader._FailedTest.test_chamber_runtime)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_runtime
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_runtime.py", line 9, in <module>
+    from scripts.chamber_runtime import BrokerRuntime, BrokerServer
+ModuleNotFoundError: No module named 'scripts.chamber_runtime'
+
+
+======================================================================
+ERROR: test_chamber_schema (unittest.loader._FailedTest.test_chamber_schema)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_schema
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_schema.py", line 5, in <module>
+    from scripts.chamber_schema import (
+    ...<8 lines>...
+    )
+ModuleNotFoundError: No module named 'scripts.chamber_schema'
+
+
+======================================================================
+ERROR: test_chamber_security_review (unittest.loader._FailedTest.test_chamber_security_review)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_security_review
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_security_review.py", line 11, in <module>
+    from scripts.chamber_forum import Forum
+ModuleNotFoundError: No module named 'scripts.chamber_forum'
+
+
+======================================================================
+ERROR: test_chamber_viewer (unittest.loader._FailedTest.test_chamber_viewer)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_chamber_viewer
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_viewer.py", line 15, in <module>
+    from prototype.fixture import build_fixture
+ModuleNotFoundError: No module named 'prototype'
+
+
+======================================================================
+ERROR: test_claim_disposition (unittest.loader._FailedTest.test_claim_disposition)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_claim_disposition
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_claim_disposition.py", line 8, in <module>
+    from scripts.claim_disposition import classify, main, parse_rows
+ModuleNotFoundError: No module named 'scripts.claim_disposition'
+
+
+======================================================================
+ERROR: test_evidence_index (unittest.loader._FailedTest.test_evidence_index)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_evidence_index
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_evidence_index.py", line 5, in <module>
+    from scripts.evidence_index import (
+        EvidenceIndex, EvidenceSpan, ExtractionContract, SourceDocument, normalize_url,
+    )
+ModuleNotFoundError: No module named 'scripts.evidence_index'
+
+
+======================================================================
+ERROR: test_filing_status (unittest.loader._FailedTest.test_filing_status)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_filing_status
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_filing_status.py", line 6, in <module>
+    from scripts.filing_status import (
+    ...<10 lines>...
+    )
+ModuleNotFoundError: No module named 'scripts.filing_status'
+
+
+======================================================================
+ERROR: test_persona_agents (unittest.loader._FailedTest.test_persona_agents)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_persona_agents
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_persona_agents.py", line 7, in <module>
+    from scripts.chamber_forum import Forum
+ModuleNotFoundError: No module named 'scripts.chamber_forum'
+
+
+======================================================================
+ERROR: test_project_doctor (unittest.loader._FailedTest.test_project_doctor)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_project_doctor
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_project_doctor.py", line 8, in <module>
+    from scripts.bootstrap_codex import AFTER_INSTALL_LINES
+ModuleNotFoundError: No module named 'scripts.bootstrap_codex'
+
+
+======================================================================
+ERROR: test_provider_adapters (unittest.loader._FailedTest.test_provider_adapters)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_provider_adapters
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_provider_adapters.py", line 13, in <module>
+    from scripts.chamber_gateway import GatewayError
+ModuleNotFoundError: No module named 'scripts.chamber_gateway'
+
+
+======================================================================
+ERROR: test_run_bundle (unittest.loader._FailedTest.test_run_bundle)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_run_bundle
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_bundle.py", line 9, in <module>
+    from scripts import run_bundle
+ImportError: cannot import name 'run_bundle' from 'scripts' (unknown location)
+
+
+======================================================================
+ERROR: test_run_library (unittest.loader._FailedTest.test_run_library)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_run_library
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library.py", line 14, in <module>
+    from scripts import run_library
+ImportError: cannot import name 'run_library' from 'scripts' (unknown location)
+
+
+======================================================================
+ERROR: test_run_library_web (unittest.loader._FailedTest.test_run_library_web)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_run_library_web
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library_web.py", line 12, in <module>
+    from scripts.run_library import load_run
+ModuleNotFoundError: No module named 'scripts.run_library'
+
+
+======================================================================
+ERROR: test_run_receipts (unittest.loader._FailedTest.test_run_receipts)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_run_receipts
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_receipts.py", line 9, in <module>
+    from scripts.run_receipts import SCHEMA, append_receipt, collect_receipts, validate_receipt
+ModuleNotFoundError: No module named 'scripts.run_receipts'
+
+
+======================================================================
+ERROR: test_runtime_retention (unittest.loader._FailedTest.test_runtime_retention)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_runtime_retention
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_runtime_retention.py", line 13, in <module>
+    from scripts.runtime_retention import (
+    ...<7 lines>...
+    )
+ModuleNotFoundError: No module named 'scripts.runtime_retention'
+
+
+======================================================================
+ERROR: test_support_agents (unittest.loader._FailedTest.test_support_agents)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_support_agents
+Traceback (most recent call last):
+  File "C:\Python314\Lib\unittest\loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Python314\Lib\unittest\loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_support_agents.py", line 6, in <module>
+    from scripts.support_agents import SupportStore
+ModuleNotFoundError: No module named 'scripts.support_agents'
+
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.030s
+
+FAILED (errors=30)

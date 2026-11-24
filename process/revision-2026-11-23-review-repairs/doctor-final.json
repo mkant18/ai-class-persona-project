@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "repo_root": "M:\\Coding_Projects\\ai_ap_outcomes",
+  "profile": "coordinator",
+  "tier": 0,
+  "quick": true,
+  "overall": "pass",
+  "git_head": "7ac951d42ab2668be380d7452d572f8526f5a2d3",
+  "blockers": [
+    {
+      "id": "secure_admission",
+      "summary": "Secure chamber runs remain fail-closed until isolated end-to-end evidence is admitted",
+      "doc": "process/setup-2026-10-15-secure-runtime.md"
+    },
+    {
+      "id": "subagent_isolation",
+      "summary": "Shared-workspace subagents do not satisfy secure worker isolation",
+      "doc": "docs/chambers.md"
+    },
+    {
+      "id": "instruction_only_default",
+      "summary": "Instruction-only trials require Michael's explicit choice",
+      "doc": "docs/chambers.md"
+    }
+  ],
+  "tier_commands": {
+    "0": [
+      "python -m unittest discover -s tests -v",
+      "python -m scripts.chamber_verify --output .chamber-runtime/check-001",
+      "python process/chamber01/run_case.py --self-test"
+    ],
+    "1": [
+      "python -m scripts.chamber_launch build",
+      "python -m scripts.chamber_launch verify-isolation --image <from-build> --output .chamber-runtime/isolation-001"
+    ],
+    "2": [
+      "python -m scripts.chamber_launch oauth-check --provider codex",
+      "python -m scripts.chamber_launch verify-gateway --provider codex --output .chamber-runtime/gateway-001"
+    ]
+  },
+  "checks": [
+    {
+      "name": "python",
+      "status": "pass",
+      "detail": "3.14.0",
+      "required": true
+    },
+    {
+      "name": "python_imports",
+      "status": "pass",
+      "detail": "scripts package imports",
+      "required": true
+    },
+    {
+      "name": "node",
+      "status": "pass",
+      "detail": "v22.21.0",
+      "required": false
+    },
+    {
+      "name": "git",
+      "status": "pass",
+      "detail": {
+        "branch": "main",
+        "dirty_files": 49,
+        "fetch": "ok",
+        "fetch_detail": ""
+      },
+      "required": false
+    },
+    {
+      "name": "operator_paths",
+      "status": "pass",
+      "detail": {
+        "repo_root": "M:\\Coding_Projects\\ai_ap_outcomes",
+        "platform": "Windows",
+        "python_version": "3.14.0",
+        "codex_version_pin": "0.162.1",
+        "codex_catalog_hash": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14",
+        "pi_package": "C:\\Users\\micha\\.pi\\agent\\install\\releases\\1.0.4\\node_modules\\@earendil-works\\pi-coding-agent",
+        "codex_install": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\codex-current",
+        "codex_cli": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\codex-current\\node_modules\\.bin\\codex.cmd",
+        "codex_native_binary": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\codex-current\\node_modules\\@openai\\codex-win32-x64\\vendor\\x86_64-pc-windows-msvc\\bin\\codex.exe",
+        "codex_native_error": null,
+        "codex_home": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\codex-oauth-home",
+        "local_config": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\local.json"
+      },
+      "missing": [],
+      "required": false,
+      "next": []
+    },
+    {
+      "name": "docker",
+      "status": "fail",
+      "detail": "docker engine unavailable",
+      "required": false
+    },
+    {
+      "name": "notion",
+      "status": "skip",
+      "detail": "pending; mirror required per docs/notion-process.md (https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48)",
+      "required": false
+    },
+    {
+      "name": "secure_admission",
+      "status": "skip",
+      "detail": "blocked until isolated end-to-end evidence admitted",
+      "doc": "process/setup-2026-10-15-secure-runtime.md",
+      "required": false
+    },
+    {
+      "name": "repository_docs",
+      "status": "pass",
+      "detail": "canonical coordinator entry paths present",
+      "required": true
+    },
+    {
+      "name": "artifact_schemas",
+      "status": "pass",
+      "detail": [
+        "chamber-run-manifest.schema.json",
+        "chamber-stage-receipt.schema.json",
+        "coordinator-capability-report.schema.json"
+      ],
+      "required": true
+    },
+    {
+      "name": "subagent_isolation",
+      "status": "skip",
+      "detail": "shared Cursor/workspace subagents are collaborators, not isolated chamber workers",
+      "doc": "docs/chambers.md",
+      "required": false
+    },
+    {
+      "name": "instruction_only_default",
+      "status": "skip",
+      "detail": "instruction-only persona trials require Michael's explicit choice; not default",
+      "doc": "docs/chambers.md",
+      "required": false
+    },
+    {
+      "name": "unittest",
+      "status": "pass",
+      "detail": {
+        "output": "test_additional_properties_allowed_on_run_manifest (tests.test_chamber_schema.ChamberSchemaTests.test_additional_properties_allowed_on_run_manifest) ... ok\ntest_build_run_manifest_validates (tests.test_chamber_schema.ChamberSchemaTests.test_build_run_manifest_validates) ... ok\ntest_capability_report_rejects_extra_top_level (tests.test_chamber_schema.ChamberSchemaTests.test_capability_report_rejects_extra_top_level) ... ok\ntest_capability_report_schema_accepts_quick (tests.test_chamber_schema.ChamberSchemaTests.test_capability_report_schema_accepts_quick) ... ok\ntest_default_stage_receipt_validates_and_pass_requires_hash (tests.test_chamber_schema.ChamberSchemaTests.test_default_stage_receipt_validates_and_pass_requires_hash) ... ok\ntest_instruction_only_accepts_authorization_ref_alias (tests.test_chamber_schema.ChamberSchemaTests.test_instruction_only_accepts_authorization_ref_alias) ... ok\ntest_instruction_only_requires_authorization_reference (tests.test_chamber_schema.ChamberSchemaTests.test_instruction_only_requires_authorization_reference) ... ok\ntest_invalid_run_manifest_fixture (tests.test_chamber_schema.ChamberSchemaTests.test_invalid_run_manifest_fixture) ... ok\ntest_load_all_schemas (tests.test_chamber_schema.ChamberSchemaTests.test_load_all_schemas) ... ok\ntest_run004_manifest_is_legacy_pre_schema (tests.test_chamber_schema.ChamberSchemaTests.test_run004_manifest_is_legacy_pre_schema) ... ok\ntest_security_claim_keys_fail_validation (tests.test_chamber_schema.ChamberSchemaTests.test_security_claim_keys_fail_validation) ... ok\ntest_synced_filing_requires_receipts (tests.test_chamber_schema.ChamberSchemaTests.test_synced_filing_requires_receipts) ... ok\ntest_tier_commands_value_must_be_array (tests.test_chamber_schema.ChamberSchemaTests.test_tier_commands_value_must_be_array) ... ok\ntest_valid_capability_report_fixture (tests.test_chamber_schema.ChamberSchemaTests.test_valid_capability_report_fixture) ... ok\ntest_valid_run_manifest_fixture (tests.test_chamber_schema.ChamberSchemaTests.test_valid_run_manifest_fixture) ... ok\n\n----------------------------------------------------------------------\nRan 67 tests in 15.360s\n\nOK",
+        "docker_tests": "skipped by tier 0"
+      },
+      "required": true
+    },
+    {
+      "name": "chamber_verify",
+      "status": "pass",
+      "detail": "{\n  \"label\": \"SYNTHETIC scripted broker acceptance; no model workers\",\n  \"protocol\": \"passed\",\n  \"recovery\": \"passed\",\n  \"secure\": {\n    \"status\": \"blocked\",\n    \"reason\": \"Secure worker and model gateway capability denial unverified; secure invocation blocked\",\n    \"isolated_end_to_end\": \"not run\"\n  },\n  \"forum_sha256\": \"e5a4fd7cb1f14e26aba8e8d04cc1c0b795a71c89eb5962d2998d3c940408d195\"\n}\n",
+      "output_dir": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\doctor-verify-b9a60c254dbda60e",
+      "required": true
+    },
+    {
+      "name": "chamber01_self_test",
+      "status": "pass",
+      "detail": "\": 9, \"calls\": 64, \"phase\": \"argument\", \"round\": 3}\n{\"stage\": \"argument-3\", \"completed\": 9, \"calls\": 73, \"phase\": \"argument\", \"round\": 3}\n{\"stage\": \"jury-review\", \"completed\": 9, \"calls\": 82, \"phase\": \"ballot\", \"round\": 3}\n{\"stage\": \"sealed-ballots\", \"completed\": 9, \"calls\": 91, \"phase\": \"ballot\", \"round\": 3}\n{\"stage\": \"winning\", \"completed\": 1, \"calls\": 92, \"phase\": \"briefs\", \"round\": 3}\n{\"stage\": \"separate-briefs\", \"completed\": 8, \"calls\": 100, \"phase\": \"closed\", \"round\": 3}\n{\"stage\": \"initial\", \"completed\": 9, \"calls\": 10, \"phase\": \"initial\", \"round\": 1}\n{\"stage\": \"clerks\", \"completed\": 18, \"calls\": 28, \"phase\": \"initial\", \"round\": 1}\n{\"stage\": \"memoranda\", \"completed\": 9, \"calls\": 37, \"phase\": \"memorandum\", \"round\": 1}\n{\"stage\": \"argument-1\", \"completed\": 9, \"calls\": 46, \"phase\": \"argument\", \"round\": 1}\n{\"stage\": \"argument-2\", \"completed\": 9, \"calls\": 55, \"phase\": \"argument\", \"round\": 2}\n{\"stage\": \"final-candidates\", \"completed\": 9, \"calls\": 64, \"phase\": \"argument\", \"round\": 3}\n{\"stage\": \"argument-3\", \"completed\": 9, \"calls\": 73, \"phase\": \"argument\", \"round\": 3}\n{\"stage\": \"jury-review\", \"completed\": 9, \"calls\": 82, \"phase\": \"ballot\", \"round\": 3}\n{\"stage\": \"sealed-ballots\", \"completed\": 9, \"calls\": 91, \"phase\": \"ballot\", \"round\": 3}\n{\"stage\": \"winning\", \"completed\": 1, \"calls\": 92, \"phase\": \"briefs\", \"round\": 3}\n{\"stage\": \"separate-briefs\", \"completed\": 8, \"calls\": 100, \"phase\": \"closed\", \"round\": 3}\nSoftware orchestration self-test passed; no model or isolation evidence.\n",
+      "required": true
+    },
+    {
+      "name": "authentication_routes",
+      "status": "skip",
+      "detail": "authentication qualification runs only at tier 2",
+      "required": false
+    }
+  ]
+}
