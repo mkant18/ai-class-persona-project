@@ -78,13 +78,14 @@ Hashes are SHA-256 of the file bytes, not of a newline-normalized string. The pr
 
 Import rejects the file **before** `BrokerRuntime.call` when any of these fail. The request id stays unused, so a corrected file can still be imported.
 
-1. Envelope kind, integer round, and actor.
+1. Envelope kind and schema version, manual-files transport, nonblank run id, integer round, actor and matching role, stage equal to phase, and fixed prompt/card/packet filenames.
 2. `isolation_receipt` is present and `null`. `secure_claim` and `cursor_subagent` are `false`.
 3. `mode` is a manifest mode. `instruction-only` has a non-blank `authorization_ref`. `secure` is refused.
 4. `packet.txt`, `card.txt`, and `prompt.txt` match the envelope hashes.
 5. The body contains each of `Position`, `Mechanism`, `Strongest objection`, `Evidence limits`, and `Methods` as text (the same substring rule as `chamber_launch`). Methods must be able to name inputs seen, tools used, and that isolation is unverified. The checker does not score that prose; it requires the heading to be present.
 6. Broker `phase` and `round` equal the envelope. Import does not call `advance`.
 7. `channel` and `submission_kind` match what the current phase allows.
+8. The complete prospective stage receipt passes its schema, and any existing `body.txt` exactly matches the returned bytes. These checks happen before issuing a session or consuming the request id.
 
 Allowed posts:
 
@@ -111,6 +112,8 @@ Import uses the envelope `request_id` as the broker request id. `BrokerRuntime._
 - A second request id for an actor who already submitted in that phase is a broker duplicate rejection. That rejection is stored under the new request id.
 
 Retries of an identical body are safe. Editing the body and reusing the request id is not a revision channel; mint a new request id only for a new broker operation, which the phase rules may still reject as a duplicate submission.
+
+An I/O failure while saving the accepted body or receipt can still follow a successful broker post. Preserve the files and broker journal; retry the identical envelope/body to recover the saved event id and finish the receipt without another post. A conflicting existing body is rejected before broker access.
 
 ## `authorization_ref`
 

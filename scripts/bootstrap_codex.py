@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -19,11 +20,29 @@ from scripts.project_config import (
 )
 
 
+def npm_command(*args: str) -> list[str]:
+    """Resolve npm without invoking a Windows command shell."""
+    launcher = shutil.which("npm")
+    if not launcher:
+        raise RuntimeError("npm not found; install Node.js with npm before bootstrap")
+    path = Path(launcher)
+    if path.suffix.lower() in {".cmd", ".bat"}:
+        cli = path.parent / "node_modules" / "npm" / "bin" / "npm-cli.js"
+        if not cli.is_file():
+            raise RuntimeError(f"npm-cli.js not found beside the npm launcher: {cli}")
+        sibling = path.parent / "node.exe"
+        node = str(sibling) if sibling.is_file() else shutil.which("node")
+        if not node or Path(node).suffix.lower() in {".cmd", ".bat"}:
+            raise RuntimeError("Node executable not found for npm-cli.js")
+        return [node, str(cli), *args]
+    return [launcher, *args]
+
+
 def install_codex(root: Path) -> dict:
     install = codex_install_dir(root)
-    install.mkdir(parents=True, exist_ok=True)
     package = f"@openai/codex@{CODEX_VERSION}"
-    command = ["npm", "install", "--prefix", str(install), package]
+    command = npm_command("install", "--prefix", str(install), package)
+    install.mkdir(parents=True, exist_ok=True)
     completed = subprocess.run(command, capture_output=True, text=True, check=False)
     if completed.returncode != 0:
         raise RuntimeError(

@@ -25,6 +25,8 @@ python -m scripts.project_doctor --profile coordinator --json --tier 0
 
 `project_doctor --tier` accepts only `0`, `1`, and `2`. Tiers 3 and 4 below are operator commands, not doctor flags.
 
+`--quick` selects the smaller unittest set while preserving every requested tier, profile, provider and `--fix` check. Human, JSON and saved-report output use the same qualification result; a quick tier-2 check still requires the selected routes and Docker. The former unittest-only CLI summary is retired.
+
 ## First-time bootstrap
 
 ### Bash / zsh
@@ -50,6 +52,8 @@ python -m scripts.project_doctor --tier 0
 ```
 
 Use `python -m scripts.project_doctor --fix --tier 0` to re-run the Codex npm install before checks.
+
+On Windows, bootstrap resolves the installed `npm.cmd` to its adjacent `node_modules/npm/bin/npm-cli.js` and invokes that file with Node directly. Paths remain literal arguments without a command shell. An incomplete or nonstandard batch shim without that npm entry fails before installation; install a complete Node/npm distribution or expose a native npm executable.
 
 ## Preflight (single entry)
 

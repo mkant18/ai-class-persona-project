@@ -310,6 +310,16 @@ def import_stage(
     """
     stage = Path(stage_dir)
     envelope = _load_envelope(stage)
+    if envelope.get("schema_version") != SCHEMA_VERSION or envelope.get("transport") != "manual-files":
+        raise ManualTransportError("Unknown envelope schema or transport")
+    if not _ref_ok(envelope.get("run_id")):
+        raise ManualTransportError("Envelope run_id is required")
+    for field, expected in (("prompt_path", "prompt.txt"), ("packet_path", "packet.txt"),
+                            ("card_path", "card.txt")):
+        if envelope.get(field) != expected:
+            raise ManualTransportError(f"Envelope {field} must be {expected}")
+    if envelope.get("stage") != envelope.get("phase"):
+        raise ManualTransportError("Phase barrier: envelope stage must match phase")
     if envelope.get("isolation_receipt") is not None or "isolation_receipt" not in envelope:
         raise ManualTransportError(
             "isolation_receipt must be null; manual transport makes no secure claim"
@@ -345,6 +355,9 @@ def import_stage(
             f"stage is {envelope.get('phase')} round {envelope['round']}"
         )
     channel, submission_kind = expected_submission(forum, actor)
+    role = "clerk" if actor in forum.clerks else "justice"
+    if envelope.get("role") != role:
+        raise ManualTransportError("Envelope role does not match actor")
     if envelope.get("channel") != channel or envelope.get("submission_kind") != submission_kind:
         raise ManualTransportError(
             "Phase barrier: envelope channel or kind does not match the current phase"
@@ -352,25 +365,15 @@ def import_stage(
     request_id = envelope.get("request_id")
     if not isinstance(request_id, str) or not 1 <= len(request_id) <= 128:
         raise ManualTransportError("request_id must be 1..128 characters")
-    params = {"channel": channel, "kind": submission_kind, "body": body}
-    before = _journal_lines(broker)
-    token = broker.issue_session(broker.coordinator_key, actor)
-    try:
-        event_id = broker.call(token, request_id, "post", **params)
-    except (ValueError, PermissionError, TypeError) as exc:
-        raise ManualTransportError(str(exc)) from exc
-    replay = _journal_lines(broker) == before
     stored = stage / "body.txt"
     if stored.exists():
         if stored.read_bytes() != body_bytes:
-            raise ManualTransportError("Accepted body.txt does not match this import")
-    else:
-        stored.write_bytes(body_bytes)
+            raise ManualTransportError("Accepted body.txt does not match this import (different payload)")
     receipt = build_stage_receipt(
         run_id=envelope["run_id"],
         attempt_id=request_id,
-        stage=str(envelope.get("stage") or envelope.get("phase")),
-        role=envelope.get("role") if envelope.get("role") in {"justice", "clerk", "fixture"} else "fixture",
+        stage=envelope["stage"],
+        role=role,
         actor=actor,
         prompt_path="prompt.txt",
         prompt_sha256=envelope["prompt_sha256"],
@@ -385,6 +388,16 @@ def import_stage(
     errors = validate_document(SCHEMA_STAGE_RECEIPT, receipt)
     if errors:
         raise ManualTransportError("Stage receipt invalid: " + "; ".join(errors))
+    params = {"channel": channel, "kind": submission_kind, "body": body}
+    before = _journal_lines(broker)
+    token = broker.issue_session(broker.coordinator_key, actor)
+    try:
+        event_id = broker.call(token, request_id, "post", **params)
+    except (ValueError, PermissionError, TypeError) as exc:
+        raise ManualTransportError(str(exc)) from exc
+    replay = _journal_lines(broker) == before
+    if not stored.exists():
+        stored.write_bytes(body_bytes)
     (stage / "stage-receipt.json").write_text(
         json.dumps(receipt, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",

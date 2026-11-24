@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+    "--version"
+  ],
+  "returncode": 0,
+  "stdout": "10.9.4\n",
+  "stderr": "",
+  "installation_attempted": false
+}

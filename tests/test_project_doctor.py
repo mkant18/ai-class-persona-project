@@ -294,25 +294,38 @@ class ProjectDoctorTests(unittest.TestCase):
             ],
         )
 
-    def test_quick_flag_prints_summary_and_exits_on_unittest_status(self):
-        with patch(
-            "scripts.project_doctor.run_unittest",
-            return_value={"name": "unittest", "status": "pass", "required": True},
-        ), patch(
-            "scripts.project_doctor.check_docker",
-            return_value={"name": "docker", "status": "fail", "detail": "docker engine unavailable", "required": False},
-        ), patch(
-            "scripts.project_doctor.check_worktree_clean",
-            return_value={"name": "worktree", "status": "fail", "detail": {"dirty_files": 3, "files": []}, "required": False},
-        ), patch("sys.argv", ["project_doctor", "--quick"]):
+    def test_quick_flag_prints_tier_report_and_uses_its_overall_status(self):
+        report = {"tier": 0, "quick": True, "overall": "fail", "tier_commands": {0: []},
+                  "checks": [{"name": "repository_docs", "status": "fail", "required": True,
+                              "detail": "missing required coordinator document"}]}
+        with patch("scripts.project_doctor.build_report", return_value=report) as build, \
+             patch("sys.argv", ["project_doctor", "--quick"]):
             buffer = io.StringIO()
             with redirect_stdout(buffer), self.assertRaises(SystemExit) as ctx:
                 main()
-        self.assertEqual(ctx.exception.code, 0)
+        self.assertEqual(ctx.exception.code, 1)
+        build.assert_called_once_with(0, quick=True, provider="", providers=None,
+                                      model=None, fix=False, profile="coordinator")
         text = buffer.getvalue()
-        self.assertIn("quick health summary", text)
-        self.assertIn("process filing receipts", text)
-        self.assertIn("working tree", text)
+        self.assertIn("tier 0", text)
+        self.assertIn("repository_docs", text)
+        self.assertIn("quick=True", text)
+
+    def test_quick_cli_preserves_requested_gates_in_every_output_mode(self):
+        for output in ([], ["--json"], ["--write-report", "unused.json"]):
+            with self.subTest(output=output), \
+                 patch("scripts.project_doctor.build_report", return_value={"overall": "fail"}) as build, \
+                 patch("scripts.project_doctor.run_quick_summary", return_value={"overall": "pass", "lines": []}) as summary, \
+                 patch("scripts.project_doctor.print_human"), \
+                 patch("scripts.project_doctor.validate_report"), \
+                 patch("scripts.project_doctor.write_report"), \
+                 patch("sys.argv", ["project_doctor", "--quick", "--tier", "2", "--provider", "pi", "--fix", *output]), \
+                 redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as result:
+                main()
+            self.assertEqual(result.exception.code, 1)
+            summary.assert_not_called()
+            build.assert_called_once_with(2, quick=True, provider="", providers=["pi"],
+                                          model=None, fix=True, profile="coordinator")
 
     def test_quick_summary_advisory_lines_do_not_change_overall(self):
         with patch(

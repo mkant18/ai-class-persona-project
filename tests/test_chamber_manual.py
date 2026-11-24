@@ -6,6 +6,7 @@ import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
 from scripts.chamber_manual import (
     ManualTransportError,
@@ -236,6 +237,55 @@ class ManualTransportTests(unittest.TestCase):
         self.assertFalse(envelope["secure_claim"])
         with self.assertRaisesRegex(ManualTransportError, "cannot open secure"):
             advance_mode(manifest, "secure")
+
+    def test_invalid_envelope_and_saved_body_do_not_consume_request(self):
+        envelope = self._export("fixture-a")
+        stage = self._stage("fixture-a")
+        body = self._write_body("fixture-a")
+        initial_events = list(self.broker.forum.events)
+        for field, value in (("run_id", None), ("run_id", ""), ("run_id", []),
+                             ("schema_version", "0.0.0"), ("stage", "ballot"),
+                             ("role", "clerk"), ("transport", "unknown"),
+                             ("prompt_path", "other.txt")):
+            with self.subTest(field=field, value=value):
+                invalid = dict(envelope)
+                if value is None:
+                    invalid.pop(field)
+                else:
+                    invalid[field] = value
+                (stage / "envelope.json").write_text(json.dumps(invalid), encoding="utf-8")
+                with patch.object(self.broker, "issue_session", wraps=self.broker.issue_session) as issue:
+                    with self.assertRaises(ManualTransportError):
+                        import_stage(self.broker, stage_dir=stage, body_path=body)
+                issue.assert_not_called()
+                self.assertEqual(self.broker.forum.events, initial_events)
+                self.assertFalse((stage / "stage-receipt.json").exists())
+        (stage / "envelope.json").write_text(json.dumps(envelope), encoding="utf-8")
+        (stage / "body.txt").write_text("conflicting saved content", encoding="utf-8")
+        with patch.object(self.broker, "issue_session", wraps=self.broker.issue_session) as issue:
+            with self.assertRaises(ManualTransportError):
+                import_stage(self.broker, stage_dir=stage, body_path=body)
+        issue.assert_not_called()
+        self.assertEqual(self.broker.forum.events, initial_events)
+        (stage / "body.txt").write_bytes(body.read_bytes())
+        accepted = import_stage(self.broker, stage_dir=stage, body_path=body)
+        self.assertFalse(accepted["replay"])
+        self.assertEqual(len(self.broker.forum.events), len(initial_events) + 1)
+
+    def test_receipt_write_failure_recovers_without_duplicate_post(self):
+        self._export("fixture-a")
+        stage, body = self._stage("fixture-a"), self._write_body("fixture-a")
+        with patch.object(Path, "write_text", side_effect=OSError("receipt disk full")):
+            with self.assertRaisesRegex(OSError, "receipt disk full"):
+                import_stage(self.broker, stage_dir=stage, body_path=body)
+        self.assertFalse((stage / "stage-receipt.json").exists())
+        accepted_events = list(self.broker.forum.events)
+        self.broker.close()
+        self.broker = BrokerRuntime(self.store, mode="protocol")
+        recovered = import_stage(self.broker, stage_dir=stage, body_path=body)
+        self.assertTrue(recovered["replay"])
+        self.assertEqual(self.broker.forum.events, accepted_events)
+        self.assertTrue((stage / "stage-receipt.json").exists())
 
     def test_cli_export_import_and_set_mode(self):
         self.broker.close()

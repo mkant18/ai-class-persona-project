@@ -1,0 +1,74 @@
+{
+  "checkpoint": "runtime",
+  "commit": "5aa87d9a7b63a4fb34190171b24da2b7f6e37c64",
+  "remote": "origin/main",
+  "status": "verified",
+  "changed_blobs": [
+    {
+      "path": "docs/agent-infrastructure.md",
+      "sha256": "9d6d23d82665a595c43b65d7e844dbba9da7973b2ea2ca814c005a572920b832",
+      "size": 15427
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/.gitattributes",
+      "sha256": "795cb396e1c189ea60c579b38124c2a22d1a72b43c628c7ac8c384b953294f73",
+      "size": 131
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/runtime/focused-after.log",
+      "sha256": "5a8cd41c020b6e27671c4244e125e57053fceef20dc776e886b9ba40eac4c3ab",
+      "size": 10481
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/runtime/regressions-before.log",
+      "sha256": "f4c5fb94c77e58a7826644b9ca91e28fbfc0c70e295a6b93bffce0c147312471",
+      "size": 11902
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/runtime/verification.md",
+      "sha256": "7bbdf08c6d7f1f9c804f2e4b1957ea73aef4a85d48b03fe8e25f1d47200b955f",
+      "size": 3052
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/verify_checkpoint.py",
+      "sha256": "2d056c7b4e2efed78297eb14d69101b1ba5a203b5fdba1ea6cc7c31727747c33",
+      "size": 1522
+    },
+    {
+      "path": "scripts/agent_contract.py",
+      "sha256": "88afd6bcca40bc377ce55d0eebd8d08a78371591112fb80eecfa3c51abd631da",
+      "size": 21755
+    },
+    {
+      "path": "scripts/agent_supervisor.py",
+      "sha256": "6d5b358d0d1ca27eef31980b8f020a79d9ebb1a78ce701bb010629fd8324f4b5",
+      "size": 38564
+    },
+    {
+      "path": "scripts/chamber_runtime.py",
+      "sha256": "3ee04d62e7c574edddda8cf0ad401468b2be996006c90d2adf4ac94e03e668da",
+      "size": 19499
+    },
+    {
+      "path": "task-state.md",
+      "sha256": "084e70ccfaa22998e1bded691912482634d451268318fa56f02a859b1f6b7f90",
+      "size": 1904
+    },
+    {
+      "path": "tests/test_agent_contract.py",
+      "sha256": "3869c67f5864af3f3d1a6664b7ca8e127d66a200148eb6c4d572b8866c628be6",
+      "size": 12665
+    },
+    {
+      "path": "tests/test_agent_supervisor.py",
+      "sha256": "fa20cdab4e69ec8891125a1cecf1f5b38c20deaebd8b3dfccb478f9ab59c3436",
+      "size": 28663
+    },
+    {
+      "path": "tests/test_chamber_runtime.py",
+      "sha256": "fc1ae70a116493c0c2a0f98d1cd18526b34dd30f08e7dda884bf8570db0c7f54",
+      "size": 10215
+    }
+  ],
+  "scope": "Exact committed bytes, including declared Git text filters; not live GitBook rendering."
+}

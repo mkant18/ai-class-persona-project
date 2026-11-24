@@ -1,0 +1,195 @@
+test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) ... 
+  test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='run_id', value=None) ... ERROR
+  test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='run_id', value='') ... FAIL
+  test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='run_id', value=[]) ... FAIL
+  test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='schema_version', value='0.0.0') ... FAIL
+  test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='stage', value='ballot') ... FAIL
+  test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='role', value='clerk') ... FAIL
+  test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='transport', value='unknown') ... FAIL
+  test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='prompt_path', value='other.txt') ... FAIL
+test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) ... FAIL
+test_quick_cli_preserves_requested_gates_in_every_output_mode (tests.test_project_doctor.ProjectDoctorTests.test_quick_cli_preserves_requested_gates_in_every_output_mode) ... 
+  test_quick_cli_preserves_requested_gates_in_every_output_mode (tests.test_project_doctor.ProjectDoctorTests.test_quick_cli_preserves_requested_gates_in_every_output_mode) (output=[]) ... ERROR
+test_quick_cli_preserves_requested_gates_in_every_output_mode (tests.test_project_doctor.ProjectDoctorTests.test_quick_cli_preserves_requested_gates_in_every_output_mode) ... ERROR
+test_missing_npm_fails_before_install_directory_creation (tests.test_bootstrap_codex.BootstrapTests.test_missing_npm_fails_before_install_directory_creation) ... ERROR
+test_missing_windows_cli_refuses_batch_shell_fallback (tests.test_bootstrap_codex.BootstrapTests.test_missing_windows_cli_refuses_batch_shell_fallback) ... ERROR
+test_native_npm_executable_keeps_argv (tests.test_bootstrap_codex.BootstrapTests.test_native_npm_executable_keeps_argv) ... ERROR
+test_windows_batch_launcher_uses_node_without_shell (tests.test_bootstrap_codex.BootstrapTests.test_windows_batch_launcher_uses_node_without_shell) ... ERROR
+
+======================================================================
+ERROR: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='run_id', value=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 309, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    import_stage(self.broker, stage_dir=stage, body_path=body)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_manual.py", line 370, in import_stage
+    run_id=envelope["run_id"],
+           ~~~~~~~~^^^^^^^^^^
+KeyError: 'run_id'
+
+======================================================================
+ERROR: test_quick_cli_preserves_requested_gates_in_every_output_mode (tests.test_project_doctor.ProjectDoctorTests.test_quick_cli_preserves_requested_gates_in_every_output_mode) (output=[])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_project_doctor.py", line 327, in test_quick_cli_preserves_requested_gates_in_every_output_mode
+    main()
+    ~~~~^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\project_doctor.py", line 786, in main
+    print_quick_summary(summary)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\project_doctor.py", line 369, in print_quick_summary
+    print(f"  [{summary['lines'][0][1]}] {summary['lines'][0][0]}")
+                ~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+======================================================================
+ERROR: test_quick_cli_preserves_requested_gates_in_every_output_mode (tests.test_project_doctor.ProjectDoctorTests.test_quick_cli_preserves_requested_gates_in_every_output_mode)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_project_doctor.py", line 328, in test_quick_cli_preserves_requested_gates_in_every_output_mode
+    self.assertEqual(result.exception.code, 1)
+                     ^^^^^^^^^^^^^^^^
+AttributeError: '_AssertRaisesContext' object has no attribute 'exception'
+
+======================================================================
+ERROR: test_missing_npm_fails_before_install_directory_creation (tests.test_bootstrap_codex.BootstrapTests.test_missing_npm_fails_before_install_directory_creation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_bootstrap_codex.py", line 34, in test_missing_npm_fails_before_install_directory_creation
+    with patch("scripts.bootstrap_codex.shutil.which", return_value=None), \
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1487, in __enter__
+    self.target = self.getter()
+                  ~~~~~~~~~~~^^
+  File "C:\Python314\Lib\pkgutil.py", line 473, in resolve_name
+    result = getattr(result, p)
+AttributeError: module 'scripts.bootstrap_codex' has no attribute 'shutil'
+
+======================================================================
+ERROR: test_missing_windows_cli_refuses_batch_shell_fallback (tests.test_bootstrap_codex.BootstrapTests.test_missing_windows_cli_refuses_batch_shell_fallback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_bootstrap_codex.py", line 44, in test_missing_windows_cli_refuses_batch_shell_fallback
+    with patch("scripts.bootstrap_codex.shutil.which", return_value=str(launcher)), \
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1487, in __enter__
+    self.target = self.getter()
+                  ~~~~~~~~~~~^^
+  File "C:\Python314\Lib\pkgutil.py", line 473, in resolve_name
+    result = getattr(result, p)
+AttributeError: module 'scripts.bootstrap_codex' has no attribute 'shutil'
+
+======================================================================
+ERROR: test_native_npm_executable_keeps_argv (tests.test_bootstrap_codex.BootstrapTests.test_native_npm_executable_keeps_argv)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_bootstrap_codex.py", line 51, in test_native_npm_executable_keeps_argv
+    with patch("scripts.bootstrap_codex.shutil.which", return_value="/usr/bin/npm"):
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1487, in __enter__
+    self.target = self.getter()
+                  ~~~~~~~~~~~^^
+  File "C:\Python314\Lib\pkgutil.py", line 473, in resolve_name
+    result = getattr(result, p)
+AttributeError: module 'scripts.bootstrap_codex' has no attribute 'shutil'
+
+======================================================================
+ERROR: test_windows_batch_launcher_uses_node_without_shell (tests.test_bootstrap_codex.BootstrapTests.test_windows_batch_launcher_uses_node_without_shell)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_bootstrap_codex.py", line 22, in test_windows_batch_launcher_uses_node_without_shell
+    with patch("scripts.bootstrap_codex.shutil.which", return_value=str(launcher)), \
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1487, in __enter__
+    self.target = self.getter()
+                  ~~~~~~~~~~~^^
+  File "C:\Python314\Lib\pkgutil.py", line 473, in resolve_name
+    result = getattr(result, p)
+AttributeError: module 'scripts.bootstrap_codex' has no attribute 'shutil'
+
+======================================================================
+FAIL: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='run_id', value='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 310, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    issue.assert_not_called()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\unittest\mock.py", line 946, in assert_not_called
+    raise AssertionError(msg)
+AssertionError: Expected 'issue_session' to not have been called. Called 1 times.
+Calls: [call('[synthetic coordinator capability redacted]', 'fixture-a')].
+
+======================================================================
+FAIL: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='run_id', value=[])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 310, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    issue.assert_not_called()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\unittest\mock.py", line 946, in assert_not_called
+    raise AssertionError(msg)
+AssertionError: Expected 'issue_session' to not have been called. Called 1 times.
+Calls: [call('[synthetic coordinator capability redacted]', 'fixture-a')].
+
+======================================================================
+FAIL: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='schema_version', value='0.0.0')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 308, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    with self.assertRaises(ManualTransportError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ManualTransportError not raised
+
+======================================================================
+FAIL: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='stage', value='ballot')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 308, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    with self.assertRaises(ManualTransportError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ManualTransportError not raised
+
+======================================================================
+FAIL: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='role', value='clerk')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 308, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    with self.assertRaises(ManualTransportError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ManualTransportError not raised
+
+======================================================================
+FAIL: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='transport', value='unknown')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 308, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    with self.assertRaises(ManualTransportError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ManualTransportError not raised
+
+======================================================================
+FAIL: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request) (field='prompt_path', value='other.txt')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 308, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    with self.assertRaises(ManualTransportError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ManualTransportError not raised
+
+======================================================================
+FAIL: test_invalid_envelope_and_saved_body_do_not_consume_request (tests.test_chamber_manual.ManualTransportTests.test_invalid_envelope_and_saved_body_do_not_consume_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_manual.py", line 318, in test_invalid_envelope_and_saved_body_do_not_consume_request
+    issue.assert_not_called()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\unittest\mock.py", line 946, in assert_not_called
+    raise AssertionError(msg)
+AssertionError: Expected 'issue_session' to not have been called. Called 1 times.
+Calls: [call('[synthetic coordinator capability redacted]', 'fixture-a')].
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.236s
+
+FAILED (failures=8, errors=7)

@@ -755,7 +755,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="Print JSON report")
     parser.add_argument("--tier", type=int, default=0, choices=(0, 1, 2), help="Required capability tier")
-    parser.add_argument("--quick", action="store_true", help="Print a compact one-screen health summary (unittest quick subset, docker daemon, process filing receipts, working tree); with --json or --write-report, selects the unit-test subset inside the full report instead")
+    parser.add_argument("--quick", action="store_true", help="Select the bounded unit-test subset; preserve all tier, profile, provider and fix checks in every output format")
     parser.add_argument("--provider", choices=("codex", "pi"), action="append", help="Route to probe at tier 2; repeat to select multiple routes")
     parser.add_argument("--model", choices=("gpt-6-sol", "gpt-6-luna"), help="Pi model for OAuth probe")
     parser.add_argument(
@@ -781,10 +781,6 @@ def main():
         help="Run safe bootstrap (project-local Codex npm install) before checks",
     )
     args = parser.parse_args()
-    if args.quick and not args.json and not args.write_report:
-        summary = run_quick_summary()
-        print_quick_summary(summary)
-        raise SystemExit(0 if summary["overall"] == "pass" else 1)
     report = build_report(
         args.tier,
         quick=args.quick,
