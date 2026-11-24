@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "record": "process/setup-2026-11-24-live-web-research.md",
+  "record_sha256": "02e7eddb41637121ecc2a49b44cc38f9e1f6e5dfa6329754ab030cca7498c760",
+  "checked_at_utc": "2026-11-24 08:14:00 UTC",
+  "archive": {
+    "path": "process/setup-2026-11-24-live-web-research/live-evidence.tar.xz",
+    "bytes": 2047296,
+    "files": 1488,
+    "sha256": "abd828541548dbd989899ec0ca27cf169c63b44ca7c9343e3d0ce135f882d323",
+    "manifest_sha256": "974064a3568f5d507ac6f9f865d2dd5d1edc4d404cff27cc0a9f36371438bc33",
+    "member_readback": "all exact lengths and hashes verified",
+    "parts_reconstruction": "exact archive bytes verified",
+    "excluded": "Credentials, OAuth homes, launch capabilities, unrelated runtime data and locks."
+  },
+  "notion": {
+    "status": "verified",
+    "page_url": "https://app.notion.com/p/422550ccf4a781b8963ce760f70891d1",
+    "final_summary_readback": true,
+    "parts_count": 21,
+    "all_parts_attached_and_downloaded_exactly": true,
+    "parts": [
+      {
+        "part": 1,
+        "filename": "evidence-part-01.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-8167-85e6-00b25c9bb9ee",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-817d-8c29-dcf1b66d7b3f/3a0bdae1-50dc-43c1-94b9-607e09b471b2?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-01.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 2,
+        "filename": "evidence-part-02.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-8190-b5f3-00b2e3cb3e41",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81ff-878f-cabf5b1d5dd5/181137cc-7e18-41a4-b620-858898f62875?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-02.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 3,
+        "filename": "evidence-part-03.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-81ba-a197-00b20da0d12e",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81e7-96a2-d0418b3b9b8b/5f60cb26-c72b-4409-a038-dc21c3498f53?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-03.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 4,
+        "filename": "evidence-part-04.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-8177-be10-00b22ecf5859",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-8119-b9c5-d0b93645255a/f46c3cf4-d2fe-4c24-967d-184601a8824e?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-04.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 5,
+        "filename": "evidence-part-05.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-815a-a1dc-00b233978f77",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81ba-8de3-c55dc5df62ed/43744ec9-bc90-4388-9ef1-322cadf161bd?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-05.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 6,
+        "filename": "evidence-part-06.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-814e-951b-00b20cef4069",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81c5-a7a3-d7b1b8bf5c56/c60f12b1-0dd4-4f90-8ade-6983006372e7?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-06.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 7,
+        "filename": "evidence-part-07.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-81db-9495-00b24ce2a5db",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-813a-bb1a-d525ca1d23e1/783a138e-7d09-40bd-a38b-8761881b0886?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-07.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 8,
+        "filename": "evidence-part-08.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-81b1-9df9-00b27662a435",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-8113-ae1b-fcc70538c991/90063623-37a5-4dfd-abf9-1280ee31c8f0?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-08.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 9,
+        "filename": "evidence-part-09.json",
+        "bytes": 133520,
+        "file_upload_id": "422550cc-f4a7-81f4-b10b-00b2b94e17a8",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81db-bbb8-caedd9f8920c/e615a1ce-8a4f-4f0b-80ac-875967134ce0?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-09.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 10,
+        "filename": "evidence-part-10.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-8144-9154-00b2b5c8c948",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-8186-8474-cfe13faa6fa7/6f3aa950-85e5-465a-bbeb-22f1db39de98?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-10.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 11,
+        "filename": "evidence-part-11.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-81d3-9279-00b205f1aaab",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-8108-881b-f1838573870d/922e2a2b-c11b-49d1-af9a-40f2767c8ff6?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-11.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 12,
+        "filename": "evidence-part-12.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-81db-b7cd-00b21da4a68c",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81b8-91a3-e5e54d38c55a/d51bd6e4-7c78-4658-b75a-dc4f458e53fe?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-12.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 13,
+        "filename": "evidence-part-13.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-81fd-997b-00b20d8b4aaa",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-815c-8fdc-da4924158c12/4a573ca3-98eb-41f6-8057-2099ad524469?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-13.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 14,
+        "filename": "evidence-part-14.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-8197-9de0-00b213f40a4e",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81f7-982d-e7961c72658b/f7953eaa-bbd8-4ea4-a340-856a3b7534ac?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-14.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 15,
+        "filename": "evidence-part-15.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-8116-8998-00b24e47039c",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-8166-8929-d68152cc3f8e/2a1795c4-e657-4260-b49e-579c020daff2?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-15.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 16,
+        "filename": "evidence-part-16.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-819b-9b8a-00b2b3b5c230",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81f3-b8f2-f7bdb849bafb/ef96b652-8b63-4e5b-baed-62874ceb2137?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-16.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 17,
+        "filename": "evidence-part-17.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-8131-b6ec-00b2c5c15f86",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-8184-a8a0-ce6c7aec0dd6/4b6ae013-19c0-4b8a-bf1a-064199bd702d?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-17.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 18,
+        "filename": "evidence-part-18.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-81b0-b28e-00b21f77b4d4",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81f1-a375-da5263bc346b/1195b348-a507-4391-a961-aad295674397?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-18.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 19,
+        "filename": "evidence-part-19.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-81e0-ac24-00b2d4cc3477",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-815e-a768-fb9a65a9d766/5cf7af7d-297b-4622-b9ec-e4f452799ffa?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-19.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 20,
+        "filename": "evidence-part-20.json",
+        "bytes": 133521,
+        "file_upload_id": "422550cc-f4a7-8187-bc2a-00b2bbb50720",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-81b8-9106-dd9088b61301/fb57c9c8-92aa-4ee4-83c8-7dd50c916ee8?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-20.json",
+        "exact_download_readback": true
+      },
+      {
+        "part": 21,
+        "filename": "evidence-part-21.json",
+        "bytes": 63249,
+        "file_upload_id": "422550cc-f4a7-81c8-8d4b-00b2a0488930",
+        "notion_file_ref": "notion-file-block://422550cc-f4a7-813f-8a12-ce8a241f19dd/82ef2dc7-6752-467b-ac2f-624c3b397317?space_id=0f6fa908-8230-4f49-82fd-6f74877f1157&name=evidence-part-21.json",
+        "exact_download_readback": true
+      }
+    ]
+  },
+  "github": {
+    "status": "published",
+    "repository": "https://github.com/mkant18/ai-class-persona-project",
+    "branch": "main",
+    "archive_commit": "a6ad2770fa0fe24b804906e3e1830bd2fc8bb48c",
+    "remote_head_verified_at_archive_publication": true,
+    "published_blob_readback": "24 archive, manifest, release and part files exactly match local bytes; source is in the same verified commit."
+  },
+  "gitbook_live": {
+    "status": "pending",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "reason": "HTTP 500: redirected to authenticated app.gitbook.com destination inaccessible via verification tool.",
+    "evidence_archive_member": ".chamber-runtime/live-web-20261124/gitbook-live-check.json"
+  },
+  "verification": {
+    "unittest": 434,
+    "docker_skipped": 4,
+    "browser_checks": 9,
+    "live_run": "live-6dc27c72c4b643ad276b554ef62aac40",
+    "accepted_stages": 81,
+    "attempts": 82,
+    "format_repairs": 1,
+    "outcome": "nine-way deadlock; no winning answer, author or briefs",
+    "source_snapshots": 236,
+    "distinct_source_blobs": 65
+  },
+  "limitations": [
+    "NON-SECURE research; secure admission blocked.",
+    "Human source/claim verification pending; no manuscript finding or calibrated forecast.",
+    "Argument rounds showed limited comparative depth.",
+    "No fresh substantive majority brief; format preview and deterministic branch tests only.",
+    "Local web app; public hosting not configured.",
+    "Physical mobile and screen-reader acceptance not claimed."
+  ],
+  "receipt_scope": "Post-freeze filing metadata. This receipt references the frozen archive and is published separately; it is not recursively archived inside itself."
+}
