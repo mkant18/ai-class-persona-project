@@ -178,6 +178,11 @@ for manual recovery; never truncate a tail automatically. Fsync is not a
 hostile-host or power-loss guarantee.
 
 Known JSON/schema rejection permits one explicit fresh-context format repair,
+including both route and agent output-byte limits. The compiler validates the
+effective output contract against every operation, including inherited defaults;
+votes must declare the answer/nomination/rationale contract before dispatch.
+Failed broker construction releases ownership without repairing stored bytes.
+Repairs retain the existing limits,
 matching the earlier two-attempt policy. Both attempts retain identical frozen
 input/route and consume durable reservations. Unknown outcomes and route changes
 are never repair retries. Phase/role/channel/duplicate permission is preflighted

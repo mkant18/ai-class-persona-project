@@ -29,7 +29,7 @@ MODEL_FIELDS = {
     "vote": {"answer", "nomination", "rationale"},
 }
 BROKER_OPERATIONS = set(MODEL_FIELDS)
-FORMAT_FAILURES = {"invalid-output-json", "output-fields-mismatch", "output-body-must-be-text", "output-byte-limit", "output-vote-fields-invalid"}
+FORMAT_FAILURES = {"invalid-output-json", "output-fields-mismatch", "output-body-must-be-text", "output-byte-limit", "agent-output-byte-limit", "output-vote-fields-invalid"}
 
 
 def canonical_hash(value: Any) -> str:

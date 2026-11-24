@@ -27,6 +27,59 @@ class RuntimeTests(unittest.TestCase):
             BrokerRuntime(target, ["a"], {"clerk": "a"}, "Q")
         self.assertFalse(target.exists())
 
+    def test_failed_new_case_releases_lock_with_live_exception_traceback(self):
+        target = Path(self.temp.name) / "invalid"
+        failed = BrokerRuntime.__new__(BrokerRuntime)
+        try:
+            try:
+                failed.__init__(target, ["a"], {}, "Q", mode="protocol")
+            except ValueError as original:
+                self.assertIsNotNone(original.__traceback__)
+                self.assertFalse((target / "config.json").exists())
+                valid = BrokerRuntime(target, ["a"], {"clerk": "a"}, "Q", mode="protocol")
+                valid.close()
+            else:
+                self.fail("Invalid clerk configuration was accepted")
+        finally:
+            failed.close()
+
+    def test_failed_existing_config_releases_lock_and_preserves_bytes(self):
+        self.broker.close()
+        before = {p.name: p.read_bytes() for p in self.path.iterdir() if p.is_file()}
+        failed = BrokerRuntime.__new__(BrokerRuntime)
+        try:
+            try:
+                failed.__init__(self.path, roster=["changed"], mode="protocol")
+            except ValueError as original:
+                self.assertIsNotNone(original.__traceback__)
+                reopened = BrokerRuntime(self.path, mode="protocol")
+                reopened.close()
+            else:
+                self.fail("New inputs on an existing case were accepted")
+            self.assertEqual({p.name: p.read_bytes() for p in self.path.iterdir() if p.is_file()}, before)
+        finally:
+            failed.close()
+
+    def test_failed_replay_releases_lock_without_truncating_journal(self):
+        self.broker.close()
+        journal = self.path / "operations.jsonl"
+        journal.write_bytes(b'{"incomplete":')
+        before = {p.name: p.read_bytes() for p in self.path.iterdir() if p.is_file()}
+        failed = BrokerRuntime.__new__(BrokerRuntime)
+        try:
+            try:
+                failed.__init__(self.path, mode="protocol")
+            except RuntimeError as original:
+                self.assertRegex(str(original), "Incomplete durable record")
+                self.assertIsNotNone(original.__traceback__)
+                with self.assertRaisesRegex(RuntimeError, "Incomplete durable record"):
+                    BrokerRuntime(self.path, mode="protocol")
+            else:
+                self.fail("Incomplete journal was accepted")
+            self.assertEqual({p.name: p.read_bytes() for p in self.path.iterdir() if p.is_file()}, before)
+        finally:
+            failed.close()
+
     def test_pre_rename_store_fails_closed_without_migration(self):
         self.broker.call(self.a, "initial", "post", channel="a", kind="initial", body="exact")
         self.broker.close()

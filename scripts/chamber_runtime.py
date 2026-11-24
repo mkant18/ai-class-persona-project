@@ -46,44 +46,51 @@ class BrokerRuntime:
         self._poisoned = False
         lock_path = self.path / "runtime.lock"
         self._owner_file = lock_path.open("r+b" if lock_path.exists() else "w+b")
-        if self._owner_file.seek(0, os.SEEK_END) == 0:
-            self._owner_file.write(b"\0")
-            self._owner_file.flush()
-        self._owner_file.seek(0)
         try:
-            if os.name == "nt":
-                import msvcrt
-                msvcrt.locking(self._owner_file.fileno(), msvcrt.LK_NBLCK, 1)
+            if self._owner_file.seek(0, os.SEEK_END) == 0:
+                self._owner_file.write(b"\0")
+                self._owner_file.flush()
+            self._owner_file.seek(0)
+            try:
+                if os.name == "nt":
+                    import msvcrt
+                    msvcrt.locking(self._owner_file.fileno(), msvcrt.LK_NBLCK, 1)
+                else:
+                    import fcntl
+                    fcntl.flock(self._owner_file.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except OSError as exc:
+                raise RuntimeError("Case store already owned by another broker") from exc
+            self._admin = secrets.token_urlsafe(32)
+            config_path = self.path / "config.json"
+            if config_path.exists():
+                config = json.loads(config_path.read_text(encoding="utf-8"))
+                if config.get("main_chamber") != MAIN_CHAMBER:
+                    raise RuntimeError("Case channel version mismatch; preserve store and use its matching runtime; no automatic migration")
+                if any(value is not None for value in (roster, clerks, question)):
+                    raise ValueError("Existing case must be reopened without new inputs")
             else:
-                import fcntl
-                fcntl.flock(self._owner_file.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except OSError as exc:
-            self._owner_file.close()
-            raise RuntimeError("Case store already owned by another broker") from exc
-        self._admin = secrets.token_urlsafe(32)
-        config_path = self.path / "config.json"
-        if config_path.exists():
-            config = json.loads(config_path.read_text(encoding="utf-8"))
-            if config.get("main_chamber") != MAIN_CHAMBER:
-                raise RuntimeError("Case channel version mismatch; preserve store and use its matching runtime; no automatic migration")
-            if any(value is not None for value in (roster, clerks, question)):
-                raise ValueError("Existing case must be reopened without new inputs")
-        else:
-            if roster is None or clerks is None or question is None:
-                raise ValueError("New case requires roster, clerks and question")
-            # Validate before leaving any durable case file.
-            Forum(roster, clerks, question, mode="protocol", rounds=rounds)
-            config = dict(roster=roster, clerks=clerks, question=question, rounds=rounds,
-                          mode="instruction-only protocol", main_chamber=MAIN_CHAMBER)
-            _atomic_json(config_path, config)
-        self.forum = Forum(config["roster"], config["clerks"], config["question"],
-                           mode="protocol", rounds=config["rounds"])
-        self.sessions_path = self.path / "sessions.jsonl"
-        self.journal_path = self.path / "operations.jsonl"
-        self._sessions = {}
-        self._issued_tokens = set()
-        self._load_sessions()
-        self._recover()
+                if roster is None or clerks is None or question is None:
+                    raise ValueError("New case requires roster, clerks and question")
+                # Validate before leaving any durable case file.
+                Forum(roster, clerks, question, mode="protocol", rounds=rounds)
+                config = dict(roster=roster, clerks=clerks, question=question, rounds=rounds,
+                              mode="instruction-only protocol", main_chamber=MAIN_CHAMBER)
+                _atomic_json(config_path, config)
+            self.forum = Forum(config["roster"], config["clerks"], config["question"],
+                               mode="protocol", rounds=config["rounds"])
+            self.sessions_path = self.path / "sessions.jsonl"
+            self.journal_path = self.path / "operations.jsonl"
+            self._sessions = {}
+            self._issued_tokens = set()
+            self._load_sessions()
+            self._recover()
+        except BaseException:
+            # A retained constructor traceback must not retain store ownership.
+            try:
+                self.close()
+            except OSError:
+                pass  # Preserve the original configuration/replay failure.
+            raise
 
     @staticmethod
     def _digest(token):

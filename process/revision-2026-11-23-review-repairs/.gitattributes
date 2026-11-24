@@ -1,0 +1,2 @@
+# Retain exact regression logs, assignments, and archival evidence bytes.
+* -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

@@ -26,6 +26,42 @@ def request(stage="a1"):
 
 
 class AgentContractTests(unittest.TestCase):
+    def test_vote_without_override_is_rejected_before_creating_bundle(self):
+        value = request()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for ref in value["agents"].values():
+                destination = root / ref
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_bytes((ROOT / ref).read_bytes())
+            workflow = load_json((ROOT / value["workflow"]).read_text(encoding="utf-8"))
+            operation = {"id": "ballot", "broker_operation": "vote", "params": {}}
+            workflow["stages"][0]["operation"] = operation
+            value["operation"] = operation
+            destination = root / value["workflow"]
+            destination.parent.mkdir(parents=True)
+            destination.write_text(json.dumps(workflow), encoding="utf-8")
+            out = root / "invalid-bundle"
+            with self.assertRaisesRegex(ContractError, "output contract does not match operation"):
+                prepare_bundle(value, root, out)
+            self.assertFalse(out.exists())
+
+    def test_legacy_frozen_vote_with_inherited_body_contract_is_rejected(self):
+        from scripts.agent_contract import _compile_request
+        value = request()
+        definitions = {ref: load_json((ROOT / ref).read_text(encoding="utf-8"))
+                       for ref in [value["workflow"], *value["agents"].values()]}
+        workflow = definitions[value["workflow"]]
+        operation = {"id": "ballot", "broker_operation": "vote", "params": {}}
+        workflow["stages"][0]["operation"] = operation
+        value["operation"] = operation
+        # Reproduce a previously accepted bundle with internally matching hashes.
+        with patch("scripts.agent_contract.validate_definitions",
+                   return_value={stage["id"]: stage for stage in workflow["stages"]}):
+            dispatch, prompt = _compile_request(value, definitions.__getitem__)
+        with self.assertRaisesRegex(ContractError, "output contract does not match operation"):
+            validate_frozen_dispatch(dispatch, prompt)
+
     def test_original_schema_v1_dispatch_without_broker_view_remains_valid(self):
         dispatch,prompt=compile_request(request(),ROOT)
         self.assertNotIn("broker_view",dispatch)

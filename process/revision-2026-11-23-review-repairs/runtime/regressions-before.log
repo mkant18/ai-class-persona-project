@@ -1,0 +1,162 @@
+test_agent_size_failure_allows_one_fresh_repair_after_restart (tests.test_agent_supervisor.SupervisorTests.test_agent_size_failure_allows_one_fresh_repair_after_restart) ... ERROR
+test_repeated_agent_size_failure_cannot_reset_repair_limit (tests.test_agent_supervisor.SupervisorTests.test_repeated_agent_size_failure_cannot_reset_repair_limit) ... ERROR
+test_vote_without_override_is_rejected_before_creating_bundle (tests.test_agent_contract.AgentContractTests.test_vote_without_override_is_rejected_before_creating_bundle) ... FAIL
+test_legacy_frozen_vote_with_inherited_body_contract_is_rejected (tests.test_agent_contract.AgentContractTests.test_legacy_frozen_vote_with_inherited_body_contract_is_rejected) ... FAIL
+test_failed_new_case_releases_lock_with_live_exception_traceback (tests.test_chamber_runtime.RuntimeTests.test_failed_new_case_releases_lock_with_live_exception_traceback) ... ERROR
+test_failed_existing_config_releases_lock_and_preserves_bytes (tests.test_chamber_runtime.RuntimeTests.test_failed_existing_config_releases_lock_and_preserves_bytes) ... ERROR
+test_failed_replay_releases_lock_without_truncating_journal (tests.test_chamber_runtime.RuntimeTests.test_failed_replay_releases_lock_without_truncating_journal) ... FAIL
+
+======================================================================
+ERROR: test_agent_size_failure_allows_one_fresh_repair_after_restart (tests.test_agent_supervisor.SupervisorTests.test_agent_size_failure_allows_one_fresh_repair_after_restart)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_agent_supervisor.py", line 54, in test_agent_size_failure_allows_one_fresh_repair_after_restart
+    second = reopened.execute(dispatch, prompt.decode(), attempt_id="agent-size-repair")
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\agent_supervisor.py", line 403, in execute
+    return self._execute(frozen, prompt, attempt_id=attempt_id)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\agent_supervisor.py", line 431, in _execute
+    row = self.prepare(dispatch, prompt, attempt_id=attempt_id)
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\agent_supervisor.py", line 345, in prepare
+    return self._prepare(copy.deepcopy(dispatch), prompt, attempt_id=attempt_id)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\agent_supervisor.py", line 377, in _prepare
+    raise ValueError("Dispatch cannot be retried; inspect durable outcome")
+ValueError: Dispatch cannot be retried; inspect durable outcome
+
+======================================================================
+ERROR: test_repeated_agent_size_failure_cannot_reset_repair_limit (tests.test_agent_supervisor.SupervisorTests.test_repeated_agent_size_failure_cannot_reset_repair_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_agent_supervisor.py", line 70, in test_repeated_agent_size_failure_cannot_reset_repair_limit
+    row = self.supervisor.execute(dispatch, prompt.decode(), attempt_id=attempt)
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\agent_supervisor.py", line 403, in execute
+    return self._execute(frozen, prompt, attempt_id=attempt_id)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\agent_supervisor.py", line 431, in _execute
+    row = self.prepare(dispatch, prompt, attempt_id=attempt_id)
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\agent_supervisor.py", line 345, in prepare
+    return self._prepare(copy.deepcopy(dispatch), prompt, attempt_id=attempt_id)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\agent_supervisor.py", line 377, in _prepare
+    raise ValueError("Dispatch cannot be retried; inspect durable outcome")
+ValueError: Dispatch cannot be retried; inspect durable outcome
+
+======================================================================
+ERROR: test_failed_new_case_releases_lock_with_live_exception_traceback (tests.test_chamber_runtime.RuntimeTests.test_failed_new_case_releases_lock_with_live_exception_traceback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_runtime.py", line 35, in test_failed_new_case_releases_lock_with_live_exception_traceback
+    failed.__init__(target, ["a"], {}, "Q", mode="protocol")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 75, in __init__
+    Forum(roster, clerks, question, mode="protocol", rounds=rounds)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_forum.py", line 25, in __init__
+    raise ValueError("Unique valid identities, clerks for every justice and 1..20 rounds required")
+ValueError: Unique valid identities, clerks for every justice and 1..20 rounds required
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 56, in __init__
+    msvcrt.locking(self._owner_file.fileno(), msvcrt.LK_NBLCK, 1)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_runtime.py", line 39, in test_failed_new_case_releases_lock_with_live_exception_traceback
+    valid = BrokerRuntime(target, ["a"], {"clerk": "a"}, "Q", mode="protocol")
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 62, in __init__
+    raise RuntimeError("Case store already owned by another broker") from exc
+RuntimeError: Case store already owned by another broker
+
+======================================================================
+ERROR: test_failed_existing_config_releases_lock_and_preserves_bytes (tests.test_chamber_runtime.RuntimeTests.test_failed_existing_config_releases_lock_and_preserves_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_runtime.py", line 52, in test_failed_existing_config_releases_lock_and_preserves_bytes
+    failed.__init__(self.path, roster=["changed"], mode="protocol")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 70, in __init__
+    raise ValueError("Existing case must be reopened without new inputs")
+ValueError: Existing case must be reopened without new inputs
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 56, in __init__
+    msvcrt.locking(self._owner_file.fileno(), msvcrt.LK_NBLCK, 1)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_runtime.py", line 55, in test_failed_existing_config_releases_lock_and_preserves_bytes
+    reopened = BrokerRuntime(self.path, mode="protocol")
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 62, in __init__
+    raise RuntimeError("Case store already owned by another broker") from exc
+RuntimeError: Case store already owned by another broker
+
+======================================================================
+FAIL: test_vote_without_override_is_rejected_before_creating_bundle (tests.test_agent_contract.AgentContractTests.test_vote_without_override_is_rejected_before_creating_bundle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_agent_contract.py", line 45, in test_vote_without_override_is_rejected_before_creating_bundle
+    with self.assertRaisesRegex(ContractError, "output contract does not match operation"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_legacy_frozen_vote_with_inherited_body_contract_is_rejected (tests.test_agent_contract.AgentContractTests.test_legacy_frozen_vote_with_inherited_body_contract_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_agent_contract.py", line 62, in test_legacy_frozen_vote_with_inherited_body_contract_is_rejected
+    with self.assertRaisesRegex(ContractError, "output contract does not match operation"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_failed_replay_releases_lock_without_truncating_journal (tests.test_chamber_runtime.RuntimeTests.test_failed_replay_releases_lock_without_truncating_journal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_runtime.py", line 71, in test_failed_replay_releases_lock_without_truncating_journal
+    failed.__init__(self.path, mode="protocol")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 86, in __init__
+    self._recover()
+    ~~~~~~~~~~~~~^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 147, in _recover
+    for row in self._lines(self.journal_path):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 108, in _lines
+    raise RuntimeError("Incomplete durable record; manual recovery required")
+RuntimeError: Incomplete durable record; manual recovery required
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_runtime.py", line 56, in __init__
+    msvcrt.locking(self._owner_file.fileno(), msvcrt.LK_NBLCK, 1)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied
+
+The above exception was the direct cause of the following exception:
+
+RuntimeError: Case store already owned by another broker
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_runtime.py", line 75, in test_failed_replay_releases_lock_without_truncating_journal
+    with self.assertRaisesRegex(RuntimeError, "Incomplete durable record"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Incomplete durable record" does not match "Case store already owned by another broker"
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.141s
+
+FAILED (failures=3, errors=4)

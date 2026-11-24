@@ -40,6 +40,43 @@ class RecordingAdapter:
 
 
 class SupervisorTests(unittest.TestCase):
+    def test_agent_size_failure_allows_one_fresh_repair_after_restart(self):
+        request = request_for("A1")
+        request["routes"]["synthetic-a1"]["A1"]["limits"]["output_bytes"] = 8192
+        dispatch, prompt = prepare_bundle(request, PROJECT, self.root / "larger-route")
+        self.supervisor.adapter_factory = lambda route: RecordingAdapter(
+            route, output=json.dumps({"body": "x" * 3000}))
+        first = self.supervisor.execute(dispatch, prompt.decode(), attempt_id="agent-size-first")
+        self.assertEqual(first["failure"], "agent-output-byte-limit")
+        self.supervisor.close()
+        reopened = Supervisor(self.root / "supervisor", self.broker, RecordingAdapter)
+        self.addCleanup(reopened.close)
+        second = reopened.execute(dispatch, prompt.decode(), attempt_id="agent-size-repair")
+        self.assertEqual(second["state"], "broker-applied")
+        self.assertEqual(first["operation_id"], second["operation_id"])
+        self.assertEqual(sum(row["reservation"]["generations"] for row in reopened._records.values()), 2)
+        self.assertEqual(sum(e["kind"] == "initial" for e in self.broker.forum.events), 1)
+
+    def test_repeated_agent_size_failure_cannot_reset_repair_limit(self):
+        request = request_for("A1")
+        request["routes"]["synthetic-a1"]["A1"]["limits"]["output_bytes"] = 8192
+        dispatch, prompt = prepare_bundle(request, PROJECT, self.root / "larger-route")
+        calls = []
+        def oversize(route):
+            calls.append(route)
+            return RecordingAdapter(route, output=json.dumps({"body": "x" * 3000}))
+        self.supervisor.adapter_factory = oversize
+        for attempt in ("agent-size-first", "agent-size-second"):
+            row = self.supervisor.execute(dispatch, prompt.decode(), attempt_id=attempt)
+            self.assertEqual(row["failure"], "agent-output-byte-limit")
+        self.supervisor.close()
+        reopened = Supervisor(self.root / "supervisor", self.broker, oversize)
+        self.addCleanup(reopened.close)
+        with self.assertRaisesRegex(ValueError, "cannot be retried"):
+            reopened.execute(dispatch, prompt.decode(), attempt_id="agent-size-third")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(sum(e["kind"] == "initial" for e in self.broker.forum.events), 0)
+
     def test_known_format_failure_has_one_explicit_fresh_repair_after_restart(self):
         self.supervisor.adapter_factory = lambda route: RecordingAdapter(route, output="invalid JSON")
         first = self.supervisor.execute(self.dispatch, self.prompt, attempt_id="format-first")

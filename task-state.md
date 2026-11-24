@@ -9,3 +9,5 @@ Constraints: stdlib only, no live inference/qualification, no real purge, no cha
 Checkpoint protocol: freeze plan first; then each coherent implementation batch with focused regression evidence; then full suite/operator journey and final audit. Fetch before pushes, never force, verify remote commit and exact changed file blobs, retain receipts. GitHub copies are separately tracked from Notion read-back and live GitBook rendering.
 
 Evidence and next action: process/revision-2026-11-23-review-repairs.md and adjacent directory. Workers implementing; coordinator implementing findings 6 and 10. Previous fixture-directory sandbox denial is known; use approved access when necessary, never leave tempfile retry loops running.
+
+Milestone: runtime findings 7–9 fixed and reviewed; seven regressions failed before and all 60 focused tests passed after. Publishing this batch; other owners continue.
