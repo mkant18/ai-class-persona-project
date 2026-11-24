@@ -13,7 +13,8 @@ Study U.S. legal services through **2035**, with a **2030 checkpoint**: who perf
 | [Chamber protocol](docs/chambers.md) | Structured argument and recommendations subordinate to evidence review. |
 | [Writing](writing/README.md) | Versioned plans, scenario comparisons and manuscript under Michael's control. |
 | [Process records](process/README.md) | Exact requests, prompts, outputs, changes, checks and separate filing receipts. |
-| [Offline run library](docs/chamber-run-library.md) | Complete paired ballots/briefs; [Windows launcher](Open-Run-Library.cmd). NON-SECURE simulation, not a finding; browser acceptance separately pending. |
+| [Offline run library](docs/chamber-run-library.md) | Complete archived ballots/briefs; [Windows launcher](Open-Run-Library.cmd). NON-SECURE simulation, not a finding. |
+| [Interactive chamber prototype](prototype/README.md) | Fictional phase/review workflow; [Windows launcher](Open-Chamber-Prototype.cmd). Uses local synthetic state, not live AI. |
 | [Coordinator hub](docs/coordinator-guide.md) | Tool-agnostic entry, permissions, preflight, roadmap Kanban. |
 | [Operator setup](docs/getting-started.md) | Cross-platform bootstrap, `project_doctor` tiers, Docker/OAuth/chamber01 runs. |
 
@@ -22,3 +23,5 @@ Chamber panel equals jury. Nine existing members are confirmed; Michael may adop
 GitBook is primary for requirements and decisions; [freshness/publication](docs/gitbook-metadata.md) governs coordinator work. [Notion](https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48) is the archival mirror. Notion read-back, GitHub publication and live GitBook rendering have separate receipts.
 
 **Chamber operators:** [Getting started](docs/getting-started.md) → `python -m scripts.project_doctor`. **Coordinators:** [coordinator instructions](prompts/coordinator.md) or [bootstrap prompt](prompts/coordinator-bootstrap.md).
+
+Both web surfaces run locally without installing application packages. Double-click the corresponding Windows launcher; keep the prototype server window open. The archived reader works offline after building. Browser verification and current limits are recorded in [the web/main verification receipt](process/verification-2026-11-24-web-main.md). The live AI research, support and ballot connections remain pending; launching either surface does not enable them.

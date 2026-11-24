@@ -1,0 +1,11 @@
+test_escaped_untrusted_text_and_exact_citation_link_label (tests.test_run_library_web.RunLibraryWebTests.test_escaped_untrusted_text_and_exact_citation_link_label) ... ok
+test_every_ballot_and_brief_is_visible_as_literal_text (tests.test_run_library_web.RunLibraryWebTests.test_every_ballot_and_brief_is_visible_as_literal_text) ... ok
+test_every_linked_citation_returns_to_its_exact_paired_passage (tests.test_run_library_web.RunLibraryWebTests.test_every_linked_citation_returns_to_its_exact_paired_passage) ... ok
+test_exact_research_spans_and_prompts_are_rendered (tests.test_run_library_web.RunLibraryWebTests.test_exact_research_spans_and_prompts_are_rendered) ... ok
+test_fresh_build_hashes_and_source_immutability (tests.test_run_library_web.RunLibraryWebTests.test_fresh_build_hashes_and_source_immutability) ... ok
+test_static_routes_have_local_assets_and_no_remote_code (tests.test_run_library_web.RunLibraryWebTests.test_static_routes_have_local_assets_and_no_remote_code) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 10.677s
+
+OK

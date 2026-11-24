@@ -132,10 +132,11 @@ def render(model: dict) -> dict[str, str]:
             out = []
             for i, p in enumerate(text.split("\n\n")):
                 anchor = f"justices/{quote(str(actor))}.html#{prefix}-{i}"
-                for ident in re.findall(r"\[(S\d+|R\d+)", p):
-                    backrefs.setdefault(ident, [])
-                    if anchor not in backrefs[ident]:
-                        backrefs[ident].append(anchor)
+                for token in re.findall(r"\[[SR]\d+[^\]\n]*\]", p):
+                    for ident in re.findall(r"[SR]\d+", token):
+                        backrefs.setdefault(ident, [])
+                        if anchor not in backrefs[ident]:
+                            backrefs[ident].append(anchor)
                 out.append(f'<p id="{prefix}-{i}">{_cite_links(p, by_id, research, "../")}</p>')
             return "".join(out)
         content = (f'<p><a href="../index.html">Back to overview</a> · <a href="../justices/{quote(str(winner))}.html">Selected author</a> · <a href="../justices/{quote(str(dissent))}.html">Dissent</a></p>'

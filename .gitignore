@@ -4,3 +4,10 @@ __pycache__/
 prototype/.state/
 prototype/.browser-state/
 .reticle/
+# local tool caches (graph outputs themselves are committed)
+graphify-out/cache/
+graphify-out/.graphify_*
+.pytest_cache/
+# Machine-local proposals and checkout locations; existing history remains retained.
+/.skillopt-sleep/staging/
+/.worktrees/

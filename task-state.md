@@ -1,13 +1,7 @@
-# Current task â€” repository review repairs
+# Current task — both web apps verified; main publication
 
-Objective: implement all ten review findings with subagents and repeated verified GitHub checkpoints. Completed implementation, independent review, verification, GitHub publication and Notion read-back.
+2026-11-24. Michael selected both existing apps. Reader: 20 browser checks; fictional prototype: 13. Unit checks: 6 reader + 13 prototype; doctor passed with 67 tests and scripted protocol/recovery. Prior full suite: 379 run, 375 passed, 4 Docker skips. Fixed citation return links and narrow theme labels; added prototype launcher. Final reader opened; user prototype running at http://127.0.0.1:62114.
 
-Constraints: stdlib only; preserve history, adopted personas and unrelated .gitignore/SkillOpt/integration work; no live inference, provider qualification, real purge or real retention move.
+All referenced branches already ancestors of main. Private generated SkillOpt logs stay local; mutable pointer untracked, 313 historical files retained. No live inference, persona adoption or pending P04–P07 integration. Secure admission blocked.
 
-Published: plan 4120ad2, runtime 5aa87d9, surfaces a1c2443, editorial/research 7ac951d, purge/retention 8a81d08, exact operator evidence 78da300. Each implementation/evidence checkpoint fetched and changed committed blobs verified.
-
-Verified: full suite 379 run, 375 passed, four Docker skips; full suite imported before final close-error cleanup, followed by 86 final affected tests and eight independent checks. Tier-zero quick preflight passed. Final-source CLI created90 stages and recovered with identical results and saved bytes, zero inference. Protected rounds/agents/process-runs match baseline. Test wrapper reporting/import failures retained and corrected; no application test failure.
-
-Windows retention lock-bearing moves require explicit --writers-stopped after stopping legacy/different-installation writers; current-version writers share external lifecycle locks. Default retains with reason. No real cleanup performed.
-
-Evidence: process/revision-2026-11-23-review-repairs.md and adjacent directory. Notion page https://app.notion.com/p/422550ccf4a7810b88b6fe7a9309dd0b. All seven Notion archive parts byte-matched and page read-back confirmed. Full evidence checkpoint00b893264583b3524008e569f2e82cb9d394e637 verified. Final filing receipt: process/revision-2026-11-23-review-repairs/filing-receipt.json. GitBook rendering remains pending because public reader redirects to inaccessible administration.
+Evidence: process/verification-2026-11-24-web-main.md and adjacent directory. Notion: https://app.notion.com/p/422550ccf4a78174be13dd80f20b38c2. Next: exact attachment read-back, source/evidence publication and final receipt; verify clean main equals remote. Live GitBook rendering pending after inaccessible redirect.

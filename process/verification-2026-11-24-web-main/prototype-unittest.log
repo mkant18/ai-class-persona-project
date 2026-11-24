@@ -1,0 +1,18 @@
+test_every_pin_matches_immutable_scalar_text_and_hash (test_chamber_viewer.FixtureTests.test_every_pin_matches_immutable_scalar_text_and_hash) ... ok
+test_full_stress_fixture_and_stable_identity (test_chamber_viewer.FixtureTests.test_full_stress_fixture_and_stable_identity) ... ok
+test_http_mutation_boundary_and_sealed_direct_url (test_chamber_viewer.HTTPTests.test_http_mutation_boundary_and_sealed_direct_url) ... ok
+test_malformed_http_and_stale_prepare_are_rejected (test_chamber_viewer.HTTPTests.test_malformed_http_and_stale_prepare_are_rejected) ... ok
+test_answer_majority_does_not_create_common_rationale (test_chamber_viewer.StoreTests.test_answer_majority_does_not_create_common_rationale) ... ok
+test_correction_reload_history_immutable_original_and_stale_conflict (test_chamber_viewer.StoreTests.test_correction_reload_history_immutable_original_and_stale_conflict) ... ok
+test_deadlock_is_separate_attempt_with_full_denominator (test_chamber_viewer.StoreTests.test_deadlock_is_separate_attempt_with_full_denominator) ... ok
+test_every_barrier_filters_before_delivery_and_direct_access (test_chamber_viewer.StoreTests.test_every_barrier_filters_before_delivery_and_direct_access) ... ok
+test_explicit_phase_completion_idempotence_and_restart (test_chamber_viewer.StoreTests.test_explicit_phase_completion_idempotence_and_restart) ... ok
+test_failed_disk_write_is_not_acknowledged_and_retry_preserves_reviews (test_chamber_viewer.StoreTests.test_failed_disk_write_is_not_acknowledged_and_retry_preserves_reviews) ... ok
+test_no_adapter_only_canaries_in_any_raw_projection (test_chamber_viewer.StoreTests.test_no_adapter_only_canaries_in_any_raw_projection) ... ok
+test_partial_anchor_and_interpretation_failures_remain_honest (test_chamber_viewer.StoreTests.test_partial_anchor_and_interpretation_failures_remain_honest) ... ok
+test_reprocess_reuses_ids_retains_old_generation_and_rejects_late_job (test_chamber_viewer.StoreTests.test_reprocess_reuses_ids_retains_old_generation_and_rejects_late_job) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 19.548s
+
+OK

@@ -5,11 +5,13 @@ Local prototype of workplan slices 0–3. **SYN-CHAMBER-09-v1 is fictional.** Im
 From PowerShell:
 
 ```powershell
-Set-Location M:\Coding_Projects\ai_ap_outcomes_visualization
-python prototype/server.py
+Set-Location M:\Coding_Projects\ai_ap_outcomes
+python prototype/server.py --open
 ```
 
 Open http://127.0.0.1:8765 in a browser. Python 3.10+; no application packages or build step. Keep the process running while reading. Stop with Ctrl+C. Default durable state: `prototype/.state/` (ignored by Git). Choose a separate `--data-dir PATH` for a fresh case; never remove existing state to recover a failed save. Optional `--port 8766` supports another isolated instance.
+
+On Windows, double-click [Open-Chamber-Prototype.cmd](../Open-Chamber-Prototype.cmd). It selects a free loopback port and opens your default browser; keep its server window open. This fictional interactive prototype is separate from [the archived-run reader](../docs/chamber-run-library.md). Neither launches live AI deliberations.
 
 Trigger **each synthetic phase** explicitly in order. Each receipt persists completion and automatically prepared authorized records. Closing the browser does not cancel preparation. Ballot completion remains sealed until the separate synthetic release action. Review steps never advance phases. Inspect J5's earlier/later pair and missing cost study, then release A5/B4 to compare separate reasons. Board, ledger, matrix and exact reader consume the same projection; no manual pinning, linking or arrangement.
 

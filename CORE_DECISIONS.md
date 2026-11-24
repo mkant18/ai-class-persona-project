@@ -54,3 +54,7 @@ Pending Michael's reviewing agent. No proposals in this ledger have been newly a
 - **Accepted as executed:** P01 (refreshed `main` at `9b2b1e6` as base), P02 (persona branch's registry-backed `chamber_ask`), P03 (specialist routing, evidence and support stores imported as offline components only) and P08 (older visualization decisions retained as historical design evidence).
 - **P02 consequence:** P02 retires main's live NON-SECURE question runner. The question, `--provider openrouter`, `--sources`, `--research-methods` and viewer routes now refuse execution with exit 2. This consequence was flagged to Michael; reversal remains his call.
 - **Still pending:** P04–P07 remain pending review. Plan steps 4–6 (research/routing, support/ballot and review/archive-view connections) are new connection features and are **not** authorized by this instruction.
+
+### 2026-11-24 — verify both existing web apps and reconcile main
+
+Michael requested actual web-app launch/verification and publication of all active source on main, then explicitly selected both existing apps: archived-run reader and fictional interactive prototype. This verifies their current boundaries and fixes defects discovered in those journeys. It does not adopt P04–P07 or qualify live providers. Remote feature-branch histories are already included in main; machine-local generated proposal/session logs are preserved locally rather than adopted or newly published. See process/verification-2026-11-24-web-main.md for evidence and final repository status.

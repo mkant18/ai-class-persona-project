@@ -4,7 +4,7 @@ Michael authorized implementation steps 1–6 on 18 November 2026. The [v0.1 des
 
 ## Read archived runs
 
-On Windows, run [Open-Run-Library.cmd](../Open-Run-Library.cmd) to build a fresh edition and open it in your default browser. The launcher is supplied for Michael to run; this session did not execute it after browser control was refused. To build without opening, run from the repository root:
+On Windows, run [Open-Run-Library.cmd](../Open-Run-Library.cmd) to build a fresh edition and open it in your default browser. To build without opening, run from the repository root:
 
 ```powershell
 python -m scripts.run_library_web --output .chamber-runtime/run-library/my-edition
@@ -16,7 +16,7 @@ The [corrected ask-002 Markdown edition](../process/run-editions/ask-002/v1/repo
 
 `scripts.run_library.load_run` validates v1 archive inventories, required content and broker cross-checks before rendering. Integrity failure blocks a clean edition with a locator. Full texts remain escaped literal data; arbitrary Markdown/HTML is never executed. Counts come from validated evidence. Source hashes and transformation versions travel with editions. Source commit is separately supplied when known, never inferred as an execution commit.
 
-Actual browser acceptance remains blocked by the URL-confidence policy in this session: offline navigation, keyboard behavior, 320px, 200% zoom, themes and print must be observed in an authorized browser before claiming full acceptance. Structural/text checks establish their own limited scope. Local files and loopback are not phone delivery.
+Current browser acceptance is recorded in [verification-2026-11-24-web-main](../process/verification-2026-11-24-web-main.md): Chromium opened actual local files and checked complete paired text, exact prompts, citation return links, keyboard skip navigation, themes, narrow layouts and print media. Doubled computed font sizes test text enlargement; native browser zoom, screen readers and physical printing remain unverified. Local files and loopback are not phone delivery. Raw evidence links preserve original bytes; a browser may open local JSON directly instead of showing a download dialog.
 
 ## Future archive storage
 

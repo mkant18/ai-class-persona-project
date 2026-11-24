@@ -1,0 +1,100 @@
+{
+  "status": "fail",
+  "entry": "file:///M:/Coding_Projects/ai_ap_outcomes/.chamber-runtime/web-main-20261124/library/index.html",
+  "source": "M:\\Coding_Projects\\ai_ap_outcomes\\process\\runs\\ask-002",
+  "checks": [
+    {
+      "name": "root navigation and keyboard skip",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: builders",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: displaced",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: disruptors",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: environmental-critics",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: geopolitical-hawks",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: humanists",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: power-critics",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: safety-community",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: truth-defenders",
+      "status": "pass"
+    },
+    {
+      "name": "selected author and dissent navigation",
+      "status": "pass"
+    },
+    {
+      "name": "citation targets and return backlinks",
+      "status": "fail",
+      "error": "AssertionError [ERR_ASSERTION]: missing backlink S50 -> file:///M:/Coding_Projects/ai_ap_outcomes/.chamber-runtime/web-main-20261124/library/runs/ask-002/justices/builders.html#vote-0\n    at M:\\Coding_Projects\\ai_ap_outcomes\\tests\\run_library_browser_checks.cjs:69:122\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at process.processImmediate (node:internal/timers:453:9)\n    at process.callbackTrampoline (node:internal/async_hooks:130:17)\n    at async check (M:\\Coding_Projects\\ai_ap_outcomes\\tests\\run_library_browser_checks.cjs:35:48)\n    at async M:\\Coding_Projects\\ai_ap_outcomes\\tests\\run_library_browser_checks.cjs:63:2"
+    },
+    {
+      "name": "all captured research source equality",
+      "status": "pass",
+      "detail": {
+        "excerpts": 60
+      }
+    },
+    {
+      "name": "all frozen prompts and raw download bytes",
+      "status": "fail",
+      "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================\n    at M:\\Coding_Projects\\ai_ap_outcomes\\tests\\run_library_browser_checks.cjs:88:49\n    at async check (M:\\Coding_Projects\\ai_ap_outcomes\\tests\\run_library_browser_checks.cjs:35:48)\n    at async M:\\Coding_Projects\\ai_ap_outcomes\\tests\\run_library_browser_checks.cjs:79:2"
+    },
+    {
+      "name": "filing distinguishes pending destinations",
+      "status": "pass"
+    },
+    {
+      "name": "themes",
+      "status": "pass"
+    },
+    {
+      "name": "print media retains all nine exact pairs",
+      "status": "pass"
+    },
+    {
+      "name": "layout 320px and doubled text",
+      "status": "pass"
+    },
+    {
+      "name": "layout 1440px and doubled text",
+      "status": "pass"
+    },
+    {
+      "name": "no browser/resource errors or network requests",
+      "status": "pass"
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "limitations": [
+    "Static archived reader only; no live model, broker, account, filing destination, or production security qualification.",
+    "200% test doubles computed font sizes; it does not establish native browser zoom behavior.",
+    "Automated Chromium keyboard and screenshots are not assistive-technology or human usability acceptance."
+  ],
+  "browser": "156.0.8078.4"
+}

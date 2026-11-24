@@ -38,3 +38,7 @@ agents/support-routes-v1.json -text
 process/implementation-2026-10-15-chamber-prototype-v0.1/** -text whitespace=cr-at-eol
 process/revision-2026-10-15-chamber-visualization-workplan-v0.4/** -text whitespace=cr-at-eol
 prototype/** -text
+# Exact browser receipts and historical patch bytes retained by the web verification.
+process/verification-2026-11-24-web-main/** -text whitespace=cr-at-eol
+process/verification-2026-11-24-web-main.md -text whitespace=cr-at-eol
+process/revision-2026-11-19-worktree-integration/visualization-uncarried-edits.diff -text whitespace=-blank-at-eol,cr-at-eol

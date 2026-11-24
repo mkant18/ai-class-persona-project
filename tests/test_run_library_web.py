@@ -104,6 +104,26 @@ class RunLibraryWebTests(unittest.TestCase):
                     self.assertEqual(parser.values[f"{prefix}-{index}"], paragraph)
             self.assertIn(WARNING, page)
 
+    def test_every_linked_citation_returns_to_its_exact_paired_passage(self):
+        checked = 0
+        for actor in self.model["roster"]:
+            page = self.pages[f"runs/ask-002/justices/{actor}.html"]
+            for paragraph, content in re.findall(r'<p id="((?:vote|brief)-\d+)">(.*?)</p>', page, re.S):
+                links = LinkCollector()
+                links.feed(content)
+                for href in links.links:
+                    match = re.fullmatch(r"../(timeline|research)\.html#([SR]\d+)", href)
+                    if not match:
+                        continue
+                    destination, reference = match.groups()
+                    target = self.pages[f"runs/ask-002/{destination}.html"]
+                    article = re.search(r'<article(?: class="event")? id="' + reference + r'">(.*?)</article>', target, re.S)
+                    self.assertIsNotNone(article, reference)
+                    self.assertIn(f'href="justices/{actor}.html#{paragraph}"', article.group(1),
+                                  f"Missing return from {reference} to {actor}/{paragraph}")
+                    checked += 1
+        self.assertGreater(checked, 18)
+
     def test_exact_research_spans_and_prompts_are_rendered(self):
         research_page = self.pages["runs/ask-002/research.html"]
         for ident, item in self.model["research"].items():

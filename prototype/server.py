@@ -124,9 +124,14 @@ if __name__ == "__main__":
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--data-dir", type=Path, default=Path(__file__).parent / ".state")
     parser.add_argument("--reticle", action="store_true", help="Instrument this synthetic local app with installed pinned Reticle 3.6 SDK")
+    parser.add_argument("--open", action="store_true", help="Open the local fictional viewer in your default browser")
     args = parser.parse_args()
     httpd = make_server(args.data_dir, args.port, args.reticle)
-    print(f"SYNTHETIC local viewer: http://127.0.0.1:{httpd.server_port}", flush=True)
+    url = f"http://127.0.0.1:{httpd.server_port}"
+    print(f"SYNTHETIC local viewer: {url}", flush=True)
+    if args.open:
+        import webbrowser
+        webbrowser.open(url)
     try:
         httpd.serve_forever()
     except KeyboardInterrupt:

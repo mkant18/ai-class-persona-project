@@ -1,0 +1,107 @@
+{
+  "status": "pass",
+  "entry": "file:///M:/Coding_Projects/ai_ap_outcomes/.chamber-runtime/web-main-20261124/library-fixed/index.html",
+  "source": "M:\\Coding_Projects\\ai_ap_outcomes\\process\\runs\\ask-002",
+  "checks": [
+    {
+      "name": "root navigation and keyboard skip",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: builders",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: displaced",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: disruptors",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: environmental-critics",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: geopolitical-hawks",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: humanists",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: power-critics",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: safety-community",
+      "status": "pass"
+    },
+    {
+      "name": "paired source equality: truth-defenders",
+      "status": "pass"
+    },
+    {
+      "name": "selected author and dissent navigation",
+      "status": "pass"
+    },
+    {
+      "name": "citation targets and return backlinks",
+      "status": "pass",
+      "detail": {
+        "checked": 207
+      }
+    },
+    {
+      "name": "all captured research source equality",
+      "status": "pass",
+      "detail": {
+        "excerpts": 60
+      }
+    },
+    {
+      "name": "all frozen prompts and raw file response bytes",
+      "status": "pass",
+      "detail": {
+        "prompts": 117,
+        "rawBrowserResponses": 1,
+        "nativeDownload": false
+      }
+    },
+    {
+      "name": "filing distinguishes pending destinations",
+      "status": "pass"
+    },
+    {
+      "name": "themes",
+      "status": "pass"
+    },
+    {
+      "name": "print media retains all nine exact pairs",
+      "status": "pass"
+    },
+    {
+      "name": "layout 320px and doubled text",
+      "status": "pass"
+    },
+    {
+      "name": "layout 1440px and doubled text",
+      "status": "pass"
+    },
+    {
+      "name": "no browser/resource errors or network requests",
+      "status": "pass"
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "limitations": [
+    "Static archived reader only; no live model, broker, account, filing destination, or production security qualification.",
+    "200% test doubles computed font sizes; it does not establish native browser zoom behavior.",
+    "Chromium file:// opens raw JSON in the tab despite the download attribute; native download was not established. Raw response bytes are checked independently.",
+    "Automated Chromium keyboard and screenshots are not assistive-technology or human usability acceptance."
+  ],
+  "browser": "156.0.8078.4"
+}
