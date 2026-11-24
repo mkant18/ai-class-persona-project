@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import http.client
 import io
 import json
@@ -12,7 +13,7 @@ import threading
 import time
 import unittest
 from contextlib import redirect_stderr
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 from urllib.parse import urlsplit
 
 from scripts.agent_contract import prepare_bundle
@@ -268,6 +269,113 @@ class WebHTTPTests(unittest.TestCase):
         self.assertEqual([], detail["events"])
         self.assertEqual(409, self.request("/api/runs/" + ident + "/resume", "POST", {"request_id": "resume-test-0001"})[0])
         self.assertEqual(1, len(self.runner.calls))
+
+    def audit_record(self, ident):
+        return {'schema_version': 1, 'run_id': ident,
+                'export_sha256': hashlib.sha256((self.path / 'runs' / ident / 'export.json').read_bytes()).hexdigest(),
+                'status': 'content-rejected', 'reason': 'Clipped output <script>not executable</script>; original text retained.',
+                'recorded_at_utc': '2026-11-24T23:00:00Z', 'recorded_by': 'coordinator'}
+
+    def test_content_audit_is_external_hash_bound_and_preserves_original_bytes(self):
+        self.login()
+        ident = self.create()
+        self.wait_idle()
+        output = self.path / 'runs' / ident
+        originals = {p.name: p.read_bytes() for p in output.iterdir() if p.is_file()}
+        before = json.loads(self.request('/api/runs/' + ident)[2])
+        self.assertIsNone(before['content_audit'], 'No audit must not imply approval')
+        audit = self.audit_record(ident)
+        write_json(self.path / 'audits' / (ident + '.json'), audit)
+        after = json.loads(self.request('/api/runs/' + ident)[2])
+        self.assertEqual(audit, after['content_audit'])
+        self.assertEqual('complete', after['state'])
+        self.assertEqual(before['events'], after['events'])
+        state = json.loads(self.request('/api/state')[2])
+        self.assertEqual(audit, state['runs'][0]['content_audit'])
+        self.assertEqual(originals, {p.name: p.read_bytes() for p in output.iterdir() if p.is_file()})
+        self.assertEqual(404, self.request('/api/runs/' + ident + '/audit', 'POST', audit)[0])
+        self.assertEqual(1, len(self.runner.calls))
+
+    def test_invalid_or_stale_content_audit_stays_visible_without_echoing_untrusted_note(self):
+        self.login()
+        ident = self.create()
+        self.wait_idle()
+        output = self.path / 'runs' / ident
+        originals = {p.name: p.read_bytes() for p in output.iterdir() if p.is_file()}
+        audit = self.audit_record(ident)
+        target = self.path / 'audits' / (ident + '.json')
+        target.parent.mkdir()
+        invalid = [audit | {'run_id': 'live-' + '0' * 32}, audit | {'export_sha256': '0' * 64},
+                   audit | {'status': 'approved'}, audit | {'schema_version': True},
+                   audit | {'recorded_at_utc': '2026-11-24T23:00:00'}, audit | {'recorded_by': 'Michael'},
+                   audit | {'reason': ''}, audit | {'reason': 'x' * 2001}, audit | {'extra': True}]
+        for value in invalid:
+            with self.subTest(value=value):
+                write_json(target, value)
+                response, _, body = self.request('/api/runs/' + ident)
+                self.assertEqual(200, response)
+                warning = json.loads(body)['content_audit']
+                self.assertEqual('unverified-audit', warning['status'])
+                self.assertIn('Do not treat this run as accepted', warning['reason'])
+                self.assertNotIn('<script>', warning['reason'])
+        for value in ['{', '[' * 1200 + ']' * 1200, 'x' * 16385,
+                      json.dumps(audit)[:-1] + ',"status":"content-rejected"}']:
+            target.write_text(value, encoding='utf-8')
+            self.assertEqual('unverified-audit', json.loads(self.request('/api/runs/' + ident)[2])['content_audit']['status'])
+        self.assertEqual(originals, {p.name: p.read_bytes() for p in output.iterdir() if p.is_file()})
+        self.assertEqual(1, len(self.runner.calls))
+
+    def test_audit_symlink_is_warning_not_loaded_content(self):
+        self.login()
+        ident = self.create()
+        self.wait_idle()
+        external = Path(self.temp.name) / 'external-audit.json'
+        write_json(external, self.audit_record(ident))
+        target = self.path / 'audits' / (ident + '.json')
+        target.parent.mkdir()
+        try:
+            os.symlink(external, target)
+        except OSError as error:
+            self.skipTest('File symlink creation unavailable: ' + str(error))
+        try:
+            self.assertEqual('unverified-audit', json.loads(self.request('/api/runs/' + ident)[2])['content_audit']['status'])
+        finally:
+            target.unlink()
+
+    def response_handler(self):
+        self.login()
+        handler = object.__new__(self.server.RequestHandlerClass)
+        handler.server = self.server
+        handler.path = '/api/state'
+        handler.headers = {'Host': f'127.0.0.1:{self.server.server_port}', 'Cookie': self.cookie}
+        handler.send_response = Mock()
+        handler.send_header = Mock()
+        handler.end_headers = Mock()
+        handler.wfile = Mock()
+        handler.close_connection = False
+        return handler
+
+    def test_peer_disconnect_during_headers_or_body_does_not_send_second_response(self):
+        for location in ('headers', 'body'):
+            with self.subTest(location=location):
+                handler = self.response_handler()
+                failing = handler.end_headers if location == 'headers' else handler.wfile.write
+                failing.side_effect = ConnectionAbortedError(10053, 'peer disconnected')
+                handler.do_GET()
+                handler.send_response.assert_called_once_with(200)
+                self.assertTrue(handler.close_connection)
+                self.assertEqual(0 if location == 'headers' else 1, handler.wfile.write.call_count)
+
+    def test_real_storage_failure_still_returns_503_and_nonconnection_write_error_propagates(self):
+        handler = self.response_handler()
+        with patch.object(self.server.desk, 'state', side_effect=OSError('storage failed')):
+            handler.do_GET()
+        handler.send_response.assert_called_once_with(503)
+        self.assertIn(b'Saved record unavailable', handler.wfile.write.call_args.args[0])
+        handler = self.response_handler()
+        handler.wfile.write.side_effect = OSError('nonconnection write failure')
+        with self.assertRaises(OSError):
+            handler.reply(200, {})
 
     def test_durable_dispatched_journal_overrides_stale_status_for_recovery(self):
         self.login()

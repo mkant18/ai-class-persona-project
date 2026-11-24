@@ -8,18 +8,21 @@ from __future__ import annotations
 
 import argparse
 import copy
+import hashlib
 import hmac
 import json
 import mimetypes
 import re
 import secrets
 import threading
+from datetime import datetime, timedelta
 from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 from scripts.chamber_live import _atomic_status, _packet, run_live
+from scripts.agent_contract import load_json
 from scripts.agent_supervisor import _read_journal
 from scripts.chamber_live_provider import LIMITATION, ROUTE, QualifiedProvider
 from scripts.run_library import load_run
@@ -179,7 +182,51 @@ class ResearchDesk:
                     'sources': [{**s, 'url': s['locator']} for s in job['payload']['sources']],
                     'events': events, 'result': result, 'tally': result.get('tally') if result else None,
                     'error': job.get('error', status.get('error')),
+                    'content_audit': self._content_audit(ident, output),
                     'can_resume': not running and status['state'] != 'complete' and not unsafe}
+
+    def _content_audit(self, ident, output):
+        """Optional coordinator rejection, bound to exact export bytes; never approval."""
+        directory = self.path / 'audits'
+        audit = directory / (ident + '.json')
+        try:
+            try:
+                directory.lstat()
+            except FileNotFoundError:
+                return None
+            safe_file(directory)
+            try:
+                info = audit.lstat()
+            except FileNotFoundError:
+                return None
+            safe_file(audit)
+            if info.st_size > 16384:
+                raise ValueError('Audit record too large')
+            record = load_json(audit.read_text(encoding='utf-8'))
+            fields = {'schema_version', 'run_id', 'export_sha256', 'status', 'reason',
+                      'recorded_at_utc', 'recorded_by'}
+            if (not isinstance(record, dict) or set(record) != fields
+                    or type(record['schema_version']) is not int or record['schema_version'] != 1
+                    or record['run_id'] != ident or record['status'] != 'content-rejected'
+                    or record['recorded_by'] != 'coordinator'
+                    or not isinstance(record['reason'], str) or not record['reason'].strip()
+                    or len(record['reason']) > 2000
+                    or not isinstance(record['export_sha256'], str)
+                    or not re.fullmatch(r'[0-9a-f]{64}', record['export_sha256'])
+                    or not isinstance(record['recorded_at_utc'], str)):
+                raise ValueError('Invalid content audit')
+            recorded = datetime.fromisoformat(record['recorded_at_utc'].replace('Z', '+00:00'))
+            if recorded.utcoffset() != timedelta(0):
+                raise ValueError('Audit time must be UTC')
+            export = output / 'export.json'
+            safe_file(export)
+            if hashlib.sha256(export.read_bytes()).hexdigest() != record['export_sha256']:
+                raise ValueError('Audit export hash differs')
+            return record
+        except (OSError, ValueError, TypeError, RecursionError):
+            return {'status': 'unverified-audit', 'reason':
+                    'A saved coordinator warning could not be verified against this export. '
+                    'Do not treat this run as accepted output.'}
 
     def resume(self, ident, payload):
         if not isinstance(payload, dict) or set(payload) != {'request_id'} or not isinstance(payload['request_id'], str) or not REQUEST_ID.fullmatch(payload['request_id']):
@@ -228,17 +275,20 @@ def make_server(directory, port=0, **desk_options):
 
         def reply(self, status, value, mime='application/json; charset=utf-8', headers=None):
             body = json.dumps(value, ensure_ascii=False).encode() if mime.startswith('application/json') else value
-            self.send_response(status)
-            self.send_header('Content-Type', mime)
-            self.send_header('Content-Length', str(len(body)))
-            self.send_header('Cache-Control', 'no-store')
-            self.send_header('Referrer-Policy', 'no-referrer')
-            self.send_header('X-Content-Type-Options', 'nosniff')
-            self.send_header('Content-Security-Policy', "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'")
-            for key, val in (headers or {}).items():
-                self.send_header(key, val)
-            self.end_headers()
-            self.wfile.write(body)
+            try:
+                self.send_response(status)
+                self.send_header('Content-Type', mime)
+                self.send_header('Content-Length', str(len(body)))
+                self.send_header('Cache-Control', 'no-store')
+                self.send_header('Referrer-Policy', 'no-referrer')
+                self.send_header('X-Content-Type-Options', 'nosniff')
+                self.send_header('Content-Security-Policy', "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'")
+                for key, val in (headers or {}).items():
+                    self.send_header(key, val)
+                self.end_headers()
+                self.wfile.write(body)
+            except ConnectionError:
+                self.close_connection = True  # Peer left; do not write a second error response.
 
         def host_ok(self):
             return self.headers.get('Host') == f'127.0.0.1:{self.server.server_port}'

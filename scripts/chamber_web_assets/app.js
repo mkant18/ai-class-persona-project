@@ -147,7 +147,9 @@ function renderState(value) {
     button.type = 'button';
     button.setAttribute('aria-current', String(run.id === selectedId));
     button.addEventListener('click', () => selectRun(run.id));
-    item.append(button, node('small', [run.state, run.phase, Number.isInteger(run.completed_stages) ? `${run.completed_stages} accepted stages` : ''].filter(Boolean).join(' · ')));
+    item.append(button, node('small', [run.content_audit && run.state === 'complete' ? 'Protocol complete' : run.state,
+      run.phase, Number.isInteger(run.completed_stages) ? `${run.completed_stages} accepted stages` : '',
+      auditLabel(run.content_audit)].filter(Boolean).join(' · ')));
     runs.append(item);
   }
   if (!runs.children.length) runs.append(node('li', 'No runs started here yet.'));
@@ -165,6 +167,11 @@ function textBody(body) {
     }).join('\n\n');
   }
   return JSON.stringify(body, null, 2);
+}
+
+function auditLabel(audit) {
+  if (!audit) return '';
+  return audit.status === 'content-rejected' ? 'Content audit failed' : 'Content audit warning unverified';
 }
 
 function candidateAnswers(events) {
@@ -246,9 +253,13 @@ function renderDetail(run) {
   $('run-detail').hidden = false;
   $('run-heading').textContent = run.id;
   $('run-question').textContent = run.question;
-  $('run-status').textContent = [run.state, run.phase, Number.isInteger(run.completed_stages) ? `${run.completed_stages} accepted stages` : ''].filter(Boolean).join(' · ');
+  $('run-status').textContent = [run.content_audit && run.state === 'complete' ? 'Protocol complete' : run.state,
+    run.phase, Number.isInteger(run.completed_stages) ? `${run.completed_stages} accepted stages` : ''].filter(Boolean).join(' · ');
   $('run-error').hidden = !run.error;
   $('run-error').textContent = run.error || '';
+  $('run-audit').hidden = !run.content_audit;
+  $('run-audit').textContent = run.content_audit
+    ? `${auditLabel(run.content_audit)}. ${run.content_audit.reason} Original records remain available below; this is a coordinator audit, not Michael’s claim disposition.` : '';
   $('resume').hidden = !(run.can_resume === true || (run.can_resume !== false && ['paused', 'interrupted'].includes(run.state)));
   const tally = run.tally || run.result?.tally;
   renderTally(tally, run.events || []);

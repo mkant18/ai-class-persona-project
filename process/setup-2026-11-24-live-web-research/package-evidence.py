@@ -31,6 +31,9 @@ for ident in run_ids:
         raise RuntimeError(f'{ident} is still writing; no incomplete snapshot substituted')
     paths.update(p for p in run.rglob('*') if p.is_file())
     paths.add(root / '.chamber-runtime/research-desk/jobs' / (ident + '.json'))
+    audit = root / '.chamber-runtime/research-desk/audits' / (ident + '.json')
+    if audit.is_file():
+        paths.add(audit)
 excluded = {'artifact-manifest.json', 'filing-receipt.json', 'live-evidence.tar.xz', 'launch.json'}
 paths = sorted(p for p in paths if p.is_file() and p.name not in excluded
                and not p.name.startswith('evidence-part-') and '__pycache__' not in p.parts

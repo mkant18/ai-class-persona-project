@@ -34,6 +34,8 @@ This is a **research project, not a software product**. The research question (s
 
 **Live web entry (2026-11-24):** Michael explicitly authorized NON-SECURE research. `Open-Chamber.cmd` / `python -m scripts.chamber_web --open` serves authenticated loopback real sources, archived records and supervised native Codex runs. `chamber_live.py` reuses the compiler/supervisor/broker with live-only bounds and exact frozen packets; `chamber_live_provider.py` requires a current evidence-bound native subscription qualification. Existing offline routes and secure refusal remain unchanged. See `docs/live-research-desk.md` and its dated acceptance record. This v1 route does not claim specialist routing, two-stage ballots or editorial support integration.
 
+Live schemas preserve complete text rather than constraining string lengths during decoding; local byte/section checks reject without trimming. Frozen schemas are bound to effective gateway receipts. Seven bounded qualification previews include real source context and non-operative output formats; syntactic acceptance never establishes research validity. Hash-bound coordinator rejection warnings live outside immutable run files and do not replace Michael's human claim disposition.
+
 - **Python 3.11+** (developed/tested on 3.14) is the only hard dependency; all `scripts/` modules use the standard library only.
 - **Node.js + npm** only for the project-local Codex CLI install (`scripts/bootstrap_codex.py`, pinned `CODEX_VERSION = "0.162.1"`) and the Pi SDK gateway.
 - **Docker Desktop** is optional (capability tier 1) for restricted packet-only worker containers.

@@ -194,6 +194,38 @@ fs.mkdirSync(output, {recursive: false});
       await page.screenshot({path: path.join(output, 'live-paired-reading.png')});
       return {runId: run.id, phase: run.phase, pairs: checks};
     });
+    const auditedRuns = (state?.runs || []).filter(run => run.content_audit);
+    if (auditedRuns.length) await check('Saved coordinator audit warnings preserve affected editions for inspection', async () => {
+      const checked = [];
+      for (const saved of auditedRuns) {
+        assert.match(saved.id, /^live-[a-f0-9]{32}$/);
+        const response = await context.request.get(origin + '/api/runs/' + saved.id);
+        assert.equal(response.status(), 200);
+        const run = await response.json();
+        const audit = run.content_audit;
+        assert.deepEqual(audit, saved.content_audit);
+        if (audit.status === 'content-rejected') {
+          const exportPath = path.join(path.dirname(path.resolve(process.argv[2])), 'runs', saved.id, 'export.json');
+          assert.equal(sha(fs.readFileSync(exportPath)), audit.export_sha256);
+        }
+        await page.goto(origin + '/?audit-view=' + encodeURIComponent(saved.id) + '#run=' + encodeURIComponent(saved.id), {waitUntil: 'networkidle'});
+        await page.waitForSelector('#run-audit:not([hidden])');
+        const label = audit.status === 'content-rejected' ? 'Content audit failed' : 'Content audit warning unverified';
+        assert.ok((await page.locator('#run-audit').textContent()).includes(audit.reason));
+        assert.ok((await page.locator('#run-audit').textContent()).includes(label));
+        assert.equal(await page.locator('#run-audit > *').count(), 0);
+        assert.ok((await page.locator('#runs button[aria-current="true"]').locator('..').textContent()).includes(label));
+        if (run.state === 'complete') assert.match(await page.locator('#run-status').textContent(), /^Protocol complete/);
+        for (const [actor, ballot] of Object.entries(run.tally?.ballots || {})) {
+          assert.match(actor, /^[A-Za-z0-9_-]+$/);
+          assert.equal(await page.locator(`[data-actor="${actor}"] .ballot-rationale`).textContent(), ballot.rationale);
+        }
+        await page.locator('#run-audit').scrollIntoViewIfNeeded();
+        await page.screenshot({path: path.join(output, `audit-${saved.id}.png`)});
+        checked.push({runId: run.id, status: audit.status, exportSha256: audit.export_sha256 || null});
+      }
+      return checked;
+    });
     await check('No browser errors or inference mutations', async () => {
       assert.equal(report.blockedMutations, 0);
       assert.deepEqual(report.errors, []);
