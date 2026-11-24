@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-24",
+  "record": "revision-2026-11-24-brief-position-gateway-diagnostics",
+  "notion": {
+    "status": "verified",
+    "page": "https://app.notion.com/p/422550ccf4a781cb9b73c097ef177482?pvs=204",
+    "readable_findings_readback": true,
+    "parts": [
+      {
+        "id": "422550cc-f4a7-8107-9c61-ed639e19ef05",
+        "url": "https://app.notion.com/p/422550ccf4a781079c61ed639e19ef05?pvs=204",
+        "properties": {
+          "title": "Exact repair evidence 1/5 — 2026-11-24"
+        },
+        "exact_readback": true,
+        "part": 1
+      },
+      {
+        "id": "422550cc-f4a7-81ce-bcbd-f5c26dd2ed3c",
+        "url": "https://app.notion.com/p/422550ccf4a781cebcbdf5c26dd2ed3c?pvs=204",
+        "properties": {
+          "title": "Exact repair evidence 2/5 — 2026-11-24"
+        },
+        "exact_readback": true,
+        "part": 2
+      },
+      {
+        "id": "422550cc-f4a7-816a-a632-fcc8f15e67ec",
+        "url": "https://app.notion.com/p/422550ccf4a7816aa632fcc8f15e67ec?pvs=204",
+        "properties": {
+          "title": "Exact repair evidence 3/5 — 2026-11-24"
+        },
+        "exact_readback": true,
+        "part": 3
+      },
+      {
+        "id": "422550cc-f4a7-81d6-85a3-e3fef6b3960f",
+        "url": "https://app.notion.com/p/422550ccf4a781d685a3e3fef6b3960f?pvs=204",
+        "properties": {
+          "title": "Exact repair evidence 4/5 — 2026-11-24"
+        },
+        "exact_readback": true,
+        "part": 4
+      },
+      {
+        "id": "422550cc-f4a7-813d-8720-f1292565ff8a",
+        "url": "https://app.notion.com/p/422550ccf4a7813d8720f1292565ff8a?pvs=204",
+        "properties": {
+          "title": "Exact repair evidence 5/5 — 2026-11-24"
+        },
+        "exact_readback": true,
+        "part": 5
+      }
+    ]
+  },
+  "github": {
+    "status": "verified",
+    "repository": "mkant18/ai-class-persona-project",
+    "visibility": "private",
+    "commit": "80fddf12f7cb2ab81fb933f8a7da2e8accfcee7b",
+    "archive_sha256": "154c02d2cf61225bdc2c607831a925efdbc8e45fb5950b30d2bcd72142dc7cb0",
+    "archive_bytes": 346308,
+    "remote_bytes_equal_local": true
+  },
+  "gitbook": {
+    "status": "pending",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "observation": "Fetch returned 500 redirect to inaccessible app.gitbook.com; rendered content not verified."
+  },
+  "human_verification": "pending",
+  "notes": [
+    "Archive frozen before publication; this separate receipt records subsequent outcomes.",
+    "Initial whole-record Notion update failed because saved Markdown normalized line endings and links; fetched state and applied targeted paragraph edits, then verified read-back.",
+    "Gateway fault tests used injected errors; original unknown hiring failure remains undiagnosed."
+  ]
+}
