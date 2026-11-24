@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-24",
+  "record": "process/verification-2026-11-24-web-main.md",
+  "record_sha256": "2de32d7237f8b2b77bebc298401f34c8562c5622fc0accac4cd52c7e80d1037a",
+  "github": {
+    "status": "published",
+    "branch": "main",
+    "source_commit": "8cab4c0f9293919382890f2fd69f383612783798",
+    "remote_verified": "8cab4c0f9293919382890f2fd69f383612783798",
+    "clean_after_source_publication": true,
+    "all_remote_heads_ancestors": [
+      {
+        "ref": "refs/heads/Cleaning_Crew-and-Potential_Qs",
+        "commit": "94e7099df02e5e7ba626b59cfda664767fcfa4b0",
+        "ancestor_of_main": true
+      },
+      {
+        "ref": "refs/heads/codex/persona-agent-loops",
+        "commit": "4486e308ccf96c0f4a04524e5ccd1cb977bb93e6",
+        "ancestor_of_main": true
+      },
+      {
+        "ref": "refs/heads/main",
+        "commit": "8cab4c0f9293919382890f2fd69f383612783798",
+        "ancestor_of_main": true
+      }
+    ]
+  },
+  "notion": {
+    "status": "verified",
+    "page": "https://app.notion.com/p/422550ccf4a78174be13dd80f20b38c2",
+    "exact_archive_parts": 7,
+    "all_parts_exact_readback": true,
+    "page_attachment_presence_verified": true
+  },
+  "archive": {
+    "path": "web-evidence.tar.xz",
+    "sha256": "e25fee8732c8573d38a34e10c6e84bd17cbb95579bfb16a0501d63c317a1e6e9",
+    "files": 64
+  },
+  "gitbook_live": {
+    "status": "pending",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "reason": "redirected to inaccessible authenticated application page"
+  },
+  "preservation": {
+    "pointer_local_sha256": "b40ae44de598eb2d3157653a8f4852d4cdd73e00eac7d9e23b3ba22a0f9316a3",
+    "historical_staging_files_tracked": 313,
+    "historical_diff_sha256": "007e0b00d248366fad033dff906d56e2607e10ed304523d7fb13cd4ec12ff14e"
+  },
+  "limits": [
+    "existing reader and fictional prototype verified; live AI web integration pending",
+    "Docker and secure admission unqualified",
+    "Notion and GitHub are independent of live GitBook rendering"
+  ]
+}

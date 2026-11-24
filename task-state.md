@@ -4,4 +4,4 @@
 
 All referenced branches already ancestors of main. Private generated SkillOpt logs stay local; mutable pointer untracked, 313 historical files retained. No live inference, persona adoption or pending P04–P07 integration. Secure admission blocked.
 
-Evidence: process/verification-2026-11-24-web-main.md and adjacent directory. Notion: https://app.notion.com/p/422550ccf4a78174be13dd80f20b38c2. Next: exact attachment read-back, source/evidence publication and final receipt; verify clean main equals remote. Live GitBook rendering pending after inaccessible redirect.
+Evidence: process/verification-2026-11-24-web-main.md and adjacent directory. Notion: https://app.notion.com/p/422550ccf4a78174be13dd80f20b38c2. Completed: seven exact attachment read-backs and page attachment verification; source/evidence published to main at 8cab4c0f9293919382890f2fd69f383612783798. Remote main matched and all remote heads were ancestors, with a clean tree before this receipt. Final receipt commit follows; no source work remains outside main. Live GitBook rendering pending after inaccessible redirect.
