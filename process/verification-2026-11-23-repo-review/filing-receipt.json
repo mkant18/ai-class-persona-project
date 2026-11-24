@@ -1,0 +1,159 @@
+{
+  "record_id": "verification-2026-11-23-repo-review",
+  "checked_date": "2026-11-23 America/New_York",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/422550ccf4a781098115eaeaf8d67c82",
+    "page_readback": true,
+    "exact_attachment_readback": true,
+    "uploads": [
+      "422550cc-f4a7-8101-b427-00b213f09c8b",
+      "422550cc-f4a7-8168-a7ca-00b2a6fa9901"
+    ]
+  },
+  "repository": {
+    "status": "published",
+    "branch": "origin/main",
+    "review_commit": "0679d50e6f01c1e3ef7ef284813fb2e971a62fee",
+    "remote_tip_at_check": "0679d50e6f01c1e3ef7ef284813fb2e971a62fee",
+    "exact_blob_matches": [
+      {
+        "path": "process/SUMMARY.md",
+        "sha256": "7d7d87ec6dfedee32239bb37107709c8d7032a3163aa2bd911cfdd2f428cde16"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review.md",
+        "sha256": "610f8b05eed2152406a25cdec57fa78b99f8d4a82e8c21ad82e78be70d9f1cd5"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/archive-repro-output.jsonl",
+        "sha256": "9bf20b7df0e00c03dd0645089b8447f3ff8eb98747985f7da3e3a96d07a629b2"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/archive-repros.py",
+        "sha256": "53ba1b4b22c81295140e35648c7fc5ff65f4465500ef30828c8f9781b1e2fc2a"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/archive-review.md",
+        "sha256": "741dfe9e61588c2dbfff7387c0bd91f4394fcc453d3b4f7a546d4a23f2ad167c"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/artifact-manifest.json",
+        "sha256": "87d67d6b7d416bf7e685741751487528971573a341b7fe410f59d3345814fe11"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/baseline-whitespace.log",
+        "sha256": "bedc9297d0af5673a08c60555e459fcbdef7a6fa3d8e9f2b9e47ba83b1994d14"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/doctor-quick.json",
+        "sha256": "6470e05c291f8556b8140367a3a22e813fe92c4a88367473cb6414ab94c97dda"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/doctor.json",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/evidence-part-01.json",
+        "sha256": "f85e2a88fe97fe9b43d2f3dd3a86fffd79d31759723bac3d613795c8a271961f"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/evidence-part-02.json",
+        "sha256": "94f0d44f1e10fa7d587ee69d51f4eb1bfc28b702bda5cf361fe4ee885aa7ed2f"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/package-review.py",
+        "sha256": "6096512564fe2fe827bb6114a36076c6b9732887dc41806d7fd50336ef11c9fe"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/review-inputs.json",
+        "sha256": "6a17ee62df03b59d1411dd68668e12cc45c22d59449fb0562c654fec1b65210f"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/run-tests.py",
+        "sha256": "40e4937d7a68bfb2ef566f75492eaf6d4b82c7f842914fdafcd6f9e1eaac9281"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/runtime-repros.py",
+        "sha256": "80c7b0f80badeef40c8ab23031a0467e12c02978075ffefebc7716529df95232"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/runtime-repros.txt",
+        "sha256": "22be7dcc2d19ba5bd8ce47a21da4e26d08d0a3fd14820f5c835669e8802d0808"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/runtime-review.md",
+        "sha256": "b7197b494fae807eb5f710c06ef32aac3ae4344566c96c4381e7abdf66a649b4"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/specialist-repro-output.json",
+        "sha256": "63f9120d5b495f9e9703fcf76c882f3c340a553fe5dc42e8c869ca744e071696"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/specialist-repro.py",
+        "sha256": "5137ac3bcafc2db783ba14466ea338779cd94eb39262713d88eab17f4f3b301f"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/specialist-review.md",
+        "sha256": "fb341845782db6b7ce4d92ad41b398d2382a0b3a112707dd725c3729f7bf702f"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/surface-repros.json",
+        "sha256": "97922023948c609204e27556a5ed884de0590fccc2854e95f5a5ad1f56cb1bfc"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/surface-repros.py",
+        "sha256": "18aa73c32d0606d711f46ce5c84c1e2fd123a1b6de5f5eae8ece61db2da7d985"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/surfaces-review.md",
+        "sha256": "2af96edf20bec43c7a689c449bb33e28a67582cc7d2b96e8c570787e6762a847"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/unittest-direct.log",
+        "sha256": "02ce03e5441df275acb7b33380ff7e35dffd03f8dcb5c18088d786b1ea166fa8"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/unittest-elevated-stacks.log",
+        "sha256": "4394ff37586ac72afca6ce0b621bcd430eaa83e7dd27311b251e28b730560f7f"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/unittest-elevated.log",
+        "sha256": "11cd8c969daa9c9243974a6b7b26a0285b59679c589dbda5d8fc1cf820058ab9"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/unittest-stacks.log",
+        "sha256": "8c4e96f606e7ccdddc3ba820523237a4d41da8a026da19343a33fbd947f3c255"
+      },
+      {
+        "path": "process/verification-2026-11-23-repo-review/unittest.log",
+        "sha256": "7a2b46a969515e6c3f4f211be0e813c4382adf4457cc9099a8ed58e7420394cd"
+      },
+      {
+        "path": "task-state.md",
+        "sha256": "a89c23368c46843a3d408863037bb41398232db06101117b394eb28bbbc48f81"
+      }
+    ]
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "reason": "Reader redirected to inaccessible app.gitbook.com administration URL; no rendered freshness claimed."
+  },
+  "verification": {
+    "tests_run": 332,
+    "passed": 328,
+    "skipped": 4,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 216.524,
+    "docker": "skipped",
+    "tier0_quick_json": "pass"
+  },
+  "followup_navigation": "Restore process/SUMMARY.md original LF bytes plus the new review link; the reviewed publication snapshot and evidence attachments retain its exact pre-normalization bytes.",
+  "limitations": [
+    "No production fixes applied",
+    "No live provider or secure isolation qualification",
+    "Preexisting local tool staging and integration artifacts excluded"
+  ]
+}
