@@ -1,0 +1,109 @@
+{
+  "checkpoint": "evidence",
+  "commit": "00b893264583b3524008e569f2e82cb9d394e637",
+  "remote": "origin/main",
+  "status": "verified",
+  "changed_blobs": [
+    {
+      "path": "process/revision-2026-11-23-review-repairs.md",
+      "sha256": "f7bce0b9d676cefe0ee2ee6d0d07d1a4c64dfbc13405058a4eea955b76bd1d19",
+      "size": 7763
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/artifact-manifest.json",
+      "sha256": "cd5cf5bcc9e2fce7ecdb7231b1b678c2d7bdb72400dd3ddf782b49c1dbdfb1eb",
+      "size": 18613
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/checkpoint-operator.json",
+      "sha256": "d5c7de8cc0985a27b9f42aed693284985c67dc2ab97532bc8ae38b9c059b1149",
+      "size": 5231
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/evidence-part-01.json",
+      "sha256": "7ffc97640370039455dce0504808aa1f189849567666107a4af5e08625b33841",
+      "size": 133518
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/evidence-part-02.json",
+      "sha256": "5471816f5920a509e28f0f19a58fc86dbe768ab15618716aa24fa6efda635453",
+      "size": 133518
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/evidence-part-03.json",
+      "sha256": "f6f50acf32b86e1ed4f944c527a7d2b9dfecfb9a6512d8b17eba15790035c5a9",
+      "size": 133518
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/evidence-part-04.json",
+      "sha256": "7c40962b0ddd9eb3e53f269911c8b42f1ecea6adf6149560eeb0cf3caa472d64",
+      "size": 133518
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/evidence-part-05.json",
+      "sha256": "776a1b5171a07ee2be2a87873b9912da328ddce52b04f6df0e2b83d4d2747de6",
+      "size": 133518
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/evidence-part-06.json",
+      "sha256": "7f592c00be47b22fbd42575ff091f2053ba7035543c7a6be08e06c80d4fcbb92",
+      "size": 133518
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/evidence-part-07.json",
+      "sha256": "a7e50fefea3cff09b28a4d5cc2b48715a088a7261e88ca66b26c6a89397de889",
+      "size": 43890
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/package-evidence.py",
+      "sha256": "dbcc953ca759cb9bda97327d1525b02ac5e020269eca1a556ad12138ea6f2a51",
+      "size": 2280
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/repair-evidence.tar.xz",
+      "sha256": "e003d647f7ab02274f0b1386dfcbf6eba32d90170f61f8965a7698d636b41963",
+      "size": 632780
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/run-tests.py",
+      "sha256": "2cb618a35a740c0b6d8834b3dd20680d6402fc2622716d323e91a45d694e4c75",
+      "size": 1173
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/runner-reporting-error.txt",
+      "sha256": "1b5c86ba53ba1a936dad34db872b97ccd13127ac90899d307d51cd9e65696fb1",
+      "size": 585
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/unittest-stacks.log",
+      "sha256": "9a54c2a9af499cc014c542852a7741ad0331e12745eea2487438f8f747f338ea",
+      "size": 23421
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/unittest-summary.json",
+      "sha256": "224a6b9e5bae0f51987ba848aa3ef7b47c9f7c02ac3f0650a78f4b06d1dba439",
+      "size": 1276
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/unittest.log",
+      "sha256": "86d2091734c41ecb53a14d6df7b9632a3525079efcb91a0f176f66d0fa0dc4b1",
+      "size": 56601
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/verification-summary.json",
+      "sha256": "09c1eb8507ef86068b3db461bd0085fc0d5282e7dd6609fbdc4261df0762e1bb",
+      "size": 87784
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/verification-summary.py",
+      "sha256": "4676ecbd2e964a114b4f262e88dc857fdea95cfc2b83e87bbc5ab19d4780fa70",
+      "size": 1993
+    },
+    {
+      "path": "task-state.md",
+      "sha256": "6475b1da0465c01507ea1f1afd824931ade975d696fec6deaadbf80eafdfcb5d",
+      "size": 1668
+    }
+  ],
+  "scope": "Exact committed bytes, including declared Git text filters; not live GitBook rendering."
+}

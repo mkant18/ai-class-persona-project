@@ -1,6 +1,6 @@
-# Current task — repository review repairs
+# Current task â€” repository review repairs
 
-Objective: implement all ten review findings with subagents and repeated verified GitHub checkpoints. Completed implementation and review; final archival filing in progress.
+Objective: implement all ten review findings with subagents and repeated verified GitHub checkpoints. Completed implementation, independent review, verification, GitHub publication and Notion read-back.
 
 Constraints: stdlib only; preserve history, adopted personas and unrelated .gitignore/SkillOpt/integration work; no live inference, provider qualification, real purge or real retention move.
 
@@ -10,4 +10,4 @@ Verified: full suite 379 run, 375 passed, four Docker skips; full suite imported
 
 Windows retention lock-bearing moves require explicit --writers-stopped after stopping legacy/different-installation writers; current-version writers share external lifecycle locks. Default retains with reason. No real cleanup performed.
 
-Evidence: process/revision-2026-11-23-review-repairs.md and adjacent directory. Notion page https://app.notion.com/p/422550ccf4a7810b88b6fe7a9309dd0b. Next: finish exact archival upload/read-back and final receipt push. GitBook rendering remains pending because public reader redirects to inaccessible administration.
+Evidence: process/revision-2026-11-23-review-repairs.md and adjacent directory. Notion page https://app.notion.com/p/422550ccf4a7810b88b6fe7a9309dd0b. All seven Notion archive parts byte-matched and page read-back confirmed. Full evidence checkpoint00b893264583b3524008e569f2e82cb9d394e637 verified. Final filing receipt: process/revision-2026-11-23-review-repairs/filing-receipt.json. GitBook rendering remains pending because public reader redirects to inaccessible administration.

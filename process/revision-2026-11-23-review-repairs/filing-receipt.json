@@ -1,0 +1,69 @@
+{
+  "record_id": "revision-2026-11-23-review-repairs",
+  "kind": "task-filing",
+  "status": "verified",
+  "scope": "Ten code repairs and exact task evidence; not human confirmation of research-run filings",
+  "github": {
+    "status": "published",
+    "branch": "main",
+    "implementation_commit": "8a81d0843f1964a6939ecdf8c5c8485a029cb186",
+    "evidence_commit": "00b893264583b3524008e569f2e82cb9d394e637",
+    "verification": "Fetched origin/main equals local committed checkpoint; all changed Git blobs verified",
+    "checkpoint": "checkpoint-evidence.json"
+  },
+  "notion": {
+    "status": "verified",
+    "page": "https://app.notion.com/p/422550ccf4a7810b88b6fe7a9309dd0b",
+    "page_readback": true,
+    "attachments": [
+      {
+        "file_upload_id": "422550cc-f4a7-81ba-a509-00b25a463bf2",
+        "part": 1,
+        "exact_download": true
+      },
+      {
+        "part": 2,
+        "file_upload_id": "422550cc-f4a7-8110-be9a-00b223834c8d",
+        "exact_download": true
+      },
+      {
+        "part": 3,
+        "file_upload_id": "422550cc-f4a7-816c-be85-00b2fa008c14",
+        "exact_download": true
+      },
+      {
+        "part": 4,
+        "file_upload_id": "422550cc-f4a7-813c-af97-00b2982cf600",
+        "exact_download": true
+      },
+      {
+        "part": 5,
+        "file_upload_id": "422550cc-f4a7-81a3-b6f4-00b2250a3f64",
+        "exact_download": true
+      },
+      {
+        "part": 6,
+        "file_upload_id": "422550cc-f4a7-8100-aa7c-00b20512da3d",
+        "exact_download": true
+      },
+      {
+        "part": 7,
+        "file_upload_id": "422550cc-f4a7-81f3-b7ff-00b2efc28cfd",
+        "exact_download": true
+      }
+    ],
+    "archive_sha256": "e003d647f7ab02274f0b1386dfcbf6eba32d90170f61f8965a7698d636b41963",
+    "archive_size": 632780,
+    "files": 102,
+    "verification": "All seven downloads exactly equal local encoded parts; archive reconstructed and member hashes validated locally."
+  },
+  "gitbook_live": {
+    "status": "pending",
+    "reason": "Public reader redirects to inaccessible GitBook administration",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records"
+  },
+  "approval_review": {
+    "notion": "Initial upload refusal resolved by supplying explicit user-provided AGENTS.md mirror authorization and scoped manifest; same payload subsequently approved",
+    "retention": "Unguarded Windows lock release rejected; explicit default-false writers-stopped maintenance acknowledgement accepted; no real moves"
+  }
+}
