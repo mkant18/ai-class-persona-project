@@ -1,4 +1,4 @@
-"""Preserve canonical-LF source bytes pinned by three immutable live manifests.
+"""Preserve canonical-LF source bytes pinned by four immutable live manifests.
 
 No model calls. Reads only live-run.json, source files and Git objects. Does not
 modify run artifacts. Existing blobs must already match their content address.
@@ -19,8 +19,9 @@ RUNS = (
     "live-84ed06ae368d469bbedc33452a945f0e",
     "live-e4ce27cbc5c5ddc94ae8bc5e1fc3660b",
     "live-fadff181ea7d5ae5735390e719fa39a6",
+    "live-6dc27c72c4b643ad276b554ef62aac40",
 )
-REFS = ("b3790a2", "4f75c55")
+REFS = ("9bc743a", "b3790a2", "4f75c55")
 
 
 def digest(data):
@@ -130,6 +131,12 @@ def freeze():
                         matched[key] = (origin, data)
                         break
             if key not in matched:
+                retained = HERE / "blobs" / f"{expected}.txt"
+                if retained.is_file():
+                    data = retained.read_bytes()
+                    if data == canonical(data) and digest(data) == expected:
+                        matched[key] = ("previous content-addressed preservation; exact manifest hash reverified", data)
+            if key not in matched:
                 missing.append({"run": run, "path": path, "sha256": expected})
                 continue
             origin, data = matched[key]
@@ -153,8 +160,8 @@ def freeze():
         "missing": missing,
     }
     index_path = HERE / "index.json"
-    index_path.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8", newline="\n")
     verify(index)
+    index_path.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8", newline="\n")
     receipt = {"status": "passed", "run_count": len(RUNS), "entry_count": len(entries),
                "unique_blob_count": len({entry["sha256"] for entry in entries}),
                "missing_count": len(missing), "index_sha256": digest(index_path.read_bytes()),

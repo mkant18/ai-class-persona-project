@@ -170,9 +170,13 @@ class NativeGatewayTests(unittest.TestCase):
                 with patch.object(self.gateway, 'check', return_value={'auth': 'chatgpt'}), \
                      patch('scripts.chamber_gateway.subprocess.Popen', return_value=process):
                     if accepted:
-                        text, receipt = self.gateway.complete('Injected parser test; no inference')
+                        from scripts.agent_contract import fingerprint
+                        schema = {'type': 'object', 'properties': {'body': {'type': 'string'}},
+                                  'required': ['body'], 'additionalProperties': False}
+                        text, receipt = self.gateway.complete('Injected parser test; no inference', output_schema=schema)
                         self.assertEqual(text, 'done')
                         self.assertEqual(receipt['usage'], {'input_tokens': 100, 'output_tokens': 8})
+                        self.assertEqual(receipt['outputSchemaSha256'], fingerprint(schema))
                         self.assertIn('no hard generation token cap', receipt['tokenLimitEnforcement'])
                     else:
                         with self.assertRaises(GatewayError):

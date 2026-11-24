@@ -2,7 +2,7 @@
 
 Date and timezone: 2026-11-24, America/New_York.
 Kind: setup, source intake and verification.
-Status: transport/browser verified; substantive acceptance failed on clipped native responses; repair in progress.
+Status: clipped edition preserved; complete-text repair qualified and fourth real run in progress.
 Notion parent: https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48
 Notion child URL: https://app.notion.com/p/422550ccf4a781b8963ce760f70891d1 (page created; exact attachment read-back pending).
 Repository and base commit: mkant18/ai-class-persona-project, main at 4f75c5511276655c5a2235bfaa458072f33ed158; origin fetched and fast-forward checked unchanged.
@@ -47,7 +47,9 @@ Implementation checkpoints `b3790a2` and `74c022c` are on origin/main. Final evi
 
 Policy `live-complete-text-v3` removes native decoding string limits, places concise stage guidance in the schema, preserves exact effective schemas/hashes in bundles and receipts, and keeps local byte rejection. Syntactic checks require complete endings and five nonempty sections for analytical posts/briefs; they do not certify reasoning. Existing cards and workflow stay unchanged. Runtime/supervisor and provider/gateway focused tests passed. Browser acceptance now requires the specified new run ID rather than accepting an older completed edition.
 
-Qualification attempt 004 stopped before any model call because the richer source packet includes a limitations field. `preview-packet.json` is an exact question/sources projection, with no changed source text. Attempt 005 passed all seven actual subscription checks. Coordinator AI review observed complete five-section real-source initial reasoning (154 words), a 72-word format-only candidate, a 105-word format-only ballot rationale, and a 532-word five-section format-only brief. These previews cast no votes and invented no winning result. Exact outputs, schemas and review are preserved; human source/claim verification remains pending. A new substantive browser-started run remains required.
+The new full suite passed 429 tests in 211.800 seconds, with four Docker skips. All four source versions are retained as 236 run/path entries and 65 unique blobs; the original 61 blobs are unchanged. Early fourth-run audit found naturally varying complete submissions above the old 1,200-character cap. One displaced initial response failed the section check and was preserved; its allowed second attempt passed. Final counts remain subject to the terminal audit.
+
+Qualification attempt 004 stopped before any model call because the richer source packet includes a limitations field. `preview-packet.json` is an exact question/sources projection, with no changed source text. Attempt 005 passed all seven actual subscription checks. Coordinator AI review observed complete five-section real-source initial reasoning (154 words), a 72-word format-only candidate, a 105-word format-only ballot rationale, and a 532-word five-section format-only brief. These previews cast no votes and invented no winning result. Exact outputs, schemas and review are preserved; human source/claim verification remains pending. Checkpoint `9bc743a` was pushed to main before the fresh browser-started run `live-6dc27c72c4b643ad276b554ef62aac40` (actual HTTP 202, same question/nine sources). Its terminal acceptance follows separately.
 
 ## Filing recovery
 

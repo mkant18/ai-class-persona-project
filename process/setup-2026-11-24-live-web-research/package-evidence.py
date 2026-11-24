@@ -16,7 +16,8 @@ root = folder.parents[1]
 baseline = '4f75c5511276655c5a2235bfaa458072f33ed158'
 run_ids = ['live-84ed06ae368d469bbedc33452a945f0e',
            'live-e4ce27cbc5c5ddc94ae8bc5e1fc3660b',
-           'live-fadff181ea7d5ae5735390e719fa39a6']
+           'live-fadff181ea7d5ae5735390e719fa39a6',
+           'live-6dc27c72c4b643ad276b554ef62aac40']
 changed = subprocess.check_output(['git', 'diff', '--name-only', '--diff-filter=ACMRT', baseline], cwd=root).decode().splitlines()
 changed += subprocess.check_output(['git', 'ls-files', '--others', '--exclude-standard'], cwd=root).decode().splitlines()
 paths = {root / name for name in changed if not name.startswith('.skillopt-sleep/')}

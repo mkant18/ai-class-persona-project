@@ -21,6 +21,12 @@
       "path": ".chamber-runtime/research-desk/runs/live-fadff181ea7d5ae5735390e719fa39a6/live-run.json",
       "sha256_raw": "2066102bd17b83f3a67da2b944a8066acac6f44db3db0921a7a2007d562cc812",
       "source_count": 59
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": ".chamber-runtime/research-desk/runs/live-6dc27c72c4b643ad276b554ef62aac40/live-run.json",
+      "sha256_raw": "837ed57f41d1b0608fdb466e72f64d5d5d53787859230f0c4f07bb541b771e49",
+      "source_count": 59
     }
   ],
   "entries": [
@@ -183,7 +189,7 @@
       "path": "scripts/agent_supervisor.py",
       "sha256": "c18ee799fa05b9cd69974d9e748a0c8f2f7d444d0909c5b48472f7265940b75d",
       "blob": "blobs/c18ee799fa05b9cd69974d9e748a0c8f2f7d444d0909c5b48472f7265940b75d.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "git:b3790a2ab8af70bb914f19b203d5150972f98153:scripts/agent_supervisor.py"
     },
     {
       "run": "live-84ed06ae368d469bbedc33452a945f0e",
@@ -225,7 +231,7 @@
       "path": "scripts/chamber_gateway.py",
       "sha256": "fb07a3033f5df2c5022453a3a204b799491404b723540fb37c2d0e0dcf8bb587",
       "blob": "blobs/fb07a3033f5df2c5022453a3a204b799491404b723540fb37c2d0e0dcf8bb587.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "git:b3790a2ab8af70bb914f19b203d5150972f98153:scripts/chamber_gateway.py"
     },
     {
       "run": "live-84ed06ae368d469bbedc33452a945f0e",
@@ -596,7 +602,7 @@
       "path": "scripts/agent_supervisor.py",
       "sha256": "c18ee799fa05b9cd69974d9e748a0c8f2f7d444d0909c5b48472f7265940b75d",
       "blob": "blobs/c18ee799fa05b9cd69974d9e748a0c8f2f7d444d0909c5b48472f7265940b75d.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "git:b3790a2ab8af70bb914f19b203d5150972f98153:scripts/agent_supervisor.py"
     },
     {
       "run": "live-e4ce27cbc5c5ddc94ae8bc5e1fc3660b",
@@ -638,7 +644,7 @@
       "path": "scripts/chamber_gateway.py",
       "sha256": "fb07a3033f5df2c5022453a3a204b799491404b723540fb37c2d0e0dcf8bb587",
       "blob": "blobs/fb07a3033f5df2c5022453a3a204b799491404b723540fb37c2d0e0dcf8bb587.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "git:b3790a2ab8af70bb914f19b203d5150972f98153:scripts/chamber_gateway.py"
     },
     {
       "run": "live-e4ce27cbc5c5ddc94ae8bc5e1fc3660b",
@@ -659,7 +665,7 @@
       "path": "scripts/chamber_live.py",
       "sha256": "309f0a015fba255720048a1785feb6052922b5bcf61fdaf4e46b3b801459c7d0",
       "blob": "blobs/309f0a015fba255720048a1785feb6052922b5bcf61fdaf4e46b3b801459c7d0.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "git:b3790a2ab8af70bb914f19b203d5150972f98153:scripts/chamber_live.py"
     },
     {
       "run": "live-e4ce27cbc5c5ddc94ae8bc5e1fc3660b",
@@ -1009,7 +1015,7 @@
       "path": "scripts/agent_supervisor.py",
       "sha256": "c18ee799fa05b9cd69974d9e748a0c8f2f7d444d0909c5b48472f7265940b75d",
       "blob": "blobs/c18ee799fa05b9cd69974d9e748a0c8f2f7d444d0909c5b48472f7265940b75d.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "git:b3790a2ab8af70bb914f19b203d5150972f98153:scripts/agent_supervisor.py"
     },
     {
       "run": "live-fadff181ea7d5ae5735390e719fa39a6",
@@ -1051,7 +1057,7 @@
       "path": "scripts/chamber_gateway.py",
       "sha256": "fb07a3033f5df2c5022453a3a204b799491404b723540fb37c2d0e0dcf8bb587",
       "blob": "blobs/fb07a3033f5df2c5022453a3a204b799491404b723540fb37c2d0e0dcf8bb587.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "git:b3790a2ab8af70bb914f19b203d5150972f98153:scripts/chamber_gateway.py"
     },
     {
       "run": "live-fadff181ea7d5ae5735390e719fa39a6",
@@ -1072,14 +1078,14 @@
       "path": "scripts/chamber_live.py",
       "sha256": "309f0a015fba255720048a1785feb6052922b5bcf61fdaf4e46b3b801459c7d0",
       "blob": "blobs/309f0a015fba255720048a1785feb6052922b5bcf61fdaf4e46b3b801459c7d0.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "git:b3790a2ab8af70bb914f19b203d5150972f98153:scripts/chamber_live.py"
     },
     {
       "run": "live-fadff181ea7d5ae5735390e719fa39a6",
       "path": "scripts/chamber_live_provider.py",
       "sha256": "cb275aa7ac89f86c5e044c7e627ec9f1ebb7800c1dca059a8958f977762c52dc",
       "blob": "blobs/cb275aa7ac89f86c5e044c7e627ec9f1ebb7800c1dca059a8958f977762c52dc.txt",
-      "origin": "current working-tree bytes at preservation"
+      "origin": "previous content-addressed preservation; exact manifest hash reverified"
     },
     {
       "run": "live-fadff181ea7d5ae5735390e719fa39a6",
@@ -1258,6 +1264,419 @@
     },
     {
       "run": "live-fadff181ea7d5ae5735390e719fa39a6",
+      "path": "workflows/chamber-personas-v1.json",
+      "sha256": "efd80e42b962896060c1ca1ff0c1c2b4e0870a5621ad7c541ddca8901ab3689d",
+      "blob": "blobs/efd80e42b962896060c1ca1ff0c1c2b4e0870a5621ad7c541ddca8901ab3689d.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-builders-v0.1.json",
+      "sha256": "1e6bfe1efccaab0e99ff519e2a0e4e33f5faf43908ea49698d8efd10a73fff27",
+      "blob": "blobs/1e6bfe1efccaab0e99ff519e2a0e4e33f5faf43908ea49698d8efd10a73fff27.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-displaced-v0.1.json",
+      "sha256": "1131c80a2c8e9c7fac396690e96e7ba66be49600e5118fa0de1aa8af0d36a9c8",
+      "blob": "blobs/1131c80a2c8e9c7fac396690e96e7ba66be49600e5118fa0de1aa8af0d36a9c8.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-disruptors-v0.1.json",
+      "sha256": "c74d8d968970f90779260f9753ad70b350de9764b03420556859aee4adb615d3",
+      "blob": "blobs/c74d8d968970f90779260f9753ad70b350de9764b03420556859aee4adb615d3.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-environmental-critics-v0.1.json",
+      "sha256": "5069c4dd4d55fe9373e7e166974941fabd67b0aa45cde769701a58fa29596f2e",
+      "blob": "blobs/5069c4dd4d55fe9373e7e166974941fabd67b0aa45cde769701a58fa29596f2e.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-geopolitical-hawks-v0.1.json",
+      "sha256": "a74cebe6310ba5bf64949a02bb309693fa79d1703d4e4bb4fdf63d34a5637fe2",
+      "blob": "blobs/a74cebe6310ba5bf64949a02bb309693fa79d1703d4e4bb4fdf63d34a5637fe2.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-humanists-v0.1.json",
+      "sha256": "7f0f4b42fe789a44e56b23f672a6ca87cbf4926b88669b92b4dee3761ef27e01",
+      "blob": "blobs/7f0f4b42fe789a44e56b23f672a6ca87cbf4926b88669b92b4dee3761ef27e01.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-power-critics-v0.1.json",
+      "sha256": "304e398b4e92018f55fe7d809e808f547619ee7f0e0bfaf521ac992dc6116c2a",
+      "blob": "blobs/304e398b4e92018f55fe7d809e808f547619ee7f0e0bfaf521ac992dc6116c2a.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-registry-v1.json",
+      "sha256": "db03f0df27ffd5dbf8c8023906cfc1abbb7e44b53a048179cfff9ef67085fc55",
+      "blob": "blobs/db03f0df27ffd5dbf8c8023906cfc1abbb7e44b53a048179cfff9ef67085fc55.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-safety-community-v0.1.json",
+      "sha256": "4d3414a29d50b3eee42fc305932056885b48d5eaa6f6d3d1edc6b6f1e91cd7f3",
+      "blob": "blobs/4d3414a29d50b3eee42fc305932056885b48d5eaa6f6d3d1edc6b6f1e91cd7f3.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "agents/persona-truth-defenders-v0.1.json",
+      "sha256": "860881c0aa65d6dfad9de6ebbd7c7f7f6b850e4cba5cd8ee4434d8a2f567397d",
+      "blob": "blobs/860881c0aa65d6dfad9de6ebbd7c7f7f6b850e4cba5cd8ee4434d8a2f567397d.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/builders/card-v0.1.md",
+      "sha256": "87b028f4084b7490a4eeec2ed2d3a34196072648212e3d68a0ff2d6f3d87272f",
+      "blob": "blobs/87b028f4084b7490a4eeec2ed2d3a34196072648212e3d68a0ff2d6f3d87272f.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/displaced/card-v0.1.md",
+      "sha256": "385609ab534f69fbb2e14e3de363e32418be8bf5be591f8579a0ab1f888ae788",
+      "blob": "blobs/385609ab534f69fbb2e14e3de363e32418be8bf5be591f8579a0ab1f888ae788.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/disruptors/card-v0.1.md",
+      "sha256": "4c89f4a1dbae008b968493da52dace622caaf5fa5c037f77cc64ba6350e0af99",
+      "blob": "blobs/4c89f4a1dbae008b968493da52dace622caaf5fa5c037f77cc64ba6350e0af99.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/environmental-critics/card-v0.1.md",
+      "sha256": "0875c6203fa205ae3d2103f7397e128ab0d93a26f8a113a9ef931a3ffedaf47b",
+      "blob": "blobs/0875c6203fa205ae3d2103f7397e128ab0d93a26f8a113a9ef931a3ffedaf47b.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/geopolitical-hawks/card-v0.1.md",
+      "sha256": "11e91ba4f88368ca83e81d59c31223f1260bcc6f6f519f919033a08d9e4f34f5",
+      "blob": "blobs/11e91ba4f88368ca83e81d59c31223f1260bcc6f6f519f919033a08d9e4f34f5.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/humanists/card-v0.1.md",
+      "sha256": "e610a1b6790b1c29298b0382030d532657294ddb46f435be44be999d793a20cf",
+      "blob": "blobs/e610a1b6790b1c29298b0382030d532657294ddb46f435be44be999d793a20cf.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/power-critics/card-v0.1.md",
+      "sha256": "c8c8b102e829edb2d750e3f93b9d36166072c43e6ad9f96de1301ece81c7494e",
+      "blob": "blobs/c8c8b102e829edb2d750e3f93b9d36166072c43e6ad9f96de1301ece81c7494e.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/safety-community/card-v0.1.md",
+      "sha256": "49497b5600b0122149e0e8655e6f3c8ddb5e40363b9a38818fe20f23c6bbd977",
+      "blob": "blobs/49497b5600b0122149e0e8655e6f3c8ddb5e40363b9a38818fe20f23c6bbd977.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/nine-composites/truth-defenders/card-v0.1.md",
+      "sha256": "9ea1ca423f7ea1ba31593b9d2c0f6d9852865332c1e3b0240907230876321639",
+      "blob": "blobs/9ea1ca423f7ea1ba31593b9d2c0f6d9852865332c1e3b0240907230876321639.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "personas/roster-adoption-2026-10-15.md",
+      "sha256": "b7f3e141a50160c46b41ba340ee222638fa5c298315dcd565f131afdee5cec68",
+      "blob": "blobs/b7f3e141a50160c46b41ba340ee222638fa5c298315dcd565f131afdee5cec68.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/agent_contract.py",
+      "sha256": "5ec92bc202c1003dd67327dbddc5f8ba007d1b7e91588a0fc1b5703be650f96b",
+      "blob": "blobs/5ec92bc202c1003dd67327dbddc5f8ba007d1b7e91588a0fc1b5703be650f96b.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/agent_qualification.py",
+      "sha256": "5438fc56916d3723b848bcf6c4226f4490e3278b3a77cfadeb725445f0e88fd6",
+      "blob": "blobs/5438fc56916d3723b848bcf6c4226f4490e3278b3a77cfadeb725445f0e88fd6.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/agent_supervisor.py",
+      "sha256": "390b539d822f8cbdce52e97a2135cc8b76776bb655f291fe63f1c790c71e1fec",
+      "blob": "blobs/390b539d822f8cbdce52e97a2135cc8b76776bb655f291fe63f1c790c71e1fec.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/archive_run.py",
+      "sha256": "22a022dd38cbfbc650d869c270b7cee5f461d7e3e37c85bc1b88968c515b9e53",
+      "blob": "blobs/22a022dd38cbfbc650d869c270b7cee5f461d7e3e37c85bc1b88968c515b9e53.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/bootstrap_codex.py",
+      "sha256": "aed128c9f5f8264b25de1b088b276c66b3ef6454cbbbbfafa95b3fba21ebaa31",
+      "blob": "blobs/aed128c9f5f8264b25de1b088b276c66b3ef6454cbbbbfafa95b3fba21ebaa31.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_agents.py",
+      "sha256": "42ad7e8a9208b3f87a25f7c182cd4b609b8b62708673606eb2d1d534c23d9fac",
+      "blob": "blobs/42ad7e8a9208b3f87a25f7c182cd4b609b8b62708673606eb2d1d534c23d9fac.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_ask.py",
+      "sha256": "dc1992338255bb40d64681c7c121a9ef2dea447b81aa658ccf5efd8140af47b7",
+      "blob": "blobs/dc1992338255bb40d64681c7c121a9ef2dea447b81aa658ccf5efd8140af47b7.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_forum.py",
+      "sha256": "d979070ba141e5225d95ee5d1920a199c673fc9e19e03f15f1e82b0cb6a6f712",
+      "blob": "blobs/d979070ba141e5225d95ee5d1920a199c673fc9e19e03f15f1e82b0cb6a6f712.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_gateway.py",
+      "sha256": "ab120e0b2e361b864997df61c6b48b45de4056a073373f6faf6f3d203c5d8bf3",
+      "blob": "blobs/ab120e0b2e361b864997df61c6b48b45de4056a073373f6faf6f3d203c5d8bf3.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_isolation.py",
+      "sha256": "2ca878398a84af0c33be172fa4192f5d7ae2dc1052d4b8dab40e261e301d1a2c",
+      "blob": "blobs/2ca878398a84af0c33be172fa4192f5d7ae2dc1052d4b8dab40e261e301d1a2c.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_launch.py",
+      "sha256": "4cb94de6d7d1ff0bd100f48d8b2f53fb216ea70cf233b092e12ce73eba6e6478",
+      "blob": "blobs/4cb94de6d7d1ff0bd100f48d8b2f53fb216ea70cf233b092e12ce73eba6e6478.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_live.py",
+      "sha256": "67f4722936318ce8527796eff3a456c9b9c7b97215a419581043567561e153ab",
+      "blob": "blobs/67f4722936318ce8527796eff3a456c9b9c7b97215a419581043567561e153ab.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_live_provider.py",
+      "sha256": "026a61c6305e7228a8d63d8e439b357be1172c1eb66fad1144a5a5097a083a68",
+      "blob": "blobs/026a61c6305e7228a8d63d8e439b357be1172c1eb66fad1144a5a5097a083a68.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_manual.py",
+      "sha256": "ac078b15140732fe46091420b207e6cbaf728b5b5a9413c51029f36a694d6530",
+      "blob": "blobs/ac078b15140732fe46091420b207e6cbaf728b5b5a9413c51029f36a694d6530.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_research.py",
+      "sha256": "e345c6caacf875c28edce34b8ccde09e123535ed90f54d4a47e11474314924c5",
+      "blob": "blobs/e345c6caacf875c28edce34b8ccde09e123535ed90f54d4a47e11474314924c5.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_runtime.py",
+      "sha256": "09569200ba5b7e27e1ac99a236025932c808d31e97b186034f8b060d23819e59",
+      "blob": "blobs/09569200ba5b7e27e1ac99a236025932c808d31e97b186034f8b060d23819e59.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_schema.py",
+      "sha256": "f616a80651e61e929dabeb087e3c34452f942cc742a95a3a293e46807ba004de",
+      "blob": "blobs/f616a80651e61e929dabeb087e3c34452f942cc742a95a3a293e46807ba004de.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_verify.py",
+      "sha256": "72625d0fe85e457f690b9789808e368bbccbf356e2d5e3624a5d6b7ae86366c6",
+      "blob": "blobs/72625d0fe85e457f690b9789808e368bbccbf356e2d5e3624a5d6b7ae86366c6.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_web.py",
+      "sha256": "858c8219844e34c5129a20765fa02bdff44858f186583d9c1937e63ed1908cb1",
+      "blob": "blobs/858c8219844e34c5129a20765fa02bdff44858f186583d9c1937e63ed1908cb1.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/chamber_worker.py",
+      "sha256": "9ed5ce029d867b48e771cabc203030aad3b5f9959a77612e78e5fe8fb0dbc241",
+      "blob": "blobs/9ed5ce029d867b48e771cabc203030aad3b5f9959a77612e78e5fe8fb0dbc241.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/claim_disposition.py",
+      "sha256": "e7fb541d362dae7b1b1cc896defbf458d63a9c08b04b80423c2a4b6a8e3d9e62",
+      "blob": "blobs/e7fb541d362dae7b1b1cc896defbf458d63a9c08b04b80423c2a4b6a8e3d9e62.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/evidence_index.py",
+      "sha256": "c2d58721c87340ab4d8d393ea028725c6c8ac1ba1c067573576d0e51f0cf9932",
+      "blob": "blobs/c2d58721c87340ab4d8d393ea028725c6c8ac1ba1c067573576d0e51f0cf9932.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/filing_status.py",
+      "sha256": "ea72e14ee01b605200b6240cbdf24cb97ebcaccc797e6ac0edea802339a4532b",
+      "blob": "blobs/ea72e14ee01b605200b6240cbdf24cb97ebcaccc797e6ac0edea802339a4532b.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/new_process_record.py",
+      "sha256": "d417dd513f5e65017691f6e16954ea615e4c8f05552bc72345cd5ce43573a898",
+      "blob": "blobs/d417dd513f5e65017691f6e16954ea615e4c8f05552bc72345cd5ce43573a898.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/persona_agents.py",
+      "sha256": "6d231836e7548aa8d58b0ba31551bf2ac5681fe2b3a64462e88a7f6ce70f5c05",
+      "blob": "blobs/6d231836e7548aa8d58b0ba31551bf2ac5681fe2b3a64462e88a7f6ce70f5c05.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/prepare_agent_stage.py",
+      "sha256": "90061b0a001eb55ed757adfec587e0341de762a281dbde3a322b2fa4dd16545d",
+      "blob": "blobs/90061b0a001eb55ed757adfec587e0341de762a281dbde3a322b2fa4dd16545d.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/project_config.py",
+      "sha256": "105d64764b991403a1dab1428e9a22ad29449321e050cdda5bb701f675a99b97",
+      "blob": "blobs/105d64764b991403a1dab1428e9a22ad29449321e050cdda5bb701f675a99b97.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/project_doctor.py",
+      "sha256": "bceb9b34601d3ae75b2a48ec1d2def1d3d7a48abb5f0b450b2c455a893e5b8c5",
+      "blob": "blobs/bceb9b34601d3ae75b2a48ec1d2def1d3d7a48abb5f0b450b2c455a893e5b8c5.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/provider_adapters.py",
+      "sha256": "69b1b1495e95e15f38f19fa9e3d18a21246310dbb4ea52b7e516a72d54b33384",
+      "blob": "blobs/69b1b1495e95e15f38f19fa9e3d18a21246310dbb4ea52b7e516a72d54b33384.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/run_bundle.py",
+      "sha256": "cc877b509854518146002f2b946daefbed323f3db2ad7b2d50b45a231af11d07",
+      "blob": "blobs/cc877b509854518146002f2b946daefbed323f3db2ad7b2d50b45a231af11d07.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/run_library.py",
+      "sha256": "eeaafaab88700ce96ad057df3932a41472778fcfe12ce459d827c14892674cb8",
+      "blob": "blobs/eeaafaab88700ce96ad057df3932a41472778fcfe12ce459d827c14892674cb8.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/run_library_web.py",
+      "sha256": "bd59d48b1df8b4097b58d3540e1a4892fa7ab9bb099d090c5e2a8ea63902098f",
+      "blob": "blobs/bd59d48b1df8b4097b58d3540e1a4892fa7ab9bb099d090c5e2a8ea63902098f.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/run_receipts.py",
+      "sha256": "9f769ec965e840622b2173a31b9cbdc4c63186e84d764728f0d09ec7c898ff1e",
+      "blob": "blobs/9f769ec965e840622b2173a31b9cbdc4c63186e84d764728f0d09ec7c898ff1e.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/runtime_ownership.py",
+      "sha256": "f3db41cb70f4e8dd9589f453a0dca162d8e2c67fbcad64638e937268370de8f9",
+      "blob": "blobs/f3db41cb70f4e8dd9589f453a0dca162d8e2c67fbcad64638e937268370de8f9.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/runtime_retention.py",
+      "sha256": "bb218593b2aba3f403e84326950576232e59bff408436f6817e02dc139ff2740",
+      "blob": "blobs/bb218593b2aba3f403e84326950576232e59bff408436f6817e02dc139ff2740.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/specialist_adapters.py",
+      "sha256": "a40e12815fe31fe0c3bd9769e9a8cbc43cad994bb3dacf93ce47342fa2b01892",
+      "blob": "blobs/a40e12815fe31fe0c3bd9769e9a8cbc43cad994bb3dacf93ce47342fa2b01892.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/specialist_routing.py",
+      "sha256": "262ca15954430586d63a129d94a58d8af7e51fe03d699947fc4dffb2c78b3719",
+      "blob": "blobs/262ca15954430586d63a129d94a58d8af7e51fe03d699947fc4dffb2c78b3719.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
+      "path": "scripts/support_agents.py",
+      "sha256": "0acb0868669c4d42df5b9ca44d2fe8347eeb9ac385a00a4d4ed2f28ea19cb2bf",
+      "blob": "blobs/0acb0868669c4d42df5b9ca44d2fe8347eeb9ac385a00a4d4ed2f28ea19cb2bf.txt",
+      "origin": "current working-tree bytes at preservation"
+    },
+    {
+      "run": "live-6dc27c72c4b643ad276b554ef62aac40",
       "path": "workflows/chamber-personas-v1.json",
       "sha256": "efd80e42b962896060c1ca1ff0c1c2b4e0870a5621ad7c541ddca8901ab3689d",
       "blob": "blobs/efd80e42b962896060c1ca1ff0c1c2b4e0870a5621ad7c541ddca8901ab3689d.txt",
