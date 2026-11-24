@@ -1,0 +1,2082 @@
+{
+  "suite": {
+    "tests": 379,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 4,
+    "skip_details": [
+      "test_hostile_container_probes_and_fresh_scratch (test_chamber_isolation.DockerIsolationTests.test_hostile_container_probes_and_fresh_scratch) ... skipped 'Docker unavailable or CHAMBER_SKIP_DOCKER=1'",
+      "test_malformed_and_spoofed_completion_frames_fail_closed (test_chamber_isolation.DockerIsolationTests.test_malformed_and_spoofed_completion_frames_fail_closed) ... skipped 'Docker unavailable or CHAMBER_SKIP_DOCKER=1'",
+      "test_rejects_mutable_image_reference_and_bad_binding (test_chamber_isolation.DockerIsolationTests.test_rejects_mutable_image_reference_and_bad_binding) ... skipped 'Docker unavailable or CHAMBER_SKIP_DOCKER=1'",
+      "test_worker_stdio_is_single_launch_and_frozen (test_chamber_isolation.DockerIsolationTests.test_worker_stdio_is_single_launch_and_frozen) ... skipped 'Docker unavailable or CHAMBER_SKIP_DOCKER=1'"
+    ],
+    "successful": true,
+    "seconds": 918.203,
+    "evidence": "unittest.log terminal unittest verdict",
+    "runner_exit_note": "Suite passed. Runner subsequently failed JSON serialization of TestCase skip metadata; fixed runner serializes test.id(). This summary is derived from the retained completed unittest verdict."
+  },
+  "doctor": "pass",
+  "operator": {
+    "status": "passed",
+    "stages": 90,
+    "provider_inference_calls": 0,
+    "recovery_result_equal": true,
+    "recovery_run_bytes_unchanged": true,
+    "archive_sha256": "8d14fd5992bb01a0214dbe002ca1e713072c63a185e32b63514ebf6a30b7eb08"
+  },
+  "final_cleanup_regressions": "86 passed; final independent subset 8 passed",
+  "suite_scope": "Full suite snapshot before final close-error cleanup; all affected modules retested afterward.",
+  "protected_files": [
+    {
+      "path": "agents/persona-builders-v0.1.json",
+      "git_blob": "8f313cb4991870c56eb06a0e686ac4a0249f7e27"
+    },
+    {
+      "path": "agents/persona-displaced-v0.1.json",
+      "git_blob": "c59cd92432aed5a4deeeb485e37672e5f4871bd5"
+    },
+    {
+      "path": "agents/persona-disruptors-v0.1.json",
+      "git_blob": "96d1f38b692d75a0481e77dacbf517ce9ed4b866"
+    },
+    {
+      "path": "agents/persona-environmental-critics-v0.1.json",
+      "git_blob": "8d72f1d1ca7b086722144587d7c2e1d838be01b4"
+    },
+    {
+      "path": "agents/persona-geopolitical-hawks-v0.1.json",
+      "git_blob": "13a58ab9bb7b97eb9127ab8d7394dc38f0b90b48"
+    },
+    {
+      "path": "agents/persona-humanists-v0.1.json",
+      "git_blob": "b450c09ac1e5011eb7681c7fe879968eb1d3bcb1"
+    },
+    {
+      "path": "agents/persona-power-critics-v0.1.json",
+      "git_blob": "bbdefb8ddd49e961fcbd235294ea444169b806cc"
+    },
+    {
+      "path": "agents/persona-registry-v1.json",
+      "git_blob": "f94e3df461f1c3f5c9dce99400c65e28778fdcb7"
+    },
+    {
+      "path": "agents/persona-safety-community-v0.1.json",
+      "git_blob": "cb9081c9b4a4c892084048c1fdaa1523c50108ba"
+    },
+    {
+      "path": "agents/persona-truth-defenders-v0.1.json",
+      "git_blob": "c69f8fb15c4dd9ca36072aed8e9c7a1c018cb803"
+    },
+    {
+      "path": "agents/support-agents-v1.json",
+      "git_blob": "ff40fe0f44831e94b826733c23eb4b63df1726f5"
+    },
+    {
+      "path": "agents/support-routes-v1.json",
+      "git_blob": "bee9614f3a14e8407aebd0eba6536687291ee5e6"
+    },
+    {
+      "path": "agents/synthetic-a1-v1.json",
+      "git_blob": "7a45f3e55b960a99c8d6722c5c1d0ccd649e43c5"
+    },
+    {
+      "path": "agents/synthetic-b1-v1.json",
+      "git_blob": "1865c731e4bfa992e45fd4eeb04595a4603a1579"
+    },
+    {
+      "path": "process/runs/README.md",
+      "git_blob": "f8dcbc82a256ebf17972beb3a401ffc0f8845b27"
+    },
+    {
+      "path": "process/runs/ask-002/ARCHIVE.json",
+      "git_blob": "d20376e19612dda10da09e3b5cdde9155fc48390"
+    },
+    {
+      "path": "process/runs/ask-002/README.md",
+      "git_blob": "7c0dff14f24e793e4a6d645a19f31b43857f48d7"
+    },
+    {
+      "path": "process/runs/ask-002/forum/README.md",
+      "git_blob": "f7f96ec9a70b9ba9a6ca7cd24293bd980d5112f0"
+    },
+    {
+      "path": "process/runs/ask-002/forum/events.json",
+      "git_blob": "38a85f80feb33a2041c7e971309a8232e90c05f8"
+    },
+    {
+      "path": "process/runs/ask-002/manifest.json",
+      "git_blob": "5e4082de2d7726e27e06fbf8a7e3091d5e25c388"
+    },
+    {
+      "path": "process/runs/ask-002/process-record.md",
+      "git_blob": "e787dcc9f84bc3b724b6fa463002f03cd4a47b3e"
+    },
+    {
+      "path": "process/runs/ask-002/report.md",
+      "git_blob": "aec47e8793178bb23ce84f55688c750cbe373c1b"
+    },
+    {
+      "path": "process/runs/ask-002/research/log.json",
+      "git_blob": "07e1bcec5860b6aac331578a6732af08d68ddb3b"
+    },
+    {
+      "path": "process/runs/ask-002/research/packet.json",
+      "git_blob": "5d02c565aae1d571e6b2ab5e7f0b588bf66487c8"
+    },
+    {
+      "path": "process/runs/ask-002/result.json",
+      "git_blob": "d65cd62aec94cc5200b9247527e39b840e5f298c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-builders/accepted.json",
+      "git_blob": "45f00bec3b05ed4f3fc7ad454524b4d3a07b84b3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-builders/attempt-01/completion.json",
+      "git_blob": "f87e3184b484ad22dd3a2a56f658121565a2c149"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-builders/attempt-01/dispatch.json",
+      "git_blob": "8cef83202b225c569ceb9f032a9d365bc484b276"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-builders/prompt.json",
+      "git_blob": "aec9a0166dab726f46bc49686b2dd513197b851f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-displaced/accepted.json",
+      "git_blob": "a43687d9a35a98459690d803d265d48aaae21495"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-displaced/attempt-01/completion.json",
+      "git_blob": "25af250e754d7d083632f001f937e1370313c545"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-displaced/attempt-01/dispatch.json",
+      "git_blob": "2338912fa77fdda04b229401dd1f9e9ec8784ffe"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-displaced/prompt.json",
+      "git_blob": "72857f4b2a20233ae64dfd510d286f08a7511282"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-disruptors/accepted.json",
+      "git_blob": "e71119736f9627ed4620b42c7e306922dc694a88"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-disruptors/attempt-01/completion.json",
+      "git_blob": "0b637dcb218593565eff20b0e4669f1e7de395d6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-disruptors/attempt-01/dispatch.json",
+      "git_blob": "d51688e3dbc9b1ff104f5b9af4b3169a3ae67890"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-disruptors/prompt.json",
+      "git_blob": "93eeba245ef832ac2c18e34a91e5884b07252431"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-environmental-critics/accepted.json",
+      "git_blob": "394e52af1056655c060e6ced3f1c34229d0812cb"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-environmental-critics/attempt-01/completion.json",
+      "git_blob": "4a4ce54f7acb47ce65708154e94e852307ae1b97"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "e998711bab4ae8a6a2660b61f1e12da102de0e30"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-environmental-critics/prompt.json",
+      "git_blob": "2db362b522e210120d01a9377646c7c6ca64cf1a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-geopolitical-hawks/accepted.json",
+      "git_blob": "fda04fa0dacddb021c78d44b7ab8d61b8a6eaf0b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "00cd06dbaf2000126d3248a1f4a649d4ceb5de2e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "62584f1ba1d6b28be447b0c7f25ff70bc1854af2"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-geopolitical-hawks/prompt.json",
+      "git_blob": "f9e1fe5cf948f5afa62600f2fa9f4b9aa3129194"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-humanists/accepted.json",
+      "git_blob": "0f30b636b4954fdca0d39517828bc7ed3e56d96e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-humanists/attempt-01/completion.json",
+      "git_blob": "ccee7145aa3557133321ff0217c2f6e7166e04eb"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-humanists/attempt-01/dispatch.json",
+      "git_blob": "a224c3eb686c7c17b62a27489bdbf7a5ce87a55a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-humanists/prompt.json",
+      "git_blob": "dcb13f0f54581bdc3dea9d67846ee42860257be0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-power-critics/accepted.json",
+      "git_blob": "6ecb064c87d964c664b9dbc906ea2038f52b47f4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-power-critics/attempt-01/completion.json",
+      "git_blob": "c3673b6eb36ebd8db3c1e15ec4fcf739ef28d18e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-power-critics/attempt-01/dispatch.json",
+      "git_blob": "99aa52d6e73dfb2989f52d1752f234efa923f015"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-power-critics/prompt.json",
+      "git_blob": "085b933949c5d221d837eca0b2840af09b2c30c1"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-safety-community/accepted.json",
+      "git_blob": "abc9f1d6d01fc5c9683bdab92077d176b9f7bd2f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-safety-community/attempt-01/completion.json",
+      "git_blob": "df943dc59af17d347ff35840a89489e7be95af72"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-safety-community/attempt-01/dispatch.json",
+      "git_blob": "4e3aa50b45c48eabae0f39e57eacaaa538a78d5e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-safety-community/prompt.json",
+      "git_blob": "8bf5c1f23952336dcfedf85c2bdde9762ce73897"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-truth-defenders/accepted.json",
+      "git_blob": "b2b8c3000cab0c70f1ca9bf84dc5d37f0840d51b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-truth-defenders/attempt-01/completion.json",
+      "git_blob": "26953cea8582fe6ae7796cf74e0b917c2e72d2a2"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "91248e0b0cd12d778eb5dccac1ee943fa28d1300"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-1-truth-defenders/prompt.json",
+      "git_blob": "94a8b6a9614f6178fe8675f197ebf8c3cc176e1d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-builders/accepted.json",
+      "git_blob": "cf9ffe0074d865e5e9623e37a1831fd5ba360f83"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-builders/attempt-01/completion.json",
+      "git_blob": "75d541e198f743d31fcce97eaedbb832610b8c58"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-builders/attempt-01/dispatch.json",
+      "git_blob": "fa699b4b7f20b783cc995cfd8f8f0ad5d6bfb576"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-builders/prompt.json",
+      "git_blob": "e91b91d347c967e01084ba19d5936b27f99e177f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-displaced/accepted.json",
+      "git_blob": "1d35f094e718cec8f96f5b0c2e8afc04265015ec"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-displaced/attempt-01/completion.json",
+      "git_blob": "9a61230800224eab1dd0d17003505932872223aa"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-displaced/attempt-01/dispatch.json",
+      "git_blob": "332bc612e40665911b9f622ee39c5a35d69d13ef"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-displaced/prompt.json",
+      "git_blob": "626f62a4cf91e52e2fcfb88c09971747898030b5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-disruptors/accepted.json",
+      "git_blob": "311a4ef33b15109ae6549c7964e2bcf5e660a0e9"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-disruptors/attempt-01/completion.json",
+      "git_blob": "b5530bde82ad85a66c372095ff02b4abba83d321"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-disruptors/attempt-01/dispatch.json",
+      "git_blob": "3f3b74b4ea94320642768c299b1b0e22d65e320b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-disruptors/prompt.json",
+      "git_blob": "17c9e12c4f41dbeeaa36bf40125953ae4df05790"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-environmental-critics/accepted.json",
+      "git_blob": "be8510ae612f4b9e01b7e022d307de49c1530779"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-environmental-critics/attempt-01/completion.json",
+      "git_blob": "febc1a573959db3142256cc79d38f412aa801c38"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "1aa9f56658eaab4b2c7bb1fa531cf5c00e640a60"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-environmental-critics/prompt.json",
+      "git_blob": "1bd369476c68b5a5a6adf7dd524c52b562cc3a3b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-geopolitical-hawks/accepted.json",
+      "git_blob": "000dd73f08341e35ef79426d0efcb70ea18d55aa"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "aa7447fc10db154a06939837ecb487718ba21b9c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "6d94d62170f1d01d485d4868709cec74f8ebbf20"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-geopolitical-hawks/prompt.json",
+      "git_blob": "fac987d049e69cd0a2b8ee731ba3f2c1108f93c4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-humanists/accepted.json",
+      "git_blob": "57391827452dd5becce4b23c5a45fe3f900bdb19"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-humanists/attempt-01/completion.json",
+      "git_blob": "1e3cb8825b4b17b96df8a7f8c6569a8885ce7fe6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-humanists/attempt-01/dispatch.json",
+      "git_blob": "3fb24377bbd2ab713d0039b76fbddbe56f97dbc0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-humanists/prompt.json",
+      "git_blob": "6fab4877274d04ffef1bcdfc8f52161e8605f4da"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-power-critics/accepted.json",
+      "git_blob": "279654970933761dd2cc1d59784a03af2cd57f6f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-power-critics/attempt-01/completion.json",
+      "git_blob": "7258dd6afe67bcaa21fd82301ecb1a8adc7a2f51"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-power-critics/attempt-01/dispatch.json",
+      "git_blob": "1befb364cc2f88f6e61b3934210c18b6027998f5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-power-critics/prompt.json",
+      "git_blob": "034404ceb026247b734b3862fca78a2b4013cabe"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-safety-community/accepted.json",
+      "git_blob": "428a5e33f092ad50137cff9d27c24c03a50b6ff5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-safety-community/attempt-01/completion.json",
+      "git_blob": "c5a5a85a88543a4b7281120881be45e8484ff194"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-safety-community/attempt-01/dispatch.json",
+      "git_blob": "37ee2a9528c080ade37d6c4d221ee545c0a57a87"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-safety-community/prompt.json",
+      "git_blob": "2872cbea7358854758ee4b06a85c44ee72fc92b0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-truth-defenders/accepted.json",
+      "git_blob": "0cd6a6de1a0300fade3f4e5279d173ec8f6d6192"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-truth-defenders/attempt-01/completion.json",
+      "git_blob": "70b27d2b340212eb3ce213a3eddbb5b8882105df"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "ea8d6f306fcda7a30f39c5cfb8672ae7f423b115"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-2-truth-defenders/prompt.json",
+      "git_blob": "9a68920b103a6c9a733818b26ee533a066504a89"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-builders/accepted.json",
+      "git_blob": "69aad4b962fcb7bcd34756e5eb63c477723127a2"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-builders/attempt-01/completion.json",
+      "git_blob": "d4522a4c41031c33765c94b42bf7f88842f78e28"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-builders/attempt-01/dispatch.json",
+      "git_blob": "87e27bef7a5943c60d5cc18c0f218be875ae91fb"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-builders/prompt.json",
+      "git_blob": "98464b9491fcdaf165ef109ca460ad40973fd9e9"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-displaced/accepted.json",
+      "git_blob": "577b971b86b611085061f8c7608d00d1cba18c12"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-displaced/attempt-01/completion.json",
+      "git_blob": "af68906f80a191eaee814083dcfa8ff7d5a334ee"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-displaced/attempt-01/dispatch.json",
+      "git_blob": "a394fb9f95f8468daad1bfd8eb4ad3ac16cc8394"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-displaced/prompt.json",
+      "git_blob": "4e2e97fd7754b28fc42be3e9d790a9a6f61fa72d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-disruptors/accepted.json",
+      "git_blob": "a92205b2c580504e04d9ec3a2c272a419369c1f7"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-disruptors/attempt-01/completion.json",
+      "git_blob": "ba474257b3157c09455a3e293ce321ed75412086"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-disruptors/attempt-01/dispatch.json",
+      "git_blob": "51bccd91bd52650eae8d9abc8a2d2b0d93f1d5c7"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-disruptors/prompt.json",
+      "git_blob": "7d8566d38d2ad7217de3ccad3707c9544c021edd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-environmental-critics/accepted.json",
+      "git_blob": "b0dec73495732a1b61a50609c83faab750d0a345"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-environmental-critics/attempt-01/completion.json",
+      "git_blob": "832532a45cafcb7e66fb5cc88d79159e94487a81"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "9a3dabfd8fdf456928a9f344be2ee36ee6873593"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-environmental-critics/prompt.json",
+      "git_blob": "fe9b3e35cc1a6a15c3ca9a6f4bb644b0236009e4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-geopolitical-hawks/accepted.json",
+      "git_blob": "d4bb9cae6535a0b6c150fe43a5dac2d749057483"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "51ed5a30c32e39456f92774aaad145b147011d2f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "3165075b4f1d3e1795568b34005253d75fb946e1"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-geopolitical-hawks/prompt.json",
+      "git_blob": "d0f37a5d478efae59cd6e9f5eaab82a7a9fe3b71"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-humanists/accepted.json",
+      "git_blob": "c31f5eb3d2eeaa6908d756658b2c3bf69738bf48"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-humanists/attempt-01/completion.json",
+      "git_blob": "040d97f8cf620f2cfd5ac5fb320e7760b5ba9938"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-humanists/attempt-01/dispatch.json",
+      "git_blob": "0a476252dccf3ea19e3e3294f244d3cd55c7c2a6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-humanists/prompt.json",
+      "git_blob": "d581a58a769ff28ed4077943344c5680c1069863"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-power-critics/accepted.json",
+      "git_blob": "21fbb139634a466461262f7c35a2866103db441f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-power-critics/attempt-01/completion.json",
+      "git_blob": "ba73a93e56a9ca203d51574635f7137c4c96c275"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-power-critics/attempt-01/dispatch.json",
+      "git_blob": "0c5bcd5b77db87a7d5c3d057d10b7157dc8e4ad6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-power-critics/prompt.json",
+      "git_blob": "afd04e5b35f30b5378a30c4a975f1dcfe7a7721b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-safety-community/accepted.json",
+      "git_blob": "0a30307b554420ba3c64d03934d04416432a2899"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-safety-community/attempt-01/completion.json",
+      "git_blob": "0a6888f12ae07baefddd0dd3fc9e05a1c9270104"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-safety-community/attempt-01/dispatch.json",
+      "git_blob": "f361f5bbd229800454ffb7e269ea4d4555bc2969"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-safety-community/prompt.json",
+      "git_blob": "7ac138f8ebd40b7fb8599eeeff7db921112691f4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-truth-defenders/accepted.json",
+      "git_blob": "9536bb9b21491f0c813993ef0054cc7668094860"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-truth-defenders/attempt-01/completion.json",
+      "git_blob": "58a407d95c948778dd8315d4b2ab4374c1219562"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "14a14102e2cd4a1d3a666fb68db58416deb23bbc"
+    },
+    {
+      "path": "process/runs/ask-002/stages/argument-3-truth-defenders/prompt.json",
+      "git_blob": "cf9798153752299112fe10cac677fb16fed3d4bb"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-builders-challenge/accepted.json",
+      "git_blob": "0bcd693dbcef3b112375e1fd0b7ec0365e4f5b5d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-builders-challenge/attempt-01/completion.json",
+      "git_blob": "5e38058936c9a315808b6a0420b940fcd4647389"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-builders-challenge/attempt-01/dispatch.json",
+      "git_blob": "8063ba3a237c8c5e091e5acb7881e086b85b6372"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-builders-challenge/prompt.json",
+      "git_blob": "a22770ae3320ba3ad94c0bd7b5382e8aff8bdd54"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-builders-support/accepted.json",
+      "git_blob": "3248d5bf2fdf398df2d5e182820f63da73513013"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-builders-support/attempt-01/completion.json",
+      "git_blob": "77adf755cb54dc1a2bce5b0a5cc3578bebbd1a82"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-builders-support/attempt-01/dispatch.json",
+      "git_blob": "2f60907eef3394d92e59a0ac202b0b5e84ecd166"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-builders-support/prompt.json",
+      "git_blob": "900604ed15402cfbc9c6514b45f008ac28202394"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-displaced-challenge/accepted.json",
+      "git_blob": "9a1be65c29d996d5fef08887b04f1174f8040865"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-displaced-challenge/attempt-01/completion.json",
+      "git_blob": "ed51984a4e6cd74f848ba54e46a994f31b2874b6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-displaced-challenge/attempt-01/dispatch.json",
+      "git_blob": "56136e93b7b88f9e80d59b068ab19d7177f22006"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-displaced-challenge/prompt.json",
+      "git_blob": "1b5b132e17852fe189be359e601250355413d73d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-displaced-support/accepted.json",
+      "git_blob": "716f7affb9f9cc14773caaf25802789ae216779d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-displaced-support/attempt-01/completion.json",
+      "git_blob": "75a0df10345a22f3665b3e99b7c1cd82b6101277"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-displaced-support/attempt-01/dispatch.json",
+      "git_blob": "dbd015e76dc5bd43de3efb945e3342297be32abe"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-displaced-support/prompt.json",
+      "git_blob": "d4741adbc5fd53bea23ba9e562c1f7098bd01756"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-disruptors-challenge/accepted.json",
+      "git_blob": "e936b5ce73090b1613c4cdaed036fdd978b709d5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-disruptors-challenge/attempt-01/completion.json",
+      "git_blob": "4e712d065995e9b2ba7e359505e5f387f60f63ff"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-disruptors-challenge/attempt-01/dispatch.json",
+      "git_blob": "4d65067eb5b54c7495a86d478e4fff0daf398dbd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-disruptors-challenge/prompt.json",
+      "git_blob": "e02177fad8992744361bfaf661c36670f339da9c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-disruptors-support/accepted.json",
+      "git_blob": "0ea5af5815437ff8de04be7ddeeea5d298e55ecc"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-disruptors-support/attempt-01/completion.json",
+      "git_blob": "290dadbc55da83af1d73e9b89b7071c7334d2ec4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-disruptors-support/attempt-01/dispatch.json",
+      "git_blob": "60c480b5f5ad0f17c6e0d6a4a2965f1ef6795492"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-disruptors-support/prompt.json",
+      "git_blob": "2823cde4f1df789df78c8e640cda21317cd8a286"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-environmental-critics-challenge/accepted.json",
+      "git_blob": "07013368590093cb979366c93ba0cfaa5b6b5f24"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-environmental-critics-challenge/attempt-01/completion.json",
+      "git_blob": "694fd98615bb0e124023661c7f117e5ef0e9c13c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-environmental-critics-challenge/attempt-01/dispatch.json",
+      "git_blob": "0e782cc1eb188d3837c418d367723cedbe9400d6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-environmental-critics-challenge/prompt.json",
+      "git_blob": "35f1aca9dde1602cc97e6034733a0cd6a525dbe3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-environmental-critics-support/accepted.json",
+      "git_blob": "42cc3f5f809aed4f48e0a8e4fe0ba38837087b19"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-environmental-critics-support/attempt-01/completion.json",
+      "git_blob": "02c0a6670884d869a25491c3da31ded65d6f19be"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-environmental-critics-support/attempt-01/dispatch.json",
+      "git_blob": "30b75407b33ab323d8783ba4bdb4e433b9c482fe"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-environmental-critics-support/prompt.json",
+      "git_blob": "ac5fb74e485fe1006f0e5f69f92a1fa8e875a836"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-geopolitical-hawks-challenge/accepted.json",
+      "git_blob": "03dd4a04ee668a78563e65e4d47ba0d7be4831fc"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-geopolitical-hawks-challenge/attempt-01/completion.json",
+      "git_blob": "1b29f835b1dedff741f059c5af68cb58fd96fb0b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-geopolitical-hawks-challenge/attempt-01/dispatch.json",
+      "git_blob": "7b99357a77d6f3c4d0c31a5d6eb1f334c4b903ed"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-geopolitical-hawks-challenge/prompt.json",
+      "git_blob": "a7aff3aee0bf0e811b98e177e6b68d9b15a534a3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-geopolitical-hawks-support/accepted.json",
+      "git_blob": "74f27b559981f15b9ee994bede37af43c09e4de1"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-geopolitical-hawks-support/attempt-01/completion.json",
+      "git_blob": "991fa9564bd23291d120e0c3fb3bf43cc2991ed2"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-geopolitical-hawks-support/attempt-01/dispatch.json",
+      "git_blob": "bdfc802cb34a681b3a44e21d0a834a81a3517121"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-geopolitical-hawks-support/prompt.json",
+      "git_blob": "3a1208bb8195700e65c7df1fe5087bb1a0dc230b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-humanists-challenge/accepted.json",
+      "git_blob": "7eb0f3bb1fb73b9f26332fa9a3f9b19d109a2b62"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-humanists-challenge/attempt-01/completion.json",
+      "git_blob": "a0a1668a1151d2aea247343929e27ae405c39f3c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-humanists-challenge/attempt-01/dispatch.json",
+      "git_blob": "cf63fcf66106e2a05983abf2a8c4aeb7a8db0cc9"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-humanists-challenge/prompt.json",
+      "git_blob": "a2714b0201ec01b2197f5340650e03a6d07a6d5b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-humanists-support/accepted.json",
+      "git_blob": "3fbf09b5e912f247de13f343050b4c831d894ff6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-humanists-support/attempt-01/completion.json",
+      "git_blob": "5966524967df2c76621bd1b59a923191e734f193"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-humanists-support/attempt-01/dispatch.json",
+      "git_blob": "498aaa9bedcee5b67aadffd654701c591cb9d252"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-humanists-support/prompt.json",
+      "git_blob": "7c0585f124882cd598c440f41e37761263f85309"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-power-critics-challenge/accepted.json",
+      "git_blob": "63cc559bcec76bc56e4938140aca02c93ca47e82"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-power-critics-challenge/attempt-01/completion.json",
+      "git_blob": "e5c52d45589b868738d96aec81d6894dd8278147"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-power-critics-challenge/attempt-01/dispatch.json",
+      "git_blob": "d62b73eb0d62d65b6745147d4b4e65f85aca2f4f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-power-critics-challenge/prompt.json",
+      "git_blob": "5daaecfa31a85a6e1086a27d9c804e4dddead574"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-power-critics-support/accepted.json",
+      "git_blob": "a82be5ea9c4c3952a3d1c8b0cbe5501b891b6cb0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-power-critics-support/attempt-01/completion.json",
+      "git_blob": "ee33ee5238ae52d51591bb566e33b554db314803"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-power-critics-support/attempt-01/dispatch.json",
+      "git_blob": "7b31ff1dc57884f27a266d837159ea21749a22a2"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-power-critics-support/prompt.json",
+      "git_blob": "9c29b33c819f6314c7f2bd290065dea560cfd40c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-safety-community-challenge/accepted.json",
+      "git_blob": "aa42034f696bf4abb383bc323fccb62c560811da"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-safety-community-challenge/attempt-01/completion.json",
+      "git_blob": "413f413c9f214d9bb2018e8712dc26e3bd1936a1"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-safety-community-challenge/attempt-01/dispatch.json",
+      "git_blob": "7561e75a557a57cb99cfa729f5e9f5e1d97cd753"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-safety-community-challenge/prompt.json",
+      "git_blob": "2e9686fe6c187c677a4b7fbbb3d6fb168ea0b0d7"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-safety-community-support/accepted.json",
+      "git_blob": "9047e8a7e0b3f26cc934db975fc6d26e30fd536f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-safety-community-support/attempt-01/completion.json",
+      "git_blob": "5ca2779600701d46c4fc37a239ee663d39a3e635"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-safety-community-support/attempt-01/dispatch.json",
+      "git_blob": "70eaa6ef0024e922b5ee3909b21e83d78b4c7bd3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-safety-community-support/prompt.json",
+      "git_blob": "3aa8e23416cea6a7da831fd5fa32bbefc98de427"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-truth-defenders-challenge/accepted.json",
+      "git_blob": "f96d1c983e64934800b272dd0fa4e17e86d452bd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-truth-defenders-challenge/attempt-01/completion.json",
+      "git_blob": "378e8767d23ad2a9de7910896a9bc29ae891ab3c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-truth-defenders-challenge/attempt-01/dispatch.json",
+      "git_blob": "1ad43ac8d618f1f83a6641aff455c1ccabd623fd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-truth-defenders-challenge/prompt.json",
+      "git_blob": "d62db7235b893d4cd7b987639cbbf64efb744836"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-truth-defenders-support/accepted.json",
+      "git_blob": "e074dff9f227b80d8ce4e30abbb651c0d23a3948"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-truth-defenders-support/attempt-01/completion.json",
+      "git_blob": "3a1913704be7ac83f0c701d9b11c6c75c9272bc3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-truth-defenders-support/attempt-01/dispatch.json",
+      "git_blob": "3d87be201be50177ed043b52f90d6676748aa4b4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/clerks-truth-defenders-support/prompt.json",
+      "git_blob": "89a16e050fc1e81196938b5aa095302c730ba060"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-builders/accepted.json",
+      "git_blob": "a6d3b123c66ade00ca5a235f7b0f83f7d06c4026"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-builders/attempt-01/completion.json",
+      "git_blob": "51d00a4f039888285ddd3d4942fcdd66dcbb0f70"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-builders/attempt-01/dispatch.json",
+      "git_blob": "35d89a467f9fb5219a3b31237e7d98aa95306e8b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-builders/prompt.json",
+      "git_blob": "0d840fc9316e38b731e26d095bbf212c6badd5e0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-displaced/accepted.json",
+      "git_blob": "59f81270d2d1c16e5073e9180c2e42d912464d24"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-displaced/attempt-01/completion.json",
+      "git_blob": "0c15004c52abb1935d2ba99646d0a9d214867338"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-displaced/attempt-01/dispatch.json",
+      "git_blob": "1c72345147867e9975a15977dc7be0c7395044ad"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-displaced/prompt.json",
+      "git_blob": "e4be8fdaebd2f27dfe77de614260431c89177053"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-disruptors/accepted.json",
+      "git_blob": "f14cce90a56d2610438aeab5d8113bfdd3454aaa"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-disruptors/attempt-01/completion.json",
+      "git_blob": "6915bfe2c25217cde87538a2cac3b28ad8340ad0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-disruptors/attempt-01/dispatch.json",
+      "git_blob": "fc12b19ecb1cb68a1d39d690d1f61c5acbe09189"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-disruptors/prompt.json",
+      "git_blob": "05e071500fd39e9fcde1339d9b122548209d731e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-environmental-critics/accepted.json",
+      "git_blob": "59d2d35e69661b0ce6cbb46c24346f9d49de5b83"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-environmental-critics/attempt-01/completion.json",
+      "git_blob": "9eab675b42aaa883997a5a7c46f9f74b2c529452"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "8b48d613fdbbd494fc619cad61bce15ebb99d49e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-environmental-critics/prompt.json",
+      "git_blob": "9926e09c94a7103c69e3cc8a92f80d586b6ce4b4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-geopolitical-hawks/accepted.json",
+      "git_blob": "e3071458bd57871baa4643ca16ecabb71388f567"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "2b4c39a5b4d585895cccc8fb91c3e8f5b6b1019e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "2de845d8a9335503521dd6397b67017cfc4295d6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-geopolitical-hawks/prompt.json",
+      "git_blob": "3d0d6858c868b7e207ca8e0d41b54d1f791f49a9"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-humanists/accepted.json",
+      "git_blob": "48aaf66a2d96c343d6ab9d8c5ad74397a679727f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-humanists/attempt-01/completion.json",
+      "git_blob": "ee9847712b3262e650be8f3f89d60efdcb3659ef"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-humanists/attempt-01/dispatch.json",
+      "git_blob": "ca264b4d57a871af846846a3b6722356e6d89b99"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-humanists/prompt.json",
+      "git_blob": "c99725a99f279d0ba54f9605a72875d8a79778dd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-power-critics/accepted.json",
+      "git_blob": "cd075aae0623f4d6b1a8d013d069abd5fb52befc"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-power-critics/attempt-01/completion.json",
+      "git_blob": "5220c4f5c05adf0803192e018e98dbff72b00304"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-power-critics/attempt-01/dispatch.json",
+      "git_blob": "6a764ac2e7a2559312f8a1cdef2a3da4b9ce4123"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-power-critics/prompt.json",
+      "git_blob": "467a3c7cd5c0da462179347767de744e65a63239"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-safety-community/accepted.json",
+      "git_blob": "68462571bb8b4dc6ed0db8d999a4690ee0c735c4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-safety-community/attempt-01/completion.json",
+      "git_blob": "4ae26e5601f34e536ea8e12e0b63b27fc315c4c5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-safety-community/attempt-01/dispatch.json",
+      "git_blob": "8ccb9c67d0b7146878fa1a6a3edd6eb5d91359ef"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-safety-community/prompt.json",
+      "git_blob": "7d291ebff840005b2f2e217afdf8084f1b0c2b18"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-truth-defenders/accepted.json",
+      "git_blob": "d5041cc4dfc2e8774627492842ffe7539245be3a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-truth-defenders/attempt-01/completion.json",
+      "git_blob": "f5fbac925c21ea436342518329b32919d107e796"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "f592869a281dcc44e5e5b292e27257f21303d9a4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/final-candidates-truth-defenders/prompt.json",
+      "git_blob": "371fd1ffeb639a99c72aaa5caea38eee3d9a0a1c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-builders/accepted.json",
+      "git_blob": "a53a3c2a46922aff56f1e0b3affad19f1ae81dbd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-builders/attempt-01/completion.json",
+      "git_blob": "75468d36957966853095bdc1731adafd13402dd0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-builders/attempt-01/dispatch.json",
+      "git_blob": "b31e1c415a510d35308d2c368f64e932cbbc552e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-builders/prompt.json",
+      "git_blob": "df14716d76dc105bed43fe29a803c26259a8fe5f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-displaced/accepted.json",
+      "git_blob": "8ee47762b15f55cd5a67d81096ab413c7db8a08e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-displaced/attempt-01/completion.json",
+      "git_blob": "2af1010f04becfebfab059dd5fc221d783ab77f3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-displaced/attempt-01/dispatch.json",
+      "git_blob": "fc050e85f2fcc81de18ad12921e2552c6faebf81"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-displaced/prompt.json",
+      "git_blob": "d9abb9bf6fe0697aa2b4df60ac1403fc895f530f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-disruptors/accepted.json",
+      "git_blob": "9998413f84e9d11e1505f0b3dec534132f50fb51"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-disruptors/attempt-01/completion.json",
+      "git_blob": "5078a5e1fe1edb2bde50f0b73688591f5f36879b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-disruptors/attempt-01/dispatch.json",
+      "git_blob": "c4033edacb4077cc340881c66d1b7c0a7b811f8e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-disruptors/prompt.json",
+      "git_blob": "711121239416e96086ba73df182e1bbea27c1216"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-environmental-critics/accepted.json",
+      "git_blob": "45667d5688af541d8e2cfc311affa796fb8e889c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-environmental-critics/attempt-01/completion.json",
+      "git_blob": "b9ad564d183d812c755648764a48fc3854e7c125"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "0fe406b1274cf9470a8e89234792a42944f6dc9d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-environmental-critics/prompt.json",
+      "git_blob": "08e77e1626d3fed6f3785892b993a1c99ddb298e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-geopolitical-hawks/accepted.json",
+      "git_blob": "f90dbc9eed337d6ebc9013acf21f2d5d7fe50cb6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "0e9604ec3b8c725bb1badca85061432cefb00ce8"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "2c8e2efa62bcd7b0e60d6842407c6032f6c6282d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-geopolitical-hawks/prompt.json",
+      "git_blob": "6a6fa20466f67c6253a867d48794dd1054a201e4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-humanists/accepted.json",
+      "git_blob": "90b8201b0df932bc9d3a2176cb712cff06c2e8db"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-humanists/attempt-01/completion.json",
+      "git_blob": "839cddb2eb334786453ef3fcac96b9d840641601"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-humanists/attempt-01/dispatch.json",
+      "git_blob": "b461139ba5045332beade35e64de82ebb522c450"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-humanists/prompt.json",
+      "git_blob": "960fb14824d031051cc3b9d382962c29384089a0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-power-critics/accepted.json",
+      "git_blob": "2b8beff356b201e855c04135b3b690eb5d50f12e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-power-critics/attempt-01/completion.json",
+      "git_blob": "c36d058d97f46d17cd8d09ec88d3729a628d19ce"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-power-critics/attempt-01/dispatch.json",
+      "git_blob": "8af0ffd953e9774296d6eb857cea56af98cf8c10"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-power-critics/prompt.json",
+      "git_blob": "f583a8a174985240a539273de6b63a2a8ef09224"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-safety-community/accepted.json",
+      "git_blob": "ff719736f053a9f2de0c0768080bfe8dbdab3f31"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-safety-community/attempt-01/completion.json",
+      "git_blob": "7ef9e171cb9f23e809c1dc2205e738847fa28c36"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-safety-community/attempt-01/dispatch.json",
+      "git_blob": "88348c446ecad7da83459e1daf9c1056ee4dea18"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-safety-community/prompt.json",
+      "git_blob": "e7034d6cb8fe99ce93560a90e1a05fbb147241f7"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-truth-defenders/accepted.json",
+      "git_blob": "ea82f405352a63eac6ca6400d21161a3891e19ee"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-truth-defenders/attempt-01/completion.json",
+      "git_blob": "ee44e9fe753994a312f096719e24a11def790819"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "96082b6641cc184d1ed2c5e758c354ba756b9785"
+    },
+    {
+      "path": "process/runs/ask-002/stages/initial-truth-defenders/prompt.json",
+      "git_blob": "11f190c2b0aff73841dddb22ff62c7907b4c6417"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-builders/accepted.json",
+      "git_blob": "4afdd92f81848c6c9841fe59fb5533119d1ed0d8"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-builders/attempt-01/completion.json",
+      "git_blob": "5fb0c25d6c23669e48863272db48afd3dddd6b29"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-builders/attempt-01/dispatch.json",
+      "git_blob": "c5a4e7993ea9629fa87d01959a27b366a186faf5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-builders/prompt.json",
+      "git_blob": "c0b899451c24ce473cb1804b3d3c6b2a96881c3e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-displaced/accepted.json",
+      "git_blob": "3bf2840e176e4cc657c0edec4904f7ffa1bd1631"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-displaced/attempt-01/completion.json",
+      "git_blob": "add064ced588b30b89ba2c4d60e0975bf4334827"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-displaced/attempt-01/dispatch.json",
+      "git_blob": "25a2fbbf3369c616d1093ec773b08ebd7f9c7c8c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-displaced/prompt.json",
+      "git_blob": "57e9e12819cf9e626d883018e1f917ee6c5ac95f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-disruptors/accepted.json",
+      "git_blob": "1546ec01714cf65c834cec58e4793c8818197278"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-disruptors/attempt-01/completion.json",
+      "git_blob": "03e9301d333c874e9195ac9abe6d7c33487eee4d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-disruptors/attempt-01/dispatch.json",
+      "git_blob": "c90d380fb74bb3c67f6d0862e02c1a5fb0efc64d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-disruptors/prompt.json",
+      "git_blob": "211f54a36abbcd14e51ea9603f2ba1d11ad00ae4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-environmental-critics/accepted.json",
+      "git_blob": "3cc010d0dba67b7943b344673fb30325a756b57c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-environmental-critics/attempt-01/completion.json",
+      "git_blob": "2a6eb0f1ad111e8cb628d6fbe6957d16f31883e0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "5fb4a8be4f7121132c1dbdfbd8688575831b080e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-environmental-critics/prompt.json",
+      "git_blob": "f468b819748c4dc2cfa1f3f56e885bb2d396327a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-geopolitical-hawks/accepted.json",
+      "git_blob": "dea32d92fd4cf12a7288f7f1482e83ef891dfad6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "9932bd94c7de6b9fdf1e59adcfc8cd17299b6f91"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "8c461c611adebc6f62188f1d16aa1e19c9e8ba6a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-geopolitical-hawks/prompt.json",
+      "git_blob": "5d574d91abe2f223bc40209f53d0df9ee8b56e3a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-humanists/accepted.json",
+      "git_blob": "e4f71aa1c55a20bfab61ffe17376d40d698ee24b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-humanists/attempt-01/completion.json",
+      "git_blob": "f8d1e1e42b857f7a812b8e071337de6ddc8e849c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-humanists/attempt-01/dispatch.json",
+      "git_blob": "d219e4616d3cc99bc1d801abff9a1ede2e26a881"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-humanists/prompt.json",
+      "git_blob": "9cc5f84295d8dfa1312e89491113ea86b0ad9f7d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-power-critics/accepted.json",
+      "git_blob": "50d2431aaf97cf83f10fcbaabff1bf584e54be1c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-power-critics/attempt-01/completion.json",
+      "git_blob": "d85ba4e57e60bb18e2072e765194b0dec2da27e2"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-power-critics/attempt-01/dispatch.json",
+      "git_blob": "562b6e001ab7de1699720a9af1c564ae773bcc72"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-power-critics/prompt.json",
+      "git_blob": "9759a62ea41e0d1eebb33bb92ae44fe8a7313744"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-safety-community/accepted.json",
+      "git_blob": "363fb66f67535788034823e58c845113518fe209"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-safety-community/attempt-01/completion.json",
+      "git_blob": "5489a9e43e7bfc2ffccd31f27df52155d2d2fce5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-safety-community/attempt-01/dispatch.json",
+      "git_blob": "ce421cfc7e75366e0fdfb3c64ba19515556a1668"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-safety-community/prompt.json",
+      "git_blob": "3374e5b06fe7846f969da2dd15b433b5b840fd00"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-truth-defenders/accepted.json",
+      "git_blob": "d42d929f06019ef79881d13116c33a7557acec69"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-truth-defenders/attempt-01/completion.json",
+      "git_blob": "3801dba577066df1e1750a8d68822cace84dd355"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "edfbd43fde4fc7da673db943ded1cd064a2706ad"
+    },
+    {
+      "path": "process/runs/ask-002/stages/jury-review-truth-defenders/prompt.json",
+      "git_blob": "4f28c687e96d3d0d38b5f6ae8ed85e196fc7c9cd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-builders/accepted.json",
+      "git_blob": "3460df6437d2796b76fef9ffcc8b134d0816802c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-builders/attempt-01/completion.json",
+      "git_blob": "13fc04f17b02a28d0592893715a2fc7a774f52ab"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-builders/attempt-01/dispatch.json",
+      "git_blob": "9e745234b463249401d3874d3918381bf248a206"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-builders/prompt.json",
+      "git_blob": "4d016dc8252768e0333adf3fb9897c951e9f70ae"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-displaced/accepted.json",
+      "git_blob": "bae85e0450132191e326d300d3f3a68c31956d77"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-displaced/attempt-01/completion.json",
+      "git_blob": "b455df9336d149c9f65f6a64f78e5346ebc4143b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-displaced/attempt-01/dispatch.json",
+      "git_blob": "5218c82a719323a0514d62682a32f9c5bd8e5a67"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-displaced/prompt.json",
+      "git_blob": "e5b44db488768b4f8ec7af14342a1dcfa5cd3b23"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-disruptors/accepted.json",
+      "git_blob": "3d27cb096c22011c0f74a8ace786a26b84f0e158"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-disruptors/attempt-01/completion.json",
+      "git_blob": "bf399cdace517c2da4ca8493b5df46aff2a1ab0c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-disruptors/attempt-01/dispatch.json",
+      "git_blob": "c54377aaf35f7de940f7988b5d849a8c80ae9e01"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-disruptors/prompt.json",
+      "git_blob": "707a170c520dfbfe6bd822455cfda115513f9734"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-environmental-critics/accepted.json",
+      "git_blob": "f83ca84859e7a756cbd533d17550ab7370a879d4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-environmental-critics/attempt-01/completion.json",
+      "git_blob": "b798b7e241f151647c109085051675b7c4979ca6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "40104e1fc802225523fa28ae0b2b40dff2a9ed51"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-environmental-critics/prompt.json",
+      "git_blob": "61b4cd25a95b219fa497b2e4e962cc8bf5aba8bd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-geopolitical-hawks/accepted.json",
+      "git_blob": "c5373a6bd46226860d4d73aba4c92f46fc56f0a6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "8bc18bba2ebfd17acfe07b5bc6f01b9420d99f92"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "6f9db87c7ccdfd12f044a1dfbb1119fa0d2228a5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-geopolitical-hawks/prompt.json",
+      "git_blob": "b250fc1aa8a5760b32d645fccfd75bb2cf7e172b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-humanists/accepted.json",
+      "git_blob": "81d03c6825fbb27ad6b0cc6834085871aa2e1365"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-humanists/attempt-01/completion.json",
+      "git_blob": "bd063ad7fa39971ee8e47523a9e46e488342dd62"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-humanists/attempt-01/dispatch.json",
+      "git_blob": "a02157d9ab74b5c814341e962237cc6539460ca8"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-humanists/prompt.json",
+      "git_blob": "eca60628040d06887a20eb65c9d959175142d275"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-power-critics/accepted.json",
+      "git_blob": "63fa29925bba23e6fc4dcbe7ab453149781aa5bf"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-power-critics/attempt-01/completion.json",
+      "git_blob": "808a722abaeed7f3e13f5f854f5e44eaa78aa33b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-power-critics/attempt-01/dispatch.json",
+      "git_blob": "cce057381c2f0cee3698411097aae8c45de745a0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-power-critics/prompt.json",
+      "git_blob": "3f50b3759f38dfdd9f14d326e2c574894e085845"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-safety-community/accepted.json",
+      "git_blob": "fbf1d3c346fb65c8b1b330ebd6a140b236cdeba0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-safety-community/attempt-01/completion.json",
+      "git_blob": "bcc6b65cc0d498b194a8b3455c7993e60ec291b4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-safety-community/attempt-01/dispatch.json",
+      "git_blob": "6f658a338936e67f515ad9a41b40c73d2b0ed51e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-safety-community/prompt.json",
+      "git_blob": "80051449ee9fc748d03db8e004abf8ec137a9941"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-truth-defenders/accepted.json",
+      "git_blob": "ff6ad72d13290ec4f0412b507d1537de0322d3bd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-truth-defenders/attempt-01/completion.json",
+      "git_blob": "521b3c89589fd41599e2db0d84186bca8f7e09b3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "29944ee6f2409275941f6cc8f819c97d8efb458b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/memoranda-truth-defenders/prompt.json",
+      "git_blob": "e19ff8f494f7078cdf029acd8ac902570210c3de"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-builders-challenge/accepted.json",
+      "git_blob": "c8e9dd40850e529fde4aaab153b717a1bf5d81b4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-builders-challenge/attempt-01/completion.json",
+      "git_blob": "9927d7e231476bffc5c273f6d589e6db61237e58"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-builders-challenge/attempt-01/dispatch.json",
+      "git_blob": "785c4e1af20d954c45fca75e4b14a7d1e5ecb347"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-builders-challenge/prompt.json",
+      "git_blob": "d60abfa8391972864cdf4e1935f72eb406cbc24f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-builders-support/accepted.json",
+      "git_blob": "fd7e9114c47ddf06f101f4686d8b90885efad5e8"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-builders-support/attempt-01/completion.json",
+      "git_blob": "19bc072ab4b8285f4e837bd57d721999e9df25a5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-builders-support/attempt-01/dispatch.json",
+      "git_blob": "c41513d33eee2afc78f24bc7976c3db0f3024d72"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-builders-support/prompt.json",
+      "git_blob": "9e29e39832b70a1975d7649cb78fe78c8815c7d1"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-displaced-challenge/accepted.json",
+      "git_blob": "de8011f957d2b840b720553c8da7ec1532fc8f71"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-displaced-challenge/attempt-01/completion.json",
+      "git_blob": "3a33ed979f9cfe9a7fc8f390e301a94335bf0f90"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-displaced-challenge/attempt-01/dispatch.json",
+      "git_blob": "ce079a2e3b0cabdad29da32838be86c618dff115"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-displaced-challenge/prompt.json",
+      "git_blob": "22f24bdf303bfd06f366914016082bb0cb4829bf"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-displaced-support/accepted.json",
+      "git_blob": "dfd3c14ebd42bc792e41369b4d10b409a8063c4d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-displaced-support/attempt-01/completion.json",
+      "git_blob": "ebcf7d73a80960299f4c0f66fa7578f60ec3fee9"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-displaced-support/attempt-01/dispatch.json",
+      "git_blob": "ddc0dbc749f854c7b20763c361766a4a9aca5e21"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-displaced-support/prompt.json",
+      "git_blob": "552c99cfa1b2b15ee1a23b49e8e78ccc42362fa9"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-disruptors-challenge/accepted.json",
+      "git_blob": "0f5cfd6a4add57ac208a14978ceae0c54cedc42e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-disruptors-challenge/attempt-01/completion.json",
+      "git_blob": "c17668f9813533025282746e909639d8e51c8d64"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-disruptors-challenge/attempt-01/dispatch.json",
+      "git_blob": "d3f653198b869cfa110ea2ddd2492ecfc8d3a2a3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-disruptors-challenge/prompt.json",
+      "git_blob": "0d1520ebaa2f7735687712c923b412da91a1dd54"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-disruptors-support/accepted.json",
+      "git_blob": "987b20aa650371908cf7eaa949cb10086e68cc1d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-disruptors-support/attempt-01/completion.json",
+      "git_blob": "d2cbd45b503b43451a54353e9934f40f943617db"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-disruptors-support/attempt-01/dispatch.json",
+      "git_blob": "8ce37487746a3a3977bdc906c96ef24468c73ba5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-disruptors-support/prompt.json",
+      "git_blob": "a48f09d194ee12a2f5890a674688c2a3f884bbc7"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-environmental-critics-challenge/accepted.json",
+      "git_blob": "3df2360b46bb34ec9758a5c098b685a890c913f6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-environmental-critics-challenge/attempt-01/completion.json",
+      "git_blob": "5cd2972dc43edd9915388b6d69d5e9e0fe9a91ec"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-environmental-critics-challenge/attempt-01/dispatch.json",
+      "git_blob": "8e1252a941edba83c754cbcfeb0290021684a0a8"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-environmental-critics-challenge/prompt.json",
+      "git_blob": "dd610f9e2d132f3f281901e487834bd8e7999986"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-environmental-critics-support/accepted.json",
+      "git_blob": "e98958e7a1cf54cb4512132400d6760554b80988"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-environmental-critics-support/attempt-01/completion.json",
+      "git_blob": "ee5467e38e127acb3ba87888514a214f2f844e99"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-environmental-critics-support/attempt-01/dispatch.json",
+      "git_blob": "cd41ce902a3bb636c984c913331300f528966d5b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-environmental-critics-support/prompt.json",
+      "git_blob": "4f54bb938bebe8c9ab0198d0e7eeb74e1530a858"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-geopolitical-hawks-challenge/accepted.json",
+      "git_blob": "a0ff848d8cc6e2836a9e111590bcdb54687398ce"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-geopolitical-hawks-challenge/attempt-01/completion.json",
+      "git_blob": "87cf179dae218d6c93c6b3435a96fb80a7e22b75"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-geopolitical-hawks-challenge/attempt-01/dispatch.json",
+      "git_blob": "29f71db4618de678e441b59de61ab2db3d15a5db"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-geopolitical-hawks-challenge/prompt.json",
+      "git_blob": "49bbbf27156409d5bd7d4a599a96cc45f95eb384"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-geopolitical-hawks-support/accepted.json",
+      "git_blob": "715cee1839815300b6025c14d3de2858a058ca8b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-geopolitical-hawks-support/attempt-01/completion.json",
+      "git_blob": "b2cc4f053aa113099c15398cdeb5d71894ea6c72"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-geopolitical-hawks-support/attempt-01/dispatch.json",
+      "git_blob": "ae7785717bc6a83c7fb21e2ff228b086987a1313"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-geopolitical-hawks-support/prompt.json",
+      "git_blob": "c916bcc6d60480a2ac54d31142cf9b5c6261c20b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-humanists-challenge/accepted.json",
+      "git_blob": "97fca660fd0f004ef70aa0313f04c0132fe87445"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-humanists-challenge/attempt-01/completion.json",
+      "git_blob": "810cdbc743185fe7ed9559c6d1e3a2d772faee9d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-humanists-challenge/attempt-01/dispatch.json",
+      "git_blob": "7e4de78d90956919aaba752adaec25ae93f503ee"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-humanists-challenge/prompt.json",
+      "git_blob": "dc4c94b9a788967ff17dca84e027087f5da83afd"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-humanists-support/accepted.json",
+      "git_blob": "68354fbefccb3b6979fd7c0a62c449c3c6b27894"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-humanists-support/attempt-01/completion.json",
+      "git_blob": "cee2b9117326b312afeb39804c6fdffbb93e0d8d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-humanists-support/attempt-01/dispatch.json",
+      "git_blob": "b341e72c64e7f4b0fd9e2681bc8dfd421289b3a4"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-humanists-support/prompt.json",
+      "git_blob": "4fb36e8446bd1c0535c6d05c1092126dd4526376"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-power-critics-challenge/accepted.json",
+      "git_blob": "b29edf3267c9d713a83a500ecf3438f92ff0e98e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-power-critics-challenge/attempt-01/completion.json",
+      "git_blob": "ea6909514ce80afb44c225db5ea06f6008100bd8"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-power-critics-challenge/attempt-01/dispatch.json",
+      "git_blob": "1da7e46e66594fe2466ff275a1c80d1e1fc221cb"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-power-critics-challenge/prompt.json",
+      "git_blob": "6db1b5134ac9c3081030f0353cd4ed1d0fef6af3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-power-critics-support/accepted.json",
+      "git_blob": "6ec9a78315fceba00d1f2192fd9e4710d2640a2b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-power-critics-support/attempt-01/completion.json",
+      "git_blob": "537633a197c50d97df9ee6b63a349ab04dce7e1b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-power-critics-support/attempt-01/dispatch.json",
+      "git_blob": "232ca4189fdf81e59eede11601476f9420f4fe9c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-power-critics-support/prompt.json",
+      "git_blob": "dc6f8328458fd5ee71d93cffe7bad904e552dc9e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-safety-community-challenge/accepted.json",
+      "git_blob": "3fa710d426d7aee0268a95f4e6afa751dea34248"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-safety-community-challenge/attempt-01/completion.json",
+      "git_blob": "0017ca4fcc0a03283bb409aac6d3a849aa50b03f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-safety-community-challenge/attempt-01/dispatch.json",
+      "git_blob": "008f626660ec5672c2a2073a78344c6c0811f071"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-safety-community-challenge/prompt.json",
+      "git_blob": "c6bc7930e64c9145a760be69274523075246ab5c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-safety-community-support/accepted.json",
+      "git_blob": "b0f625d6d091160ab55c251ccc40d9d042462ddb"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-safety-community-support/attempt-01/completion.json",
+      "git_blob": "d1d1f6d704055c7476192dde56a456c2c217545e"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-safety-community-support/attempt-01/dispatch.json",
+      "git_blob": "b82dd49cf1b39c364bd4bcd97f3d46e160c696ff"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-safety-community-support/prompt.json",
+      "git_blob": "1fe3b661fd955bc814d9f68edcb70bd5346d8761"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-truth-defenders-challenge/accepted.json",
+      "git_blob": "609782b1e134db5cf27a577cfb27bec98ad268a6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-truth-defenders-challenge/attempt-01/completion.json",
+      "git_blob": "9a3c36bba8aa33c7bb646dfcb14add131419224a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-truth-defenders-challenge/attempt-01/dispatch.json",
+      "git_blob": "f03260b468d3132c7775f94952abdeec9e09129f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-truth-defenders-challenge/prompt.json",
+      "git_blob": "b8b1dd70df7e00d1cce72b31ec2d95720b1d1a27"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-truth-defenders-support/accepted.json",
+      "git_blob": "8adb39e0c1a3f36bb679256c92d60ed9de215068"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-truth-defenders-support/attempt-01/completion.json",
+      "git_blob": "64d7f64faae4398a5de3436de2210deebc081281"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-truth-defenders-support/attempt-01/dispatch.json",
+      "git_blob": "6bbbc665f2e8edfc6bb35813a05acf0a108d4bd0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/research-plan-truth-defenders-support/prompt.json",
+      "git_blob": "026a68537af8f72dd8d38c70aac300d114ed1c18"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-builders/accepted.json",
+      "git_blob": "6362d57370134d5d34581d0700e0e5cca3e45fda"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-builders/attempt-01/completion.json",
+      "git_blob": "85966821f96dbfbc9cb56fde0a74eb7238b61608"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-builders/attempt-01/dispatch.json",
+      "git_blob": "7c67f0aa304fdeb31465ff92dc7fe1cabb720382"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-builders/prompt.json",
+      "git_blob": "d8276e311565cc94de5a0679cc02cd717b3db25c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-displaced/accepted.json",
+      "git_blob": "845ce29f154b7b169c2eef56352672ce1d18799c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-displaced/attempt-01/completion.json",
+      "git_blob": "a3bcd9f07cb83674773bae90f0c449a17d2242e5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-displaced/attempt-01/dispatch.json",
+      "git_blob": "eda1baeb2115330d6315a21e8a749e5ba5a27af3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-displaced/prompt.json",
+      "git_blob": "bfb3d0723511e1fa8008400c9a34561f78ee0bcf"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-disruptors/accepted.json",
+      "git_blob": "cbc6c0855c2f52a84334387d6d139ff12135dde6"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-disruptors/attempt-01/completion.json",
+      "git_blob": "225c91957ffdcfa2cf4014ab99d87ddbec18d06b"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-disruptors/attempt-01/dispatch.json",
+      "git_blob": "1d3f53dececed08885f5f924d4e037c584e721cc"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-disruptors/prompt.json",
+      "git_blob": "e543e3574c13c6ba7a2050eb985994e70988a3fe"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-environmental-critics/accepted.json",
+      "git_blob": "df7e2da5e55a645c9b1a9ff65de85de35e1f9faa"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-environmental-critics/attempt-01/completion.json",
+      "git_blob": "3ebb0a97ceb9f158ed9138359c6a7ef293332bff"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "d6c655a827d53cc0042aff6c007e4ba173c6fff9"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-environmental-critics/prompt.json",
+      "git_blob": "f92ce294de8039dcc991dd6ecfaceb6cceffaf0a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-geopolitical-hawks/accepted.json",
+      "git_blob": "fdd721372ba7300415e0c64fb81e799e5f6f1de1"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "137c9185b382e9d66d006ce6d73811b502fd4604"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "acbebec0657970d2e1089bd7ecc94a26c9e75d6f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-geopolitical-hawks/prompt.json",
+      "git_blob": "e30664ec4d738db6a1e5978eb48e25d3240b9a59"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-humanists/accepted.json",
+      "git_blob": "52565faf1e6c6f918ec048658462a2339cdb648a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-humanists/attempt-01/completion.json",
+      "git_blob": "1df2135a7164d76ea44ac43a325b50a64d58f4fc"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-humanists/attempt-01/dispatch.json",
+      "git_blob": "0221bd6061b48c499424260a54668d2d53cdf4fa"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-humanists/prompt.json",
+      "git_blob": "c302028e6646810990a91c874f7fcbd544606b72"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-power-critics/accepted.json",
+      "git_blob": "8235db8bb917ad932cb6f87ffce962e39332576c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-power-critics/attempt-01/completion.json",
+      "git_blob": "9609595df0e6a4decce6693424490605edf125d1"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-power-critics/attempt-01/dispatch.json",
+      "git_blob": "f86ee8c04c1b106851fa7ea876904ca5040dead0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-power-critics/prompt.json",
+      "git_blob": "923e4132880bcedadfb8c455dcfed220ad15b606"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-safety-community/accepted.json",
+      "git_blob": "ea7fdc96510bfb66a9f2d2e33fdbb6a95630c10c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-safety-community/attempt-01/completion.json",
+      "git_blob": "cf10c162ff004317b5fd1f222855965cc33dbe17"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-safety-community/attempt-01/dispatch.json",
+      "git_blob": "be8fec06bdddef9a3244e00ad4a053765137f6fa"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-safety-community/prompt.json",
+      "git_blob": "82e151f6191e1a1c380f38b5cf370b5019788831"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-truth-defenders/accepted.json",
+      "git_blob": "fb709405e0d87cde7cd415900985e03eef6011d3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-truth-defenders/attempt-01/completion.json",
+      "git_blob": "772e258eb30816ae49bfb3b04a213fcc15a7122d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "4f66030f3298a5ea0a48bea823ee7d0faf1c4831"
+    },
+    {
+      "path": "process/runs/ask-002/stages/sealed-ballots-truth-defenders/prompt.json",
+      "git_blob": "13e4f29734a4d715006c1dce4e4b9dbe5930a967"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-builders/accepted.json",
+      "git_blob": "6836c41008b81ecda07d3d5ead62e57cd3aa2f07"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-builders/attempt-01/completion.json",
+      "git_blob": "bbcc74f0340f4ef54379820dffc065a2db4ae88d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-builders/attempt-01/dispatch.json",
+      "git_blob": "e423e716f2108ab62d5a6c6a688d38bf9417f48a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-builders/prompt.json",
+      "git_blob": "56cdb7a301d0f1fd55b859a1344aa685babe2eb0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-displaced/accepted.json",
+      "git_blob": "883fc3a09ca82b43703db783b556250416ea442a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-displaced/attempt-01/completion.json",
+      "git_blob": "a24f68f8d64ccabf38e815ed43b208e47414dfd0"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-displaced/attempt-01/dispatch.json",
+      "git_blob": "519205ac2d74e33f543d9793c2474fd5dd29bcbe"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-displaced/prompt.json",
+      "git_blob": "767d081028dca57a5d4b4c9ac9ed18ba371c2788"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-disruptors/accepted.json",
+      "git_blob": "cb006f02447b0b4f63de2813e7f5166e3d6a107f"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-disruptors/attempt-01/completion.json",
+      "git_blob": "56bc78b7f9910daaa6e5525684fcff4e9dc07e61"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-disruptors/attempt-01/dispatch.json",
+      "git_blob": "d39e06eae1391018db90582570a5fa8336e0a13d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-disruptors/prompt.json",
+      "git_blob": "92f07dd289eafb56c77b5140743e331549c17ec8"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-environmental-critics/accepted.json",
+      "git_blob": "5328b91aee161ed5c9f489554706b23f06196eee"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-environmental-critics/attempt-01/completion.json",
+      "git_blob": "6ff40cd975ed5143705b38ba7325e5680d216964"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-environmental-critics/attempt-01/dispatch.json",
+      "git_blob": "133780267780dd92f2fb34c7e4a255fdd38d388c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-environmental-critics/prompt.json",
+      "git_blob": "144ae323ea6ba2747b127f9d0c644c8c4aacb157"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-geopolitical-hawks/accepted.json",
+      "git_blob": "4606d4656b267ee623b38bb9b231898abfc8aef3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-geopolitical-hawks/attempt-01/completion.json",
+      "git_blob": "593ddc8530b4adb3245fdeef97b58cf093fd25b5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-geopolitical-hawks/attempt-01/dispatch.json",
+      "git_blob": "6b68bf33a672f95c0dbc87d5d4a6b6cfc1b68bb3"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-geopolitical-hawks/prompt.json",
+      "git_blob": "e2c330f06277e56f9f26b964e12cdcaf4d9792b5"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-power-critics/accepted.json",
+      "git_blob": "3cc4feb5e31bfbf8643d3e792b4333e4c39c863c"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-power-critics/attempt-01/completion.json",
+      "git_blob": "67bbf2f42647ccf9d4ca0ff5d46e2b98df698e98"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-power-critics/attempt-01/dispatch.json",
+      "git_blob": "fae841a8a78c8f9a571b4e8c5a018523b27aae8a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-power-critics/prompt.json",
+      "git_blob": "cfe2dc363206199a664f6dd2aacae6fac246c7b8"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-safety-community/accepted.json",
+      "git_blob": "8869216d92e56f6005f2528f88e191414943b775"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-safety-community/attempt-01/completion.json",
+      "git_blob": "992b8828b4276d10bcda2a3fab5f8d1747eca8dc"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-safety-community/attempt-01/dispatch.json",
+      "git_blob": "a75de9eb73523407b2de3dbd21ec0be29c9afffa"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-safety-community/prompt.json",
+      "git_blob": "ee04687e9426b53dbb23c35321539483b5f07c94"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-truth-defenders/accepted.json",
+      "git_blob": "f3adfe8d075483e1d1b652e21279da6fe6b2565d"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-truth-defenders/attempt-01/completion.json",
+      "git_blob": "9e27a1d3b3a8246b02654f4e044eb7d7d30774fe"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-truth-defenders/attempt-01/dispatch.json",
+      "git_blob": "f7a055c1321d5599dde0f21f7b7fcc454da0f517"
+    },
+    {
+      "path": "process/runs/ask-002/stages/separate-briefs-truth-defenders/prompt.json",
+      "git_blob": "93809cdf75a1da29e93bb1830dd3a08eb256057a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/winning-humanists/accepted.json",
+      "git_blob": "26f3e80e014f53a051fe98846bd7cf2db1dcb663"
+    },
+    {
+      "path": "process/runs/ask-002/stages/winning-humanists/attempt-01/completion.json",
+      "git_blob": "88d73e554a2573bf529cfa57bf761efb4692a1df"
+    },
+    {
+      "path": "process/runs/ask-002/stages/winning-humanists/attempt-01/dispatch.json",
+      "git_blob": "f4dc18b63a703cdd069bc6f91f48c9189b1c448a"
+    },
+    {
+      "path": "process/runs/ask-002/stages/winning-humanists/prompt.json",
+      "git_blob": "04e8b2c7934d5acc6ab66d7e743684de350af989"
+    },
+    {
+      "path": "process/runs/ask-002/status.json",
+      "git_blob": "d23247707ec5d85802fd3978060f4b4454e2643b"
+    },
+    {
+      "path": "process/runs/ask-002/store/config.json",
+      "git_blob": "152c8f3c648a34afebd4c8c7da4f33461fb599f0"
+    },
+    {
+      "path": "process/runs/ask-002/store/operations.jsonl",
+      "git_blob": "542d8fd45a9aab5067d5e8c9539a69900eecb4f2"
+    },
+    {
+      "path": "process/runs/ask-002/store/sessions.jsonl",
+      "git_blob": "457b0bf6bd66af2486bc9303ba07ae4db30f0eb7"
+    },
+    {
+      "path": "rounds/round01/README.md",
+      "git_blob": "200814b0923fb3b6565cf4b6be7186e06cbe75f5"
+    },
+    {
+      "path": "rounds/round01/SUMMARY.md",
+      "git_blob": "c743baf28492136bf9980ae33fff0a1ade7531c6"
+    },
+    {
+      "path": "rounds/round01/original-landing-output-v0.1.md",
+      "git_blob": "d8e725f619c8adc24e53c17712fcb5c0016fde88"
+    },
+    {
+      "path": "rounds/round01/placeholder-a.md",
+      "git_blob": "d8e725f619c8adc24e53c17712fcb5c0016fde88"
+    },
+    {
+      "path": "rounds/round01/placeholder-b.md",
+      "git_blob": "d6402f8356dd49a98b2c75a2c1dd26406d9c5d44"
+    },
+    {
+      "path": "rounds/round01/prompt-a.txt",
+      "git_blob": "cf4a8c5f15de28ff27b68879c9b2940e0e0aa40c"
+    },
+    {
+      "path": "rounds/round01/prompt-b.txt",
+      "git_blob": "82a939cb0aef040c32b3b82ac45be705cc830d8a"
+    },
+    {
+      "path": "rounds/round02/README.md",
+      "git_blob": "3da08c99fbc4afb8f7584d077988a6d71952e1b5"
+    },
+    {
+      "path": "rounds/round02/SUMMARY.md",
+      "git_blob": "345b3f8a0dcf699f9d1071ef6c5a224371830b77"
+    },
+    {
+      "path": "rounds/round02/original-landing-output-v0.1.md",
+      "git_blob": "3c2bf9c5287c234aef83a9fe7f5e0180c71a19b9"
+    },
+    {
+      "path": "rounds/round02/placeholder-a.md",
+      "git_blob": "3c2bf9c5287c234aef83a9fe7f5e0180c71a19b9"
+    },
+    {
+      "path": "rounds/round02/placeholder-b.md",
+      "git_blob": "d756f49ad50b22914509058909574b9700ab72f9"
+    },
+    {
+      "path": "rounds/round02/prompt-a.txt",
+      "git_blob": "ccab5ccaaa50268d0788b77d2289b299f281b737"
+    },
+    {
+      "path": "rounds/round02/prompt-b.txt",
+      "git_blob": "92d7b1df6d81d3b62d87665216e642f9c00f6f41"
+    }
+  ],
+  "implementation_commit": "78da300333ed1b59efd241c8179ca8f5c2cb61f6",
+  "limitations": [
+    "Docker skipped",
+    "No live inference or provider qualification",
+    "No real archive purge or retention move",
+    "Live GitBook rendering unverified"
+  ]
+}

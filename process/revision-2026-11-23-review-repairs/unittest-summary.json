@@ -1,0 +1,16 @@
+{
+  "tests": 379,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 4,
+  "skip_details": [
+    "test_hostile_container_probes_and_fresh_scratch (test_chamber_isolation.DockerIsolationTests.test_hostile_container_probes_and_fresh_scratch) ... skipped 'Docker unavailable or CHAMBER_SKIP_DOCKER=1'",
+    "test_malformed_and_spoofed_completion_frames_fail_closed (test_chamber_isolation.DockerIsolationTests.test_malformed_and_spoofed_completion_frames_fail_closed) ... skipped 'Docker unavailable or CHAMBER_SKIP_DOCKER=1'",
+    "test_rejects_mutable_image_reference_and_bad_binding (test_chamber_isolation.DockerIsolationTests.test_rejects_mutable_image_reference_and_bad_binding) ... skipped 'Docker unavailable or CHAMBER_SKIP_DOCKER=1'",
+    "test_worker_stdio_is_single_launch_and_frozen (test_chamber_isolation.DockerIsolationTests.test_worker_stdio_is_single_launch_and_frozen) ... skipped 'Docker unavailable or CHAMBER_SKIP_DOCKER=1'"
+  ],
+  "successful": true,
+  "seconds": 918.203,
+  "evidence": "unittest.log terminal unittest verdict",
+  "runner_exit_note": "Suite passed. Runner subsequently failed JSON serialization of TestCase skip metadata; fixed runner serializes test.id(). This summary is derived from the retained completed unittest verdict."
+}

@@ -18,7 +18,7 @@ with (out / 'unittest.log').open('x', encoding='utf-8', buffering=1) as log:
         finally:
             faulthandler.cancel_dump_traceback_later()
 summary = dict(tests=result.testsRun, failures=len(result.failures), errors=len(result.errors),
-               skipped=len(result.skipped), skip_details=result.skipped,
+               skipped=len(result.skipped), skip_details=[(test.id(), reason) for test, reason in result.skipped],
                successful=result.wasSuccessful())
 (out / 'unittest-summary.json').write_text(json.dumps(summary, indent=2)+'\n', encoding='utf-8')
 print(json.dumps(summary))

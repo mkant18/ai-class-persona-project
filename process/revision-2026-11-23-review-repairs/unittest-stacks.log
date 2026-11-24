@@ -1,0 +1,362 @@
+Timeout (0:01:00)!
+Thread 0x0000efd0 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000ebd0 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\threading.py", line 1132 in join
+  File "C:\Python314\Lib\subprocess.py", line 1642 in _communicate
+  File "C:\Python314\Lib\subprocess.py", line 1220 in communicate
+  File "C:\Python314\Lib\subprocess.py", line 556 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 18 in git
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 40 in setUp
+  File "C:\Python314\Lib\unittest\case.py", line 612 in _callSetUp
+  File "C:\Python314\Lib\unittest\case.py", line 665 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000cb84 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x000041bc (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\threading.py", line 1132 in join
+  File "C:\Python314\Lib\subprocess.py", line 1642 in _communicate
+  File "C:\Python314\Lib\subprocess.py", line 1220 in communicate
+  File "C:\Python314\Lib\subprocess.py", line 556 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 18 in git
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 40 in setUp
+  File "C:\Python314\Lib\unittest\case.py", line 612 in _callSetUp
+  File "C:\Python314\Lib\unittest\case.py", line 665 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000f428 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000c1b8 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\threading.py", line 1132 in join
+  File "C:\Python314\Lib\subprocess.py", line 1642 in _communicate
+  File "C:\Python314\Lib\subprocess.py", line 1220 in communicate
+  File "C:\Python314\Lib\subprocess.py", line 556 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 66 in git
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 441 in publish
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 734 in sweep
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 61 in sweep
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 66 in test_full_cycle_archives_pushes_restores_and_quarantines
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000d770 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000d2bc (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\threading.py", line 1132 in join
+  File "C:\Python314\Lib\subprocess.py", line 1642 in _communicate
+  File "C:\Python314\Lib\subprocess.py", line 1220 in communicate
+  File "C:\Python314\Lib\subprocess.py", line 556 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 66 in git
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 443 in publish
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 734 in sweep
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 61 in sweep
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 225 in aged_quarantine
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 249 in test_purge_fetches_remote_removal_before_deleting
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000de54 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000ece4 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\threading.py", line 1132 in join
+  File "C:\Python314\Lib\subprocess.py", line 1642 in _communicate
+  File "C:\Python314\Lib\subprocess.py", line 1220 in communicate
+  File "C:\Python314\Lib\subprocess.py", line 556 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 66 in git
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 439 in publish
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\archive_run.py", line 734 in sweep
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 61 in sweep
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 225 in aged_quarantine
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 232 in test_purge_refuses_unavailable_remote_even_with_cached_archive
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000d37c (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000e3bc (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\threading.py", line 1132 in join
+  File "C:\Python314\Lib\subprocess.py", line 1642 in _communicate
+  File "C:\Python314\Lib\subprocess.py", line 1220 in communicate
+  File "C:\Python314\Lib\subprocess.py", line 556 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 18 in git
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 26 in setUp
+  File "C:\Python314\Lib\unittest\case.py", line 612 in _callSetUp
+  File "C:\Python314\Lib\unittest\case.py", line 665 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x00009dd8 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000aeec (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1613 in _readerthread
+  File "C:\Python314\Lib\threading.py", line 1023 in run
+  File "C:\Python314\Lib\threading.py", line 1081 in _bootstrap_inner
+  File "C:\Python314\Lib\threading.py", line 1043 in _bootstrap
+
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\threading.py", line 1132 in join
+  File "C:\Python314\Lib\subprocess.py", line 1642 in _communicate
+  File "C:\Python314\Lib\subprocess.py", line 1220 in communicate
+  File "C:\Python314\Lib\subprocess.py", line 556 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 18 in git
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 26 in setUp
+  File "C:\Python314\Lib\unittest\case.py", line 612 in _callSetUp
+  File "C:\Python314\Lib\unittest\case.py", line 665 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\pathlib\__init__.py", line 712 in is_symlink
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\persona_agents.py", line 63 in _inside
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\persona_agents.py", line 105 in load_persona_registry
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\persona_agents.py", line 127 in resolve_persona
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_agents.py", line 161 in stage
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_agents.py", line 254 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_agents.py", line 273 in run_chamber_agents
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\chamber_ask.py", line 69 in main
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_ask.py", line 99 in test_agent_cli_runs_and_recovers_existing_runtime
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\json\encoder.py", line 391 in _iterencode_dict
+  File "C:\Python314\Lib\json\encoder.py", line 324 in _iterencode_list
+  File "C:\Python314\Lib\json\encoder.py", line 411 in _iterencode_dict
+  File "C:\Python314\Lib\json\encoder.py", line 411 in _iterencode_dict
+  File "C:\Python314\Lib\json\encoder.py", line 411 in _iterencode_dict
+Timeout (0:01:00)!
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\shutil.py", line 514 in copy2
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library.py", line 31 in _clone_fixture
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library.py", line 259 in test_accepted_output_must_match_parsed_completion
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\pathlib\__init__.py", line 776 in open
+  File "C:\Python314\Lib\pathlib\__init__.py", line 782 in read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 66 in _read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 318 in load_run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library.py", line 255 in test_brief_kind_must_agree_with_ballot
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\pathlib\__init__.py", line 776 in open
+  File "C:\Python314\Lib\pathlib\__init__.py", line 782 in read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 66 in _read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 318 in load_run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library.py", line 214 in test_detached_ballot_must_match_broker_event
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\pathlib\__init__.py", line 776 in open
+  File "C:\Python314\Lib\pathlib\__init__.py", line 782 in read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 66 in _read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 318 in load_run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library.py", line 271 in test_edition_requires_fresh_destination_and_records_transform_hashes
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\pathlib\__init__.py", line 776 in open
+  File "C:\Python314\Lib\pathlib\__init__.py", line 782 in read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 66 in _read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 318 in load_run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library.py", line 143 in test_traversal_inventory_path_is_rejected
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>
+Timeout (0:01:00)!
+Thread 0x0000e280 (most recent call first):
+  File "C:\Python314\Lib\html\__init__.py", line 132 in unescape
+  File "C:\Python314\Lib\html\parser.py", line 232 in goahead
+  File "C:\Python314\Lib\html\parser.py", line 160 in feed
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library_web.py", line 206 in test_fresh_build_hashes_and_source_immutability
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\revision-2026-11-23-review-repairs\run-tests.py", line 16 in <module>

@@ -1,15 +1,13 @@
-# Current task — repair repository review findings
+# Current task — repository review repairs
 
-2026-11-23 America/New_York. Michael authorized subagents to implement fixes for the ten findings and continuously publish verified GitHub checkpoints. Baseline: f909a7054c62617cce81c99f9a6b8fa2eb5b7beb. Prior review remains immutable at process/verification-2026-11-23-repo-review.md.
+Objective: implement all ten review findings with subagents and repeated verified GitHub checkpoints. Completed implementation and review; final archival filing in progress.
 
-Assignments: fix_archive owns purge/retention and focused tests/docs (findings 1–2); fix_runtime owns contract/supervisor/broker and focused tests (7–9); fix_surfaces owns manual import/bootstrap/doctor and focused tests/docs (3–5). Coordinator owns complete editorial ledger and public-only pinned research transport (6,10), integration, independent review, documentation, filing and publication. Every worker has explicit disjoint file ownership; only coordinator commits/pushes.
+Constraints: stdlib only; preserve history, adopted personas and unrelated .gitignore/SkillOpt/integration work; no live inference, provider qualification, real purge or real retention move.
 
-Constraints: stdlib only, no live inference/qualification, no real purge, no changes to protected historical artifacts, no pending P04–P07 integrations, no unrelated work staged. Existing .gitignore, SkillOpt and unfinished integration files preserved.
+Published: plan 4120ad2, runtime 5aa87d9, surfaces a1c2443, editorial/research 7ac951d, purge/retention 8a81d08, exact operator evidence 78da300. Each implementation/evidence checkpoint fetched and changed committed blobs verified.
 
-Checkpoint protocol: freeze plan first; then each coherent implementation batch with focused regression evidence; then full suite/operator journey and final audit. Fetch before pushes, never force, verify remote commit and exact changed file blobs, retain receipts. GitHub copies are separately tracked from Notion read-back and live GitBook rendering.
+Verified: full suite 379 run, 375 passed, four Docker skips; full suite imported before final close-error cleanup, followed by 86 final affected tests and eight independent checks. Tier-zero quick preflight passed. Final-source CLI created90 stages and recovered with identical results and saved bytes, zero inference. Protected rounds/agents/process-runs match baseline. Test wrapper reporting/import failures retained and corrected; no application test failure.
 
-Evidence and next action: process/revision-2026-11-23-review-repairs.md and adjacent directory. Workers implementing; coordinator implementing findings 6 and 10. Previous fixture-directory sandbox denial is known; use approved access when necessary, never leave tempfile retry loops running.
+Windows retention lock-bearing moves require explicit --writers-stopped after stopping legacy/different-installation writers; current-version writers share external lifecycle locks. Default retains with reason. No real cleanup performed.
 
-Milestone: runtime findings 7–9 fixed and reviewed; seven regressions failed before and all 60 focused tests passed after. Publishing this batch; other owners continue.
-
-Milestone: runtime checkpoint 5aa87d9, surfaces a1c2443 and coordinator boundaries 7ac951d published and fetched with changed-file byte verification. Independent critique resolved socket fallback. Retention Windows rename correction now requires external lifecycle ownership held through move, preserving existing internal locks; archive worker owns helper and three writer integration sites. Full suite waits for final source freeze. GitBook rendering remains inaccessible via administration redirect.
+Evidence: process/revision-2026-11-23-review-repairs.md and adjacent directory. Notion page https://app.notion.com/p/422550ccf4a7810b88b6fe7a9309dd0b. Next: finish exact archival upload/read-back and final receipt push. GitBook rendering remains pending because public reader redirects to inaccessible administration.

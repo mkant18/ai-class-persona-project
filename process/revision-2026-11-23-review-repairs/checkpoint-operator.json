@@ -1,0 +1,129 @@
+{
+  "checkpoint": "operator",
+  "commit": "78da300333ed1b59efd241c8179ca8f5c2cb61f6",
+  "remote": "origin/main",
+  "status": "verified",
+  "changed_blobs": [
+    {
+      "path": "process/revision-2026-11-23-review-repairs.md",
+      "sha256": "6effddafb694038bc479e9474667b073fddca45a6f8c1c9d452aebba37cb42f0",
+      "size": 7060
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/checkpoint-archive.json",
+      "sha256": "def2bc801f41b7dce5be4852e68fc21c32254d9aa2349e32bcc417e5c558fb36",
+      "size": 6334
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/destination-check.json",
+      "sha256": "b28245ef9bc0cef48d87a857c9de2389f1e2d9b4f86ae99c7c5bcbb6c2655a61",
+      "size": 352
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/doctor-final.json",
+      "sha256": "b2c4f2b1d9d1af85a692085c5d81d2ebba3ad9b0969987c3b9c2473fdeeb5538",
+      "size": 9844
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-agent-recover.json",
+      "sha256": "1f8a4dbf258f31d2aeb0e7919f9f099b637482a84d1f6f7fafd685b5db3c8a62",
+      "size": 6051
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-agent-recover.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-agent-synthetic.json",
+      "sha256": "74b105bf54826b6b8adaa7253178c63ef4b18489a2c218957722ddd5fe928061",
+      "size": 6051
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-agent-synthetic.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-agent-recover.json",
+      "sha256": "1f8a4dbf258f31d2aeb0e7919f9f099b637482a84d1f6f7fafd685b5db3c8a62",
+      "size": 6051
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-agent-recover.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-agent-synthetic.json",
+      "sha256": "74b105bf54826b6b8adaa7253178c63ef4b18489a2c218957722ddd5fe928061",
+      "size": 6051
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-agent-synthetic.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-operator-evidence.tar.xz",
+      "sha256": "8d14fd5992bb01a0214dbe002ca1e713072c63a185e32b63514ebf6a30b7eb08",
+      "size": 152884
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/operator-journey.json",
+      "sha256": "7056755e45e965d334324d480a197d21804f72948b1cdb438f28ae367b1185ba",
+      "size": 58302
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/final-operator-evidence.tar.xz",
+      "sha256": "6158cfda005908ced1e00676d222f6b21effd1f390c33850b2a57d603a0dcdee",
+      "size": 152752
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/operator-before-final-locking.tar.xz",
+      "sha256": "7943249d34a06185a9ed42426c1262245ea10cd37d1298749324549cc212acee",
+      "size": 158996
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/operator-create.json",
+      "sha256": "74b105bf54826b6b8adaa7253178c63ef4b18489a2c218957722ddd5fe928061",
+      "size": 6051
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/operator-journey.json",
+      "sha256": "66df0b73b9bacb5e0c2730179c8fac874c5f3b042535bdb868160972c2d5f8ce",
+      "size": 58302
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/operator-journey.py",
+      "sha256": "49fce863b6099b000979e87265aee146a66ec49732806bb78e5d8c8308ff62f4",
+      "size": 2377
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/operator-recover.json",
+      "sha256": "24246e1a7e6ff000264961c1447697d1378defd091ac407ad22b0954653d0462",
+      "size": 106
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/run-tests.py",
+      "sha256": "4944756098c5ae01b8cf99eb9d6959a51fa4c20683c27ea874dd3bca9d48f6d5",
+      "size": 1131
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/runner-import-failed-unittest-stacks.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/runner-import-failed-unittest-summary.json",
+      "sha256": "27757f48deb3eeb2f2ee109a069ac299966fa5d1c3c46de4d38eff472dab5f2c",
+      "size": 120
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/runner-import-failed-unittest.log",
+      "sha256": "576de3353b0f3b75657f7c4bc0e2fe30328c2b4fb90feb4e1022af2e99b3cdf1",
+      "size": 26805
+    }
+  ],
+  "scope": "Exact committed bytes, including declared Git text filters; not live GitBook rendering."
+}

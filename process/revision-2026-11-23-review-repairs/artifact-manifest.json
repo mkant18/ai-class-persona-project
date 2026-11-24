@@ -1,0 +1,512 @@
+[
+  {
+    "path": "AGENTS.md",
+    "size": 17547,
+    "sha256": "5c132012446ba52755c4da4397e261261c745bf12c1bd7ba8f712ec9cf5c7d40"
+  },
+  {
+    "path": "docs/agent-infrastructure.md",
+    "size": 16211,
+    "sha256": "8a668b76910ea277434962318d4c52288d44c9012f66773f2ac3db0ba9159721"
+  },
+  {
+    "path": "docs/chamber-manual-transport.md",
+    "size": 9773,
+    "sha256": "2fff291c79849e7407ba3115cbfe45f17f29d377378037716b9fe06389045d9e"
+  },
+  {
+    "path": "docs/chamber-run-library.md",
+    "size": 7082,
+    "sha256": "9a090a359d8bdbb7290bc2e2e00fd417d0b53590d25225db93e500a2d2be0e04"
+  },
+  {
+    "path": "docs/getting-started.md",
+    "size": 7881,
+    "sha256": "94830cbb8c4fc8c9f086ffdf76027fdf72983fc17418f23b4097839280ca8630"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/.gitattributes",
+    "size": 131,
+    "sha256": "795cb396e1c189ea60c579b38124c2a22d1a72b43c628c7ac8c384b953294f73"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/close-failure-repro.json",
+    "size": 223,
+    "sha256": "f125561d96c48759f5bba41d46dff3fa47b86e47c9647f7b919ba11a9bc5d1d1"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/delete-access-probe.json",
+    "size": 539,
+    "sha256": "e180a386cbe7755051d4001eab803dbe1d743b0830e09bb7764ee6c9b9d17ed7"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/final-independent-repros.json",
+    "size": 394,
+    "sha256": "610ef4a5f1af6535d5b2a3e1d04dafb26992cbcc5c8dec750ab66fcb9d3e2d77"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/final-independent-review.md",
+    "size": 4794,
+    "sha256": "8d62c2ab0e8f3e9365b3a14f6adfad15f27450852a95106f2cdb4752fdcd238b"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/final-independent-tests.log",
+    "size": 1485,
+    "sha256": "030bad5eb2bb7e32a06dbcbdb7283dc60514c5696a50ea8e5f612f8082af16fa"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/focused-tests.log",
+    "size": 9183,
+    "sha256": "3acdfbb2bf24a746a1e87e2b6f54ef24d85e38a049c7ab8a590f6e8c027decec"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/followup-cleanup-final-tests.log",
+    "size": 15811,
+    "sha256": "a31d93955311d306426522f9af4a8c87b459586476497c00853925fffbdef2fe"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/followup-coordinated-tests.log",
+    "size": 15619,
+    "sha256": "6308213d4eb6c1cc411553db2231875dda3c9d61ca203f53e0a0db845ed8b0e4"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/followup-final-tests.log",
+    "size": 15619,
+    "sha256": "8b9c6e7db0f82e810894b249c291bb6968c71c50b1355393a0c7c97fecbfc829"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/followup-green.log",
+    "size": 6220,
+    "sha256": "6b45446912d523b40e828d7d2ed86ee87b1253a688a3cb04d5b9202da714966b"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/followup-red.log",
+    "size": 3526,
+    "sha256": "809be12c15ff9d130c62a20c2e2eb743d80fa5104879afe28ff833bc43d1e9e9"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/implementation.md",
+    "size": 7862,
+    "sha256": "3976bb42577ec281764d0ad8824829d38dbfb3734bbeef4b0ed68db48805cab5"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/independent-repros.json",
+    "size": 247,
+    "sha256": "223e09de255510e8dbf9018f37aa0a17c37be04b80f75d6c636a42b3230942c6"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/independent-review.md",
+    "size": 4159,
+    "sha256": "21cde8eda749ee837afb67b773f08a4cbeb073107eb219f99d3e16d1137abf97"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/red-tests.log",
+    "size": 3012,
+    "sha256": "07a310d795121bac918cead992b555e7912d492d54ca7e094dc6572f409f8d73"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/retention-final-tests.log",
+    "size": 5036,
+    "sha256": "7bb0fd27a3ff7765bc163119d6cd83e94e0ab393b7a6f66da2d811a782e3bae3"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/safety-tests.log",
+    "size": 5125,
+    "sha256": "6d513f30aecea3abdbcb55d000ad96e00205637cf5e5b7cac869d725d6395be7"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/windows-rename-probe.json",
+    "size": 269,
+    "sha256": "98bafa6dfb4c7eafabd03363aa4a347a00c76315609046662219096ff7b772f9"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/archive/windows-rename-probe.py",
+    "size": 2739,
+    "sha256": "bc1a5412c96e2ab3b7f2de24c73fd942770e5ee5e592e00ac09ce6deae5b93d8"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/checkpoint-archive.json",
+    "size": 6334,
+    "sha256": "def2bc801f41b7dce5be4852e68fc21c32254d9aa2349e32bcc417e5c558fb36"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/checkpoint-coordinator.json",
+    "size": 3055,
+    "sha256": "35ef0757eb630b4c46dc208d355466874fdfc319b65e0453b8f2d62fd76b7bd9"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/checkpoint-operator.json",
+    "size": 5231,
+    "sha256": "d5c7de8cc0985a27b9f42aed693284985c67dc2ab97532bc8ae38b9c059b1149"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/checkpoint-runtime.json",
+    "size": 2547,
+    "sha256": "771c92e4fabdcc47c5d29a49e51fac0b32522680a26874cd05dcc52c5925de7b"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/checkpoint-surfaces.json",
+    "size": 3165,
+    "sha256": "caf3793499ec1e1161e3a233a7542dc54230894039c826554dd1049c44ef7c41"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/coordinator/critique-corrections-tests.log",
+    "size": 3708,
+    "sha256": "943c4d02991915fafffc629c5f0216aa7f73790a69ef1615deb3302bcb148ad5"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/coordinator/focused-final.log",
+    "size": 3040,
+    "sha256": "ff35d4ced44669811360e9b365470580b304018614a5cb24ce277ec37be9e0e4"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/coordinator/focused-tests.log",
+    "size": 3354,
+    "sha256": "9f8e0506247edc4fc1906cb8342d1d5d7415bda9a3a807714cd5055becbc7fa8"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/coordinator/implementation.md",
+    "size": 1486,
+    "sha256": "7e0f82cefd243b85d78752945ceef52fa87b3381d5d3721dec234aea1c8442e8"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/coordinator/independent-focused.log",
+    "size": 3040,
+    "sha256": "e9ee206a0371c94b958c30d841af4b30de9965c2fcc3c7d0e849e6553152ee9c"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/coordinator/independent-review.md",
+    "size": 4777,
+    "sha256": "4b12efffe0e18f358111a25b9121797179224e70f126cd1bf717124af8790d2b"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/coordinator/red-tests.log",
+    "size": 25220,
+    "sha256": "52c90d4ed444aaf20d3f829e5f7bf8ff2bbc063df28ef037106a72e8f03f5d70"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/destination-check.json",
+    "size": 352,
+    "sha256": "b28245ef9bc0cef48d87a857c9de2389f1e2d9b4f86ae99c7c5bcbb6c2655a61"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/doctor-final.json",
+    "size": 9844,
+    "sha256": "b2c4f2b1d9d1af85a692085c5d81d2ebba3ad9b0969987c3b9c2473fdeeb5538"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-agent-recover.json",
+    "size": 6051,
+    "sha256": "1f8a4dbf258f31d2aeb0e7919f9f099b637482a84d1f6f7fafd685b5db3c8a62"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-agent-recover.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-agent-synthetic.json",
+    "size": 6051,
+    "sha256": "74b105bf54826b6b8adaa7253178c63ef4b18489a2c218957722ddd5fe928061"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-agent-synthetic.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-agent-recover.json",
+    "size": 6051,
+    "sha256": "1f8a4dbf258f31d2aeb0e7919f9f099b637482a84d1f6f7fafd685b5db3c8a62"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-agent-recover.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-agent-synthetic.json",
+    "size": 6051,
+    "sha256": "74b105bf54826b6b8adaa7253178c63ef4b18489a2c218957722ddd5fe928061"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-agent-synthetic.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/final-operator-evidence.tar.xz",
+    "size": 152884,
+    "sha256": "8d14fd5992bb01a0214dbe002ca1e713072c63a185e32b63514ebf6a30b7eb08"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-lock-cleanup/operator-journey.json",
+    "size": 58302,
+    "sha256": "7056755e45e965d334324d480a197d21804f72948b1cdb438f28ae367b1185ba"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/final-operator-evidence.tar.xz",
+    "size": 152752,
+    "sha256": "6158cfda005908ced1e00676d222f6b21effd1f390c33850b2a57d603a0dcdee"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/operator-before-final-locking.tar.xz",
+    "size": 158996,
+    "sha256": "7943249d34a06185a9ed42426c1262245ea10cd37d1298749324549cc212acee"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/operator-create.json",
+    "size": 6051,
+    "sha256": "74b105bf54826b6b8adaa7253178c63ef4b18489a2c218957722ddd5fe928061"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/operator-journey.json",
+    "size": 58302,
+    "sha256": "66df0b73b9bacb5e0c2730179c8fac874c5f3b042535bdb868160972c2d5f8ce"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/operator-journey.py",
+    "size": 2377,
+    "sha256": "49fce863b6099b000979e87265aee146a66ec49732806bb78e5d8c8308ff62f4"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/operator-recover.json",
+    "size": 106,
+    "sha256": "24246e1a7e6ff000264961c1447697d1378defd091ac407ad22b0954653d0462"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/package-evidence.py",
+    "size": 2280,
+    "sha256": "dbcc953ca759cb9bda97327d1525b02ac5e020269eca1a556ad12138ea6f2a51"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/run-tests.py",
+    "size": 1173,
+    "sha256": "2cb618a35a740c0b6d8834b3dd20680d6402fc2622716d323e91a45d694e4c75"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/runner-import-failed-unittest-stacks.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/runner-import-failed-unittest-summary.json",
+    "size": 120,
+    "sha256": "27757f48deb3eeb2f2ee109a069ac299966fa5d1c3c46de4d38eff472dab5f2c"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/runner-import-failed-unittest.log",
+    "size": 26805,
+    "sha256": "576de3353b0f3b75657f7c4bc0e2fe30328c2b4fb90feb4e1022af2e99b3cdf1"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/runner-reporting-error.txt",
+    "size": 585,
+    "sha256": "1b5c86ba53ba1a936dad34db872b97ccd13127ac90899d307d51cd9e65696fb1"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/runtime/focused-after.log",
+    "size": 10481,
+    "sha256": "5a8cd41c020b6e27671c4244e125e57053fceef20dc776e886b9ba40eac4c3ab"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/runtime/regressions-before.log",
+    "size": 11902,
+    "sha256": "f4c5fb94c77e58a7826644b9ca91e28fbfc0c70e295a6b93bffce0c147312471"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/runtime/verification.md",
+    "size": 3052,
+    "sha256": "7bbdf08c6d7f1f9c804f2e4b1957ea73aef4a85d48b03fe8e25f1d47200b955f"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/surfaces/final-tests.log",
+    "size": 5339,
+    "sha256": "f8d61e152a8cd94f858e7abea09a8c58b096a85afa06c7b9061711f4eba9a705"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/surfaces/green.log",
+    "size": 5339,
+    "sha256": "942d6022625f6b4d476728efb000dab085902bd72a8e177954b7a29eb85edeab"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/surfaces/implementation.md",
+    "size": 2352,
+    "sha256": "e9a2338bbbbe8bfac05ea24e0783ab7fef2a93894f5685e9766f3588c95fb173"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/surfaces/independent-review.md",
+    "size": 2222,
+    "sha256": "fe1f41185d8ef49eb4cf31c97eb9e7fbfc5e437cf8dcb41b1d545845a6ee46a8"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/surfaces/independent-tests.log",
+    "size": 5339,
+    "sha256": "513bbc9d7707170ed863f0597316874760b9f7b7e89ef189e86c9aff376fd501"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/surfaces/npm-version.json",
+    "size": 242,
+    "sha256": "2dfd6ba8c3bcd8b3475e1490ebd8975f937ea5ba7ce7dcf72302daad17cd0e31"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/surfaces/red.log",
+    "size": 15441,
+    "sha256": "f20e04dc9ee9cc323ae1678b55fc811ab55c5727b9dcfe41bdb581410b4ef958"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/unittest-stacks.log",
+    "size": 23421,
+    "sha256": "9a54c2a9af499cc014c542852a7741ad0331e12745eea2487438f8f747f338ea"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/unittest-summary.json",
+    "size": 1276,
+    "sha256": "224a6b9e5bae0f51987ba848aa3ef7b47c9f7c02ac3f0650a78f4b06d1dba439"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/unittest.log",
+    "size": 56601,
+    "sha256": "86d2091734c41ecb53a14d6df7b9632a3525079efcb91a0f176f66d0fa0dc4b1"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/verification-summary.json",
+    "size": 87784,
+    "sha256": "09c1eb8507ef86068b3db461bd0085fc0d5282e7dd6609fbdc4261df0762e1bb"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/verification-summary.py",
+    "size": 1993,
+    "sha256": "4676ecbd2e964a114b4f262e88dc857fdea95cfc2b83e87bbc5ab19d4780fa70"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs/verify_checkpoint.py",
+    "size": 1522,
+    "sha256": "2d056c7b4e2efed78297eb14d69101b1ba5a203b5fdba1ea6cc7c31727747c33"
+  },
+  {
+    "path": "process/revision-2026-11-23-review-repairs.md",
+    "size": 7763,
+    "sha256": "f7bce0b9d676cefe0ee2ee6d0d07d1a4c64dfbc13405058a4eea955b76bd1d19"
+  },
+  {
+    "path": "process/SUMMARY.md",
+    "size": 12769,
+    "sha256": "8cd059e13939cc09f2bd8f60a5cbc97d52196f8790d7206bfa0ee26acf91a760"
+  },
+  {
+    "path": "scripts/agent_contract.py",
+    "size": 21755,
+    "sha256": "88afd6bcca40bc377ce55d0eebd8d08a78371591112fb80eecfa3c51abd631da"
+  },
+  {
+    "path": "scripts/agent_supervisor.py",
+    "size": 39433,
+    "sha256": "c18ee799fa05b9cd69974d9e748a0c8f2f7d444d0909c5b48472f7265940b75d"
+  },
+  {
+    "path": "scripts/archive_run.py",
+    "size": 42302,
+    "sha256": "22a022dd38cbfbc650d869c270b7cee5f461d7e3e37c85bc1b88968c515b9e53"
+  },
+  {
+    "path": "scripts/bootstrap_codex.py",
+    "size": 3824,
+    "sha256": "3a78e1e6ebfbf614135000e59c8f737ece3d9093066cc50687e975649e8dab34"
+  },
+  {
+    "path": "scripts/chamber_manual.py",
+    "size": 19087,
+    "sha256": "775cfc74edb7a8c4b65bdf482c9b8ccce3a1cbc5e8f5a4c4e1e979003fbde20d"
+  },
+  {
+    "path": "scripts/chamber_research.py",
+    "size": 25450,
+    "sha256": "4ee46d00da976b9202290df33a0cab5f38ccbe08ecadbf52ce088bc3e4018e27"
+  },
+  {
+    "path": "scripts/chamber_runtime.py",
+    "size": 20169,
+    "sha256": "09569200ba5b7e27e1ac99a236025932c808d31e97b186034f8b060d23819e59"
+  },
+  {
+    "path": "scripts/project_doctor.py",
+    "size": 28443,
+    "sha256": "c44d651243ecb0c3c9c21845f68312fadc8a1c125fa07409308868ced4d61373"
+  },
+  {
+    "path": "scripts/research_methods/README.md",
+    "size": 1226,
+    "sha256": "68b2563a9b1f527753882c6be7dbf7c56534b7b6324968ae2e3aa02c607ac662"
+  },
+  {
+    "path": "scripts/runtime_ownership.py",
+    "size": 1726,
+    "sha256": "f3db41cb70f4e8dd9589f453a0dca162d8e2c67fbcad64638e937268370de8f9"
+  },
+  {
+    "path": "scripts/runtime_retention.py",
+    "size": 14655,
+    "sha256": "bb218593b2aba3f403e84326950576232e59bff408436f6817e02dc139ff2740"
+  },
+  {
+    "path": "scripts/support_agents.py",
+    "size": 23267,
+    "sha256": "0acb0868669c4d42df5b9ca44d2fe8347eeb9ac385a00a4d4ed2f28ea19cb2bf"
+  },
+  {
+    "path": "task-state.md",
+    "size": 1668,
+    "sha256": "6475b1da0465c01507ea1f1afd824931ade975d696fec6deaadbf80eafdfcb5d"
+  },
+  {
+    "path": "tests/test_agent_contract.py",
+    "size": 12915,
+    "sha256": "08a1e671ab7ba2b94f810e14cb4710bfa4eb6cc570842b576e8858221c1cd6a1"
+  },
+  {
+    "path": "tests/test_agent_supervisor.py",
+    "size": 29150,
+    "sha256": "8fc62c295fa09a58d722f77bdace4055d55c2e89a123c9607d7c3a96256034a4"
+  },
+  {
+    "path": "tests/test_archive_run.py",
+    "size": 18011,
+    "sha256": "0d83d1c16c6515c2586f25f382bedf94d1cd87547373d336b6112825cdc6a3f7"
+  },
+  {
+    "path": "tests/test_bootstrap_codex.py",
+    "size": 2804,
+    "sha256": "f01bea7f32662983e89157a2e03877d07916a7972816bff57f58f85bb943e757"
+  },
+  {
+    "path": "tests/test_chamber_manual.py",
+    "size": 17076,
+    "sha256": "7172758ad451684360ac258f286b80e458adb8b96ac3c220adcb6b65a38bae37"
+  },
+  {
+    "path": "tests/test_chamber_research.py",
+    "size": 7386,
+    "sha256": "6b2720ffe5b1afbc55fd4b3a59e93ab4dc29344af8da5fffbbc1e29c638e575e"
+  },
+  {
+    "path": "tests/test_chamber_runtime.py",
+    "size": 10215,
+    "sha256": "fc1ae70a116493c0c2a0f98d1cd18526b34dd30f08e7dda884bf8570db0c7f54"
+  },
+  {
+    "path": "tests/test_project_doctor.py",
+    "size": 18945,
+    "sha256": "b052183e5bc3802e6f9d4cf81beb7f3357c1ce53dbffdb9ac2aa7fbbaa64d741"
+  },
+  {
+    "path": "tests/test_runtime_retention.py",
+    "size": 20961,
+    "sha256": "ec70b03ad6d2ee82645345fc8a3f9ed05ec4b2343d7752edd42df8ab439440ff"
+  },
+  {
+    "path": "tests/test_support_agents.py",
+    "size": 11656,
+    "sha256": "432f7e261afa4574910df9f61d9911aa88c7f7936f60a620088950ec0f1afa93"
+  }
+]

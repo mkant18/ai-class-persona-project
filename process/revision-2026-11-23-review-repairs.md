@@ -2,7 +2,7 @@
 
 Date and timezone: 2026-11-23 America/New_York
 Kind: revision
-Status: implementation batches published; integrated verification in progress; destination receipts tracked separately
+Status: all ten fixes implemented, independently reviewed and published; verification complete; archival filing finishing
 Repository and base commit: mkant18/ai-class-persona-project / f909a7054c62617cce81c99f9a6b8fa2eb5b7beb
 Notion parent: https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48
 
@@ -41,10 +41,12 @@ Published and fetched implementation checkpoints: runtime `5aa87d9`, surfaces `a
 
 Final archive/ownership affected suite: 86 passed, no skips. Independent final subset: eight passed, no skips; no remaining blocking finding within the explicit maintenance contract. A final injected close-error correction ensures external ownership is released even when internal cleanup fails, while retaining the original constructor error. The full suite had already imported the preceding snapshot; the 86-test affected rerun covers the final cleanup change separately.
 
-Final source operator journey passed: fresh nine-agent, 90-stage deterministic CLI creation followed by recovery returned identical results and left every persisted run byte unchanged. Zero provider inference calls. Exact run archive was independently read and every member hash checked. See final-lock-cleanup/operator-journey.json and final-operator-evidence.tar.xz in that directory. The earlier passing operator run is separately retained. Coordinator quick tier-zero preflight passed; its receipt records the then-current committed head and checked working implementation. Full suite remains in progress.
+Final source operator journey passed: fresh nine-agent, 90-stage deterministic CLI creation followed by recovery returned identical results and left every persisted run byte unchanged. Zero provider inference calls. Exact run archive was independently read and every member hash checked. See final-lock-cleanup/operator-journey.json and final-operator-evidence.tar.xz in that directory. The earlier passing operator run is separately retained. Coordinator quick tier-zero preflight passed; its receipt records the then-current committed head and checked working implementation.
+
+Full suite: 379 tests run in 918.203 seconds, 375 passed, four explicit Docker skips, zero test failures/errors. The runner then failed serializing unittest TestCase objects in skip metadata; the retained terminal unittest verdict is authoritative. The wrapper now serializes test IDs; unittest-summary.json records this reporting error and derives counts from the completed log. Final close-error cleanup has its separate 86-test affected rerun plus eight-test independent subset. verification-summary.json records these scopes, final operator hashes and unchanged protected Git blobs for rounds, agents and process/runs. Both committed trees and the working files match the baseline under the repository's declared Git filters.
 
 Notion record: https://app.notion.com/p/422550ccf4a7810b88b6fe7a9309dd0b. Exact-content archive and read-back pending final checks.
 GitBook repository publication: checkpoint receipts follow.
 Live GitBook verification: pending. This task's public process reader check again redirected to inaccessible administration URL; destination-check.json retains the URLs and result.
 
-Next: implement, test and independently review each owned batch; commit/push and verify exact remote blobs at each milestone; complete integrated verification and archival filing.
+Next: publish the integrated evidence archive and verify its Notion download, then record final destination receipts. Live GitBook rendering remains a separate pending destination.

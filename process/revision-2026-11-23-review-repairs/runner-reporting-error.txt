@@ -1,0 +1,7 @@
+The full unittest suite completed before the wrapper failed to serialize skip metadata.
+Retained terminal verdict: Ran 379 tests in 918.203s; OK (skipped=4).
+Failure: TypeError: Object of type DockerIsolationTests is not JSON serializable
+when serializing tuple item 0, list item 0, dict item 'skip_details'.
+The failing line was json.dumps(summary, indent=2) after TextTestRunner.run completed.
+Correction: skip_details=[(test.id(), reason) for test, reason in result.skipped].
+unittest-summary.json was reconstructed from the retained completed verdict and exact skipped-test lines.
