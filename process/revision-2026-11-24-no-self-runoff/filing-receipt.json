@@ -1,7 +1,7 @@
 {
   "record": "process/revision-2026-11-24-no-self-runoff.md",
   "record_sha256": "90703384f135403b3c9f87f503202efebc34e473a51f96fddc3d04ca6fdb8e21",
-  "checked_at_utc": "2026-11-24 16:57:50 UTC",
+  "checked_at_utc": "2026-11-24 16:58:51 UTC",
   "notion": {
     "status": "verified",
     "url": "https://app.notion.com/p/422550ccf4a781758efeca0b80cea168",
@@ -56,15 +56,19 @@
     "reconstruction": "All fetched data strings exactly match locally reconstructed and hash-verified archive"
   },
   "github": {
-    "status": "pending",
+    "status": "published",
     "remote": "https://github.com/mkant18/ai-class-persona-project.git",
     "branch": "main",
-    "base_commit": "a6bc975263bd6238eb4b56fc394cc8124c60b9f1"
+    "base_commit": "a6bc975263bd6238eb4b56fc394cc8124c60b9f1",
+    "publication_commit": "bffc2664ee1a1f37873a777cf4887ebc300ebb26",
+    "remote_head_verified": true,
+    "archive_remote_bytes": "exact match",
+    "working_tree_after_publication": "clean"
   },
   "gitbook_live": {
     "status": "pending",
     "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/revision-2026-11-24-no-self-runoff",
-    "result": "Rendered URL inaccessible; process index redirected to inaccessible authenticated app.gitbook.com. No live sync claim."
+    "result": "Post-publication rendered record URL remains inaccessible through web tool; live synchronization unverified."
   },
   "verification": {
     "first_coordinator_preflight": "fail: 442 tests, one WinError 10053 loopback connection error, four Docker skips; retained coordinator-report.json",
