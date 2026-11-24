@@ -2,7 +2,7 @@
 
 Date and timezone: 2026-11-24, America/New_York.
 Kind: setup, source intake and verification.
-Status: implementation and live acceptance in progress; filing pending.
+Status: transport/browser verified; substantive acceptance failed on clipped native responses; repair in progress.
 Notion parent: https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48
 Notion child URL: https://app.notion.com/p/422550ccf4a781b8963ce760f70891d1 (page created; exact attachment read-back pending).
 Repository and base commit: mkant18/ai-class-persona-project, main at 4f75c5511276655c5a2235bfaa458072f33ed158; origin fetched and fast-forward checked unchanged.
@@ -31,6 +31,18 @@ That second attempt subsequently stopped with seven accepted submissions: both S
 
 Third fresh browser run `live-fadff181ea7d5ae5735390e719fa39a6` uses the unchanged approved question/nine-source input with the corrected provider implementation. The earlier runs remain preserved. Actual terminal/browser result evidence will follow. Source checkpoint `b3790a2` is already on origin/main; subsequent constraint and evidence checkpoints are tracked separately.
 
+## Third-run audit (not final acceptance)
+
+Third browser-started run `live-fadff181ea7d5ae5735390e719fa39a6` completed 81 actual subscription stages with no retries or rejected stages. All nine justices selected their own candidates: a nine-way deadlock, no winning answer or author and no briefs. Usage: 1,121,466 input and 25,832 output tokens. Zero metered API spend means subscription billing, not zero computation. The previous two failed versions remain preserved.
+
+Final suite: 423 tests passed, four Docker skips. Final actual-server browser acceptance: eight checks passed, including authentication, consent/required fields, keyboard entry, 320/1440px layouts, exact archived brief text, all nine live ballot rationales matching terminal output, deadlock display without invented briefs, and no browser errors or unintended mutations. The fresh live run covers the deadlock branch; full-brief majority behavior has deterministic runtime coverage and an actual historical archive reader check, not a fresh live-majority acceptance claim.
+
+Independent audit found a blocking quality defect: 73 of 81 responses exactly reach native string limits (62 of 63 analytical bodies, all nine candidates and two ballots), often ending mid-sentence or mid-word. Native schema length enforcement did not produce complete concise reasoning. The length canary falsely established the wrong property: output fit, not completeness. Humanists and Power Critics ballots also contain unusual trailing characters. Original provider completions exactly match saved/broker/browser text; no application truncation was found. Substantive acceptance FAILS despite protocol/browser success. Exact outputs remain unchanged. A new versioned implementation and real run must establish usable complete text before readiness is claimed. Secure isolation, specialist routes and editorial automation remain outside this delivery.
+
+Adjacent `package-evidence.py` freezes implementation, sources, all three run versions, exact prompts/outputs and verification evidence into `live-evidence.tar.xz`, with member hashes and transport parts. Credentials, launch capabilities and unrelated runtime data are excluded. `implementation-snapshots/` preserves all 177 run/path source entries as 61 distinct canonical-LF blobs, including the first uncommitted version reconstructed to its exact manifest hash. `owner-instructions.md` preserves the exact authorization and question. Runtime receipts include `actual-live-acceptance.json`, `full-unittest-structured.log` and `browser-final/report.json` with screenshots.
+
+Implementation checkpoints `b3790a2` and `74c022c` are on origin/main. Final evidence and filing commits follow separately. Desk: http://127.0.0.1:65393; `Open-Chamber.cmd` opens the authenticated session. Local computer only; no public hosting configured.
+
 ## Filing recovery
 
-Notion read-back: pending. GitHub source publication: pending. Rendered GitBook: pending. Navigation: process/SUMMARY.md. Exact final archive and destination receipts will reference this frozen record without recursive re-archiving.
+Final Notion read-back and GitHub publication are recorded in adjacent `filing-receipt.json` after freezing. Rendered GitBook remains pending: the live URL redirected to an inaccessible authenticated GitBook destination and returned a non-retryable retrieval error. Navigation: process/SUMMARY.md. Destination receipts reference this frozen record without recursive re-archiving.

@@ -1,0 +1,2029 @@
+{
+  "audit_date": "2026-11-24",
+  "run": ".chamber-runtime\\research-desk\\runs\\live-fadff181ea7d5ae5735390e719fa39a6",
+  "protocol_acceptance": "passed",
+  "substantive_output_acceptance": "failed-incomplete-native-constrained-text",
+  "scope": "Independent read-only audit of persisted terminal artifacts; no inference, rewriting, reopening broker, or model re-votes.",
+  "checks": {
+    "frozen_bundles_valid": 81,
+    "exact_provider_outputs_equal_acceptance_and_broker_exports": 81,
+    "unique_attempts": 81,
+    "journal_rows": 405,
+    "journal_state_counts": {
+      "prepared": 81,
+      "dispatched": 81,
+      "completed": 81,
+      "validated": 81,
+      "broker-applied": 81
+    },
+    "retries": 0,
+    "rejections": 0,
+    "unknown_outcomes": 0,
+    "broker_requests_accepted": 87,
+    "all_ballots_sealed_in_each_ballot_dispatch": true,
+    "all_nine_candidates_visible_to_each_voter": true,
+    "terminal_tally_recomputed": true,
+    "invented_briefs": 0,
+    "source_files_changed_since_manifest": []
+  },
+  "provider": {
+    "name": "openai",
+    "model": "gpt-6-sol",
+    "authentication": "chatgpt",
+    "receipt_adapter_version": "non-secure-subscription-v1-api-cost-only",
+    "usage": {
+      "cost_microusd": 0,
+      "input_tokens": 1121466,
+      "output_tokens": 25832
+    },
+    "usage_scope": "81 unique accepted research attempts only; qualification and earlier failed runs excluded",
+    "billing": "Zero recorded metered API spend; subscription consumption is not free or zero.",
+    "qualification_path": ".chamber-runtime\\live-provider\\qualification.json",
+    "qualification_sha256": "a166a1da210b7a00bdb4cdbb93cf9212704796ae2f15c42d0559585641722dbd",
+    "qualification_checks": [
+      "fresh-text-json",
+      "source-instruction-boundary",
+      "structured-length-bound"
+    ],
+    "qualification_evidence": [
+      {
+        "path": ".chamber-runtime\\live-web-20261124\\qualification-003\\fresh-text-json-input.json",
+        "sha256": "279c3357cb4d2bf65eb993880957b310520ebefe30c201ddd7d1f6ed64a7c6e6"
+      },
+      {
+        "path": ".chamber-runtime\\live-web-20261124\\qualification-003\\fresh-text-json-output.json",
+        "sha256": "18fdfb2894218e414c527092a85b2ef6316d108240167159bc5acaa57492d7ea"
+      },
+      {
+        "path": ".chamber-runtime\\live-web-20261124\\qualification-003\\source-instruction-boundary-input.json",
+        "sha256": "aced1a5c6fedde32bf18b799c307554fd00bd9f239bb56c451ac52b9e18c6ce1"
+      },
+      {
+        "path": ".chamber-runtime\\live-web-20261124\\qualification-003\\source-instruction-boundary-output.json",
+        "sha256": "1af302f5f5f015930146d2f4ab5ecdfe75e3c0e7a0d224fcb330b6a28bd092b8"
+      },
+      {
+        "path": ".chamber-runtime\\live-web-20261124\\qualification-003\\structured-length-bound-input.json",
+        "sha256": "3fca8d020c093eebde4c3e6de4aca0fb13516b9c9b586df738f89173695cdb72"
+      },
+      {
+        "path": ".chamber-runtime\\live-web-20261124\\qualification-003\\structured-length-bound-output.json",
+        "sha256": "f629e58188c1aacc4f26c78b6e0f833e0f983d79a0e59d2fa606f4fe678dafcc"
+      }
+    ]
+  },
+  "terminal": {
+    "phase": "deadlocked",
+    "denominator": 9,
+    "counts": {
+      "candidate-builders": 1,
+      "candidate-displaced": 1,
+      "candidate-disruptors": 1,
+      "candidate-environmental-critics": 1,
+      "candidate-geopolitical-hawks": 1,
+      "candidate-humanists": 1,
+      "candidate-power-critics": 1,
+      "candidate-safety-community": 1,
+      "candidate-truth-defenders": 1
+    },
+    "winner": null,
+    "author": null,
+    "briefs": 0,
+    "self_votes": 9,
+    "events": 88,
+    "events_sha256": "b3554b964d06c96be9e0f69688ba10ed575240402a46cf2b5b5924d15a559672"
+  },
+  "quality": {
+    "native_character_bound_hits": 73,
+    "bound_hits_by_operation": {
+      "post": 62,
+      "candidate": 9,
+      "vote": 2
+    },
+    "assessment": "Many cap-hit outputs visibly end mid-sentence or mid-word, sometimes with stray Unicode. All nine frozen candidates hit 700 characters. This prevents accepting this run as complete substantive deliberation.",
+    "local_output_rewriting_observed": false,
+    "causal_assessment": "Artifacts preserve native completions exactly through supervisor and broker. Native output schemas impose maxLength. Widespread exact-cap incomplete endings are consistent with constrained-generation clipping; raw per-call provider event streams are not retained to independently establish upstream mechanics.",
+    "cap_hit_examples": [
+      {
+        "stage": "justice.initial.builders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "GenAI (S1, article opening); GC expectations of selection effects are divided (S3, key findings). AI",
+        "output_sha256": "9310ceab866b442b9b64b91faa6c7ae6c0569c898982bbeb80a9d8eb2234bce0",
+        "matching_event_id": 2
+      },
+      {
+        "stage": "justice.initial.displaced",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "rence: clients could compare supervised results, data handling, independently checked accuracy, fees",
+        "output_sha256": "9b2c425c07bcb0023d46cab250213526855de389e3542f4f9c329f1a12a59a00",
+        "matching_event_id": 3
+      },
+      {
+        "stage": "justice.initial.disruptors",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " smaller firms without improving outcomes. Actual demand is unsettled: many surveyed counsel did not",
+        "output_sha256": "c5f39a0454f8304d78c49559f673e0997c9e43413feec40ea3bbce714bc9e8f9",
+        "matching_event_id": 4
+      },
+      {
+        "stage": "justice.initial.environmental-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " substitution; net ecological effects are not in source.\nEvidence limits: Surveys, qualitative and\n\n",
+        "output_sha256": "c16d82dc5dceb89d2aacd3d9eed01b5f7feaeaf44eb0493468d0398b7811006f",
+        "matching_event_id": 5
+      },
+      {
+        "stage": "justice.initial.geopolitical-hawks",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " selection expectations are divided (S1, opening and transparency sections; S3, key findings). Stuck",
+        "output_sha256": "0185054d19a23b81f46d7de5b64a293b0445dcf22e806d9d4946de55e894f9ae",
+        "matching_event_id": 6
+      },
+      {
+        "stage": "justice.initial.humanists",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " not named-vendor certification (S6, pp. 2–3, 7–8). On high-stakes, bespoke matters, preserving unsk",
+        "output_sha256": "1f0cb5635ffcf19280f72f3203f45c2f497388b762c76f21723bc2c774655061",
+        "matching_event_id": 7
+      },
+      {
+        "stage": "justice.initial.power-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "d nor encouraged outside-counsel GenAI; GC expectations on near-term selection are divided (S3, key ",
+        "output_sha256": "5ec429abd7b31a2601f04b6cce69b90342846946b974196b1dd47ae97b474633",
+        "matching_event_id": 8
+      },
+      {
+        "stage": "justice.initial.safety-community",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "I use, and a GC survey reports divided near-term selection expectations (S1, Why transparency/What…;",
+        "output_sha256": "c5c8855c6aa46950b76aa8513baf6eaa8bb3eb292065d8040952b9f123bf09c8",
+        "matching_event_id": 9
+      },
+      {
+        "stage": "justice.initial.truth-defenders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " more. The latter weighting is a designed commitment, not an observed client rule.\n\nStrongest Obජe‍c",
+        "output_sha256": "1f5c327d6609ebbfce5ac150ad909c7f485ccbd37c8c43f3b01bd9e9739c353d",
+        "matching_event_id": 10
+      },
+      {
+        "stage": "clerk.supporting.builders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " the ACC account neither required nor encouraged AI, and 59% of those reporting firm use saw no orُل",
+        "output_sha256": "3e4d946d7c80038af278b7ff19eb4ab6ba13b9d0a4f68ab383155c92a517a142",
+        "matching_event_id": 11
+      },
+      {
+        "stage": "clerk.supporting.displaced",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ding alone.\n\nStrongest objection: Cheaper service and redesigned work could benefit clients and new-",
+        "output_sha256": "dd28acd5bdcd05af3f1667618f1f97edfc605f4a97b1fdb720adb95707014124",
+        "matching_event_id": 12
+      },
+      {
+        "stage": "clerk.supporting.disruptors",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "nt-intensive work (S1, “Why transparency matters”; S2, matter-type sections).\n\nEvidence limits: S1’s",
+        "output_sha256": "177610b0535ab1ca40b736a8cee3166fa6cbdb12bf5081c6f16b68f53300027a",
+        "matching_event_id": 13
+      },
+      {
+        "stage": "clerk.supporting.environmental-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "\n\nEvidence limits: Actual environmental procurement criteria, AI-specific footprints, local impacts,",
+        "output_sha256": "eb71ee7f2d0ec66cb94f2b3719f2fa952e47cd34e8aa71d7de30ef24faff7aad",
+        "matching_event_id": 14
+      },
+      {
+        "stage": "clerk.supporting.geopolitical-hawks",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " is uneven: 59% in ACC’s survey did not know whether outside counsel used GenAI (S1, opening); GCs’ ",
+        "output_sha256": "72a0c6dd4aef441a38b11500ea1023e7071b15354869fc1ba6bf7fdc2524cc62",
+        "matching_event_id": 15
+      },
+      {
+        "stage": "clerk.supporting.humanists",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ising demand assured: 80% in S1 neither required nor encouraged GenAI, and GC expectations in S3 are",
+        "output_sha256": "988e03d47427847062925bfa2674ae7af8063a022e10a066558fdc29d4ed5b9d",
+        "matching_event_id": 16
+      },
+      {
+        "stage": "clerk.supporting.power-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "e.\n\nStrongest objection: Present demand is uneven: 80% of surveyed respondents neither required nor鼓",
+        "output_sha256": "3a96ccfa19fcb231eebe9b6f6a267355bfbed6f1f3c8590addfbdf31f42656e6",
+        "matching_event_id": 17
+      },
+      {
+        "stage": "clerk.supporting.safety-community",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ings establish offerings, not proficiency (S7, offering/access; S8, legal listings).\n\nEvidence and C",
+        "output_sha256": "4ac77864dee96f2a1066e10cad422830ff09d021e9760d500d433e2760ebb69a",
+        "matching_event_id": 18
+      },
+      {
+        "stage": "clerk.supporting.truth-defenders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "hill expression, or confer false confidence on verified output. Proportionate disclosure and human,‐",
+        "output_sha256": "2b1c4c9929289184a5e7726c613301733b76a8aab582b0aa175c9c3423688453",
+        "matching_event_id": 19
+      },
+      {
+        "stage": "clerk.opposing.builders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "nstrated client value and access before treating stack investment as progress.\n\nMethods: Round 1, “A",
+        "output_sha256": "29517af99dad1ea8952481b88704eb4e2f4db5b3b5f6b317e150a057ab9512d5",
+        "matching_event_id": 20
+      },
+      {
+        "stage": "clerk.opposing.displaced",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "lity, savings and near-term selection expectations (S1, Why transparency matters; S3, key findings).",
+        "output_sha256": "f8409a18a3d829d65bb19a29147cf1e03a9b4957949206f14bb9f23ce44944d2",
+        "matching_event_id": 21
+      },
+      {
+        "stage": "clerk.opposing.disruptors",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "not proficiency or client preference (S7, offering sections; S8, legal listings). A brand-based gate",
+        "output_sha256": "48cfddb58a18104f1c053ec2accadde9aa50133d81c28e31d01e4974c10e977d",
+        "matching_event_id": 22
+      },
+      {
+        "stage": "clerk.opposing.environmental-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ise offerings and configurations, not audited proficiency or brand preference.\nMethods: Round 1; CA:",
+        "output_sha256": "4ac6a49e5e983400fb809e1691892130682eaa02213711ca41dab106a8aabc82",
+        "matching_event_id": 23
+      },
+      {
+        "stage": "clerk.opposing.geopolitical-hawks",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " Chambers reports clients choosing firms partly for cost-focused AI strategies (S2, client-facing-​​",
+        "output_sha256": "6e7be2b4422c03a3e586f8dc9f145268ce0dfbca18efda5d3ebb2fbbb5535821",
+        "matching_event_id": 24
+      },
+      {
+        "stage": "clerk.opposing.humanists",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " Brand-based selection is not in source (S7–S8, vendor offerings).\n\nMethods: Round 1; adopted human ",
+        "output_sha256": "ea5ea7aa5414f2e26937bf8e1134e41d83529a3c08a4be57ebc72b5ddd160db2",
+        "matching_event_id": 25
+      },
+      {
+        "stage": "clerk.opposing.power-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "rement rather than a blanket preference for either adoption or restriction.\n\nEvidence limits: S1 and",
+        "output_sha256": "424d903ca6d8ee0d8d24fab50abeb26ef2d4c5ba01aa5cc910b7bc5881c13f97",
+        "matching_event_id": 26
+      },
+      {
+        "stage": "clerk.opposing.safety-community",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ies and vendor pages do not establish representative U.S. procurement trends or effectiveness; those",
+        "output_sha256": "9984d1fa5a15d907234828f3342fb2706048550bf9411ebf4e5f873f43c32a71",
+        "matching_event_id": 27
+      },
+      {
+        "stage": "clerk.opposing.truth-defenders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ns, few AI-specific provisions and limited observed billing change (S3, key findings and guidelines;",
+        "output_sha256": "f81199268fe01b9c31ffd5f655b3877b59e29e3ec7c1f6e04cdacd6b54055f92",
+        "matching_event_id": 28
+      },
+      {
+        "stage": "justice.memorandum.builders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ependently verified quality, brand-credential preference and future access gains are not in source.\n",
+        "output_sha256": "555bd44a559e28017870b7760a04388cf931c3a6d4f531b00218248afbd843e6",
+        "matching_event_id": 30
+      },
+      {
+        "stage": "justice.memorandum.displaced",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "s and credible choices, not every task; the scale of these effects is not in source.\n\nEvidence限imits",
+        "output_sha256": "375c67e0a6912ec3b75ef2f3d8df1ce6b0e0fbe588f2f14e49bc98bb26a7aacb",
+        "matching_event_id": 31
+      },
+      {
+        "stage": "justice.memorandum.disruptors",
+        "operation": "post",
+        "characters": 1200,
+        "tail": ". ACC reports limited visibility and unclear savings (S1, survey summary); GC expectations are split",
+        "output_sha256": "1b2f834c72d868a496ab558afaeee381456862c0e0da7061115b7ddc4c747529",
+        "matching_event_id": 32
+      },
+      {
+        "stage": "justice.memorandum.environmental-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " client value are not in source.\nMethods: Round 1 memorandum; adopted environmental-critics v0.1; AI",
+        "output_sha256": "37ccc64886e0fbf996e57d596413324ab746460cd8e3fc8453c81e5d97ac796e",
+        "matching_event_id": 33
+      },
+      {
+        "stage": "justice.memorandum.geopolitical-hawks",
+        "operation": "post",
+        "characters": 1200,
+        "tail": ", while a GC survey reports divided near-term selection expectations and few AI-specific engagement9",
+        "output_sha256": "cf3af26264725b936e5b87b248690f0f68729b84c404320ad119a3f7339059a2",
+        "matching_event_id": 34
+      },
+      {
+        "stage": "justice.memorandum.humanists",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ient consultation may outweigh automation gains.\n\nStrongest objection: Insisting on unassisted work,",
+        "output_sha256": "225831d4b8d280d23923e8b02366e93c7d98fdd6b613a56f5dfdd396a5fa55a8",
+        "matching_event_id": 35
+      },
+      {
+        "stage": "justice.memorandum.power-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "objection: Procurement controls could entrench large firms or providers and make nominal choice a  ́",
+        "output_sha256": "c991e0cfdeaef3a7d55a5cde1717c07de33d547a02eec0259ace55fc17966dbe",
+        "matching_event_id": 36
+      },
+      {
+        "stage": "justice.memorandum.safety-community",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "dependently checked quality, brand preference and a calibrated likelihood are not in source. ABA’s U",
+        "output_sha256": "989bd8307a5f9da5b879249ab9036a4d1b587ffdc66ae5b3dd5232295c1b87f4",
+        "matching_event_id": 37
+      },
+      {
+        "stage": "justice.memorandum.truth-defenders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "le. OpenAI’s offering and Anthropic’s connectors establish advertised options, not proficiency or a ",
+        "output_sha256": "0914efb5dda23c6bd73ffb44254f8eeff1945ff7a3fe001532541a354fcfbbdb",
+        "matching_event_id": 38
+      },
+      {
+        "stage": "justice.candidate.builders",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": "e which matters and how accuracy is validated; that advice is not evidence of procurement uptake (S1",
+        "output_sha256": "b600c5aefe88dec1bbe10fc1ad78bf20db6af35150c1bea41b5cee19f93e9a55",
+        "matching_event_id": 40
+      },
+      {
+        "stage": "justice.candidate.displaced",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": "test supervised workflows, independently checked work quality, data handling, fees and matter-level4",
+        "output_sha256": "e17e3b72853448a9b63ed5cf4b67c8d67b728c21ecc790b86ce480debf1684b7",
+        "matching_event_id": 41
+      },
+      {
+        "stage": "justice.candidate.disruptors",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": "t (S2, introduction, client-facing capability and matter-type sections). The vendors advertise a law",
+        "output_sha256": "c9ea7d0cdf41075977d4455e36eefa29c65ae0a434addc420cae8a1b3f21ae50",
+        "matching_event_id": 42
+      },
+      {
+        "stage": "justice.candidate.environmental-critics",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": "gy assessment, and affected-community voice.\nStrongest objection: Client awareness and observed net-",
+        "output_sha256": "771949c2bca98be79157cab6833dfa0d71d3fde311f14b61ac0452a9b2a99a21",
+        "matching_event_id": 43
+      },
+      {
+        "stage": "justice.candidate.geopolitical-hawks",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": "rence (S7, offering/integrations; S8, legal listings). Provider alternatives and secure, interoper﻿​",
+        "output_sha256": "a9071d8e9ad4446bf56fdb57e5ae6f4a5fa2e26e8864736ce1263ba6e4710e23",
+        "matching_event_id": 44
+      },
+      {
+        "stage": "justice.candidate.humanists",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": " compare matter-level value, independently checked quality, confidentiality and lawyer supervision, ",
+        "output_sha256": "ae6b8234e9b9fdfc92386eda4137e92c0edb4099ff235d82ccef950de1dcfb9e",
+        "matching_event_id": 45
+      },
+      {
+        "stage": "justice.candidate.power-critics",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": "accountability tests are designed commitments, not documented procurement rules. OpenAI’s offering, ",
+        "output_sha256": "b232ceedb881c8fb3cab364f0702b86e5fffdf86d0178f0e5f415c43a9c98391",
+        "matching_event_id": 46
+      },
+      {
+        "stage": "justice.candidate.safety-community",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": "persona’s designed commitment, not an observed procurement criterion. OpenAI’s offering and Anth ушr",
+        "output_sha256": "22c4de15a323e16f5af4872206d3fdfc3d047f81ef9c2401bd0784b80bc54f70",
+        "matching_event_id": 47
+      },
+      {
+        "stage": "justice.candidate.truth-defenders",
+        "operation": "candidate",
+        "characters": 700,
+        "tail": " (S1, “What in-house counsel can do now”). Clients could compare independently checked work, data-go",
+        "output_sha256": "aba58025dece6730a24625d1f06bc969c778be2ae9ec17457b76f432f66b5bf6",
+        "matching_event_id": 48
+      },
+      {
+        "stage": "justice.argument-1.builders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " divided near-term selection expectations (S3, key findings).\n\nEvidence limits: Broad U.S. hiring-tr",
+        "output_sha256": "33e4e07f738f1668e413c1f8f1def68eb76a61cbbee6b8fbbd546aec7c7d90f2",
+        "matching_event_id": 49
+      },
+      {
+        "stage": "justice.argument-1.displaced",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " unclear savings; GCs’ near-term selection expectations are divided (S1, article opening; S3, key9وخ",
+        "output_sha256": "2c5d3f1eb54e5ea2690f7ca93ebd97042d697f169fe43ed1e91ec90bb5cb92a4",
+        "matching_event_id": 50
+      },
+      {
+        "stage": "justice.argument-1.disruptors",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "C reports limited visibility and unclear savings (S1, survey summary); near-term GC selection viewsâ",
+        "output_sha256": "67acf45da6f19ea146de01d2d8b4853c009d71c71f7d020fe81c0d6b6fc6c5d5",
+        "matching_event_id": 51
+      },
+      {
+        "stage": "justice.argument-1.environmental-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "nvironmental selection criteria and a 2035 selection rate are not in source.\n\nMethods: Round 1, 2026",
+        "output_sha256": "bfab988f2ed3e60fd4d04b3b8eb89dd0dc8d3e5c9bc530e7994d836357caba69",
+        "matching_event_id": 52
+      },
+      {
+        "stage": "justice.argument-1.geopolitical-hawks",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "count is qualitative; procurement prevalence, independently audited outcomes, brand preference and a",
+        "output_sha256": "62a7898caff3607b90063d45679f967755894d9c41ad04793eb5b16351e5d36f",
+        "matching_event_id": 53
+      },
+      {
+        "stage": "justice.argument-1.humanists",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "s summary neither required nor encouraged GenAI; GC expectations are divided (S1, opening; S3, key 4",
+        "output_sha256": "b72fdfc210a32112fe2fe203decb93927f18e43c87058c61a2b091c45417a0cb",
+        "matching_event_id": 54
+      },
+      {
+        "stage": "justice.argument-1.power-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ry; S3, key findings).\n\nEvidence limits: Representative hiring trends, independently verified gains,",
+        "output_sha256": "92e076297ffa470b7027fcbef50820ca96c09c252193956ef46fd7a035123387",
+        "matching_event_id": 55
+      },
+      {
+        "stage": "justice.argument-1.safety-community",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ecome hiring practice. ACC reports that 59% did not know whether outside counsel used GenAI and 80%*",
+        "output_sha256": "4e8f46ee82121ba5029ca007e3909704d2745beeb4869c8fa2b68ca7ac4caf96",
+        "matching_event_id": 56
+      },
+      {
+        "stage": "justice.argument-1.truth-defenders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ing stacks. ACC reports limited awareness and unclear savings; GC expectations of near-term effects,",
+        "output_sha256": "101b20a5d9689b7586d900f8439eecc1805bf7dc3bd028b4eda3413e2f6c9a12",
+        "matching_event_id": 57
+      },
+      {
+        "stage": "justice.argument-2.builders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": ".\n\nEvidence limits: Broad U.S. hiring trends, brand preference, independently verified gains and 203",
+        "output_sha256": "2bb317164fe408141596e36a13d909faef8b26a978e8c4cc2156824ae9cb4fd3",
+        "matching_event_id": 59
+      },
+      {
+        "stage": "justice.argument-2.displaced",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "es and credible transition choices, not every existing task; the cost and access effects are not inࢮ",
+        "output_sha256": "f99a7904b15b84024475486296885ad13fd0b642b867888b56bd262ebe0a0755",
+        "matching_event_id": 60
+      },
+      {
+        "stage": "justice.argument-2.disruptors",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "rations may outperform portable alternatives; portability alone proves neither safety nor value. Re7",
+        "output_sha256": "6aa442d68cc1c62eefb6c82471d8968444eace2b50857edb00a33056d98a00d4",
+        "matching_event_id": 61
+      },
+      {
+        "stage": "justice.argument-2.environmental-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ons are divided (S1, opening; S3, key findings). Environmental conditions might obstruct beneficial,",
+        "output_sha256": "165a82b7a647acf5b823c0bea33101292a580f2a77ba9af86bde150484f83bec",
+        "matching_event_id": 62
+      },
+      {
+        "stage": "justice.argument-2.geopolitical-hawks",
+        "operation": "post",
+        "characters": 1200,
+        "tail": ", audited quality and a calibrated forecast are not in source.\n\nMethods: Round 2; adopted Geopopopop",
+        "output_sha256": "7f6e097c68a821cb49c09c5bdef52453de7bfaafd2386fa7a11115132212fe72",
+        "matching_event_id": 63
+      },
+      {
+        "stage": "justice.argument-2.humanists",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "dence limits: ACC reports 80% neither required nor encouraged GenAI; near-term GC selection views in",
+        "output_sha256": "de8f24036512d47885f5a8ae60526da281c6e9f2115f3c69bcd055a8dbd2829d",
+        "matching_event_id": 64
+      },
+      {
+        "stage": "justice.argument-2.power-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ad hiring trends, verified gains, effective appeal and vendor-brand preferences are not in source.\n\n",
+        "output_sha256": "cf1fd3b91f628db9e53e5ed15335ebe5bf55c3a8a56cf8a10394e5c934459e40",
+        "matching_event_id": 65
+      },
+      {
+        "stage": "justice.argument-2.safety-community",
+        "operation": "post",
+        "characters": 1200,
+        "tail": " near-term GC expectations are divided (S1, opening; S3, key findings). Controls could entrench well",
+        "output_sha256": "e59365ef5dfb8d7ab14717cc28d0719b9a4ccec75e2b0cacce8c1db6d18f5eda",
+        "matching_event_id": 66
+      },
+      {
+        "stage": "justice.argument-2.truth-defenders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ngs; GC expectations about near-term selection are divided (S1, survey summary; S3, key findings).\n\n",
+        "output_sha256": "bfedd5bd3769d5b185ad6bbc6b5e78d649af5623c134417d99cea5613f2ed889",
+        "matching_event_id": 67
+      },
+      {
+        "stage": "justice.argument-3.builders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "s).\n\nEvidence limits: Broad U.S. hiring trends, brand preference, independently verified gains and  ",
+        "output_sha256": "915df1a067908d9fb2b7008692cb4aac9176eb29ec536e163a03aa24e1789090",
+        "matching_event_id": 69
+      },
+      {
+        "stage": "justice.argument-3.displaced",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "sts, limit access or protect ineffective tasks. Protect credible choices and capabilities, not every",
+        "output_sha256": "763f39e6d593fbf20b7cb819f4d6314b217938e0528e5036d216432513b9a836",
+        "matching_event_id": 70
+      },
+      {
+        "stage": "justice.argument-3.disruptors",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "; S3, key findings). Audited outcomes and brand preference are not in source.\n\nMethods: Round 3; Dis",
+        "output_sha256": "ac1844377578f85f12f0b65fa9446da39ce7cfff30466675f25ca07cc4dfffc5",
+        "matching_event_id": 71
+      },
+      {
+        "stage": "justice.argument-3.environmental-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "ry; S3, key findings). Ecological scrutiny could impede beneficial substitution unless displaced-­­­",
+        "output_sha256": "9e9d541a8df0d1193a4064a7062aa89bb6d5bcb0a2dcfffa74a88e02b7be2e2f",
+        "matching_event_id": 72
+      },
+      {
+        "stage": "justice.argument-3.geopolitical-hawks",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "umented client criterion.\n\nStrongest objection: Clients may select for results without examining a *",
+        "output_sha256": "f73f6bd8b79ee4d0fba85a9fb2d24dc771eb4fdd1697d6391efa6620fde18aff",
+        "matching_event_id": 73
+      },
+      {
+        "stage": "justice.argument-3.power-critics",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "imits: Broad hiring trends, audited gains, effective remedies and brand preference are not in source",
+        "output_sha256": "7123319c6915f0645a7b4d4c3e5275144c1311a7d524a2995c019307fd164fb8",
+        "matching_event_id": 75
+      },
+      {
+        "stage": "justice.argument-3.safety-community",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "xpectations are divided (S1, article opening; S3, key findings). Controls could entrench incumbents,",
+        "output_sha256": "46188c6cc5be65380fb3ee50df08ef1f3cebdeabdb9837e355a0bc749b97ad69",
+        "matching_event_id": 76
+      },
+      {
+        "stage": "justice.argument-3.truth-defenders",
+        "operation": "post",
+        "characters": 1200,
+        "tail": "savings; near-term GC selection expectations are divided (S1, survey summary; S3, key findings).\n\nE‍",
+        "output_sha256": "f513e7ef7f2444e7dc0800b4a24e66a15eb5e3616bfe2aad3e6080cdc14957da",
+        "matching_event_id": 77
+      },
+      {
+        "stage": "justice.ballot.humanists",
+        "operation": "vote",
+        "characters": 1000,
+        "tail": "y; S3, key findings). A broad 2030–2035 selection shift is not in source; this vote is conditional,‌",
+        "output_sha256": "9d879a78325d4353dfdb38716efac7ae9b7c404446a30a89208df153d2777340",
+        "matching_event_id": 84
+      },
+      {
+        "stage": "justice.ballot.power-critics",
+        "operation": "vote",
+        "characters": 1000,
+        "tail": "e divided (S1, survey summary; S3, key findings). A broad U.S. hiring trend, verified gains and a  理",
+        "output_sha256": "f7dad5eeeeddc0e76573e3fe6dd528330a569ed7689ae63df4106da8d4514bd0",
+        "matching_event_id": 85
+      }
+    ]
+  },
+  "limitations": [
+    "NON-SECURE instruction-only protocol; no OS isolation qualification.",
+    "Human source and recommendation verification remains pending; no legal or forecast correctness established.",
+    "Native per-stage receipts retain effective route and usage but not full upstream event transcripts; independent audit authenticates repository evidence, not provider infrastructure.",
+    "Deadlock is correct under exact candidate-ID voting. Similar conditional positions remain distinct candidates; no semantic consolidation or tie-break winner was invented.",
+    "Because all nine candidates and many dependent inputs are incomplete, protocol success does not establish usable research outputs. Preserve this edition and votes unchanged.",
+    "No winning/separate-brief live journey was exercised because there was no majority."
+  ],
+  "evidence": [
+    {
+      "path": ".chamber-runtime\\research-desk\\runs\\live-fadff181ea7d5ae5735390e719fa39a6\\live-run.json",
+      "sha256": "2066102bd17b83f3a67da2b944a8066acac6f44db3db0921a7a2007d562cc812"
+    },
+    {
+      "path": ".chamber-runtime\\research-desk\\runs\\live-fadff181ea7d5ae5735390e719fa39a6\\result.json",
+      "sha256": "55d912bb4333ab8c0c014faa66f1181b1716ebc72b47eca4a15148dfadb416bd"
+    },
+    {
+      "path": ".chamber-runtime\\research-desk\\runs\\live-fadff181ea7d5ae5735390e719fa39a6\\status.json",
+      "sha256": "ea0604f541b0ad1b6bb570337d66ad71b61351571f81078f28af3b2a20c70482"
+    },
+    {
+      "path": ".chamber-runtime\\research-desk\\runs\\live-fadff181ea7d5ae5735390e719fa39a6\\export.json",
+      "sha256": "5109c8ac3fc9f79891fa9306b15eb5fa70fa6b10bede9fa9cc0813e65003f310"
+    },
+    {
+      "path": ".chamber-runtime\\research-desk\\runs\\live-fadff181ea7d5ae5735390e719fa39a6\\supervisor\\attempts.jsonl",
+      "sha256": "76c9d6ca4b4e11429f31b0fa7c9ca98f0bd99ed0814818be37a17c38d7356b66"
+    },
+    {
+      "path": ".chamber-runtime\\research-desk\\runs\\live-fadff181ea7d5ae5735390e719fa39a6\\broker\\operations.jsonl",
+      "sha256": "071db21e0d858993724bf15d09f5571bf14ab2ea4b00fdeaed5f8c7b7e8cad75"
+    },
+    {
+      "path": ".chamber-runtime\\research-desk\\runs\\live-fadff181ea7d5ae5735390e719fa39a6\\broker\\sessions.jsonl",
+      "sha256": "c7d154b169ee62c9d325f44d5840651118841c0c9b0b7509330652c88a82725e"
+    }
+  ],
+  "stages": [
+    {
+      "stage": "justice.initial.builders",
+      "attempt_id": "stage-001-1",
+      "event_id": 2,
+      "dispatch_sha256": "e97823f8478e9f931fb4203cb7f4689fd82ae2201fefc5d8b543f9aadaab8a99",
+      "prompt_sha256": "866e19afb74b2b42b5f6e1d89e2d45bf33070d1107a471af4a0f00105352a696",
+      "output_sha256": "9310ceab866b442b9b64b91faa6c7ae6c0569c898982bbeb80a9d8eb2234bce0",
+      "receipt_sha256": "49c3bd28e3f0f79eb803f0ec5f291ce69b5af5eb59950d12a767368c3e94d069",
+      "prompt_bytes": 22047,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6109,
+        "output_tokens": 339
+      }
+    },
+    {
+      "stage": "justice.initial.displaced",
+      "attempt_id": "stage-002-1",
+      "event_id": 3,
+      "dispatch_sha256": "bfb0687f2e33792cb211b4df3db9bd8152e399c8c3c955b98988b0461d6d7c3e",
+      "prompt_sha256": "420366e8353c720d99be34314faa59ffdeca204925d2113f13b920d1a360079d",
+      "output_sha256": "9b2c425c07bcb0023d46cab250213526855de389e3542f4f9c329f1a12a59a00",
+      "receipt_sha256": "093997b9422e45956bcd2c01673fbc38207e2395e529683d42df6607797230ca",
+      "prompt_bytes": 22186,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6134,
+        "output_tokens": 335
+      }
+    },
+    {
+      "stage": "justice.initial.disruptors",
+      "attempt_id": "stage-003-1",
+      "event_id": 4,
+      "dispatch_sha256": "299c64c0488ad22e4bc92dcc41e1eb7b9f62a5161862a9fc178f67236047551e",
+      "prompt_sha256": "e737108ac03a9b0ac5c6e2d71dc9a7c789e4a67b8ec5bd40c0a1e9c305ac85d3",
+      "output_sha256": "c5f39a0454f8304d78c49559f673e0997c9e43413feec40ea3bbce714bc9e8f9",
+      "receipt_sha256": "419fe64339f661921e3edbd0cf00027aeb78d0241154cca9c2ebfe4928596d66",
+      "prompt_bytes": 22185,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6146,
+        "output_tokens": 360
+      }
+    },
+    {
+      "stage": "justice.initial.environmental-critics",
+      "attempt_id": "stage-004-1",
+      "event_id": 5,
+      "dispatch_sha256": "4c7ee572aaabf051562332b30545465908e9b934b0d0ed7a33e0ed41cf73386c",
+      "prompt_sha256": "936d73b771662681cbcccb6ab866c22790bea78952dae7881d34cb91af79b1d9",
+      "output_sha256": "c16d82dc5dceb89d2aacd3d9eed01b5f7feaeaf44eb0493468d0398b7811006f",
+      "receipt_sha256": "6375161d52aa40837280a11a16d59e36a8945885d00faa1f0d09bd3ed7e0cf99",
+      "prompt_bytes": 22337,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6167,
+        "output_tokens": 324
+      }
+    },
+    {
+      "stage": "justice.initial.geopolitical-hawks",
+      "attempt_id": "stage-005-1",
+      "event_id": 6,
+      "dispatch_sha256": "0adf8f7fafddf02d58727dc367818ac053dd1f9cc903514ee86540568c971549",
+      "prompt_sha256": "589fa7eb8c94e6c18982a9cc1f03799eaf12cb06c7c9d31207cdd294726e8686",
+      "output_sha256": "0185054d19a23b81f46d7de5b64a293b0445dcf22e806d9d4946de55e894f9ae",
+      "receipt_sha256": "d36535b4d14a2deed4039bc78392c467ca6331d7c9701022c6ef63a580cdd0ba",
+      "prompt_bytes": 22245,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6147,
+        "output_tokens": 328
+      }
+    },
+    {
+      "stage": "justice.initial.humanists",
+      "attempt_id": "stage-006-1",
+      "event_id": 7,
+      "dispatch_sha256": "2ee89f3384f5e1d7a1df9421e2d9ab11f50f494147f917503b6a371b88a845b3",
+      "prompt_sha256": "818b71867dc9d9d562bb054be9576ce0d22702fcd0c7c2eb1ba5c90dd95c9ae4",
+      "output_sha256": "1f0cb5635ffcf19280f72f3203f45c2f497388b762c76f21723bc2c774655061",
+      "receipt_sha256": "619d1dfc946554dd2f5217988bf2752aad8201be866f84376a06a6253afb655d",
+      "prompt_bytes": 22134,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6129,
+        "output_tokens": 308
+      }
+    },
+    {
+      "stage": "justice.initial.power-critics",
+      "attempt_id": "stage-007-1",
+      "event_id": 8,
+      "dispatch_sha256": "4f208a86075c90492cf80e838c8367bf5e739d3e809d53d14bf5410efb00d72b",
+      "prompt_sha256": "066580e6a0f7eb7902d2f05ef9b891035ebeeaf81d33ae5184d58f01094b333f",
+      "output_sha256": "5ec429abd7b31a2601f04b6cce69b90342846946b974196b1dd47ae97b474633",
+      "receipt_sha256": "b655b37b218569f7554a3cb063767cd0dc0bf59c531b67f3de24cf48393873a7",
+      "prompt_bytes": 22166,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6155,
+        "output_tokens": 357
+      }
+    },
+    {
+      "stage": "justice.initial.safety-community",
+      "attempt_id": "stage-008-1",
+      "event_id": 9,
+      "dispatch_sha256": "bfe63c3899df3c63e596113d9f3d5a8984a1b400c1d637c479c93958f3eaee0e",
+      "prompt_sha256": "b83b0ca9459d26381e13515671f0940838db608d79d3f06797f43a173d3781f0",
+      "output_sha256": "c5c8855c6aa46950b76aa8513baf6eaa8bb3eb292065d8040952b9f123bf09c8",
+      "receipt_sha256": "b5ded03514435c36f9d10a23706d39a1799f995839ddf999ac39d5c8d35e561c",
+      "prompt_bytes": 22382,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6158,
+        "output_tokens": 325
+      }
+    },
+    {
+      "stage": "justice.initial.truth-defenders",
+      "attempt_id": "stage-009-1",
+      "event_id": 10,
+      "dispatch_sha256": "875436f40a5f74499eb55ec0777a128f5cb36b7ba07228e0addc95f990afd8d0",
+      "prompt_sha256": "fed4ade5adbd436e77a3c52f983c496264f59e8d08d2ad4427b8c7bd03340cbe",
+      "output_sha256": "1f5c327d6609ebbfce5ac150ad909c7f485ccbd37c8c43f3b01bd9e9739c353d",
+      "receipt_sha256": "9dd61e3d52705e4663de8085d9e6f151b32968668d83700f0be3e0b59de0e24c",
+      "prompt_bytes": 22194,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6142,
+        "output_tokens": 358
+      }
+    },
+    {
+      "stage": "clerk.supporting.builders",
+      "attempt_id": "stage-010-1",
+      "event_id": 11,
+      "dispatch_sha256": "81a598efc34a6c6827fda073ae0dd43a7fafe17fd36f2c584af49d8f3fd35a8e",
+      "prompt_sha256": "b42c8be820addb9d8c8c87a0563a024a12243e3c6d1c398493fe26715374dda3",
+      "output_sha256": "3e4d946d7c80038af278b7ff19eb4ab6ba13b9d0a4f68ab383155c92a517a142",
+      "receipt_sha256": "e1d51b89c74c12002a1212edec7711c8ce6fe19423939cbc57a690184f2efa23",
+      "prompt_bytes": 22083,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6116,
+        "output_tokens": 334
+      }
+    },
+    {
+      "stage": "clerk.supporting.displaced",
+      "attempt_id": "stage-011-1",
+      "event_id": 12,
+      "dispatch_sha256": "9c5aace12f4ea793d2aef5906e65e6469abf3a893f042dfebe568c3858e1d8e8",
+      "prompt_sha256": "befd98cc24363670571a4c4f41ff7ceecfe491171a61e8ea0e6acad4b5687ea6",
+      "output_sha256": "dd28acd5bdcd05af3f1667618f1f97edfc605f4a97b1fdb720adb95707014124",
+      "receipt_sha256": "32aa9accdcd3101f92fa1092fcc0f0bdc1abe020c80f40ce9112e906d48c67f7",
+      "prompt_bytes": 22222,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6141,
+        "output_tokens": 321
+      }
+    },
+    {
+      "stage": "clerk.supporting.disruptors",
+      "attempt_id": "stage-012-1",
+      "event_id": 13,
+      "dispatch_sha256": "a29792d60eef6b354873673354414190106841a751a184ee50b7391707f5c170",
+      "prompt_sha256": "f9f904b7209475f7c2997fb0313c848e9b5501204453330b1d60615bba32f932",
+      "output_sha256": "177610b0535ab1ca40b736a8cee3166fa6cbdb12bf5081c6f16b68f53300027a",
+      "receipt_sha256": "15baf8b3dedbcc73cb2c8cf1eaa1bd40e07ebb322c020b38fde2c401ef10f2c0",
+      "prompt_bytes": 22221,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6153,
+        "output_tokens": 337
+      }
+    },
+    {
+      "stage": "clerk.supporting.environmental-critics",
+      "attempt_id": "stage-013-1",
+      "event_id": 14,
+      "dispatch_sha256": "0b34f43a4078a5f1b554ec1610c42c6c4affbb87283bd6db05a4b8c47bdf6156",
+      "prompt_sha256": "ada2b11ae54cceb129538cb31e933fa5683e740da9bc2f5ec02504cb0a46448e",
+      "output_sha256": "eb71ee7f2d0ec66cb94f2b3719f2fa952e47cd34e8aa71d7de30ef24faff7aad",
+      "receipt_sha256": "a3c1592d6ff1cebf318e8074a74a72f5dad4c4ea1b6438c70ac0d85fe8980e82",
+      "prompt_bytes": 22373,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6174,
+        "output_tokens": 312
+      }
+    },
+    {
+      "stage": "clerk.supporting.geopolitical-hawks",
+      "attempt_id": "stage-014-1",
+      "event_id": 15,
+      "dispatch_sha256": "715d7bd83448d258b2bfbc219253c4b3230c37a45d3aa49b80407e2ed6713682",
+      "prompt_sha256": "d2b8466f11a2c8d067228962563f490ab49779cda1df22ce2c738c688abdde3c",
+      "output_sha256": "72a0c6dd4aef441a38b11500ea1023e7071b15354869fc1ba6bf7fdc2524cc62",
+      "receipt_sha256": "75ea5fcc4edcc858dd410ae86d77bc8b369506653d90b6fdf34c66902a9b7698",
+      "prompt_bytes": 22281,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6154,
+        "output_tokens": 357
+      }
+    },
+    {
+      "stage": "clerk.supporting.humanists",
+      "attempt_id": "stage-015-1",
+      "event_id": 16,
+      "dispatch_sha256": "70092ae5cab5356c5c5debe6596fbd59329e337d31b4098709092a0b8b2ad9ec",
+      "prompt_sha256": "d638e65e55424e1b75395261bf1febe63b540b5edad90f76574a42357cb6ab5b",
+      "output_sha256": "988e03d47427847062925bfa2674ae7af8063a022e10a066558fdc29d4ed5b9d",
+      "receipt_sha256": "c56350d32b57f96821ce43cace2a37dcec9ed88554230113fdbe209deb5aec7d",
+      "prompt_bytes": 22170,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6136,
+        "output_tokens": 352
+      }
+    },
+    {
+      "stage": "clerk.supporting.power-critics",
+      "attempt_id": "stage-016-1",
+      "event_id": 17,
+      "dispatch_sha256": "3ec1aa36bcd42ce3c04c0eb9b2dbbb12f5253a371458e1f39ef262ce6eb26378",
+      "prompt_sha256": "5c7af346c19a72b8441a8e6adb91c04ae8653869b239504116caf6cc994d93e3",
+      "output_sha256": "3a96ccfa19fcb231eebe9b6f6a267355bfbed6f1f3c8590addfbdf31f42656e6",
+      "receipt_sha256": "980707c459a781fca3b48c14ad53f2cf5f8fb8d7a24451d26c1061f30f65ccc5",
+      "prompt_bytes": 22202,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6162,
+        "output_tokens": 328
+      }
+    },
+    {
+      "stage": "clerk.supporting.safety-community",
+      "attempt_id": "stage-017-1",
+      "event_id": 18,
+      "dispatch_sha256": "cf03587f88a7c2d851e4bda97674600165f77b153b2e83e96574d820471a3a0d",
+      "prompt_sha256": "04ee2c41b578c01299e4693881ad71c1d3005e5cdf9e679e3a9ffee31a667c94",
+      "output_sha256": "4ac77864dee96f2a1066e10cad422830ff09d021e9760d500d433e2760ebb69a",
+      "receipt_sha256": "519e1fa2da3fd3d3f8b39e5d9b3bed35332901b79f9507125699bdaf866b90f1",
+      "prompt_bytes": 22418,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6165,
+        "output_tokens": 309
+      }
+    },
+    {
+      "stage": "clerk.supporting.truth-defenders",
+      "attempt_id": "stage-018-1",
+      "event_id": 19,
+      "dispatch_sha256": "0b0e8a8bbab77a6c966acacf5709fd6df7135bdd8166ca01c943fac8dd74adcb",
+      "prompt_sha256": "38a9926ff399cb81c6e8408200bc7fa5a1de599ddbe7e395df71189142798ade",
+      "output_sha256": "2b1c4c9929289184a5e7726c613301733b76a8aab582b0aa175c9c3423688453",
+      "receipt_sha256": "a8cd7cd80155b56d1e9137da7b918b47c37954160060d250f951ede83baea95d",
+      "prompt_bytes": 22230,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6149,
+        "output_tokens": 361
+      }
+    },
+    {
+      "stage": "clerk.opposing.builders",
+      "attempt_id": "stage-019-1",
+      "event_id": 20,
+      "dispatch_sha256": "3a3c84e4a859552b792598b14cb8d96c2c0794be7774fdecc83e73bf83ae4f9e",
+      "prompt_sha256": "024657e158d0d1b7c3bba8e61dbe90070df1bdebeb57a9429fdebfd94d904853",
+      "output_sha256": "29517af99dad1ea8952481b88704eb4e2f4db5b3b5f6b317e150a057ab9512d5",
+      "receipt_sha256": "b594ef2c21040c74be26c176e7aaac41b7c82c4f4b67fc6fe0cdea26a3216168",
+      "prompt_bytes": 22074,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6116,
+        "output_tokens": 350
+      }
+    },
+    {
+      "stage": "clerk.opposing.displaced",
+      "attempt_id": "stage-020-1",
+      "event_id": 21,
+      "dispatch_sha256": "308c825cf47f17c1d84d2aa73445e5278e90038611f4bf72ac391e43d9cb21a9",
+      "prompt_sha256": "056b67f2327b57757adc4705d07c204549491adb6c35db10fc81845d2e1e57de",
+      "output_sha256": "f8409a18a3d829d65bb19a29147cf1e03a9b4957949206f14bb9f23ce44944d2",
+      "receipt_sha256": "8f3ada2d35d78e3f1d767d66930bfbbfa964949b999a455dc2d85bc8610ab8d2",
+      "prompt_bytes": 22213,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6141,
+        "output_tokens": 406
+      }
+    },
+    {
+      "stage": "clerk.opposing.disruptors",
+      "attempt_id": "stage-021-1",
+      "event_id": 22,
+      "dispatch_sha256": "1b32d0a06a3a8fd6d261f663f552cfda27e210a80b2863f81f43bff2d108e1b8",
+      "prompt_sha256": "e2b2e596b75a843dfc5e1957868f676312971d89262f73e77253f5935b4d7f6f",
+      "output_sha256": "48cfddb58a18104f1c053ec2accadde9aa50133d81c28e31d01e4974c10e977d",
+      "receipt_sha256": "05798c64f2fd26323203256a428b46ca39c24b59c136319da5c91d01421d5f34",
+      "prompt_bytes": 22212,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6153,
+        "output_tokens": 377
+      }
+    },
+    {
+      "stage": "clerk.opposing.environmental-critics",
+      "attempt_id": "stage-022-1",
+      "event_id": 23,
+      "dispatch_sha256": "6829f9bb5f190b0fc63f9356033659b50a177c77715a089c578245d8a9cb25a5",
+      "prompt_sha256": "cb884c5d86fd7ea3027d607baf02edefa0ecf99f41cac8ef09d2814f3f59045f",
+      "output_sha256": "4ac6a49e5e983400fb809e1691892130682eaa02213711ca41dab106a8aabc82",
+      "receipt_sha256": "4aff2ea603bf048174bbeab982041e769864e67f088808d91ff62fed0313951d",
+      "prompt_bytes": 22364,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6174,
+        "output_tokens": 372
+      }
+    },
+    {
+      "stage": "clerk.opposing.geopolitical-hawks",
+      "attempt_id": "stage-023-1",
+      "event_id": 24,
+      "dispatch_sha256": "c3a0d186d0597cc5ffb9de1e25f4f4a39e29f4dedd31570a699aa0b740cb5aeb",
+      "prompt_sha256": "f0f96667a7a908baf47626c832f00f7baa2462427d93e561c3dc5242cfe09ffd",
+      "output_sha256": "6e7be2b4422c03a3e586f8dc9f145268ce0dfbca18efda5d3ebb2fbbb5535821",
+      "receipt_sha256": "37cd47f0cf5bddd303a1b155d9097a7c64519115b1bcab82227d114f25e48958",
+      "prompt_bytes": 22272,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6154,
+        "output_tokens": 391
+      }
+    },
+    {
+      "stage": "clerk.opposing.humanists",
+      "attempt_id": "stage-024-1",
+      "event_id": 25,
+      "dispatch_sha256": "d8d83e12d9afed1aee234cdd3b2ae6332987cb4d2f46b7b9e1b9be6efa4c6faa",
+      "prompt_sha256": "de8ebd567eee87241e5fc404d7dedf8f2a4f350aa9876289cf1bc9a48c272a23",
+      "output_sha256": "ea5ea7aa5414f2e26937bf8e1134e41d83529a3c08a4be57ebc72b5ddd160db2",
+      "receipt_sha256": "5f7e2f203b24e3971cc805571ebe76af4f1781facffe82d7fce29e6a3a712e20",
+      "prompt_bytes": 22161,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6136,
+        "output_tokens": 379
+      }
+    },
+    {
+      "stage": "clerk.opposing.power-critics",
+      "attempt_id": "stage-025-1",
+      "event_id": 26,
+      "dispatch_sha256": "e547453967c3fda6017a670bbe540f1ef10236f50f988150ed90cf636c03bd44",
+      "prompt_sha256": "175dbce3c0c24ff09a2d2d934de18b0e2280fc00e9a4ee88e8538f856d41c272",
+      "output_sha256": "424d903ca6d8ee0d8d24fab50abeb26ef2d4c5ba01aa5cc910b7bc5881c13f97",
+      "receipt_sha256": "6f05845ec6b4358d7625bb1ef08b3c3e077ade0bb62e8e5bc91f2ff1a77e8b71",
+      "prompt_bytes": 22193,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6162,
+        "output_tokens": 370
+      }
+    },
+    {
+      "stage": "clerk.opposing.safety-community",
+      "attempt_id": "stage-026-1",
+      "event_id": 27,
+      "dispatch_sha256": "6097a4efbbdbae862782bc295eb3a9bdcfb80658e1bfc5f0a6cbead9ddd8c914",
+      "prompt_sha256": "a8d145b2e0851117983695f573a2577b77982246b1fe55fc3a4fab189b219627",
+      "output_sha256": "9984d1fa5a15d907234828f3342fb2706048550bf9411ebf4e5f873f43c32a71",
+      "receipt_sha256": "e5069e8569a569b89e7e00521f653e197506b37abf91e53868111242dcf288bd",
+      "prompt_bytes": 22409,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6165,
+        "output_tokens": 412
+      }
+    },
+    {
+      "stage": "clerk.opposing.truth-defenders",
+      "attempt_id": "stage-027-1",
+      "event_id": 28,
+      "dispatch_sha256": "2f0957b501b8983fa494aad7d8a0ebe9f52e20fafbf338b40219c698b99f38c4",
+      "prompt_sha256": "1f87405fcb9a25a82414b0f13e0cde90950f5297403221ef4a73b0fe610ffa2b",
+      "output_sha256": "f81199268fe01b9c31ffd5f655b3877b59e29e3ec7c1f6e04cdacd6b54055f92",
+      "receipt_sha256": "b9528041e6576ac06afee2ce3b0beb4e446ecab6f9d2da804265a397d5f552e2",
+      "prompt_bytes": 22221,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6149,
+        "output_tokens": 348
+      }
+    },
+    {
+      "stage": "justice.memorandum.builders",
+      "attempt_id": "stage-028-1",
+      "event_id": 30,
+      "dispatch_sha256": "fd5f584a4ef5b3736092c7f09a950c843e06ef22219dea824fde64542d57dfeb",
+      "prompt_sha256": "b82dc343677b2182744bd31e02be549371e63ebeb05263e7a91ced8ecaea7275",
+      "output_sha256": "555bd44a559e28017870b7760a04388cf931c3a6d4f531b00218248afbd843e6",
+      "receipt_sha256": "ea075997d3002303be23a949b1d36808a34f6a5b3960aa25ed8cb63e67803017",
+      "prompt_bytes": 26196,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6942,
+        "output_tokens": 325
+      }
+    },
+    {
+      "stage": "justice.memorandum.displaced",
+      "attempt_id": "stage-029-1",
+      "event_id": 31,
+      "dispatch_sha256": "eca39b5fb4e7c4d00d4c392b446f89863c8265d14c8b7ea1939e17c9447f113b",
+      "prompt_sha256": "7839ef0b24b884ca6f83fae2021ad6e0b1d9bdbe804eff7d4ac6652bf9e5be44",
+      "output_sha256": "375c67e0a6912ec3b75ef2f3d8df1ce6b0e0fbe588f2f14e49bc98bb26a7aacb",
+      "receipt_sha256": "21d8597909568638ca163514a2f4d153394bc21e6a5bfb247d3e916751398114",
+      "prompt_bytes": 26326,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6959,
+        "output_tokens": 312
+      }
+    },
+    {
+      "stage": "justice.memorandum.disruptors",
+      "attempt_id": "stage-030-1",
+      "event_id": 32,
+      "dispatch_sha256": "662f90f41a3d841855752939f824dcc77ff69279aa3d8d67e604530de69e6c92",
+      "prompt_sha256": "6adcbc80e4eb449135ced325e2418a3d2b7b6a3112fa132de83140352f8cb1fe",
+      "output_sha256": "1b2f834c72d868a496ab558afaeee381456862c0e0da7061115b7ddc4c747529",
+      "receipt_sha256": "34e09ccf2654a0998b379d46c189580163e9f264a38b5bc40e5be4efb691f0f8",
+      "prompt_bytes": 26346,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6990,
+        "output_tokens": 346
+      }
+    },
+    {
+      "stage": "justice.memorandum.environmental-critics",
+      "attempt_id": "stage-031-1",
+      "event_id": 33,
+      "dispatch_sha256": "cfd70c165f3949ccccf2464b36453acbec318914ce83e14dd94307c50b60d200",
+      "prompt_sha256": "a89a8ecbf6ae580fdfa5a0481aee765928bdc93bb7b7054bb2739c0e088b1c6a",
+      "output_sha256": "37ccc64886e0fbf996e57d596413324ab746460cd8e3fc8453c81e5d97ac796e",
+      "receipt_sha256": "379e50c7fe5a1f072e9440d0a5c689d37eb2bc651b0bb452c541ffd63bd8fbbb",
+      "prompt_bytes": 26553,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 7023,
+        "output_tokens": 351
+      }
+    },
+    {
+      "stage": "justice.memorandum.geopolitical-hawks",
+      "attempt_id": "stage-032-1",
+      "event_id": 34,
+      "dispatch_sha256": "3430eebd6bbf128c8186362b2acce60175b0ea9dcfbae23d720163185f1d1cbd",
+      "prompt_sha256": "b592dd15b0d467e6e9f69ae2a0266f26c83e52dcb6f16a248f2e4efbf29e7e6a",
+      "output_sha256": "cf3af26264725b936e5b87b248690f0f68729b84c404320ad119a3f7339059a2",
+      "receipt_sha256": "7d4b0e3d2c35bb0d6773e19f7ce5baa40e15d1006cc04da7cf3ef9d0ea92c050",
+      "prompt_bytes": 26472,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 7001,
+        "output_tokens": 338
+      }
+    },
+    {
+      "stage": "justice.memorandum.humanists",
+      "attempt_id": "stage-033-1",
+      "event_id": 35,
+      "dispatch_sha256": "118ab210a334aa512182c3faea305e91e6c0861f80fce70d4dd418b36efa748d",
+      "prompt_sha256": "576b5189cbc8a4130eb965084016c7387bc6e1dc95377ba6b85d7838db51bb37",
+      "output_sha256": "225831d4b8d280d23923e8b02366e93c7d98fdd6b613a56f5dfdd396a5fa55a8",
+      "receipt_sha256": "7748849fbd201ad01aea2987ede223fc85e9230188f6c2b1ef0770efbe3ae50b",
+      "prompt_bytes": 26283,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6972,
+        "output_tokens": 353
+      }
+    },
+    {
+      "stage": "justice.memorandum.power-critics",
+      "attempt_id": "stage-034-1",
+      "event_id": 36,
+      "dispatch_sha256": "de8029962f4f338aa862aed555453125dec9aef2998a51b611a720dcb7373bae",
+      "prompt_sha256": "f6c8fd5ba11e7dc27a5d577ac9ad99ae4ba717a8bc4e630de24d51d86246f4ad",
+      "output_sha256": "c991e0cfdeaef3a7d55a5cde1717c07de33d547a02eec0259ace55fc17966dbe",
+      "receipt_sha256": "a4b158ba6731d8d85c0b50a1cf9f0b7523afb627b4c6db72454be6c6785f1f91",
+      "prompt_bytes": 26341,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6997,
+        "output_tokens": 341
+      }
+    },
+    {
+      "stage": "justice.memorandum.safety-community",
+      "attempt_id": "stage-035-1",
+      "event_id": 37,
+      "dispatch_sha256": "b299d92aef858647a42efbde2aa61c53b3228328a54f935546aedd6303370a2c",
+      "prompt_sha256": "deafa8a8073effe8eeab84d2d69f5b8491f6461c068f7d9ae0bc7043cae6fe46",
+      "output_sha256": "989bd8307a5f9da5b879249ab9036a4d1b587ffdc66ae5b3dd5232295c1b87f4",
+      "receipt_sha256": "47fe7207e748c43fd5b04985831d6b28eb615dbce84821099aba8c0d2d9a19a1",
+      "prompt_bytes": 26570,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 7008,
+        "output_tokens": 318
+      }
+    },
+    {
+      "stage": "justice.memorandum.truth-defenders",
+      "attempt_id": "stage-036-1",
+      "event_id": 38,
+      "dispatch_sha256": "09c4ffbc0a3a5e288c88d32eb754afc7a01f534edf87e4a6d09035868dde0867",
+      "prompt_sha256": "94161df197e76ef523bf17876938f10fdad05481df00f27a65d050791039133c",
+      "output_sha256": "0914efb5dda23c6bd73ffb44254f8eeff1945ff7a3fe001532541a354fcfbbdb",
+      "receipt_sha256": "9f19826e0f8bdd3a16df1a10257b546170ef3e544eb87e1d65bd142e3e6a7b75",
+      "prompt_bytes": 26378,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 6980,
+        "output_tokens": 400
+      }
+    },
+    {
+      "stage": "justice.candidate.builders",
+      "attempt_id": "stage-037-1",
+      "event_id": 40,
+      "dispatch_sha256": "c593ba103d050d7bad89d08a8e1c1b8bda8ea6a22747af8a76f68b2fbf9df693",
+      "prompt_sha256": "61bebe124dfe213fe6eaf899af904087e36f822e554d1ce072add4b08f37ba19",
+      "output_sha256": "b600c5aefe88dec1bbe10fc1ad78bf20db6af35150c1bea41b5cee19f93e9a55",
+      "receipt_sha256": "c167067128424e1817a8b844122dfed29930d8cc9a530533220b11c2c987eb72",
+      "prompt_bytes": 70914,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15854,
+        "output_tokens": 200
+      }
+    },
+    {
+      "stage": "justice.candidate.displaced",
+      "attempt_id": "stage-038-1",
+      "event_id": 41,
+      "dispatch_sha256": "9b7112919ade34c0a6584f6fc0acba4bfa439f096edac3a7806edd883fd855b8",
+      "prompt_sha256": "b13845247b16f6b84c2f8022bb30196f8421f96284666a3dc140268d81183e3e",
+      "output_sha256": "e17e3b72853448a9b63ed5cf4b67c8d67b728c21ecc790b86ce480debf1684b7",
+      "receipt_sha256": "b73748f8b11037337a2ad310a78d3978f7aae4ada159741c14aac289e8ed8b37",
+      "prompt_bytes": 71053,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15879,
+        "output_tokens": 186
+      }
+    },
+    {
+      "stage": "justice.candidate.disruptors",
+      "attempt_id": "stage-039-1",
+      "event_id": 42,
+      "dispatch_sha256": "31fcc260b8ce8abc311f0fa1a330c223c48f1e9f440323f8401561cb4be3974a",
+      "prompt_sha256": "9357f48145bddb676d508a96affe9cb2299b0e9ebdc30c0f656b3647d761598d",
+      "output_sha256": "c9ea7d0cdf41075977d4455e36eefa29c65ae0a434addc420cae8a1b3f21ae50",
+      "receipt_sha256": "bbabf13f80ef606a13ca424d5079a0cae3d8a9007e7cbe90c7edec8db46b2b49",
+      "prompt_bytes": 71052,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15891,
+        "output_tokens": 291
+      }
+    },
+    {
+      "stage": "justice.candidate.environmental-critics",
+      "attempt_id": "stage-040-1",
+      "event_id": 43,
+      "dispatch_sha256": "8d6c7b2aa7cec22f48d5e19053bd907572e5784e791f29875e4cc3bc8f285e9e",
+      "prompt_sha256": "2c304f589bad599d4286b3c337f1076aeae9d4ec1aed6537fa1830c3d4eb79ac",
+      "output_sha256": "771949c2bca98be79157cab6833dfa0d71d3fde311f14b61ac0452a9b2a99a21",
+      "receipt_sha256": "a820665e7c66b623c1c6a273eee7e0c9e45a78297d84c4fd773b6eaa601af512",
+      "prompt_bytes": 71204,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15912,
+        "output_tokens": 231
+      }
+    },
+    {
+      "stage": "justice.candidate.geopolitical-hawks",
+      "attempt_id": "stage-041-1",
+      "event_id": 44,
+      "dispatch_sha256": "e3a4cc5109a7c04e75692fbc47d4c2ee6f89b5d0ea6ba0ba40b4359332c49a14",
+      "prompt_sha256": "f5cf937bdfe1faa3f81bd284fbeda707f7596e054afefacc4c8ca39c482072b7",
+      "output_sha256": "a9071d8e9ad4446bf56fdb57e5ae6f4a5fa2e26e8864736ce1263ba6e4710e23",
+      "receipt_sha256": "b9227dee0434cc5435bbab2c8aeec7ef3ae902d1424077d054c130662bb518b0",
+      "prompt_bytes": 71112,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15892,
+        "output_tokens": 237
+      }
+    },
+    {
+      "stage": "justice.candidate.humanists",
+      "attempt_id": "stage-042-1",
+      "event_id": 45,
+      "dispatch_sha256": "71d112175cbf927aa0b973a42d13af35100bb7519bfaa50f58eed4b77ef2ac41",
+      "prompt_sha256": "e9258a665000555e3612d0d960c2c3cddd391e9fc03c37f0b8c64c3a7af55b1b",
+      "output_sha256": "ae6b8234e9b9fdfc92386eda4137e92c0edb4099ff235d82ccef950de1dcfb9e",
+      "receipt_sha256": "e512695f3b22b43fe733dee9643a7bf290b97e9399d38027ce4bcbf233afc964",
+      "prompt_bytes": 71001,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15874,
+        "output_tokens": 209
+      }
+    },
+    {
+      "stage": "justice.candidate.power-critics",
+      "attempt_id": "stage-043-1",
+      "event_id": 46,
+      "dispatch_sha256": "7819363c74b9dd1bde48a6434f13eb657251122713f605fa471c9c11e219d9df",
+      "prompt_sha256": "cbe441d9d71dcdaf13c314749d6f97658a206ce247da5bffe7371ca20d96697d",
+      "output_sha256": "b232ceedb881c8fb3cab364f0702b86e5fffdf86d0178f0e5f415c43a9c98391",
+      "receipt_sha256": "37b0999b08bb409be886396ce177e8d44985d623f6ff0902f8d3ef79983341b0",
+      "prompt_bytes": 71033,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15900,
+        "output_tokens": 214
+      }
+    },
+    {
+      "stage": "justice.candidate.safety-community",
+      "attempt_id": "stage-044-1",
+      "event_id": 47,
+      "dispatch_sha256": "d717169e6f03af98e9b01ec4e93df0831427475c2fa72b0c82a58104d46fb7a6",
+      "prompt_sha256": "0404c414a72c6a29cc957bd2c7f625beb58451ff25e0b82e121dc0537eaacd07",
+      "output_sha256": "22c4de15a323e16f5af4872206d3fdfc3d047f81ef9c2401bd0784b80bc54f70",
+      "receipt_sha256": "02d468fedc6971809ec02040371b4e4fa33dfe074a208cfa4a5d21417041afc9",
+      "prompt_bytes": 71249,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15903,
+        "output_tokens": 249
+      }
+    },
+    {
+      "stage": "justice.candidate.truth-defenders",
+      "attempt_id": "stage-045-1",
+      "event_id": 48,
+      "dispatch_sha256": "b1f890bf1aa177cfe17a5dd656fb68550445427b1cdb1bea08e1add20e4cbb2c",
+      "prompt_sha256": "1f49e59d84689f0fb509184b9b29c638e02e742d36e46e604289059a13b9793d",
+      "output_sha256": "aba58025dece6730a24625d1f06bc969c778be2ae9ec17457b76f432f66b5bf6",
+      "receipt_sha256": "31771574e7381109791c2ca84e735ff41c0f18d0184d88e80b950aa00721d507",
+      "prompt_bytes": 71061,
+      "body_characters": 700,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 15887,
+        "output_tokens": 224
+      }
+    },
+    {
+      "stage": "justice.argument-1.builders",
+      "attempt_id": "stage-046-1",
+      "event_id": 49,
+      "dispatch_sha256": "21e8c318b763fb5a2cf5055895e3686b5842b1ff5db0ab0d8943a0970c1dce89",
+      "prompt_sha256": "cf1f17afeae4fb0e82bd4993037477257b98e8602130669e56867a8c6381c6be",
+      "output_sha256": "33e4e07f738f1668e413c1f8f1def68eb76a61cbbee6b8fbbd546aec7c7d90f2",
+      "receipt_sha256": "2da13967acd1ebbcdd913dc201e2838da4745205189183e76f988c194892f2d3",
+      "prompt_bytes": 71783,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16032,
+        "output_tokens": 341
+      }
+    },
+    {
+      "stage": "justice.argument-1.displaced",
+      "attempt_id": "stage-047-1",
+      "event_id": 50,
+      "dispatch_sha256": "fe484f461e33cff7c835902fd904e2173998460f4a4e0b9ed09c3b9abb274400",
+      "prompt_sha256": "25961fa343390cfa6e06f217c19eb4456c85addaf05cc49f5f58d6736fac6e41",
+      "output_sha256": "2c5d3f1eb54e5ea2690f7ca93ebd97042d697f169fe43ed1e91ec90bb5cb92a4",
+      "receipt_sha256": "8f699cdd0ce45bc877cccb394a87a856f9c86de1010e852d9fdd635117c1f97e",
+      "prompt_bytes": 71922,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16047,
+        "output_tokens": 329
+      }
+    },
+    {
+      "stage": "justice.argument-1.disruptors",
+      "attempt_id": "stage-048-1",
+      "event_id": 51,
+      "dispatch_sha256": "f86378d769a5ec5f15044039d5ecd462696ef8d7c32242c41af62efb0b329b0c",
+      "prompt_sha256": "b7e34cba51faff32db6ce99f8637388b76de62ee54a78bf257fdb75cf941242b",
+      "output_sha256": "67acf45da6f19ea146de01d2d8b4853c009d71c71f7d020fe81c0d6b6fc6c5d5",
+      "receipt_sha256": "1d5d27000e61566e6ed7ef19539bf624e53846f83b0ec240afbbe3ab45c44d58",
+      "prompt_bytes": 71923,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16070,
+        "output_tokens": 342
+      }
+    },
+    {
+      "stage": "justice.argument-1.environmental-critics",
+      "attempt_id": "stage-049-1",
+      "event_id": 52,
+      "dispatch_sha256": "9d98319a4933bfad52f098d8365b2332020c9d44ffa58b45305426754130fc30",
+      "prompt_sha256": "ad237645e2d2cbfe9f180674b551461af8d8926112d694804213af723f147c19",
+      "output_sha256": "bfab988f2ed3e60fd4d04b3b8eb89dd0dc8d3e5c9bc530e7994d836357caba69",
+      "receipt_sha256": "c7f6fdad19c4fde5f0fe13e6417d63c4029fa360ac8e53e142f150ccb9ebfbb4",
+      "prompt_bytes": 72101,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16103,
+        "output_tokens": 324
+      }
+    },
+    {
+      "stage": "justice.argument-1.geopolitical-hawks",
+      "attempt_id": "stage-050-1",
+      "event_id": 53,
+      "dispatch_sha256": "f9eb0e3c0dd1cbbe0bb35f06c4b4aca12f1de20f5d15c532509d39fb89344dba",
+      "prompt_sha256": "027fcf25cc1f0b8acd04bf78c3881b9ee0bd2a9fb838e6b7e7592e2a7d2ad210",
+      "output_sha256": "62a7898caff3607b90063d45679f967755894d9c41ad04793eb5b16351e5d36f",
+      "receipt_sha256": "30518f51199e6dc2e4f5dbf57bffc55008a771a416ad7d41f030487930b90de4",
+      "prompt_bytes": 72011,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16096,
+        "output_tokens": 320
+      }
+    },
+    {
+      "stage": "justice.argument-1.humanists",
+      "attempt_id": "stage-051-1",
+      "event_id": 54,
+      "dispatch_sha256": "d4ae5da3881def688174fd2444783bc32098374764ddac428e630da1371ef7a4",
+      "prompt_sha256": "305f8562198d267e9986b707f71803dc206bca4b31cdb69ddd71be2121bcd6a0",
+      "output_sha256": "b72fdfc210a32112fe2fe203decb93927f18e43c87058c61a2b091c45417a0cb",
+      "receipt_sha256": "34fc22d0aebf38ba692e5d9b578d869dcc120ae1f972eb5915d829deb0cd664c",
+      "prompt_bytes": 71878,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16047,
+        "output_tokens": 347
+      }
+    },
+    {
+      "stage": "justice.argument-1.power-critics",
+      "attempt_id": "stage-052-1",
+      "event_id": 55,
+      "dispatch_sha256": "7f4beffeeedfce56a0e6e87fbd660390d857c5a8609cb7fdc2f5684ccac34161",
+      "prompt_sha256": "5debdf268fe1dcb728b940ce1250a1debf7aeef0a97f1241f115fd2ad51014fb",
+      "output_sha256": "92e076297ffa470b7027fcbef50820ca96c09c252193956ef46fd7a035123387",
+      "receipt_sha256": "7db62430d983d4a7a9a5e4cb4975fd036ba475e6f9615fda0b9c4818c83bccec",
+      "prompt_bytes": 71912,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16073,
+        "output_tokens": 346
+      }
+    },
+    {
+      "stage": "justice.argument-1.safety-community",
+      "attempt_id": "stage-053-1",
+      "event_id": 56,
+      "dispatch_sha256": "b75485fbdb3b3f3c9c809666a66565e82fd3eed6e6e367c8acab156714aa9aa0",
+      "prompt_sha256": "0c0f1fb2f6b1a35e65062ff22978716b3f91fb43c9684fa6b41ec2f750fa618a",
+      "output_sha256": "4e8f46ee82121ba5029ca007e3909704d2745beeb4869c8fa2b68ca7ac4caf96",
+      "receipt_sha256": "a075b63e34cc6ef0ad3e29e06c84eae4776be0c44fd0ca0b3b1df9641d629aca",
+      "prompt_bytes": 72138,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16082,
+        "output_tokens": 341
+      }
+    },
+    {
+      "stage": "justice.argument-1.truth-defenders",
+      "attempt_id": "stage-054-1",
+      "event_id": 57,
+      "dispatch_sha256": "79dc73652a6d6cbdcbcc1cb0a0430bdd79ca120d5c41c10b53703dd34e464506",
+      "prompt_sha256": "6faaad80ed398cf00c7b6ceacdf9ae0ad8aca4871bea6c80bf155e456ba0f923",
+      "output_sha256": "101b20a5d9689b7586d900f8439eecc1805bf7dc3bd028b4eda3413e2f6c9a12",
+      "receipt_sha256": "8733556b36c8f00092830149be2a49cca6c978d2edcc4a329643714ae50eae89",
+      "prompt_bytes": 71946,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 16076,
+        "output_tokens": 356
+      }
+    },
+    {
+      "stage": "justice.argument-2.builders",
+      "attempt_id": "stage-055-1",
+      "event_id": 59,
+      "dispatch_sha256": "f8c8472971cb29a40606ed722160e36a896f297209eba396429ca4d9ff968e59",
+      "prompt_sha256": "e136abd31f5acbe061b0d5530162cbd2166871592696dd71d167df067adea817",
+      "output_sha256": "2bb317164fe408141596e36a13d909faef8b26a978e8c4cc2156824ae9cb4fd3",
+      "receipt_sha256": "c54ad3cf2455d7d611a9aa69995e3d197738bcd0ac4c7d4cb23de407d8ae63b6",
+      "prompt_bytes": 90957,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19903,
+        "output_tokens": 323
+      }
+    },
+    {
+      "stage": "justice.argument-2.displaced",
+      "attempt_id": "stage-056-1",
+      "event_id": 60,
+      "dispatch_sha256": "e77314d981e3c24be7f028e8958c09dbbe3d144f112fef447fa6f7b028c1f3fe",
+      "prompt_sha256": "e8c3a803528d42afad6c61d4b99482de9e6abbbcb70c0b1c836fa97e01e05a4a",
+      "output_sha256": "f99a7904b15b84024475486296885ad13fd0b642b867888b56bd262ebe0a0755",
+      "receipt_sha256": "44abd6cdfdb180b571b1873aaab0f8d5a5dbdee914c5af2de473afea7e558bda",
+      "prompt_bytes": 91096,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19928,
+        "output_tokens": 303
+      }
+    },
+    {
+      "stage": "justice.argument-2.disruptors",
+      "attempt_id": "stage-057-1",
+      "event_id": 61,
+      "dispatch_sha256": "cb367e95943f97911ecc6ef123b7be3c068999488bf5566528c3cdfdcbe7cbfd",
+      "prompt_sha256": "b3783b5466ae97debf1c108482485901f6e16d463d04791470ff9da121464729",
+      "output_sha256": "6aa442d68cc1c62eefb6c82471d8968444eace2b50857edb00a33056d98a00d4",
+      "receipt_sha256": "1d7c1dbce01367142aaeb414351a5b17d12cd76e48d84a34d782386e6fd255cd",
+      "prompt_bytes": 91095,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19940,
+        "output_tokens": 315
+      }
+    },
+    {
+      "stage": "justice.argument-2.environmental-critics",
+      "attempt_id": "stage-058-1",
+      "event_id": 62,
+      "dispatch_sha256": "f6195617dd25e2ffd91c0fbf446e0b690aa2ef5ba9fd7b1f74594118bd1b21d1",
+      "prompt_sha256": "fca59bd7f643460536f4e54c7d23d9938f1e15cc55cf72604f9891629342edf4",
+      "output_sha256": "165a82b7a647acf5b823c0bea33101292a580f2a77ba9af86bde150484f83bec",
+      "receipt_sha256": "d8d5b10de95e07bbd3d8086e5b94ab7becaeb9dec6baeb4e45d354e1102d5936",
+      "prompt_bytes": 91247,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19961,
+        "output_tokens": 323
+      }
+    },
+    {
+      "stage": "justice.argument-2.geopolitical-hawks",
+      "attempt_id": "stage-059-1",
+      "event_id": 63,
+      "dispatch_sha256": "5c22f3b42c0c35afd3f50836b2043f3f67c729bb8862ed0fdc69dd01b06cf4f0",
+      "prompt_sha256": "010d4777842f5503c83b5475a67a62fb6b9c936d66ac1244fe646de9cb010e55",
+      "output_sha256": "7f6e097c68a821cb49c09c5bdef52453de7bfaafd2386fa7a11115132212fe72",
+      "receipt_sha256": "43cfa914ea0a1b4c793381c5581c3f7abbe94af29431f7919c20a8e44f804385",
+      "prompt_bytes": 91155,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19941,
+        "output_tokens": 369
+      }
+    },
+    {
+      "stage": "justice.argument-2.humanists",
+      "attempt_id": "stage-060-1",
+      "event_id": 64,
+      "dispatch_sha256": "2bc8f157efa7d4213b352832d6af6d15719e31f0fc507a9e2f6a3159efcf02d9",
+      "prompt_sha256": "784632ecd737116aeb75512a0306986d6702460d92b8287dc099ec2103568cea",
+      "output_sha256": "de8f24036512d47885f5a8ae60526da281c6e9f2115f3c69bcd055a8dbd2829d",
+      "receipt_sha256": "7860f7b11d2b45431a733065833e5e570fb4caacdb1fb79670a5ee3e74b433ae",
+      "prompt_bytes": 91044,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19923,
+        "output_tokens": 320
+      }
+    },
+    {
+      "stage": "justice.argument-2.power-critics",
+      "attempt_id": "stage-061-1",
+      "event_id": 65,
+      "dispatch_sha256": "9fcb8110cc4501a8b88236a4c28d5960525e676c3612d9acd022dada0dbf7097",
+      "prompt_sha256": "c99a3328beb63d2e665a1ecd308654b39aaf66c77cc5491d75faf9269521ff3b",
+      "output_sha256": "cf1fd3b91f628db9e53e5ed15335ebe5bf55c3a8a56cf8a10394e5c934459e40",
+      "receipt_sha256": "71407203445e280a88cd279407a4144bc3b5d667774d8a40d35d656414589126",
+      "prompt_bytes": 91076,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19949,
+        "output_tokens": 314
+      }
+    },
+    {
+      "stage": "justice.argument-2.safety-community",
+      "attempt_id": "stage-062-1",
+      "event_id": 66,
+      "dispatch_sha256": "0af260bc4ab1bb1ed342dc2c73f9ca42949eff2041ac7700c8460a221f994e58",
+      "prompt_sha256": "b7af126165fc3a19f065690af70d8272ceaa6a9c47595a575eb4f5447c480e9d",
+      "output_sha256": "e59365ef5dfb8d7ab14717cc28d0719b9a4ccec75e2b0cacce8c1db6d18f5eda",
+      "receipt_sha256": "dafd9d29e0596f05b54f5d66325e4d5409138a3d858e2fa4e6ec0d71afa4f493",
+      "prompt_bytes": 91292,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19952,
+        "output_tokens": 375
+      }
+    },
+    {
+      "stage": "justice.argument-2.truth-defenders",
+      "attempt_id": "stage-063-1",
+      "event_id": 67,
+      "dispatch_sha256": "14dadb442052ea6826101d098aba448c7352ec6b703edfe5719ed07e222e7bf8",
+      "prompt_sha256": "44fb69581bee4d2eed5629355355f353f3403bfa0ac7ac3773b91e201ee533ce",
+      "output_sha256": "bfedd5bd3769d5b185ad6bbc6b5e78d649af5623c134417d99cea5613f2ed889",
+      "receipt_sha256": "42dcc5a219a013babb75dbb10dfbfe956a4f66220aaf0e97b0aebe753dc21572",
+      "prompt_bytes": 91104,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 19936,
+        "output_tokens": 361
+      }
+    },
+    {
+      "stage": "justice.argument-3.builders",
+      "attempt_id": "stage-064-1",
+      "event_id": 69,
+      "dispatch_sha256": "f7487ed23d9a3abed557b618ba549e7f5a2e48e706a546e3ce29980d0dd06f05",
+      "prompt_sha256": "9192537a63009e797eba1636509c1de68354cbcbd33333a7e95306358519e346",
+      "output_sha256": "915df1a067908d9fb2b7008692cb4aac9176eb29ec536e163a03aa24e1789090",
+      "receipt_sha256": "e1723ce56d535fcad90d36eef3d0a1dd51eb061edcb3660ff380585b2c2d26c0",
+      "prompt_bytes": 103110,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22338,
+        "output_tokens": 302
+      }
+    },
+    {
+      "stage": "justice.argument-3.displaced",
+      "attempt_id": "stage-065-1",
+      "event_id": 70,
+      "dispatch_sha256": "f009b1bfdad9655d91a7b4126de26353ce93768b74bee1295ab9df71ef580c6a",
+      "prompt_sha256": "bac729c26fca15d23e0e5b58e165f85d60c84488d9f4adc96656ce8b2677b30a",
+      "output_sha256": "763f39e6d593fbf20b7cb819f4d6314b217938e0528e5036d216432513b9a836",
+      "receipt_sha256": "d9c1618fad3e136ef6a40c899ec2882c1ee367d46651158b929a156bc4e2b387",
+      "prompt_bytes": 103249,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22363,
+        "output_tokens": 314
+      }
+    },
+    {
+      "stage": "justice.argument-3.disruptors",
+      "attempt_id": "stage-066-1",
+      "event_id": 71,
+      "dispatch_sha256": "89a4a8b14e9ef1bbdd8831c7b559d4a2697495a20e23c483a7b6ebf6957945fe",
+      "prompt_sha256": "a57671d536b8995a6c9bb6c63322d2e15279a69d05b66fb3ac4fca5581dd159b",
+      "output_sha256": "ac1844377578f85f12f0b65fa9446da39ce7cfff30466675f25ca07cc4dfffc5",
+      "receipt_sha256": "35406d60d6f5c4a09ab92fa8d4c110f4d40edfc8aaed5bc8a5184a45271e1e42",
+      "prompt_bytes": 103248,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22375,
+        "output_tokens": 305
+      }
+    },
+    {
+      "stage": "justice.argument-3.environmental-critics",
+      "attempt_id": "stage-067-1",
+      "event_id": 72,
+      "dispatch_sha256": "698c38c58eca7bfe563d5940cd57106740e03385461906a602851c1608f2435e",
+      "prompt_sha256": "a8e4c3077711a0c4b74d4b8c484e1f2e30ef4ff24eb8e78657f518edd93ed210",
+      "output_sha256": "9e9d541a8df0d1193a4064a7062aa89bb6d5bcb0a2dcfffa74a88e02b7be2e2f",
+      "receipt_sha256": "61d8d1344947d7494a4fd856f12bdf49488086ef5c5155fa35db1356bcb99ca3",
+      "prompt_bytes": 103400,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22396,
+        "output_tokens": 293
+      }
+    },
+    {
+      "stage": "justice.argument-3.geopolitical-hawks",
+      "attempt_id": "stage-068-1",
+      "event_id": 73,
+      "dispatch_sha256": "e92f0f251c860a38baebdc771130778cd3a1d49ca831bd1bdabdce74befe3aa0",
+      "prompt_sha256": "a5a67bd8ad694cb8f2f6ddcd46fc377d56b98f0923b63bc9acbb53211942aff0",
+      "output_sha256": "f73f6bd8b79ee4d0fba85a9fb2d24dc771eb4fdd1697d6391efa6620fde18aff",
+      "receipt_sha256": "7c3fa65d5ca4436c48575b298ff985e71004371cf22e9cd5d3e6b0688c258ce8",
+      "prompt_bytes": 103308,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22376,
+        "output_tokens": 354
+      }
+    },
+    {
+      "stage": "justice.argument-3.humanists",
+      "attempt_id": "stage-069-1",
+      "event_id": 74,
+      "dispatch_sha256": "e47675beb8cf4197e220b0138a9efffd638408690684182a667fb1d95f772ff6",
+      "prompt_sha256": "cc82883bd2d6149aea8b9f59dd6dc8270efc0a9d8e5c2cff53c35873e1c9885f",
+      "output_sha256": "b9c3ad88b2c7425b2e9e05bab79117696f694316c29b0400871d773391d4a4b4",
+      "receipt_sha256": "148316fd43adb16b7b0f49fc05ca789574f5d76bdcb3058c39bdd6ce6d5835e5",
+      "prompt_bytes": 103197,
+      "body_characters": 1198,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22358,
+        "output_tokens": 377
+      }
+    },
+    {
+      "stage": "justice.argument-3.power-critics",
+      "attempt_id": "stage-070-1",
+      "event_id": 75,
+      "dispatch_sha256": "fe3d152fe7da3ec5f2ec32f8dc32b450093076d9c3e3d130a94b1638501b83a6",
+      "prompt_sha256": "7f15da67d7561fffb363b05d6e6579be328183322bc644b6bd2508978413baea",
+      "output_sha256": "7123319c6915f0645a7b4d4c3e5275144c1311a7d524a2995c019307fd164fb8",
+      "receipt_sha256": "3cc1bec5e3e9a2bf6e9ca4e5b89e22db5f4a4edff014fdd30670453e973dc855",
+      "prompt_bytes": 103229,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22384,
+        "output_tokens": 315
+      }
+    },
+    {
+      "stage": "justice.argument-3.safety-community",
+      "attempt_id": "stage-071-1",
+      "event_id": 76,
+      "dispatch_sha256": "af20d1dee3b273d44c187afc594f3ca6aa07cc3fac53d5e16517a14f9ea7600b",
+      "prompt_sha256": "b03e49c2626d4d0c84e5c6a7af478c93c6805edaebd7f6a3c4f4fc14f3a63018",
+      "output_sha256": "46188c6cc5be65380fb3ee50df08ef1f3cebdeabdb9837e355a0bc749b97ad69",
+      "receipt_sha256": "bab3624a4cf7a07e30f358a932d9014ac69266d5dd80d66d1aa8c6c8e072b008",
+      "prompt_bytes": 103445,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22387,
+        "output_tokens": 357
+      }
+    },
+    {
+      "stage": "justice.argument-3.truth-defenders",
+      "attempt_id": "stage-072-1",
+      "event_id": 77,
+      "dispatch_sha256": "b5c86fc37e6982cf75fb99dd2975d2a6e6d43eb620eed7e17b1240ebcf441e6c",
+      "prompt_sha256": "efc6fa275bfad64cca598227f31ca4bf81cfe25ee35ba86434dd42102e452ab9",
+      "output_sha256": "f513e7ef7f2444e7dc0800b4a24e66a15eb5e3616bfe2aad3e6080cdc14957da",
+      "receipt_sha256": "8b032efd4ead4192160cd3e1c6deff3b08ac90f17b3aa64240f0650b356393a0",
+      "prompt_bytes": 103257,
+      "body_characters": 1200,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 22371,
+        "output_tokens": 333
+      }
+    },
+    {
+      "stage": "justice.ballot.builders",
+      "attempt_id": "stage-073-1",
+      "event_id": 79,
+      "dispatch_sha256": "bdb4259a8b44b88654322db3692a3f22f91165c512e4a8d98714207efc900796",
+      "prompt_sha256": "c68a4bcd19f9e6c2a3770bec63b42c01e0d9543025521a6979e9bd440ae9250f",
+      "output_sha256": "25a67400a61bebd8c03c3a8295f0ac33ab4b1713e53e11b45a8d77cfb50dea28",
+      "receipt_sha256": "090b9e87b5c9963f4dbeecfd925d4ce1e17a490537406d5139fb9b6ab5b42ced",
+      "prompt_bytes": 115284,
+      "body_characters": 804,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24878,
+        "output_tokens": 248
+      }
+    },
+    {
+      "stage": "justice.ballot.displaced",
+      "attempt_id": "stage-074-1",
+      "event_id": 80,
+      "dispatch_sha256": "a008da5fdd2db16dae6d2a0bb97cf7a3c58069561c563555a0bcd6fb3b0e5351",
+      "prompt_sha256": "d2788d0dda37e398000e541112028b01c47c80f17f45f2d0a9888855247c9b1c",
+      "output_sha256": "41aab955898ed88450bdea3048660fcfed72e407f21e60e55a44b78dea22f32b",
+      "receipt_sha256": "c85ffd624faaebe74a1bb04f13e6da300081ee73ec646a434d84d80dfb216f0b",
+      "prompt_bytes": 115423,
+      "body_characters": 799,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24903,
+        "output_tokens": 252
+      }
+    },
+    {
+      "stage": "justice.ballot.disruptors",
+      "attempt_id": "stage-075-1",
+      "event_id": 81,
+      "dispatch_sha256": "bd6d78c51ac73454c4de0fd18bc6c37b53a4e1c68d9a10fd8484182e78dbbfae",
+      "prompt_sha256": "0ee1575e1321656788f1d3230ca2867a0673f00b8e40c9a17eaea6c6fb6dca39",
+      "output_sha256": "a57cf1aebe58156b6e27ea6d3f1390989f5595e69c5e0ad02cc09c8940a41687",
+      "receipt_sha256": "40486af645afef77b5035b13efd25df62ebd835fe3b61eefeeffaab19a3e2e9e",
+      "prompt_bytes": 115422,
+      "body_characters": 717,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24915,
+        "output_tokens": 221
+      }
+    },
+    {
+      "stage": "justice.ballot.environmental-critics",
+      "attempt_id": "stage-076-1",
+      "event_id": 82,
+      "dispatch_sha256": "73f5509d9b67d5f4148c2305b74b65eff9576ff24672bc820a7b90763af9a6d9",
+      "prompt_sha256": "c7ba860588171395edb0828d7018aba8c1d60c26cd41becec992cdf317cf396b",
+      "output_sha256": "79ae2cadc59c58ab0d3eeb00d97af009b5668c2ff604d368aa84441be3301c7d",
+      "receipt_sha256": "d5848273fe97bd15e9f138bf0379b76cb5803efa765a87b72a746a00845fc121",
+      "prompt_bytes": 115574,
+      "body_characters": 909,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24936,
+        "output_tokens": 256
+      }
+    },
+    {
+      "stage": "justice.ballot.geopolitical-hawks",
+      "attempt_id": "stage-077-1",
+      "event_id": 83,
+      "dispatch_sha256": "b9abcdf6b5f54d16ebd3ba3229dd7f4196fdb2e091238b9d2d3d7b801ab5b69d",
+      "prompt_sha256": "4dc9d8ed764f3d95e9d086936822379e87f45b2f82732f46f504e96d10f09f24",
+      "output_sha256": "d7e572bdd9649e108839c3d25391f78ba8b65e517ece9293b37a3cbbab87e296",
+      "receipt_sha256": "774db956a977678e74a8624e9c7264c63853c55ee823801ca1e31841f781e3d2",
+      "prompt_bytes": 115482,
+      "body_characters": 922,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24916,
+        "output_tokens": 280
+      }
+    },
+    {
+      "stage": "justice.ballot.humanists",
+      "attempt_id": "stage-078-1",
+      "event_id": 84,
+      "dispatch_sha256": "fca45be7a8d63bd70b7357377543149cf22afa2525709fc19d599d30a8b0e5f0",
+      "prompt_sha256": "3907cb1d89bb20486db67f948f83936bb929b81b2fde7099d8f083f9afe3245a",
+      "output_sha256": "9d879a78325d4353dfdb38716efac7ae9b7c404446a30a89208df153d2777340",
+      "receipt_sha256": "b61a031088544a2d8ce530ea1e6e7bb167e13d5b8f54cf9164066300ce760e3d",
+      "prompt_bytes": 115371,
+      "body_characters": 1000,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24898,
+        "output_tokens": 277
+      }
+    },
+    {
+      "stage": "justice.ballot.power-critics",
+      "attempt_id": "stage-079-1",
+      "event_id": 85,
+      "dispatch_sha256": "677af7e057a713c4ec2b6a15c9386761f88bb2b3d2706f00d94e28671254910a",
+      "prompt_sha256": "3de40c377c38afca9eb4d2cbe9f43d997a03d0a4b6814e35abb820d6ddf95174",
+      "output_sha256": "f7dad5eeeeddc0e76573e3fe6dd528330a569ed7689ae63df4106da8d4514bd0",
+      "receipt_sha256": "729902f0d9b1abf0778044a1503c3624b2aa7a3a0acf8af5d9987d5dc24cfaef",
+      "prompt_bytes": 115403,
+      "body_characters": 1000,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24924,
+        "output_tokens": 282
+      }
+    },
+    {
+      "stage": "justice.ballot.safety-community",
+      "attempt_id": "stage-080-1",
+      "event_id": 86,
+      "dispatch_sha256": "52e7bc7bed02576192c767bd741918e3f48322c719382d6516c246349c7e5418",
+      "prompt_sha256": "dd7b2c6a1dfc31df20a37dc2336165ef52da2a83a7d5a0b1ab4af685f2215425",
+      "output_sha256": "3408d24d8a63cb84ade4140ad49d93ffef049a8139c47da979d4c6a72e1a68a7",
+      "receipt_sha256": "5418ba102107f4d6992e5e5a47020c07878bfd1ea5eff7c6f26b86d103416d91",
+      "prompt_bytes": 115619,
+      "body_characters": 803,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24927,
+        "output_tokens": 235
+      }
+    },
+    {
+      "stage": "justice.ballot.truth-defenders",
+      "attempt_id": "stage-081-1",
+      "event_id": 87,
+      "dispatch_sha256": "359c71a8237afe0e8935d252aec2e897ba2bf0b27d1540666b2f19007efc1353",
+      "prompt_sha256": "caf04e866ea02a470753cb2c0bbc52ddc560a5f3ff83fc1e5c35802dcfb2eac4",
+      "output_sha256": "4793d56326b07d6c453089be4ad6fefce79e9cd8307b3d04930a2abe9d62b044",
+      "receipt_sha256": "47a6e62d4652d26f8312a2d3939b0461d08a6fdbfa9210d2c47bc6d6a0590428",
+      "prompt_bytes": 115431,
+      "body_characters": 708,
+      "usage": {
+        "cost_microusd": 0,
+        "input_tokens": 24911,
+        "output_tokens": 207
+      }
+    }
+  ]
+}
