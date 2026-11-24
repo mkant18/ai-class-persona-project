@@ -58,3 +58,7 @@ Pending Michael's reviewing agent. No proposals in this ledger have been newly a
 ### 2026-11-24 — verify both existing web apps and reconcile main
 
 Michael requested actual web-app launch/verification and publication of all active source on main, then explicitly selected both existing apps: archived-run reader and fictional interactive prototype. This verifies their current boundaries and fixes defects discovered in those journeys. It does not adopt P04–P07 or qualify live providers. Remote feature-branch histories are already included in main; machine-local generated proposal/session logs are preserved locally rather than adopted or newly published. See process/verification-2026-11-24-web-main.md for evidence and final repository status.
+
+### 2026-11-24 — Michael: replace fictional data with a usable live app
+
+Michael then explicitly requested real data and live web operation, chose NON-SECURE research mode, and supplied a new question about law-firm AI-stack proficiency as a client selection criterion, with open source selection. This authorizes the real read projection and supervised live web connection, superseding the earlier implementation stop for that scope. The new native subscription route uses existing v1 ballots and the nine adopted cards; P04 specialist/support integration and P06 decision-head ballots remain separate, unimplemented proposals. Secure admission remains blocked. Exact sources, actual qualification and browser/case results are recorded in process/setup-2026-11-24-live-web-research.md.

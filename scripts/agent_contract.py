@@ -1,4 +1,4 @@
-"""Offline v1 stage contract compiler. Request JSON keys: workflow/workflow_version/stage/actor/agents/routes/packet/handoffs/operation/output_dir. See --help on prepare_agent_stage.py for the concrete request shape."""
+"""Offline v1 stage contract compiler. Literal packets are bounded to 32768 UTF-8 bytes; the complete prompt must also fit its frozen route. Request JSON keys: workflow/workflow_version/stage/actor/agents/routes/packet/handoffs/operation/output_dir. See --help on prepare_agent_stage.py for the concrete request shape."""
 from __future__ import annotations
 import hashlib
 import json
@@ -175,7 +175,7 @@ def _compile_request(request, load_definition):
     if not isinstance(request["handoffs"], list): raise ContractError("handoffs must be a list")
     raw=packet["text"].encode("utf-8")
     if sha256_bytes(raw) != packet["sha256"]: raise ContractError("packet hash mismatch")
-    if len(raw)>8192: raise ContractError("packet exceeds input limit")
+    if len(raw)>32768: raise ContractError("packet exceeds input limit")
     expected=[]; handoff_ids={packet["id"]}; handoff_barriers=set()
     for h in request["handoffs"]:
         _keys(h,("id","sender","recipient","source_stage","channel","barrier","text","sha256","source_output_sha256","acceptance"))

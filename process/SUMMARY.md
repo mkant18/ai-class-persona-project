@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Real-data live research desk](setup-2026-11-24-live-web-research.md)
+
 * [Both web apps and main reconciliation](verification-2026-11-24-web-main.md)
 
 * [Worktree integration into main (plan steps 1–3)](revision-2026-11-19-worktree-integration.md)

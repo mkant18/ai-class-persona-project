@@ -26,6 +26,26 @@ def request(stage="a1"):
 
 
 class AgentContractTests(unittest.TestCase):
+    def test_packet_has_fixed_utf8_byte_bound_and_complete_prompt_route_bound(self):
+        value = request()
+        route = value["routes"]["synthetic-a1"]["A1"]
+        route["limits"]["input_bytes"] = 65536
+        # Multibyte text exercises byte bounds, not Python character counts.
+        value["packet"]["text"] = "é" * 16384
+        value["packet"]["sha256"] = hashlib.sha256(value["packet"]["text"].encode("utf-8")).hexdigest()
+        dispatch, prompt = compile_request(value, ROOT)
+        self.assertEqual(dispatch["inputs"][0]["byte_count"], 32768)
+        self.assertGreater(len(prompt), 32768)
+        self.assertEqual(validate_frozen_dispatch(dispatch, prompt, ROOT), dispatch)
+        route["limits"]["input_bytes"] = 32768
+        with self.assertRaisesRegex(ContractError, "prompt exceeds route input limit"):
+            compile_request(value, ROOT)
+        route["limits"]["input_bytes"] = 65536
+        value["packet"]["text"] += "x"
+        value["packet"]["sha256"] = hashlib.sha256(value["packet"]["text"].encode("utf-8")).hexdigest()
+        with self.assertRaisesRegex(ContractError, "packet exceeds input limit"):
+            compile_request(value, ROOT)
+
     def test_vote_without_override_is_rejected_before_creating_bundle(self):
         value = request()
         with tempfile.TemporaryDirectory() as tmp:

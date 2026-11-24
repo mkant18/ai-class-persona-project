@@ -2,6 +2,8 @@
 
 Run all commands from the **repository root** (the directory that contains `AGENTS.md` and `scripts/`). Works on macOS and Windows (bash, zsh, or PowerShell).
 
+For the usable real-data web entry, start with [Live research desk](live-research-desk.md) and `Open-Chamber.cmd`. It uses the installed native subscription route after bounded qualification and explicit NON-SECURE case consent. The offline commands below retain their original fake-only boundary.
+
 ## Prerequisites
 
 | Tool | Purpose |

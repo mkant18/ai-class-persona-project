@@ -1,0 +1,155 @@
+/* Actual local research desk, read-only browser acceptance.
+ * node tests/chamber_web_browser_checks.cjs <launch.json> <local-evidence-dir>
+ * Never starts inference, submits a case, saves cookies or records the launch bearer. */
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const crypto = require('node:crypto');
+const {spawnSync} = require('node:child_process');
+const {chromium} = require('C:/Users/micha/.codex/tools/reel10/node_modules/playwright');
+
+if (process.argv.length !== 4) {
+  console.error('Usage: node tests/chamber_web_browser_checks.cjs <launch.json> <local-evidence-dir>');
+  process.exit(2);
+}
+const project = path.resolve(__dirname, '..');
+const output = path.resolve(process.argv[3]);
+const localRuntime = path.join(project, '.chamber-runtime');
+const relative = path.relative(localRuntime, output);
+if (!relative || relative.startsWith('..') || path.isAbsolute(relative)) {
+  console.error('Evidence directory must be a child of this project’s .chamber-runtime.');
+  process.exit(2);
+}
+const launch = JSON.parse(fs.readFileSync(path.resolve(process.argv[2]), 'utf8'));
+const entry = new URL(launch.url);
+assert.equal(entry.protocol, 'http:');
+assert.equal(entry.hostname, '127.0.0.1');
+assert.match(entry.pathname, /^\/launch\/[A-Za-z0-9_-]+$/);
+const origin = entry.origin;
+const scrub = text => String(text).replaceAll(launch.url, '[local launch]').replace(/\/launch\/[A-Za-z0-9_-]+/g, '/launch/[redacted]');
+const sha = value => crypto.createHash('sha256').update(value).digest('hex');
+const report = {
+  status: 'running', checks: [], errors: [], blockedMutations: 0,
+  scope: 'Real local server and existing archived records; no new case or inference request.',
+  limitations: ['Provider status is observed readiness metadata, not a new model call or secure-isolation qualification.', 'Automated Chromium checks do not establish screen-reader or mobile-device acceptance.']
+};
+fs.mkdirSync(output, {recursive: false});
+
+(async () => {
+  const browser = await chromium.launch({headless: true});
+  report.browser = browser.version();
+  const context = await browser.newContext({viewport: {width: 1440, height: 1000}, reducedMotion: 'reduce'});
+  await context.route(/^https?:/, async route => {
+    const request = route.request();
+    const url = new URL(request.url());
+    if (url.origin !== origin || !['GET', 'HEAD'].includes(request.method())) {
+      report.blockedMutations += request.method() === 'POST' ? 1 : 0;
+      report.errors.push(url.origin !== origin ? 'Unexpected external request blocked' : 'Unexpected mutation blocked');
+      return route.abort();
+    }
+    return route.continue();
+  });
+  const page = await context.newPage();
+  page.on('pageerror', error => report.errors.push(scrub(error.message)));
+  page.on('console', message => { if (message.type() === 'error') report.errors.push(scrub(message.text())); });
+  page.on('requestfailed', request => report.errors.push(scrub(`Request failed: ${new URL(request.url()).pathname}`)));
+  const check = async (name, action) => {
+    try { report.checks.push({name, status: 'pass', detail: await action()}); }
+    catch (error) { report.checks.push({name, status: 'fail', error: scrub(error.message)}); }
+  };
+  let state;
+  try {
+    await check('API requires launch session', async () => {
+      const response = await context.request.get(origin + '/api/state');
+      assert.equal(response.status(), 401);
+    });
+    await check('Native launch signs in and exposes actual readiness', async () => {
+      await page.goto(launch.url, {waitUntil: 'networkidle'});
+      assert.equal(new URL(page.url()).pathname, '/');
+      const response = await context.request.get(origin + '/api/state');
+      assert.equal(response.status(), 200);
+      state = await response.json();
+      assert.equal(state.mode, 'non-secure-research');
+      assert.equal(typeof state.provider.ready, 'boolean');
+      await page.waitForFunction(() => document.querySelector('#provider').textContent.includes('Provider '));
+      assert.ok((await page.locator('#provider').textContent()).includes(state.provider.model));
+      assert.equal(await page.locator('#start').isDisabled(), !state.provider.ready);
+      assert.equal(state.provider.ready, true, 'Configured provider is not ready for a real run');
+      return {model: state.provider.model, ready: state.provider.ready, status: state.provider.status};
+    });
+    await check('Keyboard skip link reaches main', async () => {
+      await page.goto(origin + '/', {waitUntil: 'networkidle'});
+      await page.keyboard.press('Tab');
+      assert.equal(await page.locator(':focus').textContent(), 'Skip to research desk');
+      await page.keyboard.press('Enter');
+      assert.equal(await page.locator(':focus').getAttribute('id'), 'main');
+    });
+    await check('Required question, source fields and explicit NON-SECURE choice', async () => {
+      for (const selector of ['#question', '#source-title-1', '#source-url-1', '#source-text-1', '#acknowledge']) {
+        assert.equal(await page.locator(selector).evaluate(element => element.required), true);
+      }
+      assert.equal(await page.locator('#run-form').evaluate(form => form.checkValidity()), false);
+      assert.equal(await page.locator('#acknowledge').isChecked(), false);
+      await page.getByRole('button', {name: 'Use archived source packet', exact: true}).click();
+      await page.waitForFunction(() => !document.querySelector('#packet-notice').hidden);
+      const packetResponse = await context.request.get(origin + '/api/historical-packet');
+      assert.equal(packetResponse.status(), 200);
+      const packet = await packetResponse.json();
+      assert.equal(await page.locator('#question').inputValue(), packet.question);
+      assert.equal(await page.locator('#sources > fieldset').count(), packet.sources.length);
+      assert.equal(await page.locator('#source-text-1').inputValue(), packet.sources[0].text);
+      assert.match(await page.locator('#packet-notice').textContent(), /not been refreshed/);
+      assert.equal(await page.locator('#run-form').evaluate(form => form.checkValidity()), false);
+      // Native validation must prevent submission when the only missing field is consent.
+      if (state?.provider?.ready) await page.locator('#start').click();
+      assert.equal(report.blockedMutations, 0);
+      return {sourceCount: packet.sources.length, questionSha256: sha(packet.question), sourceTextSha256: sha(packet.sources[0].text)};
+    });
+    await check('Research desk layouts at 1440px and 320px', async () => {
+      for (const width of [1440, 320]) {
+        await page.setViewportSize({width, height: 1000});
+        await page.evaluate(() => scrollTo(0, 0));
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `Horizontal overflow at ${width}px`);
+        await page.screenshot({path: path.join(output, `desk-${width}.png`)});
+      }
+    });
+    await check('Real archive overview and complete paired brief', async () => {
+      assert.ok(state?.archives?.length, 'No real archive found');
+      const archive = state.archives[0];
+      assert.match(archive.id, /^[A-Za-z0-9_-]+$/);
+      assert.equal(await page.locator('#archives a').first().textContent(), archive.title);
+      await page.locator('#archives a').first().click();
+      assert.equal(await page.locator('h1').textContent(), 'Chamber archive');
+      await page.locator('main').getByRole('link', {name: `${archive.id} · open offline run overview`, exact: true}).click();
+      assert.equal(await page.locator('h1').textContent(), 'Run overview');
+      assert.equal(await page.locator('.question p').textContent(), archive.title);
+      assert.equal(await page.locator('tbody tr').count(), 9);
+      const actorLink = page.locator('tbody tr').first().getByRole('link').first();
+      const actor = await actorLink.textContent();
+      await actorLink.click();
+      assert.equal(await page.locator('h1').textContent(), actor);
+      const exported = spawnSync('python', ['-c', 'import hashlib,json,sys;from scripts.run_library import load_run;m=load_run(sys.argv[1]);e=m["briefs"][sys.argv[2]];b=e["body"];t=next(b[k] for k in ("text","rationale","content","answer") if isinstance(b.get(k),str));print(json.dumps({"sha256":hashlib.sha256(t.encode()).hexdigest(),"characters":len(t)}))', path.join(project, 'process', 'runs', archive.id), actor], {cwd: project, encoding: 'utf8'});
+      assert.equal(exported.status, 0, 'Could not independently load the source archive');
+      const expected = JSON.parse(exported.stdout);
+      const actual = (await page.locator('.pair p[id^="brief-"]').allTextContents()).join('\n\n');
+      assert.equal(sha(actual), expected.sha256);
+      assert.equal(Array.from(actual).length, expected.characters);
+      await page.getByRole('link', {name: 'Jump to brief', exact: true}).click();
+      assert.equal(new URL(page.url()).hash, '#brief');
+      await page.setViewportSize({width: 1440, height: 1000});
+      await page.screenshot({path: path.join(output, 'archive-paired-brief.png')});
+      return {archiveId: archive.id, actor, briefCharacters: expected.characters, briefSha256: expected.sha256};
+    });
+    await check('No browser errors or inference mutations', async () => {
+      assert.equal(report.blockedMutations, 0);
+      assert.deepEqual(report.errors, []);
+    });
+    report.status = report.checks.every(item => item.status === 'pass') ? 'passed' : 'failed';
+  } finally {
+    await browser.close();
+    fs.writeFileSync(path.join(output, 'report.json'), JSON.stringify(report, null, 2) + '\n');
+  }
+  console.log(JSON.stringify({status: report.status, checks: report.checks.length, evidence: output}));
+  if (report.status !== 'passed') process.exitCode = 1;
+})().catch(error => { console.error(scrub(error.message)); process.exitCode = 1; });

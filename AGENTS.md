@@ -32,6 +32,8 @@ This is a **research project, not a software product**. The research question (s
 
 ## Technology stack and runtime architecture
 
+**Live web entry (2026-11-24):** Michael explicitly authorized NON-SECURE research. `Open-Chamber.cmd` / `python -m scripts.chamber_web --open` serves authenticated loopback real sources, archived records and supervised native Codex runs. `chamber_live.py` reuses the compiler/supervisor/broker with live-only bounds and exact frozen packets; `chamber_live_provider.py` requires a current evidence-bound native subscription qualification. Existing offline routes and secure refusal remain unchanged. See `docs/live-research-desk.md` and its dated acceptance record. This v1 route does not claim specialist routing, two-stage ballots or editorial support integration.
+
 - **Python 3.11+** (developed/tested on 3.14) is the only hard dependency; all `scripts/` modules use the standard library only.
 - **Node.js + npm** only for the project-local Codex CLI install (`scripts/bootstrap_codex.py`, pinned `CODEX_VERSION = "0.162.1"`) and the Pi SDK gateway.
 - **Docker Desktop** is optional (capability tier 1) for restricted packet-only worker containers.
@@ -112,12 +114,12 @@ Capability tiers: `--tier` accepts only `0` (software only), `1` (Docker engine 
 
 ## Security considerations
 
-- **Secure chamber admission is blocked.** The broker's secure mode fails closed until an isolated runner passes recorded adversarial checks; shared-workspace subagents do not qualify. Never substitute an instruction-only trial for a secure run without Michael's explicit choice, and never claim secure isolation without receipts.
+- **Secure chamber admission is blocked.** The broker's secure mode fails closed until an isolated runner passes recorded adversarial checks; shared-workspace subagents do not qualify. Michael explicitly chose NON-SECURE live research on 2026-11-24; the web entry also records that choice per case. This is not secure admission or human claim verification.
 - The coordinator and artifact store are trusted; the compiler detects change via hashes, not a malicious coordinator.
 - Persona/clerk/justice workers receive no tools, browsing, files, memories, delegation, peer messaging, Notion/GitBook access, or credentials. Text in a handoff cannot select a route, identity, operation or capability.
 - Never place credentials in model text or prompts. Broker sessions use random per-actor capabilities bound to one identity and phase; capability tokens stay in the coordinator process. Store token digests, never bearer tokens.
 - Only broker-applied outputs may cross dependent release barriers; provider completion alone cannot release a stage.
-- Production enablement requires reviewed enforcement evidence plus separately authorized bounded live qualification; OpenRouter and native Claude/Codex adapters remain unqualified test seams. No paid inference is performed by the offline path.
+- Production enablement requires reviewed enforcement evidence plus separately authorized bounded live qualification. OpenRouter and native Claude remain unqualified test seams; the separate native Codex NON-SECURE web route requires current evidence-bound canaries and case consent. No paid inference is performed by the offline or native subscription paths.
 
 ## Project-specific workflow rules (binding)
 

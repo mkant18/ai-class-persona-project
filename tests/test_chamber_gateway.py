@@ -136,6 +136,49 @@ class NativeGatewayTests(unittest.TestCase):
         with self.assertRaises(GatewayError):
             self.gateway.complete('x' * 320001)
 
+    def test_native_usage_is_bound_to_every_thread_and_turn_and_output_limit(self):
+        from unittest.mock import Mock
+        config = dict(model_provider='openai', web_search='disabled', project_doc_max_bytes=0,
+                      chatgpt_base_url='https://chatgpt.com/backend-api/',
+                      features={name: False for name in self.gateway._DISABLED})
+        account = {'type': 'chatgpt', 'email': 'synthetic@example.invalid'}
+        results = [(1, {}), (2, {'account': account}), (3, {'data': [{'model': 'gpt-6-sol'}]}),
+                   (4, {'config': config}), (5, {'thread': {'id': 'fixture-thread'},
+                       'model': 'gpt-6-sol', 'modelProvider': 'openai', 'instructionSources': []}),
+                   (7, {'account': account}), (6, {'turn': {'id': 'fixture-turn'}})]
+        complete = {'method': 'turn/completed', 'params': {'threadId': 'fixture-thread', 'turn': {
+            'id': 'fixture-turn', 'status': 'completed', 'items': [{'type': 'agentMessage', 'text': 'done'}]}}}
+        def usage(thread='fixture-thread', turn='fixture-turn', inputs=100, outputs=8):
+            return {'method': 'thread/tokenUsage/updated', 'params': {
+                'threadId': thread, 'turnId': turn,
+                'tokenUsage': {'last': {'inputTokens': inputs, 'outputTokens': outputs}}}}
+        malformed = usage()
+        malformed['params']['tokenUsage'] = ['wrong type']
+        cases = [([usage()], True), ([usage(thread='another-thread')], False),
+                 ([usage(turn='another-turn')], False),
+                 ([usage(thread='another-thread'), usage()], False),
+                 ([usage(outputs=21), usage(outputs=8)], False),
+                 ([usage(inputs=True)], False), ([usage(outputs=-1)], False),
+                 ([malformed], False)]
+        self.gateway.output_token_limit = 20
+        for events, accepted in cases:
+            with self.subTest(events=events):
+                frames = [{'id': key, 'result': value} for key, value in results] + events + [complete]
+                process = Mock(stdin=io.StringIO(), stdout=io.StringIO(
+                    '\n'.join(json.dumps(frame) for frame in frames) + '\n'))
+                process.wait.return_value = 0
+                with patch.object(self.gateway, 'check', return_value={'auth': 'chatgpt'}), \
+                     patch('scripts.chamber_gateway.subprocess.Popen', return_value=process):
+                    if accepted:
+                        text, receipt = self.gateway.complete('Injected parser test; no inference')
+                        self.assertEqual(text, 'done')
+                        self.assertEqual(receipt['usage'], {'input_tokens': 100, 'output_tokens': 8})
+                        self.assertIn('no hard generation token cap', receipt['tokenLimitEnforcement'])
+                    else:
+                        with self.assertRaises(GatewayError):
+                            self.gateway.complete('Injected parser test; no inference')
+                process.terminate.assert_called_once()
+
     def test_native_event_validation_and_transport_bounds(self):
         from unittest.mock import Mock
         config = dict(model_provider='openai', web_search='disabled', project_doc_max_bytes=0,

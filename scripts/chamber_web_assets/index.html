@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>AI Outcomes — Research desk</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to research desk</a>
+  <header><a class="wordmark" href="/">AI / OUTCOMES</a><p>Michael · sole author</p></header>
+  <main id="main" tabindex="-1">
+    <section class="orientation" aria-labelledby="page-title">
+      <p class="eyebrow">CHAMBER / RESEARCH DESK</p>
+      <h1 id="page-title">Work from the record.</h1>
+      <p>Read archived hearings or start a new run with a question and captured sources. Model-generated arguments require human verification before manuscript use.</p>
+      <p class="boundary"><strong>NON-SECURE research mode.</strong> Secure isolation is not qualified. Only submit material you authorize the configured provider to receive.</p>
+    </section>
+    <div class="connection"><p id="connection-status" role="status">Connecting to the local research desk…</p><button id="refresh" type="button">Refresh</button></div>
+    <p id="app-error" class="error" role="alert" hidden></p>
+    <div class="workspace">
+      <aside aria-label="Run library">
+        <section aria-labelledby="archive-heading"><h2 id="archive-heading">Archived hearings</h2><p class="help">Preserved source material and model outputs. These records are not human findings.</p><ul id="archives" class="record-list"><li>Loading records…</li></ul></section>
+        <section aria-labelledby="runs-heading"><h2 id="runs-heading">New runs</h2><ul id="runs" class="record-list"><li>Loading runs…</li></ul></section>
+      </aside>
+      <div class="content">
+        <section id="new-run" aria-labelledby="new-heading">
+          <div class="section-heading"><div><p class="eyebrow">QUESTION + FROZEN EVIDENCE</p><h2 id="new-heading">Start a hearing</h2></div><button id="historical" type="button">Use archived source packet</button></div>
+          <p id="provider" class="notice">Checking provider availability…</p>
+          <p id="packet-notice" class="notice" hidden></p>
+          <form id="run-form">
+            <fieldset id="draft-fields">
+              <legend class="sr-only">New hearing inputs</legend>
+              <label for="question">Research question</label><textarea id="question" name="question" rows="3" maxlength="20000" required></textarea>
+              <div class="section-heading source-heading"><div><h3>Captured sources</h3><p class="help">Paste captured text or clearly labeled source notes. A URL alone does not retrieve a document. Preserve attribution, distinguish quotes from paraphrases, and record read limits.</p></div><button id="add-source" type="button">Add source</button></div>
+              <div id="sources"></div>
+              <label class="checkbox" for="acknowledge"><input id="acknowledge" type="checkbox" required><span>I authorize a NON-SECURE research run using these inputs and the displayed provider. Outputs remain unverified.</span></label>
+            </fieldset>
+            <p id="submit-status" role="status"></p>
+            <button id="start" class="primary" type="submit" disabled>Freeze inputs and start</button>
+          </form>
+        </section>
+        <section id="run-detail" aria-labelledby="run-heading" hidden>
+          <div class="section-heading"><div><p class="eyebrow">PERSISTED RUN</p><h2 id="run-heading" tabindex="-1">Run record</h2></div><button id="resume" type="button" hidden>Resume saved run</button></div>
+          <p id="run-question" class="run-question"></p><p id="run-status" role="status"></p><p id="run-error" class="error" hidden></p>
+          <div id="run-tally"></div>
+          <p class="help">Only released records appear below. Private stage content and sealed ballots are withheld until release. A completed vote does not establish factual correctness.</p>
+          <details><summary>Frozen source packet</summary><div id="run-sources"></div></details>
+          <details><summary>Stage attempts</summary><div id="run-attempts"></div></details>
+          <h3 class="output-heading">Released record</h3><div id="run-events"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>Local research workspace · adopted nine-person panel · no automatic publication or human claim verification.</footer>
+</body>
+</html>

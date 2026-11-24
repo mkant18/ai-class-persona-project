@@ -4,6 +4,8 @@ Version 1.0.0, 19 October 2026. Michael is sole author. This page is the **canon
 
 ## Start here
 
+For the real-data local web app, use [the live research desk](live-research-desk.md) and `Open-Chamber.cmd`. Michael authorized NON-SECURE research on 24 November 2026. The new supervised native route preserves the existing secure refusal and offline commands; current qualification and exact per-case consent are required. The old direct-gateway runner remains retired.
+
 1. Read [`AGENTS.md`](../AGENTS.md), [`docs/gitbook-metadata.md`](gitbook-metadata.md), [`docs/project-brief.md`](project-brief.md), and [`docs/legal-research-method.md`](legal-research-method.md).
 2. Paste [`prompts/coordinator-bootstrap.md`](../prompts/coordinator-bootstrap.md) when opening a coordinator session in Cursor or another host.
 3. Run preflight: `python -m scripts.project_doctor --json --profile coordinator --tier 0`
@@ -21,7 +23,7 @@ Changing one axis must not silently change the others.
 | **Model backend** | OAuth/API route that performs text inference | Project-local Codex, Pi SDK (`codex`, `pi` in launch) |
 | **Isolation** | OS/process boundary for workers | Docker packet relay (`chamber_isolation`); secure admission **blocked** until evidence |
 
-Current execution/support matrix and complete nine-agent offline operator: [agent infrastructure](agent-infrastructure.md). Use `python -m scripts.chamber_launch agent-synthetic --output <fresh directory>` and `agent-recover --output <existing directory>`, or the equivalent `chamber_ask --agent-synthetic` / `--agent-recover` commands with `--output`. Definitions drive the compiler, bounded supervisor and real broker throughout all chamber stages. Former direct-gateway `synthetic` / `synthetic-branch` and question-driven `chamber_ask` execution refuse before provider construction. OpenRouter and native Claude/Codex remain candidate test seams; live execution and secure admission remain blocked pending independent qualification. Do not infer support from a host model menu or historical receipt.
+Current execution/support matrix and complete nine-agent offline operator: [agent infrastructure](agent-infrastructure.md). Use `python -m scripts.chamber_launch agent-synthetic --output <fresh directory>` and `agent-recover --output <existing directory>`, or the equivalent `chamber_ask --agent-synthetic` / `--agent-recover` commands with `--output`. Definitions drive the compiler, bounded supervisor and real broker throughout all chamber stages. Former direct-gateway `synthetic` / `synthetic-branch` and question-driven `chamber_ask` execution refuse before provider construction. The separate [live research desk](live-research-desk.md) admits only its currently checked native subscription route in explicitly NON-SECURE mode. OpenRouter/Claude and secure admission remain blocked. Do not infer support from a host model menu or historical receipt.
 
 ## Permissions
 

@@ -13,6 +13,7 @@ Study U.S. legal services through **2035**, with a **2030 checkpoint**: who perf
 | [Chamber protocol](docs/chambers.md) | Structured argument and recommendations subordinate to evidence review. |
 | [Writing](writing/README.md) | Versioned plans, scenario comparisons and manuscript under Michael's control. |
 | [Process records](process/README.md) | Exact requests, prompts, outputs, changes, checks and separate filing receipts. |
+| [Live research desk](docs/live-research-desk.md) | Real captured sources and supervised native model runs; [Windows launcher](Open-Chamber.cmd). Explicitly NON-SECURE research. |
 | [Offline run library](docs/chamber-run-library.md) | Complete archived ballots/briefs; [Windows launcher](Open-Run-Library.cmd). NON-SECURE simulation, not a finding. |
 | [Interactive chamber prototype](prototype/README.md) | Fictional phase/review workflow; [Windows launcher](Open-Chamber-Prototype.cmd). Uses local synthetic state, not live AI. |
 | [Coordinator hub](docs/coordinator-guide.md) | Tool-agnostic entry, permissions, preflight, roadmap Kanban. |
@@ -24,4 +25,4 @@ GitBook is primary for requirements and decisions; [freshness/publication](docs/
 
 **Chamber operators:** [Getting started](docs/getting-started.md) → `python -m scripts.project_doctor`. **Coordinators:** [coordinator instructions](prompts/coordinator.md) or [bootstrap prompt](prompts/coordinator-bootstrap.md).
 
-Both web surfaces run locally without installing application packages. Double-click the corresponding Windows launcher; keep the prototype server window open. The archived reader works offline after building. Browser verification and current limits are recorded in [the web/main verification receipt](process/verification-2026-11-24-web-main.md). The live AI research, support and ballot connections remain pending; launching either surface does not enable them.
+The live research desk runs locally through `Open-Chamber.cmd`, with a qualified native subscription text route and an explicit NON-SECURE choice for each case. The separate archive reader works offline after building; the older prototype remains fictional. [Current live setup and acceptance](process/setup-2026-11-24-live-web-research.md) records actual evidence. Specialist routing, the proposed two-stage ballot protocol and editorial automation remain separate unconnected features.

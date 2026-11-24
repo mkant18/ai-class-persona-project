@@ -64,7 +64,9 @@ handoff cannot select a route, identity, operation or capability.
 `--routes <JSON>` replaces the complete per-agent/per-stage route map only for a
 new run. Unknown/missing stages and live routes fail before adapter construction.
 OpenRouter and native Claude/Codex candidate adapters remain independently tested
-seams; no provider factory or secure admission was enabled. No paid inference is
+seams for these offline commands. The separate [live research desk](live-research-desk.md)
+uses a checked native subscription factory in explicitly NON-SECURE mode; secure
+admission remains blocked. No paid inference is
 performed by either agent command. Old `synthetic` / `synthetic-branch` CLI commands
 now refuse the direct-gateway bypass and point here. Their historical three-actor
 harness remains for archived tests, and historical chamber01 artifacts are intact.
