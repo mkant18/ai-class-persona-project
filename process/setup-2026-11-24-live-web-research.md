@@ -27,6 +27,10 @@ The first sandboxed tier-2 doctor timed out in its full-suite subprocess after 6
 
 Actual browser run `live-84ed06ae368d469bbedc33452a945f0e` preserved two initial output-size failures and zero accepted stages. The 1,536-byte budget was too narrow for the observed responses. New policy `live-text-bounds-v2` permits 2,048-byte analytical bodies and targets 120 words; capacity testing including quotation/backslash/newline escaping reached 244,080 prompt bytes, below 262,144. The old run was not rewritten or retried. Fresh browser run `live-e4ce27cbc5c5ddc94ae8bc5e1fc3660b` uses the same approved question/nine sources and is in progress. Actual completion evidence remains pending. Docker and secure admission remain outside these checks.
 
+That second attempt subsequently stopped with seven accepted submissions: both Safety Community initial responses exceeded the byte bound. Rather than raising the budget again or rewriting accepted outputs, native structured-output character limits were added and independently reviewed. Third qualification attempt `qualification-003` passed all three checks; the intentionally overlong 180-character request returned exactly 64 characters under its schema. A separate format-only canary also passed the nullable ballot enum/length schema. These canaries are not substantive votes. Fourteen provider and ten gateway tests pass. Unicode character limits and UTF-8 byte limits remain distinct; the byte validator may still reject a non-ASCII-heavy response.
+
+Third fresh browser run `live-fadff181ea7d5ae5735390e719fa39a6` uses the unchanged approved question/nine-source input with the corrected provider implementation. The earlier runs remain preserved. Actual terminal/browser result evidence will follow. Source checkpoint `b3790a2` is already on origin/main; subsequent constraint and evidence checkpoints are tracked separately.
+
 ## Filing recovery
 
 Notion read-back: pending. GitHub source publication: pending. Rendered GitBook: pending. Navigation: process/SUMMARY.md. Exact final archive and destination receipts will reference this frozen record without recursive re-archiving.

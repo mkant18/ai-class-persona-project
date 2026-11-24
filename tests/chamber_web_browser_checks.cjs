@@ -141,6 +141,46 @@ fs.mkdirSync(output, {recursive: false});
       await page.screenshot({path: path.join(output, 'archive-paired-brief.png')});
       return {archiveId: archive.id, actor, briefCharacters: expected.characters, briefSha256: expected.sha256};
     });
+    const completedRun = state?.runs?.find(run => ['complete', 'completed'].includes(run.state));
+    if (completedRun) await check('Complete live run preserves every ballot and full brief in paired reading', async () => {
+      const response = await context.request.get(origin + '/api/runs/' + encodeURIComponent(completedRun.id));
+      assert.equal(response.status(), 200);
+      const run = await response.json();
+      const tally = run.tally || run.result?.tally;
+      const ballots = tally.ballots;
+      const actors = Object.keys(ballots);
+      assert.equal(actors.length, 9);
+      const briefs = new Map(run.events.filter(event => event.kind === 'brief').map(event => [event.actor, event.body]));
+      await page.goto(origin + '/#run=' + encodeURIComponent(run.id), {waitUntil: 'networkidle'});
+      await page.waitForSelector('#paired-reading:not([hidden])');
+      assert.equal(await page.locator('.justice-pair').count(), actors.length);
+      if (tally.author) assert.equal(await page.locator('.justice-pair').first().getAttribute('data-actor'), tally.author);
+      const checks = [];
+      for (const actor of actors) {
+        assert.match(actor, /^[A-Za-z0-9_-]+$/);
+        const pair = page.locator(`[data-actor="${actor}"]`);
+        assert.equal(await pair.locator('.ballot-rationale').textContent(), ballots[actor].rationale);
+        if (briefs.has(actor)) {
+          assert.equal(await pair.locator('.brief-text').textContent(), briefs.get(actor).text);
+          assert.equal(await pair.locator('.brief-text').isVisible(), true);
+        }
+        checks.push({actor, rationaleSha256: sha(ballots[actor].rationale), briefSha256: briefs.has(actor) ? sha(briefs.get(actor).text) : null});
+      }
+      if (run.phase === 'deadlocked') {
+        assert.equal(briefs.size, 0);
+        assert.equal(await page.locator('.brief-text').count(), 0);
+        assert.match(await page.locator('#paired-notice').textContent(), /No winning answer or winning brief/);
+      } else {
+        assert.equal(briefs.size, 9);
+        const candidate = run.events.find(event => event.kind === 'candidate' && event.body.id === tally.answer);
+        assert.equal(await page.locator('.operative-answer').textContent(), candidate.body.answer);
+      }
+      assert.equal(await page.locator('#chronological-record').getAttribute('open'), null);
+      assert.equal(await page.locator('#run-events article').count(), run.events.length);
+      await page.locator('#paired-heading').scrollIntoViewIfNeeded();
+      await page.screenshot({path: path.join(output, 'live-paired-reading.png')});
+      return {runId: run.id, phase: run.phase, pairs: checks};
+    });
     await check('No browser errors or inference mutations', async () => {
       assert.equal(report.blockedMutations, 0);
       assert.deepEqual(report.errors, []);

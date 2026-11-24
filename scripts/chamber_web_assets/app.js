@@ -11,6 +11,7 @@ let refreshing = false;
 let pollTimer = null;
 let detailSignature = '';
 let resumeRequest = null;
+let pendingJustice = null;
 
 function node(tag, text, className) {
   const element = document.createElement(tag);
@@ -166,7 +167,13 @@ function textBody(body) {
   return JSON.stringify(body, null, 2);
 }
 
-function renderTally(tally) {
+function candidateAnswers(events) {
+  return new Map(events.filter(event => (event.kind || event.operation) === 'candidate'
+    && typeof event.body?.id === 'string' && typeof event.body?.answer === 'string')
+    .map(event => [event.body.id, event.body.answer]));
+}
+
+function renderTally(tally, events) {
   const target = $('run-tally');
   target.replaceChildren();
   if (!tally) return;
@@ -176,8 +183,63 @@ function renderTally(tally) {
   for (const [label, value] of [['Answer', tally.answer ?? 'None'], ['Selected author', tally.author ?? 'None'], ['Counts', textBody(tally.counts)], ['Denominator', tally.denominator ?? 'Not recorded']]) {
     list.append(node('dt', label), node('dd', value));
   }
-  box.append(list, node('p', 'A procedural result, not a finding or probability.', 'help'));
+  box.append(list);
+  if (tally.answer !== null && tally.answer !== undefined) {
+    const answer = candidateAnswers(events).get(tally.answer);
+    box.append(node('h4', 'Selected operative answer'), node('div',
+      answer ?? 'The exact candidate text is not available in this released record.', 'record-body operative-answer'));
+  }
+  box.append(node('p', 'A majority selects an answer; it does not establish a shared rationale, a finding or a probability.', 'help'));
   target.append(box);
+}
+
+function renderPairs(run, tally) {
+  const terminalRun = ['closed', 'deadlocked'].includes(run.phase) || ['complete', 'completed'].includes(run.state);
+  const ballots = tally?.ballots;
+  const actors = ballots && typeof ballots === 'object' && !Array.isArray(ballots) ? Object.keys(ballots) : [];
+  const section = $('paired-reading');
+  section.hidden = !terminalRun || !actors.length;
+  $('justice-links').replaceChildren();
+  $('justice-pairs').replaceChildren();
+  if (section.hidden) return;
+  const deadlocked = run.phase === 'deadlocked' || tally.answer === null;
+  $('paired-notice').textContent = deadlocked
+    ? 'The hearing deadlocked. No winning answer or winning brief was produced. Every released ballot rationale is preserved below.'
+    : 'Read each actual ballot alongside its complete separate brief. The selected author appears first. Agreement on the answer does not imply agreement on the rationale.';
+  const briefs = new Map((run.events || []).filter(event => (event.kind || event.operation) === 'brief')
+    .map(event => [event.actor, event]));
+  const ordered = tally.author && actors.includes(tally.author)
+    ? [tally.author, ...actors.filter(actor => actor !== tally.author)] : actors;
+  for (const actor of ordered) {
+    const ballot = ballots[actor];
+    const brief = briefs.get(actor);
+    const article = node('article', undefined, 'record justice-pair');
+    article.id = `pair-${encodeURIComponent(actor)}`;
+    article.dataset.actor = actor;
+    article.tabIndex = -1;
+    const link = node('a', actor);
+    link.href = `#run=${encodeURIComponent(run.id)}&justice=${encodeURIComponent(actor)}`;
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      history.replaceState(null, '', link.getAttribute('href'));
+      article.scrollIntoView({block: 'start'});
+      article.focus({preventScroll: true});
+    });
+    $('justice-links').append(link);
+    article.append(node('h4', actor), node('p',
+      [actor === tally.author ? 'Selected author' : '', typeof brief?.body?.kind === 'string' ? `${brief.body.kind} brief` : ''].filter(Boolean).join(' · '), 'record-meta'));
+    const vote = node('section', undefined, 'paired-ballot');
+    vote.append(node('h5', 'Ballot'), node('p', `Answer: ${ballot.answer ?? 'Abstention'} · Author nomination: ${ballot.nomination ?? 'None'}`, 'record-meta'),
+      node('h5', 'Ballot rationale'), node('div', ballot.rationale, 'record-body ballot-rationale'));
+    article.append(vote);
+    if (typeof brief?.body?.text === 'string') {
+      const opinion = node('section', undefined, 'paired-brief');
+      opinion.append(node('h5', `Full ${brief.body.kind || 'recorded'} brief`),
+        node('div', brief.body.text, 'record-body brief-text'));
+      article.append(opinion);
+    } else if (!deadlocked) article.append(node('p', 'No corresponding brief is available in the released record.', 'empty'));
+    $('justice-pairs').append(article);
+  }
 }
 
 function renderDetail(run) {
@@ -188,7 +250,9 @@ function renderDetail(run) {
   $('run-error').hidden = !run.error;
   $('run-error').textContent = run.error || '';
   $('resume').hidden = !(run.can_resume === true || (run.can_resume !== false && ['paused', 'interrupted'].includes(run.state)));
-  renderTally(run.tally || run.result?.tally);
+  const tally = run.tally || run.result?.tally;
+  renderTally(tally, run.events || []);
+  renderPairs(run, tally);
   const sources = $('run-sources');
   sources.replaceChildren();
   for (const source of run.sources || []) {
@@ -235,13 +299,16 @@ async function loadDetail(focus = false) {
     renderDetail(run);
     detailSignature = signature;
   }
-  if (focus) $('run-heading').focus();
+  const justice = pendingJustice && document.getElementById(`pair-${encodeURIComponent(pendingJustice)}`);
+  if (justice) { justice.focus(); pendingJustice = null; }
+  else if (focus) $('run-heading').focus();
 }
 
 async function selectRun(id) {
   selectedId = id;
   detailSignature = '';
   resumeRequest = null;
+  pendingJustice = null;
   history.replaceState(null, '', `#run=${encodeURIComponent(id)}`);
   if (state) renderState(state);
   try { await loadDetail(true); showError(''); schedulePoll(); }
@@ -330,6 +397,8 @@ $('resume').addEventListener('click', async () => {
 
 addSource();
 if (location.hash.startsWith('#run=')) {
-  try { selectedId = decodeURIComponent(location.hash.slice(5)); } catch { selectedId = null; }
+  const fragment = new URLSearchParams(location.hash.slice(1));
+  selectedId = fragment.get('run');
+  pendingJustice = fragment.get('justice');
 }
 refresh();
