@@ -61,7 +61,7 @@ flowchart TB
         COORD["Coordinator agent<br/>(Cursor / Codex / Claude — host axis)<br/>prepares packets, runs research, files records"]
         FORUM["Broker: Forum + BrokerRuntime<br/>durable JSONL intents/outcomes, fsync,<br/>replay, exclusive lock, session capabilities<br/>enforces phases, sealing, ballots, briefs"]
         GW["Inference gateway (trusted host)<br/>native Codex/ChatGPT or Pi OAuth route<br/>frozen stage packets in, final text out"]
-        COMP["Offline agent operator<br/>persona_agents + supervisor + registry<br/>126 declared stages, deterministic,<br/>no credentials/inference"]
+        COMP["Offline agent operator<br/>persona_agents + supervisor + registry<br/>135 declared stages, deterministic,<br/>no credentials/inference"]
         COORD --> FORUM
         COORD --> COMP
         COMP -.->|"adapter contract (fake routes only)"| GW

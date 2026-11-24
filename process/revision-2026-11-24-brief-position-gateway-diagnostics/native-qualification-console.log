@@ -1,0 +1,1 @@
+{"status": "qualified", "checks": ["fresh-text-json", "source-instruction-boundary", "complete-sentence", "representative-initial", "format-candidate", "format-ballot", "format-brief"]}

@@ -28,7 +28,7 @@ MODE = "non-secure-live"
 PROTOCOL = "chamber-personas-v1; no-self-runoff-v1"
 SOURCE_KEYS = {"id", "title", "text", "locator", "read_scope"}
 LIVE_POLICY = {
-    "version": "live-complete-text-v3", "packet_bytes": 24000,
+    "version": "live-complete-text-v4", "packet_bytes": 24000,
     "body_bytes": 2048, "candidate_bytes": 1024, "brief_bytes": 6000, "brief_min_bytes": 1200,
     "brief_sections": ["Position", "Mechanism", "Strongest objection", "Evidence limits", "Methods"],
 }
@@ -122,7 +122,9 @@ def _packet(question, sources, roster=None):
                             "Briefs: target 500 words, between 1200 and 6000 UTF-8 body bytes; include explicit "
                             "Position, Mechanism, Strongest objection, Evidence limits, and Methods headings. "
                             "Winning brief must state the winning vote, its rationale, qualifications and strongest objection; "
-                            "separate briefs must preserve their author's actual vote, rationale and qualifications. "
+                            "Separate briefs must state substantive agreement, disagreement or mixed views about the selected "
+                            "answer independently of the constrained ballot. Preserve the actual vote and explain any "
+                            "difference caused by the no-self rule; an opposing ballot does not require a dissent. "
                             "Methods must identify supplied sources, read limits, persona and NON-SECURE AI authorship. "
                             "These are new live-only limits; retain substantive reasoning within them, never invent support. "
                             "Finish every sentence naturally; do not cut off text, pad to a limit, or omit a required section. "
@@ -288,12 +290,17 @@ class LiveChamber:
                   "attempts": [{"attempt_id": row["attempt_id"], "stage": row["dispatch"]["stage"]["id"],
                                 "state": row["state"], "failure": row.get("failure"),
                                 "live_failure": row.get("live_failure"),
+                                "gateway_failure": row.get("gateway_failure"),
                                 "prompt_bytes": row["dispatch"]["prompt"]["byte_count"],
                                 "output_bytes": len(row.get("completion", "").encode("utf-8"))}
                                for row in records],
                   "secure_admission": "blocked", "human_verification": "pending"}
         if error is not None:
             status["error"] = type(error).__name__
+            from scripts.chamber_gateway import gateway_failure
+            diagnostic = gateway_failure(error)
+            if diagnostic:
+                status['gateway_failure'] = diagnostic
         _atomic_status(self.path / "status.json", status)
         if self.progress:
             self.progress(copy.deepcopy(status))
@@ -399,9 +406,7 @@ class LiveChamber:
                 actor = "justice-" + _slug(entry)
                 if actor == tally["author"]:
                     continue
-                answer = tally["ballots"][actor]["answer"]
-                kind = "abstention" if answer is None else "concurrence" if answer == tally["answer"] else "dissent"
-                self.stage(entry, kind + "-brief")
+                self.stage(entry, "separate-brief")
         if self.broker.forum.phase not in {"closed", "deadlocked"}:
             raise RuntimeError("Chamber has not reached a terminal phase")
         records = self.supervisor._records.values()

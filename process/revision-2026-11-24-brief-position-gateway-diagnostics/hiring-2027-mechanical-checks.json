@@ -1,0 +1,91 @@
+{
+  "query": "hiring-2027",
+  "run_id": "live-be5b33a12b3d77cb1730016dc8d96265",
+  "state": "complete",
+  "phase": "closed",
+  "accepted_stages": 90,
+  "attempts": 90,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 1585124,
+    "output_tokens": 35502
+  },
+  "nonaccepted_attempts": [],
+  "maximum_prompt_bytes": 166562,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality.",
+  "tallies": [
+    {
+      "answer": "candidate-truth-defenders",
+      "author": "justice-builders",
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 1,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders’ conditional account: early recruiting and practice-dependent junior and lateral hiring, with accessible work samples and supervised training proposed rather than presented as established practice. The strongest eligible alternative, Displaced, rightly insists on paid junior training and worker voice, but making negotiated transitions central could delay useful redesign and affordable service without evidence of 2027 displacement. Truth Defenders better preserves a way to test capability while allowing access gains to be measured. Its work samples could still disadvantage applicants, so their fairness needs testing. The packet establishes neither AI-caused headcount changes nor screening prevalence; summer-2027 recruiting may occur in 2026 [S1:R01, pp.1–2; R08, pp.10–11; R13, overview; Gaps]."
+        },
+        "justice-displaced": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders, not my own candidate. Its conditional account preserves early recruiting and practice-dependent junior and lateral intake without claiming AI-driven cuts. Its proposed contestable work samples and supervised training offer a way to assess judgment while keeping a path into professional formation; they are recommendations, not observed firm practices (S1:R01, pp.1–2; S1:R02, pp.1–3; S1:R08, pp.10–11). Humanists is the strongest eligible alternative because it also protects mentorship, but its emphasis on unassisted practice risks excluding candidates who benefit from assistance. Neither candidate establishes assessment fairness, screening prevalence or 2027 headcount; those are not in source (S1:Gaps)."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders because its accessible, contestable work samples offer a practical way to challenge hiring gates while testing judgment and AI-output verification. It distinguishes this proposed process from observed practice, recognizes that summer-2027 recruiting may have occurred in 2026, and avoids claiming AI-driven hiring cuts [S1:R01, pp.1–2; S1:R08, pp.10–11; S1:R13, overview]. The strongest eligible alternative, Power Critics, more explicitly protects applicants against opaque automated selection, but the prevalence of that screening is not in source [S1:R11, agency overview; S1:Gaps]. My own candidate is excluded by the no-self rule. The evidence is limited to coordinator paraphrases, pending human verification."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders, not my own candidate. Its account preserves early recruiting and practice-dependent junior and lateral hiring without treating continued investment as proof of cuts. Accessible, contestable work samples and supervised training offer a conditional process for assessing judgment and AI-output checking, rather than a claimed 2027 hiring standard (S1:R01, pp.1–2; R02, pp.1–3; R08, pp.10–11). The strongest eligible alternative, Power Critics, more directly addresses opaque automated selection through review and appeals, but its safeguards likewise lack evidence of screening prevalence (S1:R11, agency overview; S1:Gaps). Truth Defenders does not address lifecycle or local-resource burdens; their hiring effects are not in source (S1:Gaps)."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for Safety Community’s account because it distinguishes early recruiting from 2027 associate starts, treats junior and lateral intake as responsive to practice demand, and proposes supervised verification training without claiming it is already standard. Existing recruiting, lateral-hiring and demand evidence supports that conditional framing, not an AI-driven headcount forecast (S1:R01, pp.1–2; R02, pp.1–3; R04, demand sections; R13, overview). The strongest eligible alternative, Truth Defenders, adds valuable contestable work samples, but assessment fairness and screening prevalence are not in source (S1:Gaps). Security-specific staffing is likewise not in source; neither proposal should become a security-first hiring mandate (S1:Gaps; R08, pp.10–11)."
+        },
+        "justice-humanists": {
+          "answer": "candidate-displaced",
+          "nomination": "justice-displaced",
+          "rationale": "I vote for Displaced because its candidate pairs a cautious account of early recruiting and demand-dependent intake with paid, supervised junior training and worker voice. That protects opportunities to develop judgment without claiming AI will cause uniform hiring cuts. Earlier summer recruiting and lateral growth are documented, while professional guidance supports supervision; the proposed training and selection practices are not observed sector-wide standards (S1:R01, pp.1–2; R02, pp.1–3; R08, pp.10–11). Truth Defenders is the strongest eligible alternative: its accessible, contestable work samples and cohort-timing caveat are valuable, but it does not explicitly protect paid junior practice. Neither candidate establishes 2027 headcount or assessment effectiveness (S1:R13, overview; S1:Gaps)."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders’ accessible, contestable work samples because they pair assessment of legal judgment and AI-output verification with supervised training without claiming that firms already use this process. Its account also distinguishes early recruiting from summer-2027 timing and rejects uniform AI-driven hiring cuts [S1:R01, pp.1–2; S1:R08, pp.10–11; S1:R13, overview]. The strongest eligible alternative is Safety Community: it likewise emphasizes verification and supervision and more explicitly distinguishes recruiting from associate starts, but its candidate gives applicants no comparable route to challenge an assessment. Contestability is my designed priority, not a demonstrated hiring outcome. Assessment fairness, screening prevalence and 2027 headcount are not in source [S1:Gaps]."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "Truth Defenders best distinguishes a conditional 2027 hiring picture from a proposed process: early recruiting and practice-dependent junior and lateral intake, with accessible work samples testing judgment and AI-output verification, followed by supervised onboarding. Existing recruiting patterns, lateral growth and supervision guidance support that cautious framing, not a prediction of AI-driven cuts (S1:R01, pp.1–2; R02, pp.1–3; R08, pp.10–11). The strongest eligible alternative, Power Critics, adds valuable review and appeal safeguards if firms automate selection, but automated-screening prevalence is not in source (S1:R11, agency overview; S1:Gaps). Neither candidate establishes 2027 headcount or assessment fairness; summer-2027 recruiting may have occurred in 2026 (S1:R13, overview)."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics offers the strongest eligible account: early recruiting and selective junior and lateral hiring remain plausible given prior recruiting patterns, lateral growth and associate demand, while AI investment alone cannot establish cuts (S1:R01, pp.1–2; R02, pp.1–3; R04, demand sections). Its proposed reviewable, contestable screening directly addresses the risk of mistaking AI-assisted presentation for demonstrated ability. That safeguard is a recommendation, not an observed 2027 practice; screening prevalence, assessment fairness and headcount are not in source (S1:R11, agency overview; S1:Gaps). Safety Community is the strongest alternative because it distinguishes recruiting from associate starts and emphasizes supervised verification, but says less about challenging selection decisions (S1:R13, overview)."
+        }
+      },
+      "counts": {
+        "candidate-displaced": 1,
+        "candidate-power-critics": 1,
+        "candidate-safety-community": 1,
+        "candidate-truth-defenders": 6
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    }
+  ],
+  "ballot_count": 9,
+  "brief_count": 9,
+  "no_self_votes": true,
+  "http_events_equal_saved_export": true,
+  "export_sha256": "5fa46e960925712082e92670ec65cff85f3908640c1ca2f5305e09c66b20fadc"
+}

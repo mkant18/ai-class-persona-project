@@ -79,6 +79,8 @@ class ChamberTests(unittest.TestCase):
             self.f.brief(self.keys["a"], "concurrence", "too soon")
         self.f.brief(self.keys["b"], "winning", "WINNING brief")
         with self.assertRaises(ValueError):
+            self.f.brief(self.keys["a"], "separate", "Legacy policy still rejects this new kind")
+        with self.assertRaises(ValueError):
             self.f.brief(self.keys["a"], "join", "I join")
         self.f.brief(self.keys["a"], "concurrence", "own distinct reasoning")
         self.f.brief(self.keys["c"], "dissent", "own alternative reasoning")

@@ -141,6 +141,27 @@ class WebHTTPTests(unittest.TestCase):
         self.assertTrue(self.runner.entered.wait(2))
         return json.loads(body)["id"]
 
+    def test_gateway_code_reaches_http_without_private_details(self):
+        from scripts.chamber_gateway import GatewayError
+        def fail(output, **kwargs):
+            write_json(output / 'status.json', {'state': 'blocked', 'phase': 'initial',
+                       'completed_stages': 0, 'attempts': [{'state': 'unknown'}]})
+            self.runner.entered.set()
+            raise GatewayError('SECRET provider text', code='usageLimitExceeded')
+        self.server.desk.runner = fail
+        self.login()
+        ident = self.create()
+        deadline = time.monotonic() + 3
+        while self.server.desk.active is not None and time.monotonic() < deadline:
+            time.sleep(.01)
+        status, _, body = self.request('/api/runs/' + ident)
+        self.assertEqual(status, 200)
+        detail = json.loads(body)
+        self.assertIn('usageLimitExceeded', detail['error'])
+        self.assertIn('Never replay an unknown call', detail['error'])
+        self.assertNotIn('SECRET', body.decode())
+        self.assertFalse(detail['can_resume'])
+
     def wait_idle(self):
         self.runner.release.set()
         self.assertTrue(self.runner.finished.wait(3))
@@ -176,7 +197,9 @@ class WebHTTPTests(unittest.TestCase):
         status, _, body = self.request('/api/runs', 'POST', self.payload('runoff-http-entry-1'))
         self.assertEqual(status, 202, body)
         ident = json.loads(body)['id']
-        deadline = time.monotonic() + 90
+        # Near-limit transcripts are fsynced at every stage; Windows runs passed
+        # 85 stages at 90 seconds. Keep the complete 99-stage capacity check.
+        deadline = time.monotonic() + 180
         while self.server.desk.active is not None and time.monotonic() < deadline:
             threading.Event().wait(.05)
         self.assertIsNone(self.server.desk.active)
@@ -187,6 +210,8 @@ class WebHTTPTests(unittest.TestCase):
         self.assertEqual(record['tally']['ballot_round'], 2)
         self.assertEqual(len([e for e in record['events'] if e['kind'] == 'tally']), 2)
         self.assertEqual(len([e for e in record['events'] if e['kind'] == 'brief']), 9)
+        self.assertEqual(sorted(e['body']['kind'] for e in record['events'] if e['kind'] == 'brief'),
+                         ['separate'] * 8 + ['winning'])
         saved = json.loads((self.path / 'runs' / ident / 'export.json').read_text(encoding='utf-8'))
         self.assertEqual(record['events'], saved['events'])
         self.assertLessEqual(max(len(prompt.encode('utf-8')) for prompt in calls), 262144)

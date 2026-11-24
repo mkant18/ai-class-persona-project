@@ -28,7 +28,8 @@
     "justice.concurrence-brief.safety-community",
     "justice.dissent-brief.safety-community",
     "justice.mixed-brief.safety-community",
-    "justice.abstention-brief.safety-community"
+    "justice.abstention-brief.safety-community",
+    "justice.separate-brief.safety-community"
   ],
   "output_contract": {
     "max_bytes": 8192,

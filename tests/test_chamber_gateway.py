@@ -244,5 +244,40 @@ class NativeGatewayTests(unittest.TestCase):
                 process.terminate.assert_called_once()
 
 
+    def test_native_errors_keep_typed_reason_and_discard_private_provider_text(self):
+        from unittest.mock import Mock
+        from scripts.chamber_gateway import gateway_failure
+        config = dict(model_provider='openai', web_search='disabled', project_doc_max_bytes=0,
+                      chatgpt_base_url='https://chatgpt.com/backend-api/',
+                      features={name: False for name in self.gateway._DISABLED})
+        account = {'type': 'chatgpt'}
+        results = [(1, {}), (2, {'account': account}), (3, {'data': [{'model': 'gpt-6-sol'}]}),
+                   (4, {'config': config}), (5, {'thread': {'id': 'fixture-thread'},
+                    'model': 'gpt-6-sol', 'modelProvider': 'openai', 'instructionSources': []}),
+                   (7, {'account': account}), (6, {'turn': {'id': 'fixture-turn'}})]
+        for info, expected in [('usageLimitExceeded', 'usageLimitExceeded'),
+                               ({'responseStreamDisconnected': {'httpStatusCode': 503}}, 'responseStreamDisconnected'),
+                               ('SECRET arbitrary value', 'gateway-error')]:
+            for notification in (True, False):
+                with self.subTest(info=info, notification=notification):
+                    error = {'message': 'SECRET token/account data', 'additionalDetails': 'SECRET', 'codexErrorInfo': info}
+                    event = ({'method': 'error', 'params': {'threadId': 'fixture-thread',
+                             'turnId': 'fixture-turn', 'willRetry': True, 'error': error}} if notification else
+                             {'method': 'turn/completed', 'params': {'threadId': 'fixture-thread',
+                              'turn': {'id': 'fixture-turn', 'status': 'failed', 'error': error, 'items': []}}})
+                    frames = [{'id': key, 'result': value} for key, value in results] + [event]
+                    process = Mock(stdin=io.StringIO(), stdout=io.StringIO('\n'.join(json.dumps(f) for f in frames) + '\n'))
+                    process.wait.return_value = 0
+                    with patch.object(self.gateway, 'check', return_value={'auth': 'chatgpt'}), \
+                         patch('scripts.chamber_gateway.subprocess.Popen', return_value=process), \
+                         self.assertRaises(GatewayError) as caught:
+                        self.gateway.complete('Synthetic protocol error fixture; no inference')
+                    diagnostic = gateway_failure(caught.exception)
+                    self.assertEqual(diagnostic['code'], expected)
+                    self.assertNotIn('SECRET', str(caught.exception) + json.dumps(diagnostic))
+                    process.terminate.assert_called_once()
+
+
+
 if __name__ == "__main__":
     unittest.main()

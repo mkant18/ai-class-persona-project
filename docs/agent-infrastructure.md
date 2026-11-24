@@ -43,7 +43,7 @@ abstention; `--scenario deadlock` stops at the reasoned full-roster tally withou
 inventing a winner. All nine exact adopted cards resolve in every scenario.
 
 `scripts/persona_agents.py` is the runtime resolver, and
-`workflows/chamber-personas-v1.json` declares 126 permitted stages, including
+`workflows/chamber-personas-v1.json` declares 135 permitted stages, including
 alternative brief kinds. Clerk supporting/opposing tasks reuse the owning card
 as a perspective with an independent role assignment; they adopt no new persona.
 Every invocation constructs a fresh adapter. The validated registry loop policy

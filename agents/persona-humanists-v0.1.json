@@ -28,7 +28,8 @@
     "justice.concurrence-brief.humanists",
     "justice.dissent-brief.humanists",
     "justice.mixed-brief.humanists",
-    "justice.abstention-brief.humanists"
+    "justice.abstention-brief.humanists",
+    "justice.separate-brief.humanists"
   ],
   "output_contract": {
     "max_bytes": 8192,

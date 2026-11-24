@@ -1,0 +1,175 @@
+test_complete_1600_byte_body_is_accepted_without_modifying_output (tests.test_chamber_live.LiveCoordinatorTests.test_complete_1600_byte_body_is_accepted_without_modifying_output) ... FAIL
+test_effective_schema_mismatch_is_not_automatically_retried (tests.test_chamber_live.LiveCoordinatorTests.test_effective_schema_mismatch_is_not_automatically_retried) ... ok
+test_exact_real_packet_complete_recovery_and_no_fixture_answers (tests.test_chamber_live.LiveCoordinatorTests.test_exact_real_packet_complete_recovery_and_no_fixture_answers) ... ok
+test_large_source_packet_rejected_without_truncation_or_provider (tests.test_chamber_live.LiveCoordinatorTests.test_large_source_packet_rejected_without_truncation_or_provider) ... ok
+test_live_admission_explicit_and_offline_supervisor_unchanged (tests.test_chamber_live.LiveCoordinatorTests.test_live_admission_explicit_and_offline_supervisor_unchanged) ... ok
+test_missing_brief_sections_get_one_bounded_repair_and_preserve_original (tests.test_chamber_live.LiveCoordinatorTests.test_missing_brief_sections_get_one_bounded_repair_and_preserve_original) ... ok
+test_nine_way_split_runs_one_sealed_runoff_and_preserves_both_ballots (tests.test_chamber_live.LiveCoordinatorTests.test_nine_way_split_runs_one_sealed_runoff_and_preserves_both_ballots) ... ok
+test_oversized_output_is_preserved_without_broker_effect_or_extra_repair (tests.test_chamber_live.LiveCoordinatorTests.test_oversized_output_is_preserved_without_broker_effect_or_extra_repair) ... ok
+test_partial_runoff_recovers_without_repeating_accepted_votes (tests.test_chamber_live.LiveCoordinatorTests.test_partial_runoff_recovers_without_repeating_accepted_votes) ... ok
+test_prepared_interruption_resumes_one_reserved_attempt (tests.test_chamber_live.LiveCoordinatorTests.test_prepared_interruption_resumes_one_reserved_attempt) ... ok
+test_recovery_checks_validated_text_before_broker_application (tests.test_chamber_live.LiveCoordinatorTests.test_recovery_checks_validated_text_before_broker_application) ... ok
+test_recovery_rejects_changed_packet_or_implementation (tests.test_chamber_live.LiveCoordinatorTests.test_recovery_rejects_changed_packet_or_implementation) ... ok
+test_saved_schema_tamper_stops_recovery_before_provider (tests.test_chamber_live.LiveCoordinatorTests.test_saved_schema_tamper_stops_recovery_before_provider) ... ok
+test_self_vote_cannot_bypass_broker_by_ignoring_native_schema (tests.test_chamber_live.LiveCoordinatorTests.test_self_vote_cannot_bypass_broker_by_ignoring_native_schema) ... ok
+test_source_provenance_and_route_rejected_before_provider_or_store (tests.test_chamber_live.LiveCoordinatorTests.test_source_provenance_and_route_rejected_before_provider_or_store) ... ok
+test_syntactic_backstop_rejects_fragments_empty_sections_and_multibyte_overshoot (tests.test_chamber_live.LiveCoordinatorTests.test_syntactic_backstop_rejects_fragments_empty_sections_and_multibyte_overshoot) ... ok
+test_typed_gateway_failure_survives_restart_without_private_text_or_retry (tests.test_chamber_live.LiveCoordinatorTests.test_typed_gateway_failure_survives_restart_without_private_text_or_retry) ... ok
+test_unapproved_abstention_is_preserved_and_stops_for_human_review (tests.test_chamber_live.LiveCoordinatorTests.test_unapproved_abstention_is_preserved_and_stops_for_human_review) ... ok
+test_unknown_dispatch_remains_blocked_after_restart_without_new_calls (tests.test_chamber_live.LiveCoordinatorTests.test_unknown_dispatch_remains_blocked_after_restart_without_new_calls) ... ok
+test_child_environment_excludes_override_routes (tests.test_chamber_gateway.GatewayTests.test_child_environment_excludes_override_routes) ... ok
+test_no_fallback_on_failure_or_receipt_mismatch (tests.test_chamber_gateway.GatewayTests.test_no_fallback_on_failure_or_receipt_mismatch) ... ok
+test_one_fresh_text_request_and_pinned_receipt (tests.test_chamber_gateway.GatewayTests.test_one_fresh_text_request_and_pinned_receipt) ... ok
+test_rejects_unpinned_model_and_empty_prompt (tests.test_chamber_gateway.GatewayTests.test_rejects_unpinned_model_and_empty_prompt) ... ok
+test_native_args_pin_catalog_and_disable_capabilities (tests.test_chamber_gateway.NativeGatewayTests.test_native_args_pin_catalog_and_disable_capabilities) ... ok
+test_native_errors_keep_typed_reason_and_discard_private_provider_text (tests.test_chamber_gateway.NativeGatewayTests.test_native_errors_keep_typed_reason_and_discard_private_provider_text) ... ok
+test_native_event_validation_and_transport_bounds (tests.test_chamber_gateway.NativeGatewayTests.test_native_event_validation_and_transport_bounds) ... ok
+test_native_login_required_and_competing_environment_denied (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_required_and_competing_environment_denied) ... ok
+test_native_login_status_allows_diagnostic_lines_not_false_statuses (tests.test_chamber_gateway.NativeGatewayTests.test_native_login_status_allows_diagnostic_lines_not_false_statuses) ... ok
+test_native_rejects_unpinned_model_and_empty_prompt (tests.test_chamber_gateway.NativeGatewayTests.test_native_rejects_unpinned_model_and_empty_prompt) ... ok
+test_native_usage_is_bound_to_every_thread_and_turn_and_output_limit (tests.test_chamber_gateway.NativeGatewayTests.test_native_usage_is_bound_to_every_thread_and_turn_and_output_limit) ... ok
+test_abstention_does_not_reduce_denominator_deadlock (tests.test_chamber_forum.ChamberTests.test_abstention_does_not_reduce_denominator_deadlock) ... ok
+test_ballots_sealed_majority_author_and_briefs (tests.test_chamber_forum.ChamberTests.test_ballots_sealed_majority_author_and_briefs) ... ok
+test_identity_channels_blindness_and_barriers (tests.test_chamber_forum.ChamberTests.test_identity_channels_blindness_and_barriers) ... ok
+test_same_round_arguments_sealed_and_previous_round_released (tests.test_chamber_forum.ChamberTests.test_same_round_arguments_sealed_and_previous_round_released) ... ok
+test_secure_mode_fails_closed (tests.test_chamber_forum.ChamberTests.test_secure_mode_fails_closed) ... ok
+test_shared_supplement_requires_equal_response_opportunity (tests.test_chamber_forum.ChamberTests.test_shared_supplement_requires_equal_response_opportunity) ... ok
+test_audit_symlink_is_warning_not_loaded_content (tests.test_chamber_web.WebHTTPTests.test_audit_symlink_is_warning_not_loaded_content) ... ERROR
+test_audit_symlink_is_warning_not_loaded_content (tests.test_chamber_web.WebHTTPTests.test_audit_symlink_is_warning_not_loaded_content) ... ERROR
+test_authentication_host_csrf_and_sensitive_routes (tests.test_chamber_web.WebHTTPTests.test_authentication_host_csrf_and_sensitive_routes) ... ok
+test_content_audit_is_external_hash_bound_and_preserves_original_bytes (tests.test_chamber_web.WebHTTPTests.test_content_audit_is_external_hash_bound_and_preserves_original_bytes) ... ok
+test_duplicate_start_preserves_identity_and_dispatches_once (tests.test_chamber_web.WebHTTPTests.test_duplicate_start_preserves_identity_and_dispatches_once) ... ok
+test_durable_dispatched_journal_overrides_stale_status_for_recovery (tests.test_chamber_web.WebHTTPTests.test_durable_dispatched_journal_overrides_stale_status_for_recovery) ... ok
+test_gateway_code_reaches_http_without_private_details (tests.test_chamber_web.WebHTTPTests.test_gateway_code_reaches_http_without_private_details) ... ok
+test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider (tests.test_chamber_web.WebHTTPTests.test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider) ... FAIL
+test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider (tests.test_chamber_web.WebHTTPTests.test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider) ... ERROR
+test_invalid_cookie_returns_401_without_request_crash (tests.test_chamber_web.WebHTTPTests.test_invalid_cookie_returns_401_without_request_crash) ... ok
+test_invalid_or_stale_content_audit_stays_visible_without_echoing_untrusted_note (tests.test_chamber_web.WebHTTPTests.test_invalid_or_stale_content_audit_stays_visible_without_echoing_untrusted_note) ... ok
+test_jobs_reparse_directory_is_rejected (tests.test_chamber_web.WebHTTPTests.test_jobs_reparse_directory_is_rejected) ... ok
+test_launch_exchange_does_not_log_and_restart_revokes_capabilities (tests.test_chamber_web.WebHTTPTests.test_launch_exchange_does_not_log_and_restart_revokes_capabilities) ... ok
+test_library_file_replaced_by_symlink_is_not_served (tests.test_chamber_web.WebHTTPTests.test_library_file_replaced_by_symlink_is_not_served) ... ok
+test_library_is_authenticated_allowlisted_and_confined (tests.test_chamber_web.WebHTTPTests.test_library_is_authenticated_allowlisted_and_confined) ... ok
+test_only_terminal_outputs_are_exposed_and_survive_restart (tests.test_chamber_web.WebHTTPTests.test_only_terminal_outputs_are_exposed_and_survive_restart) ... ok
+test_peer_disconnect_during_headers_or_body_does_not_send_second_response (tests.test_chamber_web.WebHTTPTests.test_peer_disconnect_during_headers_or_body_does_not_send_second_response) ... ok
+test_persisted_job_without_explicit_authorization_is_rejected (tests.test_chamber_web.WebHTTPTests.test_persisted_job_without_explicit_authorization_is_rejected) ... ok
+test_post_requires_explicit_choice_valid_sources_and_json (tests.test_chamber_web.WebHTTPTests.test_post_requires_explicit_choice_valid_sources_and_json) ... ok
+test_real_storage_failure_still_returns_503_and_nonconnection_write_error_propagates (tests.test_chamber_web.WebHTTPTests.test_real_storage_failure_still_returns_503_and_nonconnection_write_error_propagates) ... ok
+test_safe_interruption_requires_explicit_recovery_and_deduplicates (tests.test_chamber_web.WebHTTPTests.test_safe_interruption_requires_explicit_recovery_and_deduplicates) ... ok
+test_torn_durable_journal_returns_visible_error_and_stays_unchanged (tests.test_chamber_web.WebHTTPTests.test_torn_durable_journal_returns_visible_error_and_stays_unchanged) ... ok
+test_unknown_outcome_cannot_resume (tests.test_chamber_web.WebHTTPTests.test_unknown_outcome_cannot_resume) ... ok
+test_all_nine_personas_resolve_exact_adopted_card_and_workflow (tests.test_persona_agents.PersonaAgentRegistryTests.test_all_nine_personas_resolve_exact_adopted_card_and_workflow) ... ok
+test_card_tampering_and_invalid_loop_policy_fail_closed (tests.test_persona_agents.PersonaAgentRegistryTests.test_card_tampering_and_invalid_loop_policy_fail_closed) ... ok
+test_forum_preflight_accepts_every_initial_and_clerk_stage (tests.test_persona_agents.PersonaAgentRegistryTests.test_forum_preflight_accepts_every_initial_and_clerk_stage) ... ok
+test_lf_and_crlf_card_exports_resolve_to_identical_git_serialization (tests.test_persona_agents.PersonaAgentRegistryTests.test_lf_and_crlf_card_exports_resolve_to_identical_git_serialization) ... ok
+test_unknown_persona_stage_actor_and_version_fail_closed (tests.test_persona_agents.PersonaAgentRegistryTests.test_unknown_persona_stage_actor_and_version_fail_closed) ... ok
+
+======================================================================
+ERROR: test_audit_symlink_is_warning_not_loaded_content (tests.test_chamber_web.WebHTTPTests.test_audit_symlink_is_warning_not_loaded_content)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_web.py", line 376, in test_audit_symlink_is_warning_not_loaded_content
+    ident = self.create()
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_web.py", line 139, in create
+    status, _, body = self.request("/api/runs", "POST", payload or self.payload())
+                      ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_web.py", line 117, in request
+    response = connection.getresponse()
+  File "C:\Python314\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+
+======================================================================
+ERROR: test_audit_symlink_is_warning_not_loaded_content (tests.test_chamber_web.WebHTTPTests.test_audit_symlink_is_warning_not_loaded_content)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Python314\Lib\shutil.py", line 701, in _rmtree_unsafe
+    os.unlink(fullname)
+    ~~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\web-http-test-cc3tr5wr\\desk\\jobs\\live-7345ac70abd093022325c9dcc75d972c.json.c29721169339744d.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python314\Lib\tempfile.py", line 975, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\tempfile.py", line 955, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\shutil.py", line 852, in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\shutil.py", line 705, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\tempfile.py", line 930, in onexc
+    _os.unlink(path)
+    ~~~~~~~~~~^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\web-http-test-cc3tr5wr\\desk\\jobs\\live-7345ac70abd093022325c9dcc75d972c.json.c29721169339744d.tmp'
+
+======================================================================
+ERROR: test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider (tests.test_chamber_web.WebHTTPTests.test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Python314\Lib\shutil.py", line 701, in _rmtree_unsafe
+    os.unlink(fullname)
+    ~~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\web-http-test-daq8ddur\\desk\\runs\\live-fd6fa086a9322bec09c51cd968abd3d8\\broker\\runtime.lock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python314\Lib\tempfile.py", line 975, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\tempfile.py", line 955, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\shutil.py", line 852, in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\shutil.py", line 705, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\tempfile.py", line 930, in onexc
+    _os.unlink(path)
+    ~~~~~~~~~~^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\web-http-test-daq8ddur\\desk\\runs\\live-fd6fa086a9322bec09c51cd968abd3d8\\broker\\runtime.lock'
+
+======================================================================
+FAIL: test_complete_1600_byte_body_is_accepted_without_modifying_output (tests.test_chamber_live.LiveCoordinatorTests.test_complete_1600_byte_body_is_accepted_without_modifying_output)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_live.py", line 346, in test_complete_1600_byte_body_is_accepted_without_modifying_output
+    self.assertEqual(run.manifest["live_policy"]["version"], "live-complete-text-v3")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'live-complete-text-v4' != 'live-complete-text-v3'
+- live-complete-text-v4
+?                     ^
++ live-complete-text-v3
+?                     ^
+
+
+======================================================================
+FAIL: test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider (tests.test_chamber_web.WebHTTPTests.test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_web.py", line 203, in test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider
+    self.assertIsNone(self.server.desk.active)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'live-fd6fa086a9322bec09c51cd968abd3d8' is not None
+
+----------------------------------------------------------------------
+Ran 62 tests in 220.320s
+
+FAILED (failures=2, errors=3)

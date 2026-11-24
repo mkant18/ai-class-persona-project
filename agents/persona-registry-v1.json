@@ -27,7 +27,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-builders-v0.1.json",
-      "agent_sha256": "1e6bfe1efccaab0e99ff519e2a0e4e33f5faf43908ea49698d8efd10a73fff27"
+      "agent_sha256": "96fb6892afc069c3635e00610b602e849d9a817e46a38ff6ef1c9af0e39c5174"
     },
     {
       "id": "persona-displaced-v0.1",
@@ -39,7 +39,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-displaced-v0.1.json",
-      "agent_sha256": "1131c80a2c8e9c7fac396690e96e7ba66be49600e5118fa0de1aa8af0d36a9c8"
+      "agent_sha256": "01d7d35f76671ae1fa03192196725e6b1439905e872311c35ac6497631ba5d82"
     },
     {
       "id": "persona-disruptors-v0.1",
@@ -51,7 +51,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-disruptors-v0.1.json",
-      "agent_sha256": "c74d8d968970f90779260f9753ad70b350de9764b03420556859aee4adb615d3"
+      "agent_sha256": "eed920fdadd6695ebf24f0e654bb8a113b21a495b95ad2d4a6f49b7040c33927"
     },
     {
       "id": "persona-environmental-critics-v0.1",
@@ -63,7 +63,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-environmental-critics-v0.1.json",
-      "agent_sha256": "5069c4dd4d55fe9373e7e166974941fabd67b0aa45cde769701a58fa29596f2e"
+      "agent_sha256": "ea188164790c03f2bb2850cad4ac11d765e73216e04ab725a5352cb7244428de"
     },
     {
       "id": "persona-geopolitical-hawks-v0.1",
@@ -75,7 +75,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-geopolitical-hawks-v0.1.json",
-      "agent_sha256": "a74cebe6310ba5bf64949a02bb309693fa79d1703d4e4bb4fdf63d34a5637fe2"
+      "agent_sha256": "5ae46ea10f3afe1bfa9ea418431933d8976d541258ffdf464c7644ed44d827b2"
     },
     {
       "id": "persona-humanists-v0.1",
@@ -87,7 +87,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-humanists-v0.1.json",
-      "agent_sha256": "7f0f4b42fe789a44e56b23f672a6ca87cbf4926b88669b92b4dee3761ef27e01"
+      "agent_sha256": "3b1ba705b4208c0f79d0dc7ca3e8da131b326a20e6d6953431923651f847e1ec"
     },
     {
       "id": "persona-power-critics-v0.1",
@@ -99,7 +99,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-power-critics-v0.1.json",
-      "agent_sha256": "304e398b4e92018f55fe7d809e808f547619ee7f0e0bfaf521ac992dc6116c2a"
+      "agent_sha256": "72d6b374e36e70cae85013228b1c79f5fb050bf71b30e63a88153e94529289ee"
     },
     {
       "id": "persona-safety-community-v0.1",
@@ -111,7 +111,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-safety-community-v0.1.json",
-      "agent_sha256": "4d3414a29d50b3eee42fc305932056885b48d5eaa6f6d3d1edc6b6f1e91cd7f3"
+      "agent_sha256": "e7c6a11681410b6da1a8ddcaf937c78b6e09c2289090f3047aeedc7631caf8f0"
     },
     {
       "id": "persona-truth-defenders-v0.1",
@@ -123,7 +123,7 @@
         "serialization": "utf-8-lf"
       },
       "agent_path": "agents/persona-truth-defenders-v0.1.json",
-      "agent_sha256": "860881c0aa65d6dfad9de6ebbd7c7f7f6b850e4cba5cd8ee4434d8a2f567397d"
+      "agent_sha256": "224227a02b5fa36f853ea5e966a8ba3e0a042acddc54d3b3033a823b71b36a70"
     }
   ]
 }

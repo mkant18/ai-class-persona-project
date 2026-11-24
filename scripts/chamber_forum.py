@@ -226,6 +226,8 @@ class Forum:
         answer = self.ballots[actor]["answer"]
         expected = {"winning"} if actor == author else ({"abstention"} if answer is None else
                    {"concurrence", "mixed"} if answer == self.result["answer"] else {"dissent", "mixed"})
+        if self.ballot_policy == NO_SELF_RUNOFF and actor != author:
+            expected.add("separate")
         if kind not in expected or (actor != author and author not in self.briefs):
             raise ValueError("Winning author briefs first; separate brief must match ballot")
         self.briefs[actor] = kind

@@ -28,7 +28,8 @@
     "justice.concurrence-brief.geopolitical-hawks",
     "justice.dissent-brief.geopolitical-hawks",
     "justice.mixed-brief.geopolitical-hawks",
-    "justice.abstention-brief.geopolitical-hawks"
+    "justice.abstention-brief.geopolitical-hawks",
+    "justice.separate-brief.geopolitical-hawks"
   ],
   "output_contract": {
     "max_bytes": 8192,

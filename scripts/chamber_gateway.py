@@ -141,8 +141,57 @@ if (input.action === 'check') {
 """
 
 
+_NATIVE_ERROR_CODES = {
+    'contextWindowExceeded', 'sessionBudgetExceeded', 'usageLimitExceeded', 'rateLimitExceeded',
+    'flexUnavailable', 'serverOverloaded', 'cyberPolicy', 'misalignmentPolicyViolation',
+    'tooManyDenials', 'internalServerError', 'unauthorized', 'badRequest',
+    'threadRollbackFailed', 'sandboxError', 'other', 'httpConnectionFailed',
+    'responseStreamConnectionFailed', 'responseStreamDisconnected', 'responseTooManyFailedAttempts',
+}
+_LOCAL_ERROR_CODES = {
+    'native gateway timed out': 'native-timeout',
+    'native app-server exited': 'native-exited',
+    'native app-server unavailable': 'native-unavailable',
+    'native gateway frame limit exceeded': 'native-frame-limit',
+    'native gateway output limit exceeded': 'native-transport-limit',
+    'native observed output token limit exceeded': 'native-token-limit',
+    'native capability or route event observed': 'native-capability-event',
+    'native tool or nontext item observed': 'native-tool-event',
+    'native tool or nontext event observed': 'native-tool-event',
+    'native app-server rejected request': 'native-request-rejected',
+    'native turn failed or was interrupted': 'native-turn-failed',
+    'native final text missing or oversized': 'native-final-text-invalid',
+    'dedicated native ChatGPT OAuth login required': 'native-login-required',
+}
+
+
 class GatewayError(RuntimeError):
-    """Gateway stopped without returning model output or credentials."""
+    """Gateway stopped; only allowlisted codes may cross the diagnostic boundary."""
+
+    def __init__(self, message, *, code=None):
+        super().__init__(message)
+        self.code = code if isinstance(code, str) and code in _NATIVE_ERROR_CODES else _LOCAL_ERROR_CODES.get(message, 'gateway-error')
+
+
+def gateway_failure(error):
+    """Credential-free metadata only; never persist raw provider error text."""
+    if not isinstance(error, GatewayError):
+        return None
+    code = error.code if error.code in _NATIVE_ERROR_CODES | set(_LOCAL_ERROR_CODES.values()) else 'gateway-error'
+    action = ('Check subscription usage and wait for capacity before a separately authorized new run.'
+              if code in {'usageLimitExceeded', 'rateLimitExceeded', 'sessionBudgetExceeded'} else
+              'Restore the dedicated ChatGPT login before a new run.'
+              if code in {'unauthorized', 'native-login-required'} else
+              'Inspect the saved attempt and provider availability before a new run.')
+    return {'code': code, 'action': action + ' Never replay an unknown call.'}
+
+
+def _native_error(error):
+    """Read typed protocol codes only; message, details and credentials are discarded."""
+    info = error.get('codexErrorInfo') if isinstance(error, dict) else None
+    if isinstance(info, dict) and len(info) == 1:
+        info = next(iter(info))
+    return GatewayError('Native provider reported an error', code=info)
 
 
 class OAuthGateway:
@@ -380,6 +429,8 @@ class CodexOAuthGateway:
                             if (message.get('params') or {}).get('authMode') != 'chatgpt':
                                 raise GatewayError('native OAuth mode changed during setup')
                             continue
+                        if method == 'error' and 'id' not in message:
+                            raise _native_error(message['params'].get('error'))
                         if "id" in message or method in (
                                 "error", "model/rerouted", "hook/started", "hook/completed",
                                 "account/updated", "account/login/completed") or method.startswith(
@@ -460,6 +511,8 @@ class CodexOAuthGateway:
                         data.get("id") != turn["turn"]["id"]):
                     raise GatewayError("native completion thread/turn mismatch")
                 if data.get("status") != "completed":
+                    if data.get('error'):
+                        raise _native_error(data['error'])
                     raise GatewayError("native turn failed or was interrupted")
                 items = data.get("items") or []
                 if any(item.get("type") not in ("userMessage", "agentMessage", "reasoning")

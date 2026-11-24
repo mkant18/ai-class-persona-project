@@ -28,7 +28,8 @@
     "justice.concurrence-brief.truth-defenders",
     "justice.dissent-brief.truth-defenders",
     "justice.mixed-brief.truth-defenders",
-    "justice.abstention-brief.truth-defenders"
+    "justice.abstention-brief.truth-defenders",
+    "justice.separate-brief.truth-defenders"
   ],
   "output_contract": {
     "max_bytes": 8192,

@@ -1,0 +1,23 @@
+[
+  {
+    "query": "hiring-2027",
+    "id": "live-be5b33a12b3d77cb1730016dc8d96265",
+    "state": "complete",
+    "phase": "closed",
+    "completed_stages": 90,
+    "can_resume": false,
+    "error": null,
+    "attempts": 90,
+    "tally": {
+      "answer": "candidate-truth-defenders",
+      "counts": {
+        "candidate-displaced": 1,
+        "candidate-power-critics": 1,
+        "candidate-safety-community": 1,
+        "candidate-truth-defenders": 6
+      },
+      "ballot_round": 1,
+      "denominator": 9
+    }
+  }
+]

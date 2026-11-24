@@ -28,7 +28,8 @@
     "justice.concurrence-brief.builders",
     "justice.dissent-brief.builders",
     "justice.mixed-brief.builders",
-    "justice.abstention-brief.builders"
+    "justice.abstention-brief.builders",
+    "justice.separate-brief.builders"
   ],
   "output_contract": {
     "max_bytes": 8192,

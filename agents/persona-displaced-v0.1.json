@@ -28,7 +28,8 @@
     "justice.concurrence-brief.displaced",
     "justice.dissent-brief.displaced",
     "justice.mixed-brief.displaced",
-    "justice.abstention-brief.displaced"
+    "justice.abstention-brief.displaced",
+    "justice.separate-brief.displaced"
   ],
   "output_contract": {
     "max_bytes": 8192,

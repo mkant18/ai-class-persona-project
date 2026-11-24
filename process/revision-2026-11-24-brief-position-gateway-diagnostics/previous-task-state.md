@@ -1,0 +1,13 @@
+# Current task — recent-query reruns
+
+24 November 2026, America/New_York. Michael authorized both recent queries and explicitly included the older 2027 hiring question. All three were submitted through the authenticated native NON-SECURE desk. No production source changed; operating documentation records actual results. Previous task state is preserved in process/revision-2026-11-24-recent-query-reruns/previous-task-state.md.
+
+AI-proficiency live-32c2a5fa20bce469ce591626be065b01: complete, 99 accepted stages/99 attempts, Truth Defenders 5-4 runoff over Disruptors, nine briefs. Cravath live-16cbbe7987f2be9f889907bb22fc643a: complete, 99 accepted/102 attempts, Builders 5-4 over Power Critics, nine briefs, three successful repairs. Both have zero self-votes and passed mechanical checks. Both exhibit constrained brief labels: the winning proposer voted for the other finalist and wrote a dissent. Votes are not unconstrained preferences or forecasts.
+
+Hiring live-38c5c2625b3bdb73f85d1475d3ed4564: stopped after 29 accepted stages/32 attempts, two successful repairs, then unknown GatewayError at Disruptors' memorandum. No completion/receipt for that call, no ballots or final briefs. Specific cause unavailable because only exception class was retained. No unknown-call retry followed. A later diagnostic change must preserve this evidence and use a separately versioned run.
+
+All seven qualification previews passed. Queue session 79994 exited after recording terminal states; no research case remains active. Desk process 28120 started on port 65393; Open-Chamber.cmd opens it. No paid API. Sources: original AI-proficiency packet; twelve whole archived Cravath excerpts with full inventory; entire historical hiring common packet. No fresh source verification substituted.
+
+Evidence: process/revision-2026-11-24-recent-query-reruns.md and adjacent directory: findings.md, queue-result.json, mechanical-checks/transcript pairs, source-selection.json, hiring-failure-inspection.json, artifact-manifest.json. Archive includes prompts, outputs, schemas, receipts and journals, excluding credentials, HTTP capabilities, locks and unrelated runtime. Destination status lives separately in filing-receipt.json. Notion: https://app.notion.com/p/422550ccf4a78138888dcb7e2d979c1f.
+
+Remaining at archive freeze: Notion exact archive read-back and GitHub publication, then independent receipts. GitBook rendering is pending after inaccessible redirect; recheck after publication. Human verification/disposition remains Michael's responsibility. Diagnostic improvements and separating substantive brief position from constrained ballot labels are proposed follow-ups, not implemented changes.

@@ -121,6 +121,10 @@ class ResearchDesk:
             with self.lock:
                 job = copy.deepcopy(self.jobs[ident])
                 job['error'] = type(error).__name__ + ': run stopped; inspect saved attempts before recovery.'
+                from scripts.chamber_gateway import gateway_failure
+                diagnostic = gateway_failure(error)
+                if diagnostic:
+                    job['error'] = diagnostic['code'] + ': ' + diagnostic['action']
                 self._save_job(job)
         finally:
             with self.lock:

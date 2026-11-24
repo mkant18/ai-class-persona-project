@@ -185,3 +185,4 @@
 * [Persona-agent operator migration and current verification](revision-2026-11-18-persona-agent-revalidation.md)
 * [Whole repository code review and GitHub publication](verification-2026-11-23-repo-review.md)
 * [Repair ten review findings and verified GitHub checkpoints](revision-2026-11-23-review-repairs.md)
+- [Separate brief positions and actionable gateway failures](revision-2026-11-24-brief-position-gateway-diagnostics.md)

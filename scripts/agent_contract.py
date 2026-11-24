@@ -113,7 +113,7 @@ def validate_definitions(agents, workflow):
         elif op == "brief":
             if "channel" in s["operation"]: raise ContractError("unexpected operation channel")
             _keys(s["operation"]["params"],("kind",))
-            if s["operation"]["params"]["kind"] not in {"winning","concurrence","dissent","mixed","abstention"}: raise ContractError("invalid brief kind")
+            if s["operation"]["params"]["kind"] not in {"winning","concurrence","dissent","mixed","abstention","separate"}: raise ContractError("invalid brief kind")
         else: raise ContractError("unsupported broker operation")
         c=s.get("output_contract",agents[s["agent"]]["output_contract"])
         _keys(c,("max_bytes","format","exact_keys","body_only"))

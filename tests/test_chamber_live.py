@@ -130,6 +130,12 @@ class LiveCoordinatorTests(unittest.TestCase):
         self.assertIsNone(tallies[0]['answer'])
         self.assertEqual(len([e for e in events if e['kind'] == 'ballot']), 18)
         self.assertEqual(len([e for e in events if e['kind'] == 'brief']), 9)
+        briefs = {e['actor']: e['body'] for e in events if e['kind'] == 'brief'}
+        self.assertEqual(briefs['justice-builders']['kind'], 'separate')
+        self.assertEqual(sorted(b['kind'] for b in briefs.values()), ['separate'] * 8 + ['winning'])
+        brief_prompt = (self.path / 'bundles/justice.separate-brief.builders/prompt.txt').read_text(encoding='utf-8')
+        self.assertIn('independently of your constrained ballot', brief_prompt)
+        self.assertIn('explain any difference caused by the no-self rule', brief_prompt)
         for event in events:
             if event['kind'] == 'ballot':
                 self.assertNotEqual(event['body']['answer'], 'candidate-' + event['actor'].removeprefix('justice-'))
@@ -156,6 +162,30 @@ class LiveCoordinatorTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "unknown"):
             run_live(self.path, resume=True, **self.options())
         self.assertEqual(self.calls, ["factory"])
+
+    def test_typed_gateway_failure_survives_restart_without_private_text_or_retry(self):
+        from scripts.chamber_gateway import GatewayError
+        def failing(selected):
+            self.calls.append('factory')
+            raise GatewayError('SECRET account/provider details', code='usageLimitExceeded')
+        run = self.new(provider_factory=failing)
+        try:
+            with self.assertRaises(GatewayError):
+                run.run()
+        finally:
+            run.close()
+        status_text = (self.path / 'status.json').read_text(encoding='utf-8')
+        journal = (self.path / 'supervisor/attempts.jsonl').read_text(encoding='utf-8')
+        self.assertNotIn('SECRET', status_text + journal)
+        status = json.loads(status_text)
+        self.assertEqual(status['gateway_failure']['code'], 'usageLimitExceeded')
+        self.assertEqual(status['attempts'][0]['gateway_failure']['code'], 'usageLimitExceeded')
+        self.assertIn('Never replay an unknown call', status['gateway_failure']['action'])
+        with self.assertRaisesRegex(RuntimeError, 'unknown'):
+            run_live(self.path, resume=True, **self.options())
+        resumed = json.loads((self.path / 'status.json').read_text(encoding='utf-8'))
+        self.assertEqual(resumed['attempts'][0]['gateway_failure']['code'], 'usageLimitExceeded')
+        self.assertEqual(self.calls, ['factory'])
 
     def test_partial_runoff_recovers_without_repeating_accepted_votes(self):
         options = self.options(provider_factory=lambda selected: InjectedProvider(selected, self.calls, deadlock=True))
@@ -313,7 +343,7 @@ class LiveCoordinatorTests(unittest.TestCase):
             self.assertEqual(row["state"], "broker-applied")
             self.assertEqual(run.broker.forum.events[-1]["body"], body)
             self.assertEqual(len(calls), 1)
-            self.assertEqual(run.manifest["live_policy"]["version"], "live-complete-text-v3")
+            self.assertEqual(run.manifest["live_policy"]["version"], "live-complete-text-v4")
         finally:
             run.close()
 

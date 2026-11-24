@@ -28,7 +28,8 @@
     "justice.concurrence-brief.power-critics",
     "justice.dissent-brief.power-critics",
     "justice.mixed-brief.power-critics",
-    "justice.abstention-brief.power-critics"
+    "justice.abstention-brief.power-critics",
+    "justice.separate-brief.power-critics"
   ],
   "output_contract": {
     "max_bytes": 8192,

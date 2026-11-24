@@ -64,6 +64,8 @@ Every other justice produces its own concurrence, dissent, mixed concurrence/dis
 
 Release winning brief first, then collect all other briefs against that exact version. Material answer changes invalidate the old ballot and reopen hearing; editorial changes get a new brief version with diff. Close only after every required output, failure/deviation record, exact prompt, research request/result, clerk note, initial thought, memorandum, transcript, candidate, ballot, tally, brief, Methods and verification is archived and filed.
 
+24 November repair: new live hearings using `live-complete-text-v4` assign every non-winning author a neutral `separate` brief. Its Position states substantive agreement, disagreement or mixed views independently of the constrained ballot, preserves the actual vote and explains any difference caused by the no-self rule. The coordinator no longer infers concurrence or dissent from that vote. This is a brief assignment change, not persona revision, self-vote permission or a new vote. Historical labels/text and the legacy `single-v1` brief rules remain unchanged.
+
 ## Filing and operation
 
 Use `templates/chamber-case.md` and `prompts/chamber-dispatch.md`. Save exact prompts before each fresh stage dispatch; supply only phase-authorized material and exactly one card. Do not reuse a context that has seen forbidden material. Record model/runtime settings, context receipt, agent IDs, tool restrictions configured versus observed, and every failed/partial attempt. Workers return complete outputs and Methods handoffs; only coordinator writes files and destinations.

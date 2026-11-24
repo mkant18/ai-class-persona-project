@@ -1,0 +1,6 @@
+test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider (tests.test_chamber_web.WebHTTPTests.test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 122.848s
+
+OK

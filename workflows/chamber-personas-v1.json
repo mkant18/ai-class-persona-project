@@ -2057,6 +2057,141 @@
       },
       "requires": [],
       "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.builders",
+      "agent": "persona-builders-v0.1",
+      "actor": "justice-builders",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.builders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.displaced",
+      "agent": "persona-displaced-v0.1",
+      "actor": "justice-displaced",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.displaced",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.disruptors",
+      "agent": "persona-disruptors-v0.1",
+      "actor": "justice-disruptors",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.disruptors",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.environmental-critics",
+      "agent": "persona-environmental-critics-v0.1",
+      "actor": "justice-environmental-critics",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.environmental-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.geopolitical-hawks",
+      "agent": "persona-geopolitical-hawks-v0.1",
+      "actor": "justice-geopolitical-hawks",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.geopolitical-hawks",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.humanists",
+      "agent": "persona-humanists-v0.1",
+      "actor": "justice-humanists",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.humanists",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.power-critics",
+      "agent": "persona-power-critics-v0.1",
+      "actor": "justice-power-critics",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.power-critics",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.safety-community",
+      "agent": "persona-safety-community-v0.1",
+      "actor": "justice-safety-community",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.safety-community",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
+    },
+    {
+      "id": "justice.separate-brief.truth-defenders",
+      "agent": "persona-truth-defenders-v0.1",
+      "actor": "justice-truth-defenders",
+      "assignment": "Write a separate brief explaining your substantive agreement, disagreement or mixed views about the selected answer independently of your constrained ballot. Preserve the actual vote and explain any difference caused by the no-self rule. Use only the authorized packet and handoffs.",
+      "operation": {
+        "id": "justice.separate-brief.truth-defenders",
+        "broker_operation": "brief",
+        "params": {
+          "kind": "separate"
+        }
+      },
+      "requires": [],
+      "handoffs": []
     }
   ]
 }

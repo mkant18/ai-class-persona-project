@@ -479,14 +479,17 @@ class Supervisor:
             current = self._records.get(row["attempt_id"], row)
             if self._poisoned:
                 raise
+            from scripts.chamber_gateway import gateway_failure
+            diagnostic = gateway_failure(exc)
+            details = {"gateway_failure": diagnostic} if diagnostic else {}
             if current["state"] == "dispatched":
                 try:
-                    self._transition(current, "unknown", failure=type(exc).__name__)
+                    self._transition(current, "unknown", failure=type(exc).__name__, **details)
                 except Exception:
                     pass
             elif current["state"] == "prepared":
                 try:
-                    self._transition(current, "failed", failure=type(exc).__name__)
+                    self._transition(current, "failed", failure=type(exc).__name__, **details)
                 except Exception:
                     pass
             raise

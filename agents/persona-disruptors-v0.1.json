@@ -28,7 +28,8 @@
     "justice.concurrence-brief.disruptors",
     "justice.dissent-brief.disruptors",
     "justice.mixed-brief.disruptors",
-    "justice.abstention-brief.disruptors"
+    "justice.abstention-brief.disruptors",
+    "justice.separate-brief.disruptors"
   ],
   "output_contract": {
     "max_bytes": 8192,

@@ -28,7 +28,8 @@
     "justice.concurrence-brief.environmental-critics",
     "justice.dissent-brief.environmental-critics",
     "justice.mixed-brief.environmental-critics",
-    "justice.abstention-brief.environmental-critics"
+    "justice.abstention-brief.environmental-critics",
+    "justice.separate-brief.environmental-critics"
   ],
   "output_contract": {
     "max_bytes": 8192,
