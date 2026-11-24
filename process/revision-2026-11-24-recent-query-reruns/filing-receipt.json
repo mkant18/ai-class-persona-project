@@ -86,11 +86,22 @@
     "method": "Each fetched complete fenced JSON part matched its local object exactly; all parts reconstruct the locally verified archive."
   },
   "github": {
-    "status": "pending"
+    "status": "verified",
+    "repository": "mkant18/ai-class-persona-project",
+    "visibility": "private",
+    "commit": "0f94dbdc2c821f0182307433240eaf1115b61786",
+    "url": "https://github.com/mkant18/ai-class-persona-project/commit/0f94dbdc2c821f0182307433240eaf1115b61786",
+    "origin_archive_bytes_equal_local": true
   },
   "gitbook": {
     "status": "pending",
-    "reason": "Previously redirected to inaccessible app.gitbook.com; recheck after publication."
+    "checked_after_publication": true,
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "reason": "HTTP 500 redirects to inaccessible app.gitbook.com; affected record URL also inaccessible. No rendered synchronization claimed."
   },
-  "human_claim_disposition": "pending"
+  "human_claim_disposition": "pending",
+  "approval_review": {
+    "initial_push": "rejected: destination and full-evidence authorization unverified",
+    "resolution": "Connected GitHub API verified private origin and user admin/push access. User-supplied AGENTS.md requires every artifact/prompt/output in process and publication; docs/notion-process.md 19-23 explicitly requires exact archive and push. Same push approved after these checks; no workaround used."
+  }
 }
