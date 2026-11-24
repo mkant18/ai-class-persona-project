@@ -2,7 +2,7 @@
 
 Version 0.2, 15 October 2026. Michael is sole author. Start with the [research brief](project-brief.md) and [research method](legal-research-method.md): U.S. legal profession through 2035, 2030 checkpoint, corporate services central. Hypotheses and scenarios remain distinct from findings.
 
-24 November 2026: [supervisor-feedback workflow plan v0.1](supervisor-feedback-workflow-plan-v0.1.md) proposes four candidate scenarios and non-voting perspective stress tests for Michael's decision. It is a draft; the current discussion protocol and adopted cards remain unchanged.
+24 November 2026: [supervisor-feedback workflow plan v0.1](supervisor-feedback-workflow-plan-v0.1.md) proposes four candidate scenarios and non-voting perspective stress tests for Michael's decision. It remains a draft. Michael subsequently requested the hearing deadlock fix recorded in [chambers v0.3](chambers.md): no self-votes and one bounded runoff for new live hearings. The nine adopted cards remain unchanged. [Implementation and evidence](../process/revision-2026-11-24-no-self-runoff.md).
 
 ## From evidence to manuscript
 

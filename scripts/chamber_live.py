@@ -19,12 +19,13 @@ from scripts.agent_contract import (fingerprint, load_json, prepare_bundle,
 from scripts.agent_supervisor import FORMAT_FAILURES, Supervisor, _write_acceptance
 from scripts.chamber_agents import _slug, _source_hashes
 from scripts.chamber_runtime import BrokerRuntime
+from scripts.chamber_forum import NO_SELF_RUNOFF
 from scripts.persona_agents import WORKFLOW_PATH, load_persona_registry, resolve_persona
 from scripts.provider_adapters import canonical_route
 
 
 MODE = "non-secure-live"
-PROTOCOL = "chamber-personas-v1; existing single-stage sealed ballots"
+PROTOCOL = "chamber-personas-v1; no-self-runoff-v1"
 SOURCE_KEYS = {"id", "title", "text", "locator", "read_scope"}
 LIVE_POLICY = {
     "version": "live-complete-text-v3", "packet_bytes": 24000,
@@ -110,6 +111,7 @@ def _packet(question, sources, roster=None):
                               "persona outputs are not statements by real speakers and are not verified findings.",
             },
             "live_output_policy": copy.deepcopy(LIVE_POLICY),
+            "ballot_policy": NO_SELF_RUNOFF,
             "ballot_choices": {"answer_ids": ["candidate-" + actor.removeprefix("justice-") for actor in roster],
                                "nomination_ids": list(roster)},
             "instructions": "Use only supplied evidence and authorized handoffs. Mark unsupported claims not in source. "
@@ -126,6 +128,11 @@ def _packet(question, sources, roster=None):
                             "Finish every sentence naturally; do not cut off text, pad to a limit, or omit a required section. "
                             "Ballots: target 100 words of complete rationale within the existing 2048-byte JSON contract; select a frozen "
                             "candidate and roster nomination from ballot_choices and the authorized candidate submissions. "
+                            "Never vote for a candidate you proposed. This is enforced using the recorded proposer, not its name. "
+                            "If no first-ballot majority exists, one sealed runoff selects between the top two candidates; "
+                            "cutoff ties use the frozen proposer roster order. In a runoff, choose only from candidate_ids in "
+                            "the authorized runoff event, still excluding your own candidate. Compare the strongest eligible "
+                            "alternative on its merits and explain reservations; this is not a likelihood estimate. "
                             "If evidence cannot support any conditional choice, return answer:null and nomination:null "
                             "with the missing evidence and requested cure in rationale. This requests human abstention "
                             "review: no abstention is approved, so the run preserves that response and stops for Michael. "
@@ -249,10 +256,11 @@ class LiveChamber:
                   for entry in self.entries for specialty in ("supporting", "opposing")}
         self.broker = (BrokerRuntime(self.path / "broker", mode="protocol") if resume else
                        BrokerRuntime(self.path / "broker", roster, clerks, manifest["packet"]["question"],
-                                     mode="protocol", rounds=3))
+                                     mode="protocol", rounds=3, ballot_policy=NO_SELF_RUNOFF))
         try:
             if (list(self.broker.forum.roster) != roster or self.broker.forum.clerks != clerks
                     or self.broker.forum.rounds != 3
+                    or self.broker.forum.ballot_policy != NO_SELF_RUNOFF
                     or self.broker.forum.events[0]["body"] != manifest["packet"]["question"]):
                 raise ValueError("Broker differs from frozen run")
             self.supervisor = NonSecureSupervisor(self.path / "supervisor", self.broker, self._adapter,
@@ -294,7 +302,7 @@ class LiveChamber:
     def admin(self, label, operation, **params):
         return self.broker.coordinator_call(self.broker.coordinator_key, "live-run-" + label, operation, **params)
 
-    def stage(self, entry, phase):
+    def stage(self, entry, phase, *, runoff=False):
         slug = _slug(entry)
         clerk = phase.startswith("clerk.")
         stage_id = (phase if clerk else "justice." + phase) + "." + slug
@@ -302,7 +310,7 @@ class LiveChamber:
         resolved = resolve_persona(self.root, entry["id"], stage_id, actor)
         stage = resolved["stage"]
         self.serial += 1
-        bundle = self.path / "bundles" / stage_id
+        bundle = self.path / "bundles" / (stage_id + (".runoff" if runoff else ""))
         if not bundle.exists():
             request = {"workflow": resolved["workflow_path"], "workflow_version": resolved["workflow"]["version"],
                        "stage": stage_id, "actor": actor, "agent_id": entry["id"],
@@ -379,6 +387,11 @@ class LiveChamber:
         for entry in self.entries:
             self.stage(entry, "ballot")
         tally = self.admin("tally", "tally")
+        if tally["answer"] is None and tally.get("runoff_candidates"):
+            self.admin("open-runoff", "advance")
+            for entry in self.entries:
+                self.stage(entry, "ballot", runoff=True)
+            tally = self.admin("runoff-tally", "tally")
         if tally["answer"] is not None:
             author = next(entry for entry in self.entries if "justice-" + _slug(entry) == tally["author"])
             self.stage(author, "winning-brief")

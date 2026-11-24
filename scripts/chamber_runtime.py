@@ -10,7 +10,7 @@ import socketserver
 import threading
 from pathlib import Path
 
-from scripts.chamber_forum import Forum, MAIN_CHAMBER
+from scripts.chamber_forum import Forum, MAIN_CHAMBER, LEGACY_BALLOT_POLICY
 from scripts.runtime_ownership import acquire_lifecycle
 
 
@@ -38,7 +38,8 @@ def _atomic_json(path, value):
 class BrokerRuntime:
     """One trusted coordinator process owns this object and its store."""
 
-    def __init__(self, directory, roster=None, clerks=None, question=None, *, mode="secure", rounds=3):
+    def __init__(self, directory, roster=None, clerks=None, question=None, *, mode="secure", rounds=3,
+                 ballot_policy=None):
         if mode != "protocol":
             raise RuntimeError("Secure worker and model gateway capability denial unverified; secure invocation blocked")
         self.path = Path(directory)
@@ -75,16 +76,22 @@ class BrokerRuntime:
                     raise RuntimeError("Case channel version mismatch; preserve store and use its matching runtime; no automatic migration")
                 if any(value is not None for value in (roster, clerks, question)):
                     raise ValueError("Existing case must be reopened without new inputs")
+                if ballot_policy is not None and ballot_policy != config.get("ballot_policy", LEGACY_BALLOT_POLICY):
+                    raise ValueError("Existing ballot policy cannot be changed")
             else:
                 if roster is None or clerks is None or question is None:
                     raise ValueError("New case requires roster, clerks and question")
                 # Validate before leaving any durable case file.
-                Forum(roster, clerks, question, mode="protocol", rounds=rounds)
+                policy = LEGACY_BALLOT_POLICY if ballot_policy is None else ballot_policy
+                Forum(roster, clerks, question, mode="protocol", rounds=rounds, ballot_policy=policy)
                 config = dict(roster=roster, clerks=clerks, question=question, rounds=rounds,
                               mode="instruction-only protocol", main_chamber=MAIN_CHAMBER)
+                if policy != LEGACY_BALLOT_POLICY:
+                    config["ballot_policy"] = policy
                 _atomic_json(config_path, config)
             self.forum = Forum(config["roster"], config["clerks"], config["question"],
-                               mode="protocol", rounds=config["rounds"])
+                               mode="protocol", rounds=config["rounds"],
+                               ballot_policy=config.get("ballot_policy", LEGACY_BALLOT_POLICY))
             self.sessions_path = self.path / "sessions.jsonl"
             self.journal_path = self.path / "operations.jsonl"
             self._sessions = {}
@@ -367,9 +374,10 @@ class BrokerRuntime:
             credential = preview.credentials[actor]
             values = dict(params)
             if operation == "vote":
-                if not preview.answers:
-                    raise ValueError("No frozen candidates available for vote preflight")
-                values.update(answer=next(iter(preview.answers)), nomination=actor,
+                eligible = preview.eligible_answers(actor)
+                if not eligible:
+                    raise ValueError("No eligible frozen candidates available for vote preflight")
+                values.update(answer=eligible[0], nomination=actor,
                               rationale="SYNTHETIC_PREFLIGHT_ONLY")
             else:
                 values["body"] = "SYNTHETIC_PREFLIGHT_ONLY"

@@ -1,9 +1,9 @@
 # [chamberNN] — [Michael's public question title]
 
 Date/timezone: [date; America/New_York]
-Protocol: chambers v0.2
+Protocol: chambers v0.3; freeze ballot policy explicitly (legacy archives remain v0.2/single-v1)
 Central public hearing channel: MAIN_Chamber
-Status: [setup / initial / memorandum / argument / ballot / briefs / deadlocked / closed / failed]
+Status: [setup / initial / memorandum / argument / ballot / runoff / briefs / deadlocked / closed / failed]
 Security: [blocked / instruction-only trial / verified isolated runner with receipt]
 Michael's exact public question: [complete text]
 Base commit / freshness check: [hash and time]
@@ -11,7 +11,7 @@ Frozen roster order and adopted card versions: [IDs; adoption references]
 Chamber clerk assignments and versions: [IDs, owner, tasks]
 Source packet / supplements / exclusions: [versions; exact archive links]
 Argument budget: [default three simultaneous rounds]
-Voting: [strict majority of frozen roster; author nomination and roster-order tie rule]
+Voting: [no-self-runoff-v1; one candidate per justice; strict full-roster majority; one top-two runoff; finalist cutoff ties use frozen proposer order; separate author nomination rule]
 
 ## Exact artifacts
 
@@ -40,7 +40,7 @@ Failures, interruptions, contamination and recovery:
 
 ## Decision
 
-Ballots and denominator:
+Both ballot rounds, frozen finalists, cutoff tie calculation and full-roster denominator:
 Selected exact answer or deadlock:
 Winning author and selection calculation:
 Agreement in result versus agreement in rationale:

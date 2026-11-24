@@ -1,0 +1,79 @@
+{
+  "record": "process/revision-2026-11-24-no-self-runoff.md",
+  "record_sha256": "90703384f135403b3c9f87f503202efebc34e473a51f96fddc3d04ca6fdb8e21",
+  "checked_at_utc": "2026-11-24 16:57:50 UTC",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/422550ccf4a781758efeca0b80cea168",
+    "archive_sha256": "853c3ce28b8ed422a878f204ab0d78a76cd07abff79c70b07960a526c7f374de",
+    "archive_bytes": 239292,
+    "archive_member_count": 31,
+    "manifest_readback": "exact JSON verified",
+    "parts": [
+      {
+        "part": 1,
+        "url": "https://app.notion.com/p/422550ccf4a781edae54cac5e3993a13?pvs=204",
+        "characters": 48000,
+        "status": "exact JSON and base64 data verified"
+      },
+      {
+        "part": 2,
+        "url": "https://app.notion.com/p/422550ccf4a7818faceacfe149949e3f?pvs=204",
+        "characters": 48000,
+        "status": "exact JSON and base64 data verified"
+      },
+      {
+        "part": 3,
+        "url": "https://app.notion.com/p/422550ccf4a7817ab557e422ef017d80?pvs=204",
+        "characters": 48000,
+        "status": "exact JSON and base64 data verified"
+      },
+      {
+        "part": 4,
+        "url": "https://app.notion.com/p/422550ccf4a781528f38d4c24181defc?pvs=204",
+        "characters": 48000,
+        "status": "exact JSON and base64 data verified"
+      },
+      {
+        "part": 5,
+        "url": "https://app.notion.com/p/422550ccf4a78157b571c4a76f33ff0e?pvs=204",
+        "characters": 48000,
+        "status": "exact JSON and base64 data verified"
+      },
+      {
+        "part": 6,
+        "url": "https://app.notion.com/p/422550ccf4a7816e9743deab3ed8c06f?pvs=204",
+        "characters": 48000,
+        "status": "exact JSON and base64 data verified"
+      },
+      {
+        "part": 7,
+        "url": "https://app.notion.com/p/422550ccf4a7816db5fec46c1a09baf6?pvs=204",
+        "characters": 31056,
+        "status": "exact JSON and base64 data verified"
+      }
+    ],
+    "reconstruction": "All fetched data strings exactly match locally reconstructed and hash-verified archive"
+  },
+  "github": {
+    "status": "pending",
+    "remote": "https://github.com/mkant18/ai-class-persona-project.git",
+    "branch": "main",
+    "base_commit": "a6bc975263bd6238eb4b56fc394cc8124c60b9f1"
+  },
+  "gitbook_live": {
+    "status": "pending",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records/revision-2026-11-24-no-self-runoff",
+    "result": "Rendered URL inaccessible; process index redirected to inaccessible authenticated app.gitbook.com. No live sync claim."
+  },
+  "verification": {
+    "first_coordinator_preflight": "fail: 442 tests, one WinError 10053 loopback connection error, four Docker skips; retained coordinator-report.json",
+    "offline_broker_and_historical_acceptance": "pass in first coordinator report",
+    "full_suite_recheck": "pass: 442 tests in 339.689 seconds, skipped=4; no intervening source or test changes",
+    "first_failure_cause": "not established",
+    "http_entry": "injected provider: 99 accepted stages, 18 ballots, two tallies, nine briefs; 603 archive members verified; max prompt 217947 bytes",
+    "native_provider": "not requalified; no new native model calls",
+    "server_restart": "not performed; existing app process unchanged",
+    "secure_admission": "blocked"
+  }
+}

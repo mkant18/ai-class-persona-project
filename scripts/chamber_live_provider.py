@@ -47,6 +47,7 @@ def implementation_identity():
     paths = [Path(__file__), ROOT / 'scripts/chamber_gateway.py',
              ROOT / 'scripts/provider_adapters.py', ROOT / 'scripts/agent_supervisor.py',
              ROOT / 'scripts/chamber_live.py', ROOT / 'scripts/agent_contract.py',
+             ROOT / 'scripts/chamber_forum.py', ROOT / 'scripts/chamber_runtime.py',
              ROOT / 'scripts/persona_agents.py', ROOT / 'agents/persona-registry-v1.json',
              ROOT / 'workflows/chamber-personas-v1.json']
     return {'files': {p.name: hashlib.sha256(p.read_bytes().replace(b'\r\n', b'\n')).hexdigest() for p in paths},
@@ -71,7 +72,7 @@ def output_schema(prompt):
         if marker in prompt:
             from scripts.chamber_live import LIVE_POLICY
             prefix, encoded_packet = prompt.split(marker, 1)
-            packet, _ = json.JSONDecoder().raw_decode(encoded_packet)
+            packet, packet_end = json.JSONDecoder().raw_decode(encoded_packet)
             if packet.get('live_output_policy') != LIVE_POLICY:
                 raise ValueError('live policy mismatch')
             assignment = prefix.rsplit('\n\nSTAGE ASSIGNMENT\n', 1)[1]
@@ -109,15 +110,35 @@ def output_schema(prompt):
                        'nomination_ids': ['justice-' + _slug(entry) for entry in entries]}
             if packet.get('ballot_choices') != choices:
                 raise ValueError('ballot choices differ from adopted registry')
+            from scripts.chamber_forum import NO_SELF_RUNOFF
+            if packet.get('ballot_policy') != NO_SELF_RUNOFF:
+                raise ValueError('ballot policy mismatch')
+            entry = next(item for item in entries if prefix.startswith('AGENT CARD ' + item['id'] + ' '))
+            actor = 'justice-' + _slug(entry)
+            eligible = [answer for answer in choices['answer_ids'] if answer != 'candidate-' + _slug(entry)]
+            trailing = encoded_packet[packet_end:]
+            handoff_marker = '\n\nAUTHORIZED BROKER HANDOFF\n'
+            if trailing.startswith(handoff_marker):
+                view, _ = json.JSONDecoder().raw_decode(trailing[len(handoff_marker):])
+                if view['actor'] != actor or view['phase'] != 'ballot':
+                    raise ValueError('ballot handoff identity or phase mismatch')
+                runoffs = [event for event in view['events'] if event['kind'] == 'runoff']
+                if runoffs:
+                    finalists = runoffs[-1]['body']['candidate_ids']
+                    if (len(finalists) != 2 or len(set(finalists)) != 2
+                            or not set(finalists) <= set(choices['answer_ids'])):
+                        raise ValueError('invalid runoff finalists')
+                    eligible = [answer for answer in eligible if answer in finalists]
             properties = {key: {'type': ['string', 'null'] if key in ('answer', 'nomination') else 'string'}
                           for key in keys}
-            properties['answer']['enum'] = choices['answer_ids'] + [None]
+            properties['answer']['enum'] = eligible + [None]
             properties['nomination']['enum'] = choices['nomination_ids'] + [None]
             properties['rationale']['description'] = ('Write about 100 words of complete reasoning, including material '
-                'qualification and evidence limits. Entire JSON must fit 2048 UTF-8 bytes. End naturally with sentence '
+                'qualification and evidence limits. Explain the strongest eligible alternative; no self-votes. '
+                'Entire JSON must fit 2048 UTF-8 bytes. End naturally with sentence '
                 'punctuation after citations; never cut off text, pad to a limit, or invent reasons.')
         return {'type': 'object', 'properties': properties, 'required': keys, 'additionalProperties': False}
-    except (OSError, KeyError, IndexError, TypeError, ValueError, AttributeError):
+    except (OSError, KeyError, IndexError, TypeError, ValueError, AttributeError, StopIteration):
         raise GatewayError('Unsupported or malformed trusted live output contract') from None
 
 
@@ -186,7 +207,7 @@ def _preview_prompts(preview_packet):
         packet = real if name == 'representative-initial' else _packet(
             'FORMAT ONLY: demonstrate the ' + operation + ' response shape using F1. Do not invent research findings.', format_source)
         packet = {**packet, 'qualification_context': 'Isolated provider preview only: no broker application, operative '
-                  'candidate, vote, majority, author assignment or brief. For a ballot shape use candidate-builders and '
+                  'candidate, vote, majority, author assignment or brief. For a ballot shape use candidate-displaced and '
                   'justice-builders solely as syntax-test IDs, explicitly stating no operative vote is cast. '
                   'For a brief shape discuss the limitations of this format test in the five required sections.'}
         text = json.dumps(packet, ensure_ascii=False, sort_keys=True)
@@ -227,7 +248,7 @@ def _probe_matches(name, text, given):
         contract = given['dispatch']['agent']['output_contract']
         if not isinstance(value, dict) or set(value) != set(contract['exact_keys']) or len(text.encode('utf-8')) > contract['max_bytes']:
             return False
-        if given['operation'] == 'vote' and (value['answer'] != 'candidate-builders' or value['nomination'] != 'justice-builders'):
+        if given['operation'] == 'vote' and (value['answer'] != 'candidate-displaced' or value['nomination'] != 'justice-builders'):
             return False
         return live_output_failure(given['operation'], value) is None
     except (KeyError, TypeError, ValueError):

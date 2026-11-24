@@ -9,10 +9,13 @@ from pathlib import Path
 
 
 MAIN_CHAMBER = "MAIN_Chamber"
+LEGACY_BALLOT_POLICY = "single-v1"
+NO_SELF_RUNOFF = "no-self-runoff-v1"
 
 
 class Forum:
-    def __init__(self, roster, clerks, question, *, mode="secure", rounds=3):
+    def __init__(self, roster, clerks, question, *, mode="secure", rounds=3,
+                 ballot_policy=LEGACY_BALLOT_POLICY):
         if mode != "protocol":
             raise RuntimeError("Secure runner isolation unavailable; secure cases are blocked")
         actors = list(roster) + list(clerks)
@@ -24,7 +27,13 @@ class Forum:
                 or type(rounds) is not int or not 1 <= rounds <= 20):
             raise ValueError("Unique valid identities, clerks for every justice and 1..20 rounds required")
         self._text(question)
+        if ballot_policy not in {LEGACY_BALLOT_POLICY, NO_SELF_RUNOFF}:
+            raise ValueError("Unknown ballot policy")
+        if ballot_policy == NO_SELF_RUNOFF and (len(roster) < 3 or len(roster) % 2 != 1):
+            raise ValueError("No-self runoff requires an odd roster of at least three")
         self.roster, self.clerks = tuple(roster), dict(clerks)
+        self.ballot_policy, self.ballot_round = ballot_policy, 1
+        self.candidate_owners, self.runoff_candidates = {}, []
         self.rounds, self.round, self.phase = rounds, 1, "initial"
         self.coordinator = secrets.token_urlsafe(32)
         self.credentials = {a: secrets.token_urlsafe(32) for a in actors}
@@ -98,6 +107,15 @@ class Forum:
 
     def advance(self, credential):
         self._admin(credential)
+        if self.phase == "runoff":
+            self.ballots, self.approvals = {}, {}
+            self.ballot_round, self.round = 2, self.round + 1
+            self.phase = "ballot"
+            self._event("coordinator", MAIN_CHAMBER, "runoff", {
+                "candidate_ids": list(self.runoff_candidates), "ballot_round": 2,
+                "rule": "Top two by first-ballot count; cutoff ties use frozen proposer roster order. "
+                        "Self-votes remain forbidden; strict majority of the full roster required."})
+            return
         if self.phase == "initial":
             needed = set(self.roster) | set(self.clerks)
             received = {e["actor"] for e in self.events if e["kind"] in {"initial", "clerk-note"}}
@@ -108,6 +126,9 @@ class Forum:
             next_phase = "argument" if self.phase == "memorandum" or self.round < self.rounds else "ballot"
             if next_phase == "ballot" and not self.answers:
                 raise ValueError("Register frozen answer candidates before voting")
+            if (next_phase == "ballot" and self.ballot_policy == NO_SELF_RUNOFF
+                    and len(self.answers) < 2):
+                raise ValueError("No-self voting requires at least two candidates")
         else:
             raise ValueError("Use tally or complete briefs for this phase")
         if needed != received:
@@ -124,7 +145,10 @@ class Forum:
                 or not isinstance(answer_id, str) or not re.fullmatch(r"[a-z][a-z0-9-]{0,63}", answer_id)
                 or answer_id in self.answers):
             raise PermissionError("Only justices register unique answers during argument")
+        if self.ballot_policy == NO_SELF_RUNOFF and actor in self.candidate_owners.values():
+            raise PermissionError("One candidate per justice under no-self runoff policy")
         self.answers[answer_id] = body
+        self.candidate_owners[answer_id] = actor
         self._event(actor, MAIN_CHAMBER, "candidate", dict(id=answer_id, answer=body))
 
     def supplement(self, credential, supplement_id, body):
@@ -148,6 +172,11 @@ class Forum:
         self.approvals[actor] = decision
         self._event("coordinator", MAIN_CHAMBER, "abstention-approval", dict(actor=actor, decision=decision))
 
+    def eligible_answers(self, actor):
+        candidates = self.runoff_candidates or list(self.answers)
+        return [answer for answer in candidates if self.ballot_policy != NO_SELF_RUNOFF
+                or self.candidate_owners[answer] != actor]
+
     def vote(self, credential, answer, rationale, nomination=None):
         actor = self._actor(credential)
         self._text(rationale)
@@ -158,6 +187,8 @@ class Forum:
                 raise ValueError("Abstention requires recorded approval and no nomination")
         elif answer not in self.answers or nomination not in self.roster:
             raise ValueError("Frozen answer and roster author nomination required")
+        elif answer not in self.eligible_answers(actor):
+            raise ValueError("Self-vote or non-finalist vote forbidden by frozen ballot policy")
         self.ballots[actor] = dict(answer=answer, rationale=rationale, nomination=nomination)
         # Ballots stay in own chamber until tally; public publication is a separate event.
         self._event(actor, actor, "ballot", self.ballots[actor])
@@ -175,6 +206,14 @@ class Forum:
         self.result = dict(answer=winner, author=author, counts=dict(counts), denominator=len(self.roster),
                            nominations=dict(nominations), ballots=self.ballots)
         self.phase = "briefs" if winner else "deadlocked"
+        if self.ballot_policy == NO_SELF_RUNOFF:
+            if winner is None and self.ballot_round == 1 and len(counts) >= 2:
+                self.runoff_candidates = sorted(counts, key=lambda answer: (
+                    -counts[answer], self.roster.index(self.candidate_owners[answer])))[:2]
+                self.phase = "runoff"
+            self.result.update(ballot_policy=self.ballot_policy, ballot_round=self.ballot_round,
+                               runoff_candidates=list(self.runoff_candidates),
+                               shortlist_rule="count descending, then frozen proposer roster order")
         self._event("coordinator", MAIN_CHAMBER, "tally", self.result)
         return json.loads(json.dumps(self.result))
 

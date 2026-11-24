@@ -166,6 +166,31 @@ class WebHTTPTests(unittest.TestCase):
         self.assertNotIn(urlsplit(self.server.launch_url).path.encode(), body)
         self.assertEqual([], self.runner.calls)
 
+    def test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider(self):
+        from scripts.chamber_live import run_live
+        from tests.test_chamber_live import InjectedProvider
+        calls = []
+        self.server.desk.runner = run_live
+        self.provider.factory = lambda route: InjectedProvider(route, calls, deadlock=True, near_limits=True)
+        self.login()
+        status, _, body = self.request('/api/runs', 'POST', self.payload('runoff-http-entry-1'))
+        self.assertEqual(status, 202, body)
+        ident = json.loads(body)['id']
+        deadline = time.monotonic() + 90
+        while self.server.desk.active is not None and time.monotonic() < deadline:
+            threading.Event().wait(.05)
+        self.assertIsNone(self.server.desk.active)
+        status, _, body = self.request('/api/runs/' + ident)
+        self.assertEqual(status, 200)
+        record = json.loads(body)
+        self.assertEqual((record['state'], record['phase'], len(calls)), ('complete', 'closed', 99), body)
+        self.assertEqual(record['tally']['ballot_round'], 2)
+        self.assertEqual(len([e for e in record['events'] if e['kind'] == 'tally']), 2)
+        self.assertEqual(len([e for e in record['events'] if e['kind'] == 'brief']), 9)
+        saved = json.loads((self.path / 'runs' / ident / 'export.json').read_text(encoding='utf-8'))
+        self.assertEqual(record['events'], saved['events'])
+        self.assertLessEqual(max(len(prompt.encode('utf-8')) for prompt in calls), 262144)
+
     def test_launch_exchange_does_not_log_and_restart_revokes_capabilities(self):
         launch = urlsplit(self.server.launch_url).path
         captured = io.StringIO()

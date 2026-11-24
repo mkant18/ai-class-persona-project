@@ -1,0 +1,174 @@
+{
+  "base_commit": "a6bc975",
+  "archive": "task-evidence.tar.xz",
+  "archive_bytes": 239292,
+  "archive_sha256": "853c3ce28b8ed422a878f204ab0d78a76cd07abff79c70b07960a526c7f374de",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 19228,
+      "sha256": "cdf074d953da603d78072b4c8ce29cebe7d85f36c1d1016c16ad4820b84ccd04"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 4984,
+      "sha256": "5a2cd1a64b3c2da34b7568fc9b3d3aa2f0b0b531247edf6bf8383ccc52f63bbf"
+    },
+    {
+      "path": "docs/chambers.md",
+      "bytes": 17010,
+      "sha256": "3cb443d93641f4bf66cc359847724d0a06203a9649f04746b59432c00af46092"
+    },
+    {
+      "path": "docs/live-research-desk.md",
+      "bytes": 7944,
+      "sha256": "9648fc5812677b3fcbce747e4fa6f4513f8ff88f983f17ac50bccd0c148c7870"
+    },
+    {
+      "path": "process/SUMMARY.md",
+      "bytes": 13160,
+      "sha256": "8f458f02d6d308b895337a610db480c080ca93360c2622ff36d1f9841be28bb0"
+    },
+    {
+      "path": "prompts/chamber-dispatch.md",
+      "bytes": 4251,
+      "sha256": "f648ef237e24f89d85a30fc8967449e33af8ba33c9ab78d148383ca63828a323"
+    },
+    {
+      "path": "templates/chamber-case.md",
+      "bytes": 3769,
+      "sha256": "2835f488b8fd8fdbc60d755a437d3d19214f607f8f8c96357fd9fc57659afa7f"
+    },
+    {
+      "path": "scripts/chamber_forum.py",
+      "bytes": 14515,
+      "sha256": "bb5fd3b83a36822a237c7be90ddb123e661b3be8791484ec756b9ba412754554"
+    },
+    {
+      "path": "scripts/chamber_runtime.py",
+      "bytes": 20783,
+      "sha256": "a5ad5cd5f4a3a4d800678f6d51c81fc8012bcfc194e03462070a84f8c0b6f764"
+    },
+    {
+      "path": "scripts/chamber_live.py",
+      "bytes": 26107,
+      "sha256": "62613799fd1d6c38e2de440ab71cbae2860aef514ed697eeca8f3227ad96a088"
+    },
+    {
+      "path": "scripts/chamber_live_provider.py",
+      "bytes": 22137,
+      "sha256": "3c2d6c73e38f5f761681d3a6248f5d982acd6e8397c52189d85db154fa0d10f6"
+    },
+    {
+      "path": "tests/test_chamber_runoff.py",
+      "bytes": 7476,
+      "sha256": "0889eadd49982d5957e2bf6bf11979687acaaf93cdf097f2b563f4a8dbf934ab"
+    },
+    {
+      "path": "tests/test_chamber_live.py",
+      "bytes": 24069,
+      "sha256": "d9b9737017375713dcb22d3223848f106c887fedb9f6983a9af031189b96a7e2"
+    },
+    {
+      "path": "tests/test_chamber_live_provider.py",
+      "bytes": 17753,
+      "sha256": "402ad2b8eaab7b0e9449283d02f47d17dadc500a4d9cc89a4a4cd6b3a2409335"
+    },
+    {
+      "path": "tests/test_chamber_web.py",
+      "bytes": 26538,
+      "sha256": "e24035cc56c8bea1676707fc77b8954e1fa8489ea051354fa8c6f2f0a9374525"
+    },
+    {
+      "path": "task-state.md",
+      "bytes": 2272,
+      "sha256": "a7570563fa32e4be9911b12594626fe1a94da649970e36531000ee7e008f9b18"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff.md",
+      "bytes": 10018,
+      "sha256": "90703384f135403b3c9f87f503202efebc34e473a51f96fddc3d04ca6fdb8e21"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/capture-http-evidence.py",
+      "bytes": 3234,
+      "sha256": "a3398cd1bf3db690f29c81eb00c58e654befde0f8671d50994468f66f84b9248"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/coordinator-preflight.log",
+      "bytes": 8658,
+      "sha256": "aaed48b9ef73ff9b272cb620dc9237f1435c9f88b057159af631978159156e98"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/coordinator-report.json",
+      "bytes": 8658,
+      "sha256": "aaed48b9ef73ff9b272cb620dc9237f1435c9f88b057159af631978159156e98"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/documentation-checks.json",
+      "bytes": 584,
+      "sha256": "e10bb924491e8704137ef603564c3bf7c519b6ea5144d0f653ccf2cce5effa45"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/entry-recovery-tests.log",
+      "bytes": 662,
+      "sha256": "04b4f5ae6ccfcc045be571c1a5a0a541eb870057275edb610ee3a9c2ed4fcbd8"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/evidence-readme.md",
+      "bytes": 2394,
+      "sha256": "e0d300e0ac263c75594c899e580be2c0a9658bea619f801dab7ba4887ac99692"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/focused-tests.log",
+      "bytes": 6522,
+      "sha256": "ade4da4fb3b34344e9668d0e8c9b8bec0591cd06eb5bd6004e0b13b22491e74e"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/full-suite-recheck.log",
+      "bytes": 71403,
+      "sha256": "6e59ca340ac8391e30b806920ee9826a44e8c69c33ed45621276ce68558e1995"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/http-entry-acceptance.json",
+      "bytes": 121406,
+      "sha256": "01630f296f9933bb33e96d0b397f815fad3c0327e1fcd52b4595aaaa45bc9d3c"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/http-entry-evidence.tar.xz",
+      "bytes": 150892,
+      "sha256": "7124ef79ec046c8da8217fab72f1b6a413910174f64f593716b8f1d3ea8e0760"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/http-evidence-capture.log",
+      "bytes": 191,
+      "sha256": "a55231a67b38bcb38ee79f9a6670f7ba1d50c8df9a622c4aa814ce22d3ed9c86"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/live-tests.log",
+      "bytes": 3079,
+      "sha256": "b8c5c3f9fa8b006e8fb0cd68f737c9069b9da8832fbf7e9149720f454ae859ac"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/package-evidence.py",
+      "bytes": 2947,
+      "sha256": "fc83df16a2fd2818d65552465b6bd8e25825241dcf359877200f150423929c09"
+    },
+    {
+      "path": "process/revision-2026-11-24-no-self-runoff/previous-task-state.md",
+      "bytes": 1753,
+      "sha256": "07a01edf45c55f16bdbdfcb25786db240c9f7917ffb2773697d4feee810d52e6"
+    }
+  ],
+  "parts": [
+    "evidence-part-01.json",
+    "evidence-part-02.json",
+    "evidence-part-03.json",
+    "evidence-part-04.json",
+    "evidence-part-05.json",
+    "evidence-part-06.json",
+    "evidence-part-07.json"
+  ],
+  "member_readback": "all exact bytes/hashes verified",
+  "parts_reconstruction": "exact archive bytes verified"
+}

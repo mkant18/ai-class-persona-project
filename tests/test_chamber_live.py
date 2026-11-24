@@ -56,7 +56,11 @@ class InjectedProvider:
             roster = ["justice-" + slug for slug in ("builders", "displaced", "disruptors", "environmental-critics",
                 "geopolitical-hawks", "humanists", "power-critics", "safety-community", "truth-defenders")]
             index = roster.index(view["actor"])
-            chosen = roster[index // 3] if self.deadlock else roster[0 if index < 5 else 1]
+            chosen = roster[(index + 1) % 9] if self.deadlock else roster[0 if 0 < index < 6 else 1]
+            if any(event['kind'] == 'runoff' for event in view['events']):
+                from scripts.chamber_live_provider import output_schema
+                eligible = output_schema(prompt)['properties']['answer']['enum']
+                chosen = 'justice-' + eligible[0].removeprefix('candidate-')
             output = {"answer": "candidate-" + chosen.removeprefix("justice-"), "nomination": chosen,
                       "rationale": "Injected rationale tied to S1, not a substantive research finding."}
         from scripts.chamber_live_provider import output_schema
@@ -113,12 +117,27 @@ class LiveCoordinatorTests(unittest.TestCase):
         self.assertEqual(run_live(self.path, resume=True, **options), result)
         self.assertEqual(len(self.calls), 90)
 
-    def test_actual_three_way_deadlock_does_not_invent_winner_or_briefs(self):
+    def test_nine_way_split_runs_one_sealed_runoff_and_preserves_both_ballots(self):
         options = self.options(provider_factory=lambda selected: InjectedProvider(selected, self.calls, deadlock=True))
         result = run_live(self.path, QUESTION, SOURCES, route=route(), **options)
-        self.assertEqual((result["phase"], result["stages"]), ("deadlocked", 81))
-        self.assertIsNone(result["tally"]["answer"])
-        self.assertEqual(sorted(result["tally"]["counts"].values()), [3, 3, 3])
+        self.assertEqual((result["phase"], result["stages"]), ("closed", 99))
+        self.assertEqual(result['tally']['ballot_round'], 2)
+        self.assertEqual(result['tally']['answer'], 'candidate-builders')
+        events = json.loads((self.path / 'export.json').read_text(encoding='utf-8'))['events']
+        tallies = [event['body'] for event in events if event['kind'] == 'tally']
+        self.assertEqual(len(tallies), 2)
+        self.assertEqual(sorted(tallies[0]['counts'].values()), [1] * 9)
+        self.assertIsNone(tallies[0]['answer'])
+        self.assertEqual(len([e for e in events if e['kind'] == 'ballot']), 18)
+        self.assertEqual(len([e for e in events if e['kind'] == 'brief']), 9)
+        for event in events:
+            if event['kind'] == 'ballot':
+                self.assertNotEqual(event['body']['answer'], 'candidate-' + event['actor'].removeprefix('justice-'))
+        bundle = self.path / 'bundles/justice.ballot.truth-defenders.runoff/dispatch.json'
+        view = json.loads(bundle.read_text(encoding='utf-8'))['broker_view']
+        self.assertFalse(any(e['kind'] == 'ballot' and e['round'] == view['round'] for e in view['events']))
+        self.assertEqual(run_live(self.path, resume=True, **options), result)
+        self.assertEqual(len(self.calls), 99)
 
     def test_unknown_dispatch_remains_blocked_after_restart_without_new_calls(self):
         def failing(selected):
@@ -137,6 +156,44 @@ class LiveCoordinatorTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "unknown"):
             run_live(self.path, resume=True, **self.options())
         self.assertEqual(self.calls, ["factory"])
+
+    def test_partial_runoff_recovers_without_repeating_accepted_votes(self):
+        options = self.options(provider_factory=lambda selected: InjectedProvider(selected, self.calls, deadlock=True))
+        run = LiveChamber(self.path, QUESTION, SOURCES, route=route(), **options)
+        stage = run.stage
+        def interrupted(entry, phase, **kwargs):
+            if kwargs.get('runoff') and entry == run.entries[3]:
+                raise RuntimeError('Stop before fourth runoff reservation')
+            return stage(entry, phase, **kwargs)
+        try:
+            with patch.object(run, 'stage', side_effect=interrupted):
+                with self.assertRaisesRegex(RuntimeError, 'fourth runoff'):
+                    run.run()
+            self.assertEqual(len(self.calls), 84)
+        finally:
+            run.close()
+        result = run_live(self.path, resume=True, **options)
+        self.assertEqual((result['phase'], result['stages'], len(self.calls)), ('closed', 99, 99))
+
+    def test_self_vote_cannot_bypass_broker_by_ignoring_native_schema(self):
+        class SelfVoter(InjectedProvider):
+            def complete(self, prompt):
+                text, receipt = super().complete(prompt)
+                value = json.loads(text)
+                if 'answer' in value:
+                    value['answer'] = 'candidate-builders'
+                return json.dumps(value), receipt
+        run = self.new(provider_factory=lambda selected: SelfVoter(selected, self.calls))
+        try:
+            with self.assertRaisesRegex(RuntimeError, 'blocked at failed'):
+                run.run()
+            self.assertEqual(len(self.calls), 73)
+            self.assertEqual(run.broker.forum.ballots, {})
+            row = run.supervisor._records['stage-073-1']
+            self.assertEqual(row['failure'], 'broker-rejected')
+            self.assertEqual(json.loads(row['completion'])['answer'], 'candidate-builders')
+        finally:
+            run.close()
 
     def test_prepared_interruption_resumes_one_reserved_attempt(self):
         run = self.new()

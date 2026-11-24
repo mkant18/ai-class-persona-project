@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-24",
+  "documentation_links_checked": [
+    "AGENTS.md",
+    "docs/README.md",
+    "docs/chambers.md",
+    "docs/live-research-desk.md",
+    "prompts/chamber-dispatch.md",
+    "templates/chamber-case.md",
+    "process/SUMMARY.md",
+    "process/revision-2026-11-24-no-self-runoff.md"
+  ],
+  "missing_links": [],
+  "git_diff_check": "pass",
+  "new_real_model_calls": 0,
+  "legacy_history_changed": false,
+  "native_requalification": "not performed",
+  "existing_server_restart": "not performed",
+  "gitbook_live": "HTTP 500 redirect; pending"
+}

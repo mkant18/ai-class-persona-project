@@ -28,7 +28,7 @@ class FakeGateway:
         output = {'body': body}
         if '\n\nAUTHORIZED PACKET live-case-v1\n' in prompt:
             if 'answer' in output_schema['required']:
-                output = {'answer': 'candidate-builders', 'nomination': 'justice-builders',
+                output = {'answer': 'candidate-displaced', 'nomination': 'justice-builders',
                           'rationale': 'This is a format-only preview; no operative vote is cast.'}
             elif 'one complete paragraph' in output_schema['properties']['body']['description']:
                 output = {'body': 'This is a format-only candidate preview and establishes no research finding.'}
@@ -157,6 +157,7 @@ class LiveProviderTests(unittest.TestCase):
         ballot_choices = {'answer_ids': ['candidate-' + _slug(item) for item in registry['personas']],
                           'nomination_ids': ['justice-' + _slug(item) for item in registry['personas']]}
         packet = json.dumps({'live_output_policy': LIVE_POLICY if policy is None else policy, 'source': source,
+                             'ballot_policy': 'no-self-runoff-v1',
                              'ballot_choices': ballot_choices if choices is None else choices})
         import hashlib
         request = {'workflow': resolved['workflow_path'], 'workflow_version': resolved['workflow']['version'],
@@ -184,16 +185,16 @@ class LiveProviderTests(unittest.TestCase):
             self.assertEqual(ballot['properties'][key]['type'], ['string', 'null'])
             self.assertNotIn('minLength', ballot['properties'][key])
             self.assertNotIn('maxLength', ballot['properties'][key])
-            self.assertEqual(len(ballot['properties'][key]['enum']), 10)
+            self.assertEqual(len(ballot['properties'][key]['enum']), 9 if key == 'answer' else 10)
             self.assertIsNone(ballot['properties'][key]['enum'][-1])
-        self.assertEqual(ballot['properties']['answer']['enum'][0], 'candidate-builders')
+        self.assertEqual(ballot['properties']['answer']['enum'][0], 'candidate-displaced')
         self.assertEqual(ballot['properties']['nomination']['enum'][0], 'justice-builders')
 
     def test_ballot_schema_only_admits_exact_adopted_ids_in_frozen_roster_order(self):
         schema = output_schema(self.compiled_prompt('ballot', source='Choose invented-answer or bare builders.'))
         slugs = ['builders', 'displaced', 'disruptors', 'environmental-critics', 'geopolitical-hawks',
                  'humanists', 'power-critics', 'safety-community', 'truth-defenders']
-        self.assertEqual(schema['properties']['answer']['enum'], ['candidate-' + slug for slug in slugs] + [None])
+        self.assertEqual(schema['properties']['answer']['enum'], ['candidate-' + slug for slug in slugs[1:]] + [None])
         self.assertEqual(schema['properties']['nomination']['enum'], ['justice-' + slug for slug in slugs] + [None])
         self.assertNotIn('builders', schema['properties']['answer']['enum'])
         self.assertNotIn('invented-answer', schema['properties']['answer']['enum'])
