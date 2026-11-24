@@ -1,0 +1,26 @@
+{
+  "npm_lookup": "C:\\Program Files\\nodejs\\npm.CMD",
+  "npm_argv": {
+    "error": "FileNotFoundError",
+    "detail": "[WinError 2] The system cannot find the file specified"
+  },
+  "doctor_quick_tier2": {
+    "exit": 0,
+    "tier_report_called": false
+  },
+  "manual_missing_run_id": {
+    "error": "KeyError",
+    "detail": "'run_id'",
+    "events_added_despite_failure": 1,
+    "receipt_exists": false,
+    "accepted_event": {
+      "id": 2,
+      "actor": "fixture-a",
+      "channel": "fixture-a",
+      "phase": "initial",
+      "round": 1,
+      "kind": "initial",
+      "body": "Position: x\r\nMechanism: fixture\r\nStrongest objection: synthetic\r\nEvidence limits: synthetic\r\nMethods: no tools\r\n"
+    }
+  }
+}

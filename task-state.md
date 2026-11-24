@@ -1,13 +1,13 @@
-# Current task — worktree integration plan awaiting review
+# Current task — GitHub publication and repository review
 
-2026-11-19 America/New_York. Michael requested all three worktrees be included, with the most recent relevant work taking precedence, and a core-decisions file for a stronger reviewer. He explicitly selected **stop at the plan for review**. Do not commit, push, implement connections or launch a hearing during this review stop.
+2026-11-23 America/New_York. Michael requested publication followed by a whole-repository code review. Existing main commits were published and remote-verified at 3905e4809dfab97b45605ce4a9ee5be2653fae41.
 
-Delivered: docs/worktree-merge-plan-v0.1.md (inventory, precedence, connection gaps, merge sequence, next synthetic run and separate agent statuses) and CORE_DECISIONS.md (confirmed constraints C01–C08, proposals P01–P08 and reviewer questions). Process record: process/revision-2026-11-19-main-consolidation.md; exact inspection/read-back/partial-test evidence adjacent. Prior main/persona/specialist task-state versions preserved there.
+Review complete: one P1 and nine P2 reproducible findings. Report: process/verification-2026-11-23-repo-review.md. Exact reports, repro scripts/outputs, assignments, diagnostic stacks and test logs: process/verification-2026-11-23-repo-review/.
 
-Verified baseline: HEAD and fetched origin/main both 94e7099df02e5e7ba626b59cfda664767fcfa4b0. Persona feature 4486e30 has two unmerged commits; specialist branch 94e7099 has uncommitted modules; visualization branch 47e8525 has staged/unstaged/untracked prototype work. Source worktrees and nightly SkillOpt staging remain untouched.
+Verification: 332 tests run, 328 passed, four Docker skips; 216.524 seconds. Tier-0 coordinator --quick --json preflight passed, including transport check and historical self-test. Initial sandbox checks hit denied access to an existing archive-test fixture directory; stack trace/direct mkdir established the cause. Approved-access rerun completed. No live providers, substantive hearing, actual purge, browser acceptance or secure qualification.
 
-A merge preview started before the review stop was aborted. All 73 imported files were hash-checked against originals and moved to .chamber-runtime/maintenance/merge-preview-20261119. No unresolved merge remains. The candidate suite recorded 51 passes then stalled at its first archive test; its own process was stopped, exit -1 and partial log retained. No full-suite pass, model calls or live qualification is claimed.
+No production code changes. Existing .gitignore edits, SkillOpt staging and unfinished worktree-integration artifacts remain untouched and excluded. Prior task-state remains in Git history. Review implementation and pending P04-P07 connection work require separate direction.
 
-Next: reviewer examines CORE_DECISIONS P01–P08 and the plan. Await Michael lifting the review stop before execution. Notion/GitHub/live-rendering receipts are independent; GitHub publication is intentionally deferred. Historical library/browser/provider gaps remain unresolved.
+Filing: initial code publication verified; review report/Notion evidence publication handled by adjacent filing-receipt.json. Live GitBook rendering unavailable because its reader redirected to an inaccessible administration URL.
 
-Persona-branch task state is preserved at commit 4486e30 (codex/persona-agent-loops) and at process/revision-2026-11-19-main-consolidation/prior-task-state-persona.md.
+Next: prioritize fresh remote verification before purge, then active-store retention and manual import validation. No repair work started.

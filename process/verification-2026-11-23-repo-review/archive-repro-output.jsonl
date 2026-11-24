@@ -1,0 +1,2 @@
+{"probe": "retention", "journal_age_seconds": 0.0003726482391357422, "active_store_marked_for_quarantine": true}
+{"probe": "purge", "remote_exists": false, "eligible": ["ask-review__1794803642"], "deletion_called_without_live_remote": true}

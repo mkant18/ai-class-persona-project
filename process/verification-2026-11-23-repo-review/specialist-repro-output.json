@@ -1,0 +1,25 @@
+{
+  "local_alias_guard": {
+    "http://localhost./secret": true,
+    "http://[::ffff:127.0.0.1]/secret": true,
+    "http://0x7f000001/secret": true
+  },
+  "article_alias": {
+    "fetch_called": true,
+    "kind": "page-text",
+    "excerpt_prefix": "local secret local secret local secr"
+  },
+  "incomplete_edit_ledger": {
+    "original": "The sample excludes small firms. The hiring outlook is unclear.",
+    "accepted_text": "The study excludes small firms. Hiring will double by 2027.",
+    "ledger": [
+      {
+        "before": "sample",
+        "after": "study",
+        "reason": "Clarified wording"
+      }
+    ],
+    "attempt_status": "accepted",
+    "edition_sha256": "ff9e1fca2efe050adaaeb2f76f9ded4b4746707a538250a605cf8190703dbd9a"
+  }
+}

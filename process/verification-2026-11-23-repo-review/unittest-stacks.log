@@ -1,0 +1,18 @@
+Timeout (0:01:00)!
+Thread 0x0000bfbc (most recent call first):
+  File "C:\Python314\Lib\tempfile.py", line 385 in mkdtemp
+  File "C:\Python314\Lib\tempfile.py", line 907 in __init__
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 23 in setUp
+  File "C:\Python314\Lib\unittest\case.py", line 612 in _callSetUp
+  File "C:\Python314\Lib\unittest\case.py", line 665 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\verification-2026-11-23-repo-review\run-tests.py", line 13 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main

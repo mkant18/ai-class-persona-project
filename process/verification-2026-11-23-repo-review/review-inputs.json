@@ -1,0 +1,31 @@
+{
+  "request": "Please push to github, and then please do a code review of the whole repo",
+  "reviewed_commit": "3905e4809dfab97b45605ce4a9ee5be2653fae41",
+  "agents": [
+    {
+      "task": "/root/review_runtime",
+      "fork_turns": "all",
+      "assignment": "Read-only whole-repo review subtask. Own review of scripts/agent_contract.py, agent_supervisor.py, agent_qualification.py, persona_agents.py, chamber_agents.py, chamber_runtime.py, chamber_forum.py, chamber_schema.py, prepare_agent_stage.py and related tests/workflows/schemas. Find actionable bugs with concrete trigger/consequence, precise minimal file:line and repro/test where possible. No production edits, no live inference or network. Other reviewers active; don't revert others. Read harness once as required. Save findings/repro evidence under process/verification-2026-11-23-repo-review/runtime-review.md (create directory allowed); report coverage and limitations, no generic style issues."
+    },
+    {
+      "task": "/root/review_specialists",
+      "fork_turns": "all",
+      "assignment": "Read-only review subtask. Own scripts/specialist_routing.py, specialist_adapters.py, support_agents.py, evidence_index.py, chamber_research.py, provider_adapters.py, chamber_gateway.py and associated configs/tests/docs. Find actionable bugs exact lines, repro, consequences; respect candidate-only/nonsecure design. No production changes/live calls. Other reviewers active; don't revert others. Read harness once. Save findings/coverage in process/verification-2026-11-23-repo-review/specialist-review.md. Use standalone offline repro scripts if helpful. Don't run entire suite (parent owns)."
+    },
+    {
+      "task": "/root/review_surfaces",
+      "fork_turns": "all",
+      "assignment": "Read-only review. Own prototype/** (server/store/frontend), scripts/chamber_isolation.py, chamber_worker.py, chamber_manual.py, chamber_launch.py, chamber_ask.py, chamber_verify.py, bootstrap_codex.py, project_config.py, project_doctor.py; runtime/**, launchers, floorplan/** if tracked. Related tests/docs. Prioritize meaningful bugs and trust boundaries; distinguish fictional prototype and retired paths. No production changes or live model calls. Other reviewers active; don't revert others. Read harness once. Save exact line findings/repros/coverage to process/verification-2026-11-23-repo-review/surfaces-review.md. Parent runs full tests."
+    }
+  ],
+  "permission_probe": {
+    "path": ".chamber-runtime/run-library-fixture-tests/review-permission-probe",
+    "result": "PermissionError: [WinError 5] Access is denied",
+    "interpretation": "Existing fixture directory inaccessible in sandbox; elevated rerun approved."
+  },
+  "initial_checks": {
+    "unittest": "Stopped after diagnostic evidence; not a pass",
+    "doctor_tier0": "Stopped while running its duplicate full unittest child; no report or pass",
+    "git_push": "Initial sandbox network failure; escalated push succeeded; ls-remote matched baseline SHA"
+  }
+}

@@ -1,0 +1,738 @@
+agents/support-routes-v1.json:1: trailing whitespace.
++{
+agents/support-routes-v1.json:2: trailing whitespace.
++  "version": 1,
+agents/support-routes-v1.json:3: trailing whitespace.
++  "notes": "Prices are local policy bounds based on provider catalog observations. Context and output are conservative implementation bounds. All model routes remain candidates.",
+agents/support-routes-v1.json:4: trailing whitespace.
++  "routes": [
+agents/support-routes-v1.json:5: trailing whitespace.
++    {
+agents/support-routes-v1.json:6: trailing whitespace.
++      "id": "code",
+agents/support-routes-v1.json:7: trailing whitespace.
++      "model": "deterministic",
+agents/support-routes-v1.json:8: trailing whitespace.
++      "upstream": "local",
+agents/support-routes-v1.json:9: trailing whitespace.
++      "interface": "code",
+agents/support-routes-v1.json:10: trailing whitespace.
++      "billing": "local",
+agents/support-routes-v1.json:11: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:12: trailing whitespace.
++      "tier": 0,
+agents/support-routes-v1.json:13: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:14: trailing whitespace.
++        "deterministic"
+agents/support-routes-v1.json:15: trailing whitespace.
++      ],
+agents/support-routes-v1.json:16: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:17: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:18: trailing whitespace.
++        "case-common",
+agents/support-routes-v1.json:19: trailing whitespace.
++        "case-private"
+agents/support-routes-v1.json:20: trailing whitespace.
++      ],
+agents/support-routes-v1.json:21: trailing whitespace.
++      "context_tokens": 64000,
+agents/support-routes-v1.json:22: trailing whitespace.
++      "output_tokens": 8000,
+agents/support-routes-v1.json:23: trailing whitespace.
++      "input_micros_per_million_tokens": null,
+agents/support-routes-v1.json:24: trailing whitespace.
++      "output_micros_per_million_tokens": null
+agents/support-routes-v1.json:25: trailing whitespace.
++    },
+agents/support-routes-v1.json:26: trailing whitespace.
++    {
+agents/support-routes-v1.json:27: trailing whitespace.
++      "id": "extract",
+agents/support-routes-v1.json:28: trailing whitespace.
++      "model": "scaledown/extract",
+agents/support-routes-v1.json:29: trailing whitespace.
++      "upstream": "ScaleDown",
+agents/support-routes-v1.json:30: trailing whitespace.
++      "interface": "extract",
+agents/support-routes-v1.json:31: trailing whitespace.
++      "billing": "openrouter",
+agents/support-routes-v1.json:32: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:33: trailing whitespace.
++      "tier": 1,
+agents/support-routes-v1.json:34: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:35: trailing whitespace.
++        "extract"
+agents/support-routes-v1.json:36: trailing whitespace.
++      ],
+agents/support-routes-v1.json:37: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:38: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:39: trailing whitespace.
++        "case-common",
+agents/support-routes-v1.json:40: trailing whitespace.
++        "case-private"
+agents/support-routes-v1.json:41: trailing whitespace.
++      ],
+agents/support-routes-v1.json:42: trailing whitespace.
++      "context_tokens": 16000,
+agents/support-routes-v1.json:43: trailing whitespace.
++      "output_tokens": 2000,
+agents/support-routes-v1.json:44: trailing whitespace.
++      "input_micros_per_million_tokens": 40000,
+agents/support-routes-v1.json:45: trailing whitespace.
++      "output_micros_per_million_tokens": 0,
+agents/support-routes-v1.json:46: trailing whitespace.
++      "credential_env": "OPENROUTER_API_KEY"
+agents/support-routes-v1.json:47: trailing whitespace.
++    },
+agents/support-routes-v1.json:48: trailing whitespace.
++    {
+agents/support-routes-v1.json:49: trailing whitespace.
++      "id": "jev",
+agents/support-routes-v1.json:50: trailing whitespace.
++      "model": "typesafe/jev-1.14",
+agents/support-routes-v1.json:51: trailing whitespace.
++      "upstream": "TypeSafe",
+agents/support-routes-v1.json:52: trailing whitespace.
++      "interface": "decisions",
+agents/support-routes-v1.json:53: trailing whitespace.
++      "billing": "openrouter",
+agents/support-routes-v1.json:54: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:55: trailing whitespace.
++      "tier": 1,
+agents/support-routes-v1.json:56: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:57: trailing whitespace.
++        "relevance",
+agents/support-routes-v1.json:58: trailing whitespace.
++        "suitability",
+agents/support-routes-v1.json:59: trailing whitespace.
++        "semantic-flag",
+agents/support-routes-v1.json:60: trailing whitespace.
++        "candidate-score",
+agents/support-routes-v1.json:61: trailing whitespace.
++        "ballot-decision"
+agents/support-routes-v1.json:62: trailing whitespace.
++      ],
+agents/support-routes-v1.json:63: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:64: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:65: trailing whitespace.
++        "case-common",
+agents/support-routes-v1.json:66: trailing whitespace.
++        "case-private"
+agents/support-routes-v1.json:67: trailing whitespace.
++      ],
+agents/support-routes-v1.json:68: trailing whitespace.
++      "context_tokens": 16000,
+agents/support-routes-v1.json:69: trailing whitespace.
++      "output_tokens": 2000,
+agents/support-routes-v1.json:70: trailing whitespace.
++      "input_micros_per_million_tokens": 42000,
+agents/support-routes-v1.json:71: trailing whitespace.
++      "output_micros_per_million_tokens": 0,
+agents/support-routes-v1.json:72: trailing whitespace.
++      "credential_env": "OPENROUTER_API_KEY"
+agents/support-routes-v1.json:73: trailing whitespace.
++    },
+agents/support-routes-v1.json:74: trailing whitespace.
++    {
+agents/support-routes-v1.json:75: trailing whitespace.
++      "id": "classify",
+agents/support-routes-v1.json:76: trailing whitespace.
++      "model": "scaledown/classify-1",
+agents/support-routes-v1.json:77: trailing whitespace.
++      "upstream": "ScaleDown",
+agents/support-routes-v1.json:78: trailing whitespace.
++      "interface": "decisions",
+agents/support-routes-v1.json:79: trailing whitespace.
++      "billing": "openrouter",
+agents/support-routes-v1.json:80: trailing whitespace.
++      "profile": "classify",
+agents/support-routes-v1.json:81: trailing whitespace.
++      "tier": 1,
+agents/support-routes-v1.json:82: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:83: trailing whitespace.
++        "relevance",
+agents/support-routes-v1.json:84: trailing whitespace.
++        "suitability",
+agents/support-routes-v1.json:85: trailing whitespace.
++        "semantic-flag",
+agents/support-routes-v1.json:86: trailing whitespace.
++        "candidate-score"
+agents/support-routes-v1.json:87: trailing whitespace.
++      ],
+agents/support-routes-v1.json:88: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:89: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:90: trailing whitespace.
++        "case-common",
+agents/support-routes-v1.json:91: trailing whitespace.
++        "case-private"
+agents/support-routes-v1.json:92: trailing whitespace.
++      ],
+agents/support-routes-v1.json:93: trailing whitespace.
++      "context_tokens": 16000,
+agents/support-routes-v1.json:94: trailing whitespace.
++      "output_tokens": 2000,
+agents/support-routes-v1.json:95: trailing whitespace.
++      "input_micros_per_million_tokens": 40000,
+agents/support-routes-v1.json:96: trailing whitespace.
++      "output_micros_per_million_tokens": 0,
+agents/support-routes-v1.json:97: trailing whitespace.
++      "credential_env": "OPENROUTER_API_KEY"
+agents/support-routes-v1.json:98: trailing whitespace.
++    },
+agents/support-routes-v1.json:99: trailing whitespace.
++    {
+agents/support-routes-v1.json:100: trailing whitespace.
++      "id": "summarize",
+agents/support-routes-v1.json:101: trailing whitespace.
++      "model": "scaledown/summarize",
+agents/support-routes-v1.json:102: trailing whitespace.
++      "upstream": "ScaleDown",
+agents/support-routes-v1.json:103: trailing whitespace.
++      "interface": "summarize",
+agents/support-routes-v1.json:104: trailing whitespace.
++      "billing": "openrouter",
+agents/support-routes-v1.json:105: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:106: trailing whitespace.
++      "tier": 1,
+agents/support-routes-v1.json:107: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:108: trailing whitespace.
++        "archive-preview"
+agents/support-routes-v1.json:109: trailing whitespace.
++      ],
+agents/support-routes-v1.json:110: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:111: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:112: trailing whitespace.
++        "case-common"
+agents/support-routes-v1.json:113: trailing whitespace.
++      ],
+agents/support-routes-v1.json:114: trailing whitespace.
++      "context_tokens": 16000,
+agents/support-routes-v1.json:115: trailing whitespace.
++      "output_tokens": 2000,
+agents/support-routes-v1.json:116: trailing whitespace.
++      "input_micros_per_million_tokens": 40000,
+agents/support-routes-v1.json:117: trailing whitespace.
++      "output_micros_per_million_tokens": 0,
+agents/support-routes-v1.json:118: trailing whitespace.
++      "credential_env": "OPENROUTER_API_KEY"
+agents/support-routes-v1.json:119: trailing whitespace.
++    },
+agents/support-routes-v1.json:120: trailing whitespace.
++    {
+agents/support-routes-v1.json:121: trailing whitespace.
++      "id": "ling-paid",
+agents/support-routes-v1.json:122: trailing whitespace.
++      "model": "inclusionai/ling-3.0-flash",
+agents/support-routes-v1.json:123: trailing whitespace.
++      "upstream": "Novita",
+agents/support-routes-v1.json:124: trailing whitespace.
++      "interface": "text",
+agents/support-routes-v1.json:125: trailing whitespace.
++      "billing": "openrouter",
+agents/support-routes-v1.json:126: trailing whitespace.
++      "profile": "ling-paid",
+agents/support-routes-v1.json:127: trailing whitespace.
++      "tier": 2,
+agents/support-routes-v1.json:128: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:129: trailing whitespace.
++        "query-expansion",
+agents/support-routes-v1.json:130: trailing whitespace.
++        "question-candidates",
+agents/support-routes-v1.json:131: trailing whitespace.
++        "clerk-prose"
+agents/support-routes-v1.json:132: trailing whitespace.
++      ],
+agents/support-routes-v1.json:133: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:134: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:135: trailing whitespace.
++        "case-common"
+agents/support-routes-v1.json:136: trailing whitespace.
++      ],
+agents/support-routes-v1.json:137: trailing whitespace.
++      "context_tokens": 32000,
+agents/support-routes-v1.json:138: trailing whitespace.
++      "output_tokens": 4000,
+agents/support-routes-v1.json:139: trailing whitespace.
++      "input_micros_per_million_tokens": 21000,
+agents/support-routes-v1.json:140: trailing whitespace.
++      "output_micros_per_million_tokens": 63000,
+agents/support-routes-v1.json:141: trailing whitespace.
++      "credential_env": "OPENROUTER_API_KEY",
+agents/support-routes-v1.json:142: trailing whitespace.
++      "escalates_to": "sonnet-clerk"
+agents/support-routes-v1.json:143: trailing whitespace.
++    },
+agents/support-routes-v1.json:144: trailing whitespace.
++    {
+agents/support-routes-v1.json:145: trailing whitespace.
++      "id": "ling-free",
+agents/support-routes-v1.json:146: trailing whitespace.
++      "model": "inclusionai/ling-3.2-flash:free",
+agents/support-routes-v1.json:147: trailing whitespace.
++      "upstream": "Ant Digital",
+agents/support-routes-v1.json:148: trailing whitespace.
++      "interface": "text",
+agents/support-routes-v1.json:149: trailing whitespace.
++      "billing": "openrouter",
+agents/support-routes-v1.json:150: trailing whitespace.
++      "profile": "ling-free",
+agents/support-routes-v1.json:151: trailing whitespace.
++      "tier": 2,
+agents/support-routes-v1.json:152: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:153: trailing whitespace.
++        "query-expansion",
+agents/support-routes-v1.json:154: trailing whitespace.
++        "question-candidates",
+agents/support-routes-v1.json:155: trailing whitespace.
++        "clerk-prose"
+agents/support-routes-v1.json:156: trailing whitespace.
++      ],
+agents/support-routes-v1.json:157: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:158: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:159: trailing whitespace.
++        "case-common"
+agents/support-routes-v1.json:160: trailing whitespace.
++      ],
+agents/support-routes-v1.json:161: trailing whitespace.
++      "context_tokens": 32000,
+agents/support-routes-v1.json:162: trailing whitespace.
++      "output_tokens": 4000,
+agents/support-routes-v1.json:163: trailing whitespace.
++      "input_micros_per_million_tokens": 0,
+agents/support-routes-v1.json:164: trailing whitespace.
++      "output_micros_per_million_tokens": 0,
+agents/support-routes-v1.json:165: trailing whitespace.
++      "credential_env": "OPENROUTER_API_KEY"
+agents/support-routes-v1.json:166: trailing whitespace.
++    },
+agents/support-routes-v1.json:167: trailing whitespace.
++    {
+agents/support-routes-v1.json:168: trailing whitespace.
++      "id": "sonnet-clerk",
+agents/support-routes-v1.json:169: trailing whitespace.
++      "model": "claude-sonnet-5-5",
+agents/support-routes-v1.json:170: trailing whitespace.
++      "upstream": "Anthropic",
+agents/support-routes-v1.json:171: trailing whitespace.
++      "interface": "native-text",
+agents/support-routes-v1.json:172: trailing whitespace.
++      "billing": "subscription",
+agents/support-routes-v1.json:173: trailing whitespace.
++      "profile": "ling-paid",
+agents/support-routes-v1.json:174: trailing whitespace.
++      "tier": 3,
+agents/support-routes-v1.json:175: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:176: trailing whitespace.
++        "clerk-prose"
+agents/support-routes-v1.json:177: trailing whitespace.
++      ],
+agents/support-routes-v1.json:178: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:179: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:180: trailing whitespace.
++        "case-common"
+agents/support-routes-v1.json:181: trailing whitespace.
++      ],
+agents/support-routes-v1.json:182: trailing whitespace.
++      "context_tokens": 32000,
+agents/support-routes-v1.json:183: trailing whitespace.
++      "output_tokens": 4000,
+agents/support-routes-v1.json:184: trailing whitespace.
++      "input_micros_per_million_tokens": null,
+agents/support-routes-v1.json:185: trailing whitespace.
++      "output_micros_per_million_tokens": null,
+agents/support-routes-v1.json:186: trailing whitespace.
++      "effort": "medium"
+agents/support-routes-v1.json:187: trailing whitespace.
++    },
+agents/support-routes-v1.json:188: trailing whitespace.
++    {
+agents/support-routes-v1.json:189: trailing whitespace.
++      "id": "sonnet-edit",
+agents/support-routes-v1.json:190: trailing whitespace.
++      "model": "claude-sonnet-5-5",
+agents/support-routes-v1.json:191: trailing whitespace.
++      "upstream": "Anthropic",
+agents/support-routes-v1.json:192: trailing whitespace.
++      "interface": "native-text",
+agents/support-routes-v1.json:193: trailing whitespace.
++      "billing": "subscription",
+agents/support-routes-v1.json:194: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:195: trailing whitespace.
++      "tier": 3,
+agents/support-routes-v1.json:196: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:197: trailing whitespace.
++        "edit"
+agents/support-routes-v1.json:198: trailing whitespace.
++      ],
+agents/support-routes-v1.json:199: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:200: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:201: trailing whitespace.
++        "case-common",
+agents/support-routes-v1.json:202: trailing whitespace.
++        "case-private"
+agents/support-routes-v1.json:203: trailing whitespace.
++      ],
+agents/support-routes-v1.json:204: trailing whitespace.
++      "context_tokens": 32000,
+agents/support-routes-v1.json:205: trailing whitespace.
++      "output_tokens": 8000,
+agents/support-routes-v1.json:206: trailing whitespace.
++      "input_micros_per_million_tokens": null,
+agents/support-routes-v1.json:207: trailing whitespace.
++      "output_micros_per_million_tokens": null,
+agents/support-routes-v1.json:208: trailing whitespace.
++      "effort": "medium"
+agents/support-routes-v1.json:209: trailing whitespace.
++    },
+agents/support-routes-v1.json:210: trailing whitespace.
++    {
+agents/support-routes-v1.json:211: trailing whitespace.
++      "id": "sol-questions",
+agents/support-routes-v1.json:212: trailing whitespace.
++      "model": "gpt-6.2-sol",
+agents/support-routes-v1.json:213: trailing whitespace.
++      "upstream": "OpenAI",
+agents/support-routes-v1.json:214: trailing whitespace.
++      "interface": "native-text",
+agents/support-routes-v1.json:215: trailing whitespace.
++      "billing": "subscription",
+agents/support-routes-v1.json:216: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:217: trailing whitespace.
++      "tier": 3,
+agents/support-routes-v1.json:218: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:219: trailing whitespace.
++        "question-development"
+agents/support-routes-v1.json:220: trailing whitespace.
++      ],
+agents/support-routes-v1.json:221: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:222: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:223: trailing whitespace.
++        "case-common"
+agents/support-routes-v1.json:224: trailing whitespace.
++      ],
+agents/support-routes-v1.json:225: trailing whitespace.
++      "context_tokens": 32000,
+agents/support-routes-v1.json:226: trailing whitespace.
++      "output_tokens": 4000,
+agents/support-routes-v1.json:227: trailing whitespace.
++      "input_micros_per_million_tokens": null,
+agents/support-routes-v1.json:228: trailing whitespace.
++      "output_micros_per_million_tokens": null,
+agents/support-routes-v1.json:229: trailing whitespace.
++      "effort": "medium"
+agents/support-routes-v1.json:230: trailing whitespace.
++    },
+agents/support-routes-v1.json:231: trailing whitespace.
++    {
+agents/support-routes-v1.json:232: trailing whitespace.
++      "id": "sol-agenda",
+agents/support-routes-v1.json:233: trailing whitespace.
++      "model": "gpt-6.2-sol",
+agents/support-routes-v1.json:234: trailing whitespace.
++      "upstream": "OpenAI",
+agents/support-routes-v1.json:235: trailing whitespace.
++      "interface": "native-text",
+agents/support-routes-v1.json:236: trailing whitespace.
++      "billing": "subscription",
+agents/support-routes-v1.json:237: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:238: trailing whitespace.
++      "tier": 3,
+agents/support-routes-v1.json:239: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:240: trailing whitespace.
++        "final-agenda"
+agents/support-routes-v1.json:241: trailing whitespace.
++      ],
+agents/support-routes-v1.json:242: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:243: trailing whitespace.
++        "public",
+agents/support-routes-v1.json:244: trailing whitespace.
++        "case-common"
+agents/support-routes-v1.json:245: trailing whitespace.
++      ],
+agents/support-routes-v1.json:246: trailing whitespace.
++      "context_tokens": 32000,
+agents/support-routes-v1.json:247: trailing whitespace.
++      "output_tokens": 4000,
+agents/support-routes-v1.json:248: trailing whitespace.
++      "input_micros_per_million_tokens": null,
+agents/support-routes-v1.json:249: trailing whitespace.
++      "output_micros_per_million_tokens": null,
+agents/support-routes-v1.json:250: trailing whitespace.
++      "effort": "high"
+agents/support-routes-v1.json:251: trailing whitespace.
++    },
+agents/support-routes-v1.json:252: trailing whitespace.
++    {
+agents/support-routes-v1.json:253: trailing whitespace.
++      "id": "haiku-ballot",
+agents/support-routes-v1.json:254: trailing whitespace.
++      "model": "claude-haiku-5-5",
+agents/support-routes-v1.json:255: trailing whitespace.
++      "upstream": "Anthropic",
+agents/support-routes-v1.json:256: trailing whitespace.
++      "interface": "native-text",
+agents/support-routes-v1.json:257: trailing whitespace.
++      "billing": "subscription",
+agents/support-routes-v1.json:258: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:259: trailing whitespace.
++      "tier": 3,
+agents/support-routes-v1.json:260: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:261: trailing whitespace.
++        "ballot-rationale"
+agents/support-routes-v1.json:262: trailing whitespace.
++      ],
+agents/support-routes-v1.json:263: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:264: trailing whitespace.
++        "case-private"
+agents/support-routes-v1.json:265: trailing whitespace.
++      ],
+agents/support-routes-v1.json:266: trailing whitespace.
++      "context_tokens": 32000,
+agents/support-routes-v1.json:267: trailing whitespace.
++      "output_tokens": 4000,
+agents/support-routes-v1.json:268: trailing whitespace.
++      "input_micros_per_million_tokens": null,
+agents/support-routes-v1.json:269: trailing whitespace.
++      "output_micros_per_million_tokens": null,
+agents/support-routes-v1.json:270: trailing whitespace.
++      "effort": "low",
+agents/support-routes-v1.json:271: trailing whitespace.
++      "escalates_to": "luna-ballot"
+agents/support-routes-v1.json:272: trailing whitespace.
++    },
+agents/support-routes-v1.json:273: trailing whitespace.
++    {
+agents/support-routes-v1.json:274: trailing whitespace.
++      "id": "luna-ballot",
+agents/support-routes-v1.json:275: trailing whitespace.
++      "model": "gpt-6-luna",
+agents/support-routes-v1.json:276: trailing whitespace.
++      "upstream": "OpenAI",
+agents/support-routes-v1.json:277: trailing whitespace.
++      "interface": "native-text",
+agents/support-routes-v1.json:278: trailing whitespace.
++      "billing": "subscription",
+agents/support-routes-v1.json:279: trailing whitespace.
++      "profile": "default",
+agents/support-routes-v1.json:280: trailing whitespace.
++      "tier": 4,
+agents/support-routes-v1.json:281: trailing whitespace.
++      "kinds": [
+agents/support-routes-v1.json:282: trailing whitespace.
++        "ballot-rationale"
+agents/support-routes-v1.json:283: trailing whitespace.
++      ],
+agents/support-routes-v1.json:284: trailing whitespace.
++      "scopes": [
+agents/support-routes-v1.json:285: trailing whitespace.
++        "case-private"
+agents/support-routes-v1.json:286: trailing whitespace.
++      ],
+agents/support-routes-v1.json:287: trailing whitespace.
++      "context_tokens": 32000,
+agents/support-routes-v1.json:288: trailing whitespace.
++      "output_tokens": 4000,
+agents/support-routes-v1.json:289: trailing whitespace.
++      "input_micros_per_million_tokens": null,
+agents/support-routes-v1.json:290: trailing whitespace.
++      "output_micros_per_million_tokens": null,
+agents/support-routes-v1.json:291: trailing whitespace.
++      "effort": "low"
+agents/support-routes-v1.json:292: trailing whitespace.
++    }
+agents/support-routes-v1.json:293: trailing whitespace.
++  ]
+agents/support-routes-v1.json:294: trailing whitespace.
++}
+process/revision-2026-11-19-main-consolidation/candidate-tests-v0.1.log:52: trailing whitespace.
++test_archive_apply_does_not_implicitly_purge_quarantine (test_archive_run.ArchiveRunTests.test_archive_apply_does_not_implicitly_purge_quarantine) ... 
+prototype/server.py:134: trailing whitespace.
++
+prototype/server.py:134: new blank line at EOF.
+prototype/web/app.js:1: trailing whitespace.
++'use strict';
+prototype/web/app.js:2: trailing whitespace.
++const $ = id => document.getElementById(id);
+prototype/web/app.js:3: trailing whitespace.
++const roles = ['candidate answer','objection or qualification','cited passage','source trail','evidence gap','earlier-later comparison'];
+prototype/web/app.js:4: trailing whitespace.
++const phaseNames = {initial:'Initial submissions',memoranda:'Chamber memoranda',round1:'Argument Â· round 1',round2:'Argument Â· round 2',round3:'Argument Â· round 3',ballots:'Sealed ballots',release:'Tally & release',briefs:'Separate briefs'};
+prototype/web/app.js:5: trailing whitespace.
++const defaults = {view:'board',phase:'all',issue:'all',search:'',variant:'standard',cursor:0,dimension:'rationale',artifact:'',version:'',pin:'',annotation:'',compare:false,reviewed:false};
+prototype/web/app.js:6: trailing whitespace.
++let state = {...defaults}, projection = null, opener = null, readerRequest = 0, loadRequest = 0, readerKey = "", linkCounter = 0;
+prototype/web/app.js:7: trailing whitespace.
++const drafts = new Map();
+prototype/web/app.js:8: trailing whitespace.
++const el = (tag,text,cls) => {const n=document.createElement(tag);if(text!==undefined)n.textContent=String(text);if(cls)n.className=cls;return n;};
+prototype/web/app.js:9: trailing whitespace.
++const clear = n => n.replaceChildren();
+prototype/web/app.js:10: trailing whitespace.
++function button(text,fn,cls){const n=el('button',text,cls);n.type='button';n.addEventListener('click',fn);return n;}
+prototype/web/app.js:11: trailing whitespace.
++function badge(text,kind){return el('span',text,'badge '+(kind||''));}
+prototype/web/app.js:12: trailing whitespace.
++function msg(text,error=false){$('notice').textContent=text;$('notice').className='notice'+(error?' error':'');}
+prototype/web/app.js:13: trailing whitespace.
++function restore(){const p=new URLSearchParams(location.hash.slice(1));state={...defaults};for(const k of Object.keys(defaults)){if(p.has(k))state[k]=p.get(k);}state.cursor=Number(state.cursor)||0;state.compare=state.compare===true||state.compare==='true';state.reviewed=state.reviewed===true||state.reviewed==='true';if(!['board','ledger','matrix'].includes(state.view))state.view='board';if(![...$('variant').options].some(o=>o.value===state.variant))state.variant='standard';}
+prototype/web/app.js:14: trailing whitespace.
++function navigate(changes,focus=false){state={...state,...changes};const p=new URLSearchParams();for(const [k,v] of Object.entries(state))if(v!==defaults[k]&&v!=='')p.set(k,String(v));history.pushState({opener:opener?.id||null},'',p.size?'#'+p:location.pathname);render();if(changes.annotation)$('review-heading').focus();else if(focus)$('view-heading').focus();}
+prototype/web/app.js:15: trailing whitespace.
++async function api(path,options={}){const r=await fetch(path,{cache:'no-store',...options,headers:{'Content-Type':'application/json',...(options.headers||{})}});const body=await r.json();if(!r.ok){const e=new Error(body.error||'Request failed');e.status=r.status;throw e;}return body;}
+prototype/web/app.js:16: trailing whitespace.
++function query(){return new URLSearchParams({audience:'michael',variant:state.variant});}
+prototype/web/app.js:17: trailing whitespace.
++async function load(){const request=++loadRequest;msg('Loading authorized projectionâ€¦');try{const p=await api('/api/projection?'+query());if(request!==loadRequest)return;projection=p;render();msg('Prepared records loaded. Interpretations require human review.');}catch(e){if(request!==loadRequest)return;projection=null;readerKey='';clear($('view-content'));$('reader').hidden=true;$('review').hidden=true;$('decision').hidden=true;msg('Projection unavailable: '+e.message,true);}}
+prototype/web/app.js:18: trailing whitespace.
++function latestReview(id){return projection.reviews.filter(r=>r.annotation_id===id).at(-1);}
+prototype/web/app.js:19: trailing whitespace.
++function steps(includeUnreviewed=false){return (projection.steps||[]).filter(s=>(includeUnreviewed||!state.reviewed||latestReview(s.annotation_id))&&(state.phase==='all'||s.phase===state.phase)&&(state.issue==='all'||s.issue===state.issue)&&(!state.search||[s.title,s.explanation,s.role,s.id,...(s.artifact_ids||[])].join(' ').toLowerCase().includes(state.search.toLowerCase())));}
+prototype/web/app.js:20: trailing whitespace.
++function artifacts(){return (projection.artifacts||[]).filter(a=>(state.phase==='all'||a.phase===state.phase)&&(!state.search||[a.id,a.title,a.text,a.actor,a.kind].join(' ').toLowerCase().includes(state.search.toLowerCase())));}
+prototype/web/app.js:21: trailing whitespace.
++function metadata(node,values){clear(node);for(const value of values)node.append(el('span',value));}
+prototype/web/app.js:22: trailing whitespace.
++function link(text,changes){const n=el('a',text);const p=new URLSearchParams({...state,...changes});n.href='#'+p;n.id='open-'+(++linkCounter)+'-'+encodeURIComponent(JSON.stringify(changes));n.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();opener=e.currentTarget;if(!opener.id)opener.id='return-'+Math.random().toString(36).slice(2);navigate(changes);});return n;}
+prototype/web/app.js:23: trailing whitespace.
++function artifactLink(id,pin,version){const a=projection.artifacts.find(x=>x.id===id&&(!version||x.version===version));return a?link('Read '+a.title,{artifact:a.id,version:a.version,pin:pin||'',compare:false}):el('span','Record unavailable','muted');}
+prototype/web/app.js:24: trailing whitespace.
++function stepLinks(step){const box=el('div',undefined,'card-links');for(const pid of step.passage_ids||[]){const p=projection.pins.find(x=>x.id===pid);if(p)box.append(artifactLink(p.artifact_id,p.id,p.version));}for(const aid of step.artifact_ids||[]){if(!(step.passage_ids||[]).some(pid=>projection.pins.find(p=>p.id===pid)?.artifact_id===aid))box.append(artifactLink(aid));}if(step.role==='evidence gap')box.append(button('Inspect source status',()=>{readerKey='source-status';$('reader').hidden=false;$('reader-heading').textContent='Source trail / evidence limits';clear($('reader-text'));clear($('reader-meta'));$('anchor-status').textContent='Missing and inaccessible evidence remain explicit unknowns.';renderSources('SYN-S-COST');$('reader-heading').focus();}));if(step.annotation_id==='j5-turn-v1')box.append(link('Compare prepared J5 pair',{compare:true,artifact:'',pin:''}));if(step.annotation_id)box.append(link('Review interpretation',{annotation:step.annotation_id}));return box;}
+prototype/web/app.js:25: trailing whitespace.
++function annotationState(parent,annotation,original){const latest=annotation&&latestReview(annotation.id);parent.append(badge(annotation?.origin||'deterministic extraction',annotation?.origin==='simulated interpretation'?'proposed':''));if(!latest){parent.append(badge(annotation?.status||'proposed','proposed'),el('p',original||'Explanation not supplied.'));return;}const labels={correct:'Human-corrected annotation',reject:'Rejected annotation',confirm:'Human-confirmed annotation'};parent.append(badge(labels[latest.action]||latest.action),el('p',latest.action==='correct'?latest.value:latest.action==='reject'?'This proposed relationship is rejected.':(latest.value||original)),el('p','Review reason: '+latest.reason,'help'));const details=el('details',undefined,'original-annotation');details.append(el('summary',latest.action==='confirm'?'Original proposed explanation / retained':'Superseded proposed explanation / retained'),el('p',original),el('p','Original status: '+annotation.status+' / version '+annotation.version,'metadata'));parent.append(details);}
+prototype/web/app.js:26: trailing whitespace.
++function stepBody(step,parent){const annotation=projection.annotations.find(a=>a.id===step.annotation_id);parent.append(el('h3',step.title));annotationState(parent,annotation,step.explanation);parent.append(stepLinks(step));}
+prototype/web/app.js:27: trailing whitespace.
++function replayTo(cursor){navigate({cursor});const heading=document.querySelector('.trail li.current h3');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:'start',behavior:'instant'});}}
+prototype/web/app.js:28: trailing whitespace.
++function renderBoard(){const selected=steps(),container=$('view-content');container.append(el('p','A bounded overview. Every authorized record remains available through the ledger.','help'));const board=el('div',undefined,'board');const used=new Set();for(const role of roles){const card=el('article',undefined,'role-card');card.append(el('div',role,'role-label'));const s=(role==='earlier-later comparison'?selected.find(s=>s.annotation_id==='j5-turn-v1'):role==='evidence gap'?selected.find(s=>s.annotation_id==='missing-cost-v1'):null)||selected.find(s=>s.role===role);if(s){used.add(s.id);stepBody(s,card);}else card.append(el('h3','No prepared item'),el('p','No authorized item in this selection. This is not a neutral position or proof of agreement.','empty'));board.append(card);}container.append(board);const more=selected.length-used.size;container.append(el('p',more+' more records in the ordered trail below. '+selected.length+' total prepared steps in this selection.','help'));container.append(el('h3','Manual replay / complete text trail'));const actions=el('div',undefined,'actions'),cursor=Math.min(state.cursor,Math.max(0,selected.length-1));const prev=button('Previous step',()=>replayTo(Math.max(0,cursor-1))),next=button('Next review step',()=>replayTo(Math.min(selected.length-1,cursor+1)));prev.id='replay-prev';next.id='replay-next';prev.disabled=!selected.length||cursor===0;next.disabled=!selected.length||cursor===selected.length-1;actions.append(prev,next);container.append(actions);const label=el('label','Jump to prepared step');label.htmlFor='step-jump';const jump=el('select');jump.id='step-jump';selected.forEach((s,i)=>{const o=el('option',(i+1)+'. '+s.title);o.value=i;jump.append(o);});jump.value=cursor;jump.disabled=!selected.length;jump.addEventListener('change',()=>replayTo(Number(jump.value)));container.append(label,jump);const trail=el('ol',undefined,'trail');selected.forEach((s,i)=>{const li=el('li',undefined,i===cursor?'current':'');li.id='step-'+s.id;li.append(el('span',(i+1)+' / '+s.role+' / '+(phaseNames[s.phase]||s.phase),'role-label'));stepBody(s,li);trail.append(li);});container.append(trail);if(!selected.length)container.append(el('p','No authorized prepared steps match. Trigger a synthetic phase or clear filters.','empty-state'));}
+prototype/web/app.js:29: trailing whitespace.
++function renderLedger(){const list=el('ul',undefined,'ledger');for(const a of artifacts()){const li=el('li');li.append(artifactLink(a.id,'',a.version));const m=el('div',undefined,'metadata');metadata(m,[a.actor,a.kind,phaseNames[a.phase]||a.phase,'v'+a.version,a.availability||'authorized']);li.append(m,el('p',Array.from(a.text||'').slice(0,220).join('')+((a.text||'').length>220?'â€¦':'')));list.append(li);}$('view-content').append(el('p','Complete authorized originals. Search includes full long-note text; previews never replace the exact reader.','help'),list);if(!list.children.length)$('view-content').append(el('p','No authorized records match this selection.','empty-state'));}
+prototype/web/app.js:30: trailing whitespace.
++function renderMatrix(){const box=$('view-content'),label=el('label','Position dimension');label.htmlFor='dimension';const select=el('select');select.id='dimension';for(const d of ['answer','rationale','scope','evidence','remedy','reservations']){const o=el('option',d);o.value=d;select.append(o);}select.value=state.dimension;select.addEventListener('change',()=>navigate({dimension:select.value}));box.append(label,select,el('p','Declared structured dimensions only. Answer agreement does not populate reasons, scope or remedy. Each row links its exact original.','help'));const wrap=el('div',undefined,'matrix-wrap'),table=el('table');table.append(el('caption','Nine justices Â· '+state.dimension+' Â· '+(phaseNames[state.phase]||'latest authorized position')));const head=el('thead'),row=el('tr');for(const h of ['Justice','Expressed '+state.dimension,'Original / phase']){const th=el('th',h);th.scope='col';row.append(th);}head.append(row);table.append(head);const body=el('tbody');for(let i=1;i<=9;i++){const actor='J'+i;const choices=projection.artifacts.filter(a=>a.actor===actor&&['initial submission','argument','ballot'].includes(a.kind)&&(state.phase==='all'||a.phase===state.phase)&&a.positions&&Object.keys(a.positions).length);const a=choices.at(-1),tr=el('tr'),th=el('th',actor);th.scope='row';const td=el('td');td.dataset.label='Expressed '+state.dimension;let val=a?.positions?.[state.dimension];if(val&&typeof val==='object')val=JSON.stringify(val);td.append(el('span',val||'not yet processed'),badge('declared / synthetic'));const source=el('td');source.dataset.label='Original / phase';if(a)source.append(artifactLink(a.id,'',a.version),el('span',phaseNames[a.phase]||a.phase));else source.append(el('span','No authorized position'));tr.append(th,td,source);body.append(tr);}table.append(body);wrap.append(table);box.append(wrap);}
+prototype/web/app.js:31: trailing whitespace.
++function render(){if(!projection)return;linkCounter=0;const p=projection;clear($('preparation-history'));for(const item of p.preparation_history||p.history||[])$('preparation-history').append(el('p',JSON.stringify(item),'metadata'));if(!$('preparation-history').children.length)$('preparation-history').append(el('p','Prior preparation metadata not supplied by projection. Current manifest: '+p.manifest.version,'help'));$('case-title').textContent=p.question||'Synthetic chamber investigation';metadata($('orientation-meta'),[p.case_id,p.attempt_id,'Projection '+p.manifest.version,'Processing: '+p.manifest.status,'Latest completion: '+(p.completed.at(-1)||'none'),'Ballots: '+(p.completed.includes('release')?'released':'sealed / unavailable')]);$('variant').value=state.variant;const phase=$('phase');clear(phase);for(const value of ['all',...p.phases]){const o=el('option',phaseNames[value]||'All authorized phases');o.value=value;phase.append(o);}phase.value=state.phase;const issues=['all',...new Set(p.steps.map(s=>s.issue).filter(Boolean))];clear($('issue'));for(const value of issues){const o=el('option',value==='all'?'All issues':value);o.value=value;$('issue').append(o);}$('issue').value=state.issue;$('search').value=state.search;$('reviewed-only').checked=state.reviewed;clear($('triggers'));p.phases.forEach((phase,i)=>{const done=p.completed.includes(phase),b=button((done?'Completed Â· ':'Simulate Â· ')+phaseNames[phase],()=>trigger(phase));b.dataset.phase=phase;b.disabled=!done&&i>p.completed.length;$('triggers').append(b);});clear($('manifest'));$('manifest').append(el('p',p.manifest.status,'badge'),el('p','Extraction '+p.manifest.extractor_version+' Â· policy '+p.manifest.policy_version,'help'));for(const [key,value] of Object.entries(p.manifest.components||{}))$('manifest').append(el('p',key+': '+(typeof value==='object'?JSON.stringify(value):value),'help'));for(const error of p.manifest.errors||[])$('manifest').append(el('p',typeof error==='string'?error:JSON.stringify(error),'help'));document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===state.view)));$('view-heading').textContent={board:'Investigative board',ledger:'Complete ledger',matrix:'Position matrix'}[state.view];$('view-description').textContent=state.phase==='all'?'Across currently authorized phases.':phaseNames[state.phase];$('record-count').textContent=artifacts().length+' originals / '+steps().length+' visible steps / '+steps(true).filter(s=>!latestReview(s.annotation_id)).length+' unreviewed prepared items';clear($('view-content'));({board:renderBoard,ledger:renderLedger,matrix:renderMatrix}[state.view])();renderDecision();renderReview();const key=[state.variant,state.artifact,state.version,state.pin,state.compare].join('|');if(key!==readerKey){readerKey=key;if(state.compare)renderComparison();else if(state.artifact)openArtifact();else{$('reader').hidden=true;++readerRequest;}}}
+prototype/web/app.js:32: trailing whitespace.
++async function trigger(phase){const request_id=projection.attempt_id+':'+phase;document.querySelectorAll('[data-phase]').forEach(b=>b.disabled=true);$('trigger-status').textContent='Saving explicit synthetic triggerâ€¦';try{const receipt=await api('/api/trigger',{method:'POST',body:JSON.stringify({phase,request_id,variant:state.variant})});$('trigger-status').textContent='Acknowledged '+phase+' Â· '+JSON.stringify(receipt);await load();}catch(e){$('trigger-status').textContent='Trigger failed: '+e.message;render();}}
+prototype/web/app.js:33: trailing whitespace.
++async function getArtifact(id,version){return api('/api/artifacts/'+encodeURIComponent(id)+'/'+encodeURIComponent(version)+'?'+query());}
+prototype/web/app.js:34: trailing whitespace.
++async function openArtifact(){const serial=++readerRequest;const container=$('reader-text');container.className='source-text';$('reader').hidden=false;clear(container);$('reader-heading').textContent='Loading exact originalâ€¦';try{const a=await getArtifact(state.artifact,state.version||projection.artifacts.find(a=>a.id===state.artifact)?.version);if(serial!==readerRequest)return;$('reader-heading').textContent=a.title;metadata($('reader-meta'),[a.id,'Version '+a.version,a.hash,a.event_id,a.locator,a.availability]);const pin=projection.pins.find(p=>p.id===state.pin);const chars=Array.from(a.text||'');let matched=false;if(pin){const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pin.quote)))).map(n=>n.toString(16).padStart(2,'0')).join('');if(serial!==readerRequest)return;matched=digest===pin.quote_hash&&pin.artifact_id===a.id&&String(pin.version)===String(a.version)&&pin.hash===a.hash&&pin.status==='exact'&&chars.slice(pin.start,pin.end).join('')===pin.quote;if(matched){container.append(document.createTextNode(chars.slice(0,pin.start).join('')));const mark=el('mark',chars.slice(pin.start,pin.end).join(''));mark.id='passage-'+pin.id;mark.tabIndex=-1;container.append(mark,document.createTextNode(chars.slice(pin.end).join('')));$('anchor-status').textContent='Exact passage matched Â· Unicode scalar offsets '+pin.start+'â€“'+pin.end+' Â· '+pin.id;}else{container.textContent=a.text;$('anchor-status').textContent='Unresolved pin: original version, hash, status or exact quote does not match. No fuzzy reattachment.';}}else{container.textContent=a.text;$('anchor-status').textContent='Full immutable original. No passage selected.';}$('anchor-status').className='anchor-status'+(pin&&!matched?' error':'');renderSources(pin?.source_id);$('reader-heading').focus();if(matched)container.querySelector('mark').scrollIntoView({block:'center'});}catch(e){if(serial!==readerRequest)return;$('reader-heading').textContent='Original unavailable';container.textContent=e.message;$('anchor-status').textContent='No unauthorized or substitute text supplied.';clear($('reader-meta'));clear($('reader-sources'));}}
+prototype/web/app.js:35: trailing whitespace.
++function renderSources(sourceId){const box=$('reader-sources');clear(box);const sources=projection.sources.slice().sort((a,b)=>Number(b.id===sourceId)-Number(a.id===sourceId));for(const s of sources){const d=el('details',undefined,'source');d.open=true;d.append(el('summary','Source trail Â· '+s.id+' Â· '+s.title),badge(s.status,'unknown'),el('p','Version '+s.version+' Â· '+s.locator,'metadata'),el('p','Read scope: '+s.read_scope,'help'),el('p',s.text||'Source missing; no supporting text supplied.','source-body'));box.append(d);}}
+prototype/web/app.js:36: trailing whitespace.
++function renderComparison(){++readerRequest;$('reader').hidden=false;$('reader-heading').textContent='J5 / prepared earlierâ€“later comparison';metadata($('reader-meta'),['Proposed interpretation','Originals remain independent','Sequence does not establish causation']);$('anchor-status').textContent='Compare quoted endpoints, then inspect exact originals and missing evidence.';$('anchor-status').className='anchor-status';const box=$('reader-text');clear(box);box.className='comparison';for(const id of ['j5-round1','j5-round3']){const a=projection.artifacts.find(a=>a.id===id),article=el('article');article.append(el('h3',id==='j5-round1'?'Earlier Â· round 1':'Later Â· round 3'));if(a){const p=projection.pins.find(p=>p.artifact_id===id);article.append(badge(p?.status||'not processed',p?.status==='exact'?'':'unknown'),el('blockquote',p?.quote||'Exact passage not yet prepared.'),artifactLink(id,p?.id,p?.version));}else article.append(el('p','Not yet authorized / processed.'));box.append(article);}const anno=projection.annotations.find(a=>a.id==='j5-turn-v1');if(anno)box.append(link('Review proposed J5 turn',{annotation:anno.id}));renderSources('SYN-S-COST');$('reader-heading').focus();}
+prototype/web/app.js:37: trailing whitespace.
++function renderDecision(){const d=projection.decision;$('decision').hidden=!d;if(!d)return;const box=$('decision-content');clear(box);box.append(el('p',d.explanation));const dl=el('dl');for(const key of ['counts','denominator','threshold','winner','author','nominations']){dl.append(el('dt',key),el('dd',typeof d[key]==='object'?JSON.stringify(d[key]):d[key]??'unknown'));}box.append(dl);}
+prototype/web/app.js:38: trailing whitespace.
++function saveDraft(){if(!state.annotation)return;drafts.set(state.variant+':'+state.annotation,{action:$('review-action').value,value:$('review-value').value,reason:$('review-reason').value});}
+prototype/web/app.js:39: trailing whitespace.
++function renderReview(){const a=projection.annotations.find(a=>a.id===state.annotation);$('review').hidden=!a;if(!a)return;const box=$('annotation-detail');clear(box);annotationState(box,a,a.explanation);box.append(el('p',a.id+' / base version '+a.version+' / '+a.dimension,'metadata'));const draft=drafts.get(state.variant+':'+a.id)||{action:'confirm',value:'',reason:''};$('review-action').value=draft.action;$('review-value').value=draft.value;$('review-reason').value=draft.reason;$('review-error').textContent='';$('review-value').required=draft.action==='correct';const history=projection.reviews.filter(r=>r.annotation_id===a.id);clear($('review-history'));for(const r of history){const li=el('li');li.append(el('strong',r.action+' Â· '+r.actor),el('p',r.value||'No replacement value'),el('p',r.reason),el('p',r.id+' Â· '+r.acknowledged_at,'metadata'));$('review-history').append(li);}if(!history.length)$('review-history').append(el('li','No acknowledged review. Annotation remains unreviewed.'));}
+prototype/web/app.js:40: trailing whitespace.
++$('review-form').addEventListener('submit',async e=>{e.preventDefault();saveDraft();const a=projection.annotations.find(a=>a.id===state.annotation),history=projection.reviews.filter(r=>r.annotation_id===a.id),draft=drafts.get(state.variant+':'+a.id);if(!draft.reason.trim()||(draft.action==='correct'&&!draft.value.trim())){$('review-error').textContent='Enter a reason and, for correction, a replacement value.';return;}$('save-review').disabled=true;$('review-error').textContent='Saving; review is not acknowledged yet.';try{const event=await api('/api/reviews',{method:'POST',body:JSON.stringify({annotation_id:a.id,base_version:a.version,...draft,previous_event_id:history.at(-1)?.id||null,variant:state.variant})});drafts.delete(state.variant+':'+a.id);await load();$('review-error').textContent='Review acknowledged Â· '+event.id;msg('Review saved to durable history. Original annotation retained.');}catch(error){$('review-error').textContent=(error.status===409?'Stale review. Refresh and compare current history before retrying. ':'Save failed. ')+error.message+' Your draft is retained.';$('review-reason').setAttribute('aria-invalid','true');}finally{$('save-review').disabled=false;}});
+prototype/web/app.js:41: trailing whitespace.
++for(const id of ['review-action','review-value','review-reason'])$(id).addEventListener('input',()=>{saveDraft();$('review-value').required=$('review-action').value==='correct';$('review-reason').removeAttribute('aria-invalid');});
+prototype/web/app.js:42: trailing whitespace.
++function closePanel(which){saveDraft();navigate(which==='reader'?{artifact:'',version:'',pin:'',compare:false}:{annotation:''});const target=opener?.id&&document.getElementById(opener.id);if(target)target.focus();else $('view-heading').focus();}
+prototype/web/app.js:43: trailing whitespace.
++$('close-reader').addEventListener('click',()=>closePanel('reader'));$('cancel-review').addEventListener('click',()=>closePanel('review'));
+prototype/web/app.js:44: trailing whitespace.
++$('reviewed-only').addEventListener('change',()=>{saveDraft();navigate({reviewed:$('reviewed-only').checked,cursor:0});});$('phase').addEventListener('change',()=>{saveDraft();navigate({phase:$('phase').value,cursor:0});});$('issue').addEventListener('change',()=>{saveDraft();navigate({issue:$('issue').value,cursor:0});});$('search').addEventListener('input',()=>{state.search=$('search').value;clear($('view-content'));({board:renderBoard,ledger:renderLedger,matrix:renderMatrix}[state.view])();$('record-count').textContent=artifacts().length+' originals / '+steps().length+' visible steps / '+steps(true).filter(s=>!latestReview(s.annotation_id)).length+' unreviewed prepared items';});$('search').addEventListener('change',()=>{state.search=$('search').value;const params=new URLSearchParams();for(const [key,value] of Object.entries(state))if(value!==defaults[key]&&value!=='')params.set(key,String(value));history.replaceState(history.state,'',params.size?'#'+params:location.pathname);});$('clear-filters').addEventListener('click',()=>navigate({phase:'all',issue:'all',search:'',cursor:0,reviewed:false}));document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{saveDraft();navigate({view:b.dataset.view},true);}));$('variant').addEventListener('change',()=>{saveDraft();state={...defaults,variant:$('variant').value};history.pushState({},'','#variant='+state.variant);load();});async function prepare(regenerate){saveDraft();$('prepare-status').textContent='Preparing frozen inputsâ€¦';try{const payload={variant:state.variant,expected_version:projection.manifest.version};if(regenerate)payload.extractor_version='synthetic-extractor-ui-'+Date.now();await api('/api/prepare',{method:'POST',body:JSON.stringify(payload)});await load();$('prepare-status').textContent='Preparation acknowledged Â· '+projection.manifest.status+'. Required missing inputs remain unresolved.';}catch(e){$('prepare-status').textContent='Preparation failed: '+e.message+'. Existing records and draft retained.';}}$('retry-prepare').addEventListener('click',()=>prepare(false));$('regenerate').addEventListener('click',()=>prepare(true));$('refresh').addEventListener('click',()=>{saveDraft();load();});addEventListener('popstate',()=>{saveDraft();const previous=state.variant;restore();readerKey='';if(previous!==state.variant)load();else render();});addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('review').hidden)closePanel('review');else if(!$('reader').hidden)closePanel('reader');}});
+prototype/web/app.js:45: trailing whitespace.
++window.chamberSnapshot=()=>({variant:state.variant,manifest:projection?.manifest,completed:projection?.completed,reviews:projection?.reviews,view:state.view,phase:state.phase,issue:state.issue,cursor:state.cursor,artifact:state.artifact});
+prototype/web/app.js:46: trailing whitespace.
++restore();load();
+prototype/web/index.html:1: trailing whitespace.
++<!doctype html>
+prototype/web/index.html:2: trailing whitespace.
++<html lang="en">
+prototype/web/index.html:3: trailing whitespace.
++<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Chamber / Synthetic case file</title><link rel="stylesheet" href="/style.css"></head>
+prototype/web/index.html:4: trailing whitespace.
++<body>
+prototype/web/index.html:5: trailing whitespace.
++<a class="skip" href="#main">Skip to case file</a>
+prototype/web/index.html:6: trailing whitespace.
++<header class="masthead"><a class="wordmark" href="#">CHAMBER<span>RESEARCH DESK / 01</span></a><p class="synthetic">Synthetic case Â· local prototype</p></header>
+prototype/web/index.html:7: trailing whitespace.
++<main id="main">
+prototype/web/index.html:8: trailing whitespace.
++<section class="orientation" aria-labelledby="case-title"><p class="eyebrow">AI OUTCOMES / INVESTIGATIVE CASE FILE</p><h1 id="case-title" tabindex="-1">Opening case fileâ€¦</h1><p class="intro">Nine synthetic justices. One prepared evidence trail. Michael owns interpretation, synthesis and conclusions.</p><div id="orientation-meta" class="metadata"></div></section>
+prototype/web/index.html:9: trailing whitespace.
++<p id="notice" role="status" class="notice">Loading authorized projectionâ€¦</p>
+prototype/web/index.html:10: trailing whitespace.
++<details class="simulation"><summary>Synthetic phase controls &amp; failure fixtures</summary><p>Each button simulates one phase and prepares its records. No model, broker or chamber runs. Completion and release remain separate.</p><label for="variant">Isolated fixture attempt</label><select id="variant"><option value="standard">Standard Â· narrow decision</option><option value="deadlock">Deadlock</option><option value="partial">Partial preparation</option><option value="anchor-mismatch">Unresolved exact anchor</option><option value="interpretation-failure">Interpretation unavailable</option><option value="review-failure">Review save failure</option></select><div id="triggers" class="trigger-list"></div><p id="trigger-status" role="status"></p></details>
+prototype/web/index.html:11: trailing whitespace.
++<div class="workspace">
+prototype/web/index.html:12: trailing whitespace.
++<aside class="navigation" aria-label="Case navigation"><p class="eyebrow">WORKING VIEW</p><nav id="views" aria-label="Views"><button data-view="board" aria-pressed="true">Investigative board</button><button data-view="ledger" aria-pressed="false">Complete ledger</button><button data-view="matrix" aria-pressed="false">Position matrix</button></nav><label for="phase">Phase</label><select id="phase"><option value="all">All authorized phases</option></select><label for="issue">Issue</label><select id="issue"><option value="all">All issues</option></select><label for="search">Search authorized text</label><input type="search" id="search" placeholder="Justice, phrase, record IDâ€¦"><p class="help">Search filters ledger and prepared trail. Originals remain unchanged.</p><label class="checkbox"><input type="checkbox" id="reviewed-only"> Reviewed prepared items only</label><p class="help">Filters board and trail; unreviewed count stays visible. Originals remain available in the ledger.</p><button id="clear-filters" class="text-button">Clear filters</button><hr><p class="eyebrow">PROCESSING</p><div id="manifest"></div><button id="refresh">Refresh prepared records</button><button id="retry-prepare">Retry preparation</button><button id="regenerate">Regenerate extraction version</button><p id="prepare-status" role="status" class="help"></p><details><summary>Preparation history</summary><div id="preparation-history"></div></details></aside>
+prototype/web/index.html:13: trailing whitespace.
++<div class="content">
+prototype/web/index.html:14: trailing whitespace.
++<section id="investigation" aria-labelledby="view-heading"><div class="section-heading"><div><p class="eyebrow">FOLLOW THE RECORD</p><h2 id="view-heading" tabindex="-1">Investigative board</h2></div><span id="record-count" class="count"></span></div><p id="view-description" class="muted"></p><div id="view-content"></div></section>
+prototype/web/index.html:15: trailing whitespace.
++<section id="reader" class="reader" aria-labelledby="reader-heading" hidden><div class="section-heading"><div><p class="eyebrow">IMMUTABLE ORIGINAL / EXACT READER</p><h2 id="reader-heading" tabindex="-1"></h2></div><button id="close-reader">Back to step</button></div><div id="reader-meta" class="metadata"></div><p id="anchor-status" class="anchor-status"></p><div id="reader-text" class="source-text"></div><div id="reader-sources"></div></section>
+prototype/web/index.html:16: trailing whitespace.
++<section id="review" class="review" aria-labelledby="review-heading" hidden><p class="eyebrow">HUMAN REVIEW / APPEND-ONLY OVERLAY</p><h2 id="review-heading" tabindex="-1">Review proposed interpretation</h2><div id="annotation-detail"></div><p class="help">This reviews an annotation only. It does not verify a legal claim or adopt a recommendation.</p><form id="review-form"><label for="review-action">Disposition</label><select id="review-action" required><option value="confirm">Confirm annotation</option><option value="correct">Correct annotation</option><option value="reject">Reject annotation</option></select><label for="review-value">Replacement / review value</label><textarea id="review-value" rows="3" aria-describedby="review-help review-error"></textarea><p id="review-help" class="help">Correction requires a replacement value. Original text stays intact.</p><label for="review-reason">Reason <span class="muted">(required)</span></label><textarea id="review-reason" rows="3" required aria-describedby="review-error"></textarea><p id="review-error" role="alert"></p><div class="actions"><button type="submit" id="save-review" class="primary">Save review</button><button type="button" id="cancel-review">Close review</button></div></form><h3>Review history</h3><ol id="review-history"></ol></section>
+prototype/web/index.html:17: trailing whitespace.
++<section id="decision" class="decision" hidden aria-labelledby="decision-heading"><p class="eyebrow">RELEASED DECISION / PROCEDURAL RESULT</p><h2 id="decision-heading">Decision record</h2><div id="decision-content"></div><p class="help">Ballot agreement does not establish shared reasons or correctness. No common rationale is inferred.</p></section>
+prototype/web/index.html:18: trailing whitespace.
++</div></div>
+prototype/web/index.html:19: trailing whitespace.
++</main><footer>Synthetic investigation environment. Prepared interpretations remain proposed until reviewed. No production security or secure-run claim.</footer><script src="/app.js" defer></script>
+prototype/web/index.html:20: trailing whitespace.
++<script src="/reticle-dev.js" defer></script></body></html>
+prototype/web/index.html:21: trailing whitespace.
++
+prototype/web/index.html:21: new blank line at EOF.
+prototype/web/style.css:1: trailing whitespace.
++:root{--paper:#f4f3ee;--surface:#fffefa;--ink:#242d2b;--muted:#56635d;--line:#cbd0c6;--green:#204e43;--wash:#e7ece5;--amber:#795012;--error:#96362b;--mono:ui-monospace,Consolas,monospace}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit;color:inherit}button,a,input,select,textarea,summary{touch-action:manipulation}button,input,select,textarea{border:1px solid #89968d;border-radius:3px;background:var(--surface);min-height:44px;padding:.55rem .75rem}button{cursor:pointer;font-weight:600}button:hover{background:var(--wash)}button:disabled{cursor:default;opacity:.58}button.primary{background:var(--green);color:white;border-color:var(--green)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex="-1"]:focus-visible{outline:3px solid #9a521c;outline-offset:4px}a{color:var(--green);text-underline-offset:3px;overflow-wrap:anywhere}p{margin:.5rem 0 1rem}h1,h2,h3{line-height:1.2;margin:0 0 1rem;font-weight:550}h1{font-family:Georgia,serif;font-size:clamp(2rem,3.6vw,3.7rem);max-width:24ch;letter-spacing:-.035em}h2{font-family:Georgia,serif;font-size:1.8rem;letter-spacing:-.02em}h3{font-size:1.1rem}hr{border:0;border-top:1px solid var(--line);margin:1.8rem 0}.skip{position:fixed;top:-100px;left:1rem;background:white;padding:1rem;z-index:10}.skip:focus{top:1rem}.masthead{padding:1.3rem clamp(1rem,4vw,4rem);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:1rem}.wordmark{font-family:Georgia,serif;font-size:1.6rem;letter-spacing:.12em;text-decoration:none;color:var(--ink)}.wordmark span{font: .65rem var(--mono);letter-spacing:.09em;display:block}.synthetic{font: .72rem var(--mono);text-transform:uppercase;letter-spacing:.05em;border-left:3px solid var(--amber);padding:.3rem .7rem;margin:0}main{max-width:1700px;margin:auto;padding:0 clamp(1rem,4vw,4rem)}.orientation{padding:2.8rem 0 1.5rem}.eyebrow{font: .69rem/1.5 var(--mono);font-weight:600;letter-spacing:.12em;color:var(--muted);margin:0 0 .8rem}.intro{max-width:70ch;color:var(--muted)}.metadata{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font: .75rem/1.6 var(--mono);overflow-wrap:anywhere}.metadata span{max-width:100%}.notice{border-left:3px solid var(--green);padding:.65rem 1rem;background:var(--wash)}.notice.error{border-color:var(--error);color:var(--error);background:#f9eae4}.simulation{border-block:1px solid var(--line);padding:1rem 0;margin:1.5rem 0 2rem}.simulation summary{cursor:pointer;font-weight:600;min-height:44px;padding:.5rem 0}.simulation>p{max-width:75ch}.simulation select{max-width:100%;margin-bottom:1rem}.trigger-list{display:flex;flex-wrap:wrap;gap:.5rem}.trigger-list button{font-size:.8rem}.workspace{display:grid;grid-template-columns:210px minmax(0,1fr);gap:2.8rem}.navigation{min-width:0}.navigation nav{display:grid;gap:.4rem;margin-bottom:1.7rem}.navigation nav button{text-align:left;background:none;border-color:transparent;font-size:.9rem}.navigation nav button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}label{display:block;font-weight:600;font-size:.83rem;margin:1rem 0 .4rem}.navigation input,.navigation select{width:100%;font-size:.86rem}.help,.muted{color:var(--muted)}.help{font-size:.82rem}.text-button{background:none;border-color:transparent;padding-left:0;text-decoration:underline}.content{min-width:0}.section-heading{display:flex;justify-content:space-between;align-items:start;gap:1rem}.section-heading h2{margin-bottom:.6rem}.count{font:.75rem/1.5 var(--mono);color:var(--muted);padding-top:2rem;white-space:nowrap}.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.6rem 0 2rem}.role-card{background:var(--surface);border:1px solid var(--line);border-top:3px solid #8a998c;padding:1.25rem;min-width:0}.role-card p{font-size:.9rem}.role-label{font:.68rem/1.4 var(--mono);text-transform:uppercase;color:var(--muted);letter-spacing:.07em}.role-card h3{margin:.8rem 0}.role-card .empty{color:var(--muted);font-style:italic}.badge{display:inline-block;padding:.15rem .45rem;background:var(--wash);font: .68rem/1.6 var(--mono);margin:0 .3rem .5rem 0}.badge.proposed{background:#f4e8cf;color:#65400a}.badge.unknown{background:#eeebe4;color:#635940}.card-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin-top:1rem}.card-links a{font-size:.83rem;min-height:44px;display:inline-flex;align-items:center}.trail{padding-left:1.6rem}.trail>li{padding:.9rem 0 1.2rem .6rem;border-bottom:1px solid var(--line)}.trail>li.current{border-left:3px solid var(--green);background:var(--wash)}.trail h3{margin:.25rem 0}.trail p{max-width:75ch;font-size:.9rem}.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.ledger{list-style:none;padding:0}.ledger li{border-bottom:1px solid var(--line);padding:1rem 0}.ledger a{font-size:1.08rem;font-family:Georgia,serif}.ledger .metadata{margin:.4rem 0}.ledger p{font-size:.9rem;max-width:75ch}.reader,.review,.decision{margin:2.5rem 0;padding:1.7rem;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--green);scroll-margin-top:1rem}.source-text{font-family:Georgia,serif;font-size:1.08rem;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere;max-width:73ch;margin:1.5rem auto;tab-size:4}.source-text mark{background:#f6dea1;color:var(--ink);outline:2px solid #b48627;scroll-margin-top:3rem}.anchor-status{font-size:.86rem;padding:.8rem;background:var(--wash);overflow-wrap:anywhere}.anchor-status.error{color:var(--error);background:#f9eae4}.review textarea,.review select{width:100%;max-width:75ch}.review-history li,#review-history li{padding:.6rem 0;overflow-wrap:anywhere}#review-error{color:var(--error);font-weight:600}.matrix-controls{max-width:20rem}.matrix-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;margin-top:1.5rem;font-size:.9rem}caption{text-align:left;color:var(--muted);padding:1rem 0}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.9rem .7rem;overflow-wrap:anywhere}th{font-size:.75rem}td a{display:block;font-size:.8rem}details.source{margin-top:1rem;border-top:1px solid var(--line);padding-top:1rem}details.source summary{cursor:pointer;min-height:44px}.source-body{white-space:pre-wrap;overflow-wrap:anywhere}.comparison{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.comparison article{min-width:0;padding:1rem;border:1px solid var(--line)}.comparison blockquote{margin:1rem 0;white-space:pre-wrap;overflow-wrap:anywhere;font-family:Georgia,serif}.empty-state{padding:2rem 1.3rem;border:1px dashed #a7b0a7;color:var(--muted)}footer{padding:3rem clamp(1rem,4vw,4rem);font-size:.75rem;color:var(--muted);margin-top:2rem;border-top:1px solid var(--line)}[hidden]{display:none!important}@media(max-width:850px){.workspace{grid-template-columns:1fr;gap:1.8rem}.navigation{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}.navigation nav,.navigation>.eyebrow,.navigation>.help,.navigation>hr,.navigation>#manifest{grid-column:1/-1}.navigation label{grid-column:1/-1}.navigation select,.navigation input{grid-column:1/-1}.navigation nav{grid-template-columns:repeat(3,minmax(0,1fr))}.navigation nav button{font-size:.78rem;padding:.6rem}.navigation>hr{width:100%;margin:1rem 0}.navigation>#refresh{grid-column:1/-1}.orientation{padding-top:2rem}}@media(max-width:540px){.board,.comparison{grid-template-columns:1fr}.masthead{align-items:start}.synthetic{font-size:.62rem;max-width:10rem}.wordmark{font-size:1.25rem}.wordmark span{font-size:.52rem}.reader,.review,.decision{padding:1rem}.section-heading{flex-wrap:wrap}.count{padding:0}.source-text{font-size:1rem}.matrix-wrap{overflow:visible}table,tbody,tr{display:block}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tr{margin-bottom:1rem;border:1px solid var(--line);padding:.6rem}th,td{display:block;border:0;padding:.3rem;max-width:100%}td[data-label]::before{content:attr(data-label) ': ';font-weight:600}caption{display:block}h2{font-size:1.6rem}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+prototype/web/style.css:2: trailing whitespace.
++
+prototype/web/style.css:3: trailing whitespace.
++.navigation label.checkbox{display:flex;align-items:center;gap:.6rem;font-weight:500}.navigation .checkbox input{width:1.2rem;min-width:1.2rem;min-height:1.2rem}.original-annotation{font-size:.85rem;border-top:1px solid var(--line);padding-top:.6rem;margin-top:.8rem}.original-annotation summary{cursor:pointer;min-height:44px}
+prototype/web/style.css:4: trailing whitespace.
++
+prototype/web/style.css:5: trailing whitespace.
++.count{white-space:normal;max-width:100%;overflow-wrap:anywhere}.navigation .checkbox{grid-column:1/-1}

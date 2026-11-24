@@ -1,0 +1,61 @@
+Timeout (0:01:00)!
+Thread 0x00009d38 (most recent call first):
+  File "C:\Python314\Lib\subprocess.py", line 1552 in _execute_child
+  File "C:\Python314\Lib\subprocess.py", line 1038 in __init__
+  File "C:\Python314\Lib\subprocess.py", line 556 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 17 in git
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 28 in setUp
+  File "C:\Python314\Lib\unittest\case.py", line 612 in _callSetUp
+  File "C:\Python314\Lib\unittest\case.py", line 665 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\verification-2026-11-23-repo-review\run-tests.py", line 15 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main
+Timeout (0:01:00)!
+Thread 0x00009d38 (most recent call first):
+  File "C:\Python314\Lib\json\encoder.py", line 261 in iterencode
+  File "C:\Python314\Lib\json\encoder.py", line 200 in encode
+  File "C:\Python314\Lib\json\__init__.py", line 238 in dumps
+  File "M:\Coding_Projects\ai_ap_outcomes\prototype\store.py", line 89 in projection
+  File "M:\Coding_Projects\ai_ap_outcomes\prototype\store.py", line 200 in artifact
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_viewer.py", line 110 in test_every_barrier_filters_before_delivery_and_direct_access
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\verification-2026-11-23-repo-review\run-tests.py", line 15 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main
+Timeout (0:01:00)!
+Thread 0x00009d38 (most recent call first):
+  File "C:\Python314\Lib\pathlib\__init__.py", line 776 in open
+  File "C:\Python314\Lib\pathlib\__init__.py", line 782 in read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 66 in _read_bytes
+  File "M:\Coding_Projects\ai_ap_outcomes\scripts\run_library.py", line 318 in load_run
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_run_library.py", line 271 in test_edition_requires_fresh_destination_and_records_transform_hashes
+  File "C:\Python314\Lib\unittest\case.py", line 615 in _callTestMethod
+  File "C:\Python314\Lib\unittest\case.py", line 669 in run
+  File "C:\Python314\Lib\unittest\case.py", line 725 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\suite.py", line 122 in run
+  File "C:\Python314\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Python314\Lib\unittest\runner.py", line 257 in run
+  File "M:\Coding_Projects\ai_ap_outcomes\process\verification-2026-11-23-repo-review\run-tests.py", line 15 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main

@@ -173,3 +173,4 @@
 
 * [Full-brief policy and run archive/clear system](revision-2026-11-17-full-briefs-and-run-archive.md)
 * [Persona-agent operator migration and current verification](revision-2026-11-18-persona-agent-revalidation.md)
+* [Whole repository code review and GitHub publication](verification-2026-11-23-repo-review.md)

@@ -1,0 +1,132 @@
+[
+  {
+    "path": "process/verification-2026-11-23-repo-review.md",
+    "size": 9916,
+    "sha256": "610f8b05eed2152406a25cdec57fa78b99f8d4a82e8c21ad82e78be70d9f1cd5"
+  },
+  {
+    "path": "task-state.md",
+    "size": 1610,
+    "sha256": "a89c23368c46843a3d408863037bb41398232db06101117b394eb28bbbc48f81"
+  },
+  {
+    "path": "process/SUMMARY.md",
+    "size": 12842,
+    "sha256": "7d7d87ec6dfedee32239bb37107709c8d7032a3163aa2bd911cfdd2f428cde16"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/archive-repro-output.jsonl",
+    "size": 243,
+    "sha256": "9bf20b7df0e00c03dd0645089b8447f3ff8eb98747985f7da3e3a96d07a629b2"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/archive-repros.py",
+    "size": 3231,
+    "sha256": "53ba1b4b22c81295140e35648c7fc5ff65f4465500ef30828c8f9781b1e2fc2a"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/archive-review.md",
+    "size": 3188,
+    "sha256": "741dfe9e61588c2dbfff7387c0bd91f4394fcc453d3b4f7a546d4a23f2ad167c"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/baseline-whitespace.log",
+    "size": 68841,
+    "sha256": "bedc9297d0af5673a08c60555e459fcbdef7a6fa3d8e9f2b9e47ba83b1994d14"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/doctor-quick.json",
+    "size": 9843,
+    "sha256": "6470e05c291f8556b8140367a3a22e813fe92c4a88367473cb6414ab94c97dda"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/doctor.json",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/package-review.py",
+    "size": 1436,
+    "sha256": "6096512564fe2fe827bb6114a36076c6b9732887dc41806d7fd50336ef11c9fe"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/review-inputs.json",
+    "size": 2997,
+    "sha256": "6a17ee62df03b59d1411dd68668e12cc45c22d59449fb0562c654fec1b65210f"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/run-tests.py",
+    "size": 941,
+    "sha256": "40e4937d7a68bfb2ef566f75492eaf6d4b82c7f842914fdafcd6f9e1eaac9281"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/runtime-repros.py",
+    "size": 4864,
+    "sha256": "80c7b0f80badeef40c8ab23031a0467e12c02978075ffefebc7716529df95232"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/runtime-repros.txt",
+    "size": 331,
+    "sha256": "22be7dcc2d19ba5bd8ce47a21da4e26d08d0a3fd14820f5c835669e8802d0808"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/runtime-review.md",
+    "size": 4444,
+    "sha256": "b7197b494fae807eb5f710c06ef32aac3ae4344566c96c4381e7abdf66a649b4"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/specialist-repro-output.json",
+    "size": 773,
+    "sha256": "63f9120d5b495f9e9703fcf76c882f3c340a553fe5dc42e8c869ca744e071696"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/specialist-repro.py",
+    "size": 1697,
+    "sha256": "5137ac3bcafc2db783ba14466ea338779cd94eb39262713d88eab17f4f3b301f"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/specialist-review.md",
+    "size": 3673,
+    "sha256": "fb341845782db6b7ce4d92ad41b398d2382a0b3a112707dd725c3729f7bf702f"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/surface-repros.json",
+    "size": 751,
+    "sha256": "97922023948c609204e27556a5ed884de0590fccc2854e95f5a5ad1f56cb1bfc"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/surface-repros.py",
+    "size": 2971,
+    "sha256": "18aa73c32d0606d711f46ce5c84c1e2fd123a1b6de5f5eae8ece61db2da7d985"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/surfaces-review.md",
+    "size": 5214,
+    "sha256": "2af96edf20bec43c7a689c449bb33e28a67582cc7d2b96e8c570787e6762a847"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/unittest-direct.log",
+    "size": 8820,
+    "sha256": "02ce03e5441df275acb7b33380ff7e35dffd03f8dcb5c18088d786b1ea166fa8"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/unittest-elevated-stacks.log",
+    "size": 4096,
+    "sha256": "4394ff37586ac72afca6ce0b621bcd430eaa83e7dd27311b251e28b730560f7f"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/unittest-elevated.log",
+    "size": 49113,
+    "sha256": "11cd8c969daa9c9243974a6b7b26a0285b59679c589dbda5d8fc1cf820058ab9"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/unittest-stacks.log",
+    "size": 1125,
+    "sha256": "8c4e96f606e7ccdddc3ba820523237a4d41da8a026da19343a33fbd947f3c255"
+  },
+  {
+    "path": "process/verification-2026-11-23-repo-review/unittest.log",
+    "size": 8822,
+    "sha256": "7a2b46a969515e6c3f4f211be0e813c4382adf4457cc9099a8ed58e7420394cd"
+  }
+]

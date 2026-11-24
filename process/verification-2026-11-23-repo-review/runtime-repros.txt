@@ -1,0 +1,6 @@
+missing_vote_contract_accepted: vote
+effective_vote_output_keys: ['body']
+first_failure: agent-output-byte-limit
+valid_repair_rejected: Dispatch cannot be retried; inspect durable outcome
+vote_execution_error: KeyError('answer') durable_state: completed
+retry_during_error_handler: Case store already owned by another broker
