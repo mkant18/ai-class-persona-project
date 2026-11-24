@@ -1,0 +1,84 @@
+{
+  "checkpoint": "coordinator",
+  "commit": "7ac951d42ab2668be380d7452d572f8526f5a2d3",
+  "remote": "origin/main",
+  "status": "verified",
+  "changed_blobs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "be14b92aec17b2c0f1efe26987f19263076e7b772c6d259a02439ddf05b5263b",
+      "size": 16964
+    },
+    {
+      "path": "docs/agent-infrastructure.md",
+      "sha256": "cee946e2531785f9b331b037e5dafdc35b6a7ae6f1e9ea43abc3be73ce46dd89",
+      "size": 15977
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/checkpoint-surfaces.json",
+      "sha256": "caf3793499ec1e1161e3a233a7542dc54230894039c826554dd1049c44ef7c41",
+      "size": 3165
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/coordinator/critique-corrections-tests.log",
+      "sha256": "943c4d02991915fafffc629c5f0216aa7f73790a69ef1615deb3302bcb148ad5",
+      "size": 3708
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/coordinator/focused-final.log",
+      "sha256": "ff35d4ced44669811360e9b365470580b304018614a5cb24ce277ec37be9e0e4",
+      "size": 3040
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/coordinator/focused-tests.log",
+      "sha256": "9f8e0506247edc4fc1906cb8342d1d5d7415bda9a3a807714cd5055becbc7fa8",
+      "size": 3354
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/coordinator/implementation.md",
+      "sha256": "7e0f82cefd243b85d78752945ceef52fa87b3381d5d3721dec234aea1c8442e8",
+      "size": 1486
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/coordinator/independent-focused.log",
+      "sha256": "e9ee206a0371c94b958c30d841af4b30de9965c2fcc3c7d0e849e6553152ee9c",
+      "size": 3040
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/coordinator/independent-review.md",
+      "sha256": "4b12efffe0e18f358111a25b9121797179224e70f126cd1bf717124af8790d2b",
+      "size": 4777
+    },
+    {
+      "path": "process/revision-2026-11-23-review-repairs/coordinator/red-tests.log",
+      "sha256": "52c90d4ed444aaf20d3f829e5f7bf8ff2bbc063df28ef037106a72e8f03f5d70",
+      "size": 25220
+    },
+    {
+      "path": "scripts/chamber_research.py",
+      "sha256": "e345c6caacf875c28edce34b8ccde09e123535ed90f54d4a47e11474314924c5",
+      "size": 24938
+    },
+    {
+      "path": "scripts/research_methods/README.md",
+      "sha256": "6aa72ef04f2b38b71537026f5f15ebeb4cbc891dcfd24b125217fc82234abb56",
+      "size": 1213
+    },
+    {
+      "path": "scripts/support_agents.py",
+      "sha256": "06136cd6156a4287e56e2ba8e27e489e3983668b6356644d8bbc8429ba6520b8",
+      "size": 23145
+    },
+    {
+      "path": "tests/test_chamber_research.py",
+      "sha256": "6b2720ffe5b1afbc55fd4b3a59e93ab4dc29344af8da5fffbbc1e29c638e575e",
+      "size": 7386
+    },
+    {
+      "path": "tests/test_support_agents.py",
+      "sha256": "432f7e261afa4574910df9f61d9911aa88c7f7936f60a620088950ec0f1afa93",
+      "size": 11656
+    }
+  ],
+  "scope": "Exact committed bytes, including declared Git text filters; not live GitBook rendering."
+}

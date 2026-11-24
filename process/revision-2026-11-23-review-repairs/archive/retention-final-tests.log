@@ -1,0 +1,74 @@
+test_active_broker_lock_blocks_a_stale_plan (tests.test_runtime_retention.ApplyTests.test_active_broker_lock_blocks_a_stale_plan) ... ok
+test_apply_moves_only_eligible_older_duplicates (tests.test_runtime_retention.ApplyTests.test_apply_moves_only_eligible_older_duplicates) ... ok
+test_apply_plan_name_collision_gets_timestamp_suffix (tests.test_runtime_retention.ApplyTests.test_apply_plan_name_collision_gets_timestamp_suffix) ... ok
+test_apply_rechecks_activity_after_plan (tests.test_runtime_retention.ApplyTests.test_apply_rechecks_activity_after_plan) ... ok
+test_apply_with_nothing_eligible (tests.test_runtime_retention.ApplyTests.test_apply_with_nothing_eligible) ... ok
+test_dry_run_moves_nothing (tests.test_runtime_retention.ApplyTests.test_dry_run_moves_nothing) ... ok
+test_forged_plan_cannot_move_a_path_outside_root (tests.test_runtime_retention.ApplyTests.test_forged_plan_cannot_move_a_path_outside_root) ... ok
+test_keeper_changed_since_plan_retains_the_older_completion (tests.test_runtime_retention.ApplyTests.test_keeper_changed_since_plan_retains_the_older_completion) ... ok
+test_unsafe_quarantine_link_is_refused (tests.test_runtime_retention.ApplyTests.test_unsafe_quarantine_link_is_refused) ... ok
+test_all_known_stems (tests.test_runtime_retention.ClassifyTests.test_all_known_stems) ... ok
+test_bare_stem_is_not_classified (tests.test_runtime_retention.ClassifyTests.test_bare_stem_is_not_classified) ... ok
+test_date_suffixes (tests.test_runtime_retention.ClassifyTests.test_date_suffixes) ... ok
+test_hex_suffix (tests.test_runtime_retention.ClassifyTests.test_hex_suffix) ... ok
+test_quarantine_is_never_classified (tests.test_runtime_retention.ClassifyTests.test_quarantine_is_never_classified) ... ok
+test_stacked_suffixes (tests.test_runtime_retention.ClassifyTests.test_stacked_suffixes) ... ok
+test_unknown_names_are_none (tests.test_runtime_retention.ClassifyTests.test_unknown_names_are_none) ... ok
+test_version_suffix (tests.test_runtime_retention.ClassifyTests.test_version_suffix) ... ok
+test_missing_or_running_completion_is_retained (tests.test_runtime_retention.PlanTests.test_missing_or_running_completion_is_retained) ... ok
+test_older_members_become_candidates (tests.test_runtime_retention.PlanTests.test_older_members_become_candidates) ... ok
+test_recent_nested_write_protects_old_directory (tests.test_runtime_retention.PlanTests.test_recent_nested_write_protects_old_directory) ... ok
+test_single_of_kind_has_no_plan_entry (tests.test_runtime_retention.PlanTests.test_single_of_kind_has_no_plan_entry) ... ok
+test_unclassified_never_planned (tests.test_runtime_retention.PlanTests.test_unclassified_never_planned) ... ok
+test_scan_skips_quarantine_and_files (tests.test_runtime_retention.ScanTests.test_scan_skips_quarantine_and_files) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.123s
+
+OK
+runtime retention scan (APPLY)  v1.1.0
+root: C:\Users\micha\AppData\Local\Temp\tmpjlh3c_4w
+stores: 4 total, 3 classified, 1 unclassified, 84 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  agents-20261105                                      21 B  2026-11-21 23:57:40  agents
+  codex-old                                            21 B  2026-08-26 00:57:40  unclassified
+  gateway-20261101                                     21 B  2026-10-25 00:57:40  gateway
+  gateway-20261116                                     21 B  2026-11-22 23:57:40  gateway
+
+quarantine plan:
+  kind 'gateway': keep gateway-20261116 (2026-11-22 23:57)
+    -> gateway-20261101 (21 B) : QUARANTINE
+
+summary: 1 older receipt(s), 1 quarantine candidate(s)
+moved: gateway-20261101 -> C:\Users\micha\AppData\Local\Temp\tmpjlh3c_4w\_quarantine\gateway-20261101
+apply: moved 1 store(s) into C:\Users\micha\AppData\Local\Temp\tmpjlh3c_4w\_quarantine
+runtime retention scan (APPLY)  v1.1.0
+root: C:\Users\micha\AppData\Local\Temp\tmp6ahawcu4
+stores: 1 total, 1 classified, 0 unclassified, 21 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  gateway-20261116                                     21 B  2026-11-22 23:57:40  gateway
+
+quarantine plan:
+  no store shares its kind with another store; nothing to quarantine
+
+summary: 0 older receipt(s), 0 quarantine candidate(s)
+apply: nothing eligible to move
+runtime retention scan (DRY-RUN)  v1.1.0
+root: C:\Users\micha\AppData\Local\Temp\tmp7722fve3
+stores: 2 total, 2 classified, 0 unclassified, 42 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  gateway-20261101                                     21 B  2026-10-25 00:57:40  gateway
+  gateway-20261116                                     21 B  2026-11-22 23:57:40  gateway
+
+quarantine plan:
+  kind 'gateway': keep gateway-20261116 (2026-11-22 23:57)
+    -> gateway-20261101 (21 B) : QUARANTINE
+
+summary: 1 older receipt(s), 1 quarantine candidate(s)
+dry-run: re-run with --apply to move the candidate(s) into _quarantine

@@ -14,6 +14,7 @@ import hashlib
 import json
 import os
 import re
+import secrets
 import shutil
 import stat
 import subprocess
@@ -60,8 +61,11 @@ def sha(path: Path) -> str:
     return sha_bytes(path.read_bytes())
 
 
-def git(repo: Path, *args: str, check: bool = True) -> str:
-    done = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True)
+def git(repo: Path, *args: str, check: bool = True, timeout: float | None = None) -> str:
+    try:
+        done = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired as exc:
+        raise RuntimeError(f"git {args[0]} timed out; no destination verification") from exc
     if check and done.returncode:
         raise RuntimeError(f"git {' '.join(args)} failed ({done.returncode}): {done.stderr.strip()}")
     return done.stdout.strip() if done.returncode == 0 else ""
@@ -459,9 +463,9 @@ def _local_expected_files(archive_dir: Path) -> dict[str, bytes]:
     return files
 
 
-def _remote_files(repo: Path, branch: str, run_id: str) -> dict[str, tuple[str, str]]:
+def _remote_files(repo: Path, revision: str, run_id: str) -> dict[str, tuple[str, str]]:
     prefix = f"{RUNS}/{run_id}/"
-    rows = git(repo, "ls-tree", "-r", "--full-tree", f"origin/{branch}", "--", f"{RUNS}/{run_id}").splitlines()
+    rows = git(repo, "ls-tree", "-r", "--full-tree", revision, "--", f"{RUNS}/{run_id}").splitlines()
     result: dict[str, tuple[str, str]] = {}
     for row in rows:
         meta, path = row.split("\t", 1)
@@ -479,7 +483,7 @@ def _cat_blob(repo: Path, oid: str) -> bytes:
     return proc.stdout
 
 
-def verified(run: Path, repo: Path) -> str | None:
+def verified(run: Path, repo: Path, *, remote_commit: str | None = None) -> str | None:
     """Verify exact remote path set and bytes, bundle restoration and live source."""
     try:
         run_id = run.name.rsplit("__", 1)[0] if re.fullmatch(r".+__\d+", run.name) else run.name
@@ -492,8 +496,12 @@ def verified(run: Path, repo: Path) -> str | None:
         if not inventory:
             return "empty source inventory"
         run_bundle.verify_tree(run, inventory)
-        branch = git(repo, "rev-parse", "--abbrev-ref", "HEAD")
-        remote = _remote_files(repo, branch, run_id)
+        if remote_commit is None:
+            branch = git(repo, "rev-parse", "--abbrev-ref", "HEAD")
+            remote_commit = git(repo, "rev-parse", "--verify", f"origin/{branch}^{{commit}}")
+        if not re.fullmatch(r"[0-9a-f]{40}|[0-9a-f]{64}", remote_commit):
+            return "remote verification requires an immutable commit ID"
+        remote = _remote_files(repo, remote_commit, run_id)
         expected_bytes = _local_expected_files(archive_dir)
         if set(remote) != set(expected_bytes):
             return f"remote path set differs (expected {len(expected_bytes)}, got {len(remote)})"
@@ -619,6 +627,28 @@ def _lifecycle_lock(root: Path, run_id: str):
         lock.unlink(missing_ok=True)
 
 
+def _fresh_purge_commit(repo: Path, receipt: dict[str, Any], run_id: str) -> str:
+    """Fetch the recorded branch into a unique ref; never rely on cached origin refs."""
+    branch = receipt.get("branch")
+    prior = receipt.get("remote_commit")
+    if (receipt.get("remote") != "origin" or receipt.get("remote_path") != f"{RUNS}/{run_id}"
+            or not isinstance(branch, str) or not branch
+            or not isinstance(prior, str) or not re.fullmatch(r"[0-9a-f]{40}|[0-9a-f]{64}", prior)):
+        raise RuntimeError("purge refused: invalid receipt destination scope")
+    branch_ref = f"refs/heads/{branch}"
+    git(repo, "check-ref-format", branch_ref)
+    temporary_ref = f"refs/chamber-purge/{secrets.token_hex(16)}"
+    try:
+        # An explicit branch refspec fails when the remote branch was deleted,
+        # unlike a generic fetch that can leave a stale origin/<branch> ref.
+        git(repo, "fetch", "--no-tags", "--no-write-fetch-head", "origin", f"{branch_ref}:{temporary_ref}", timeout=60)
+        commit = git(repo, "rev-parse", "--verify", f"{temporary_ref}^{{commit}}")
+        git(repo, "merge-base", "--is-ancestor", prior, commit)
+        return commit
+    finally:
+        git(repo, "update-ref", "-d", temporary_ref)
+
+
 def purge(root: Path, grace_days: float, *, apply: bool = False, repo: Path | None = None) -> list[str]:
     """Separate, default-dry-run purge; requires verified receipt and remote bytes."""
     if grace_days < 7:
@@ -656,7 +686,8 @@ def purge(root: Path, grace_days: float, *, apply: bool = False, repo: Path | No
             if receipt.get("run_id") != run_id or receipt.get("archive_sha256") != (archive_meta.get("bundle") or {}).get("sha256"):
                 raise RuntimeError(f"purge refused because receipt scope no longer matches destination: {old}")
             run_bundle.verify_tree(old, inventory)
-            if verified(old, repo):
+            remote_commit = _fresh_purge_commit(repo, receipt, run_id)
+            if verified(old, repo, remote_commit=remote_commit):
                 raise RuntimeError(f"purge refused: remote destination verification failed for {old}")
             results.append(old.name)
             if apply:

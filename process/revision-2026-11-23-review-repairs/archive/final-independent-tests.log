@@ -1,0 +1,13 @@
+test_windows_idle_owner_files_move_and_current_writers_stay_blocked (tests.test_runtime_retention.ApplyTests.test_windows_idle_owner_files_move_and_current_writers_stay_blocked) ... ok
+test_windows_lock_bearing_store_requires_explicit_quiescence (tests.test_runtime_retention.ApplyTests.test_windows_lock_bearing_store_requires_explicit_quiescence) ... ok
+test_active_broker_lock_blocks_a_stale_plan (tests.test_runtime_retention.ApplyTests.test_active_broker_lock_blocks_a_stale_plan) ... ok
+test_failed_supervisor_constructor_releases_both_ownership_locks (tests.test_runtime_retention.ApplyTests.test_failed_supervisor_constructor_releases_both_ownership_locks) ... ok
+test_failed_owner_flush_and_close_preserve_error_and_release_lifecycle (tests.test_runtime_retention.ApplyTests.test_failed_owner_flush_and_close_preserve_error_and_release_lifecycle) ... ok
+test_registry_reparse_ancestor_fails_before_creating_directory (tests.test_runtime_retention.ApplyTests.test_registry_reparse_ancestor_fails_before_creating_directory) ... ok
+test_actual_isolation_verification_format_is_settled_only_for_isolation (tests.test_runtime_retention.PlanTests.test_actual_isolation_verification_format_is_settled_only_for_isolation) ... ok
+test_partial_isolation_verification_is_retained (tests.test_runtime_retention.PlanTests.test_partial_isolation_verification_is_retained) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.684s
+
+OK

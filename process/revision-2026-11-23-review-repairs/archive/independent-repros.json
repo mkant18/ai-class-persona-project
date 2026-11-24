@@ -1,0 +1,11 @@
+{
+  "platform": "nt",
+  "idle_completed_lock_candidate_count": 1,
+  "idle_completed_lock_moved": [],
+  "idle_completed_lock_original_retained": true,
+  "isolation_settled": [
+    false,
+    false
+  ],
+  "isolation_candidate_count": 0
+}

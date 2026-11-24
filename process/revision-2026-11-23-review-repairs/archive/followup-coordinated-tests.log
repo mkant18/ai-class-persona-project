@@ -1,0 +1,136 @@
+test_active_broker_lock_blocks_a_stale_plan (tests.test_runtime_retention.ApplyTests.test_active_broker_lock_blocks_a_stale_plan) ... ok
+test_apply_moves_only_eligible_older_duplicates (tests.test_runtime_retention.ApplyTests.test_apply_moves_only_eligible_older_duplicates) ... ok
+test_apply_plan_name_collision_gets_timestamp_suffix (tests.test_runtime_retention.ApplyTests.test_apply_plan_name_collision_gets_timestamp_suffix) ... ok
+test_apply_rechecks_activity_after_plan (tests.test_runtime_retention.ApplyTests.test_apply_rechecks_activity_after_plan) ... ok
+test_apply_with_nothing_eligible (tests.test_runtime_retention.ApplyTests.test_apply_with_nothing_eligible) ... ok
+test_cli_reports_retained_candidate_when_rename_fails (tests.test_runtime_retention.ApplyTests.test_cli_reports_retained_candidate_when_rename_fails) ... ok
+test_dry_run_moves_nothing (tests.test_runtime_retention.ApplyTests.test_dry_run_moves_nothing) ... ok
+test_failed_supervisor_constructor_releases_both_ownership_locks (tests.test_runtime_retention.ApplyTests.test_failed_supervisor_constructor_releases_both_ownership_locks) ... ok
+test_forged_plan_cannot_move_a_path_outside_root (tests.test_runtime_retention.ApplyTests.test_forged_plan_cannot_move_a_path_outside_root) ... ok
+test_keeper_changed_since_plan_retains_the_older_completion (tests.test_runtime_retention.ApplyTests.test_keeper_changed_since_plan_retains_the_older_completion) ... ok
+test_registry_reparse_ancestor_fails_before_creating_directory (tests.test_runtime_retention.ApplyTests.test_registry_reparse_ancestor_fails_before_creating_directory) ... ok
+test_unsafe_quarantine_link_is_refused (tests.test_runtime_retention.ApplyTests.test_unsafe_quarantine_link_is_refused) ... ok
+test_windows_idle_owner_files_move_and_current_writers_stay_blocked (tests.test_runtime_retention.ApplyTests.test_windows_idle_owner_files_move_and_current_writers_stay_blocked) ... ok
+test_windows_lock_bearing_store_requires_explicit_quiescence (tests.test_runtime_retention.ApplyTests.test_windows_lock_bearing_store_requires_explicit_quiescence) ... ok
+test_all_known_stems (tests.test_runtime_retention.ClassifyTests.test_all_known_stems) ... ok
+test_bare_stem_is_not_classified (tests.test_runtime_retention.ClassifyTests.test_bare_stem_is_not_classified) ... ok
+test_date_suffixes (tests.test_runtime_retention.ClassifyTests.test_date_suffixes) ... ok
+test_hex_suffix (tests.test_runtime_retention.ClassifyTests.test_hex_suffix) ... ok
+test_quarantine_is_never_classified (tests.test_runtime_retention.ClassifyTests.test_quarantine_is_never_classified) ... ok
+test_stacked_suffixes (tests.test_runtime_retention.ClassifyTests.test_stacked_suffixes) ... ok
+test_unknown_names_are_none (tests.test_runtime_retention.ClassifyTests.test_unknown_names_are_none) ... ok
+test_version_suffix (tests.test_runtime_retention.ClassifyTests.test_version_suffix) ... ok
+test_actual_isolation_verification_format_is_settled_only_for_isolation (tests.test_runtime_retention.PlanTests.test_actual_isolation_verification_format_is_settled_only_for_isolation) ... ok
+test_missing_or_running_completion_is_retained (tests.test_runtime_retention.PlanTests.test_missing_or_running_completion_is_retained) ... ok
+test_older_members_become_candidates (tests.test_runtime_retention.PlanTests.test_older_members_become_candidates) ... ok
+test_partial_isolation_verification_is_retained (tests.test_runtime_retention.PlanTests.test_partial_isolation_verification_is_retained) ... ok
+test_recent_nested_write_protects_old_directory (tests.test_runtime_retention.PlanTests.test_recent_nested_write_protects_old_directory) ... ok
+test_single_of_kind_has_no_plan_entry (tests.test_runtime_retention.PlanTests.test_single_of_kind_has_no_plan_entry) ... ok
+test_unclassified_never_planned (tests.test_runtime_retention.PlanTests.test_unclassified_never_planned) ... ok
+test_scan_skips_quarantine_and_files (tests.test_runtime_retention.ScanTests.test_scan_skips_quarantine_and_files) ... ok
+test_credential_redaction_and_phase_session_rotation (tests.test_chamber_runtime.RuntimeTests.test_credential_redaction_and_phase_session_rotation) ... ok
+test_failed_existing_config_releases_lock_and_preserves_bytes (tests.test_chamber_runtime.RuntimeTests.test_failed_existing_config_releases_lock_and_preserves_bytes) ... ok
+test_failed_new_case_releases_lock_with_live_exception_traceback (tests.test_chamber_runtime.RuntimeTests.test_failed_new_case_releases_lock_with_live_exception_traceback) ... ok
+test_failed_replay_releases_lock_without_truncating_journal (tests.test_chamber_runtime.RuntimeTests.test_failed_replay_releases_lock_without_truncating_journal) ... ok
+test_local_transport_binds_session_not_claimed_actor (tests.test_chamber_runtime.RuntimeTests.test_local_transport_binds_session_not_claimed_actor) ... ok
+test_malformed_transport_rejection_is_durable_without_raw_secret (tests.test_chamber_runtime.RuntimeTests.test_malformed_transport_rejection_is_durable_without_raw_secret) ... ok
+test_pre_rename_store_fails_closed_without_migration (tests.test_chamber_runtime.RuntimeTests.test_pre_rename_store_fails_closed_without_migration) ... ok
+test_rejection_recovery_and_idempotency (tests.test_chamber_runtime.RuntimeTests.test_rejection_recovery_and_idempotency) ... ok
+test_secure_mode_blocked_before_case_creation (tests.test_chamber_runtime.RuntimeTests.test_secure_mode_blocked_before_case_creation) ... ok
+test_unfinished_intent_recovered_and_write_failure_poisoned (tests.test_chamber_runtime.RuntimeTests.test_unfinished_intent_recovered_and_write_failure_poisoned) ... ok
+test_agent_size_failure_allows_one_fresh_repair_after_restart (tests.test_agent_supervisor.SupervisorTests.test_agent_size_failure_allows_one_fresh_repair_after_restart) ... ok
+test_broker_acceptance_crash_repairs_after_phase_advance (tests.test_agent_supervisor.SupervisorTests.test_broker_acceptance_crash_repairs_after_phase_advance) ... ok
+test_broker_applied_fsync_before_artifact_is_repaired_without_reapply (tests.test_agent_supervisor.SupervisorTests.test_broker_applied_fsync_before_artifact_is_repaired_without_reapply) ... ok
+test_broker_view_is_bound_and_checked_before_inference (tests.test_agent_supervisor.SupervisorTests.test_broker_view_is_bound_and_checked_before_inference) ... ok
+test_broker_view_rejects_model_event_without_durable_supervisor_acceptance (tests.test_agent_supervisor.SupervisorTests.test_broker_view_rejects_model_event_without_durable_supervisor_acceptance) ... ok
+test_budget_reservation_survives_restart_and_unknown_consumes_it (tests.test_agent_supervisor.SupervisorTests.test_budget_reservation_survives_restart_and_unknown_consumes_it) ... ok
+test_bundle_loader_revalidates_wp1_prompt_and_source_snapshot (tests.test_agent_supervisor.SupervisorTests.test_bundle_loader_revalidates_wp1_prompt_and_source_snapshot) ... ok
+test_completed_restart_applies_locally_without_adapter (tests.test_agent_supervisor.SupervisorTests.test_completed_restart_applies_locally_without_adapter) ... ok
+test_corrupt_existing_acceptance_is_preserved_and_rejected (tests.test_agent_supervisor.SupervisorTests.test_corrupt_existing_acceptance_is_preserved_and_rejected) ... ok
+test_corrupt_initial_reservation_is_rejected_before_recovery (tests.test_agent_supervisor.SupervisorTests.test_corrupt_initial_reservation_is_rejected_before_recovery) ... ok
+test_dispatch_mismatch_fails_before_adapter_construction (tests.test_agent_supervisor.SupervisorTests.test_dispatch_mismatch_fails_before_adapter_construction) ... ok
+test_dispatched_restart_becomes_unknown_without_provider_retry (tests.test_agent_supervisor.SupervisorTests.test_dispatched_restart_becomes_unknown_without_provider_retry) ... ok
+test_durable_dispatched_append_then_crash_reopens_as_unknown (tests.test_agent_supervisor.SupervisorTests.test_durable_dispatched_append_then_crash_reopens_as_unknown) ... ok
+test_execute_uses_frozen_actor_operation_and_persists_acceptance (tests.test_agent_supervisor.SupervisorTests.test_execute_uses_frozen_actor_operation_and_persists_acceptance) ... ok
+test_forged_handoff_without_prior_durable_source_is_rejected (tests.test_agent_supervisor.SupervisorTests.test_forged_handoff_without_prior_durable_source_is_rejected) ... ok
+test_handoff_from_different_workflow_version_cannot_release_stage (tests.test_agent_supervisor.SupervisorTests.test_handoff_from_different_workflow_version_cannot_release_stage) ... ok
+test_incomplete_supervisor_tail_requires_manual_recovery (tests.test_agent_supervisor.SupervisorTests.test_incomplete_supervisor_tail_requires_manual_recovery) ... ok
+test_known_format_failure_has_one_explicit_fresh_repair_after_restart (tests.test_agent_supervisor.SupervisorTests.test_known_format_failure_has_one_explicit_fresh_repair_after_restart) ... ok
+test_output_limit_type_and_tool_termination_are_enforced (tests.test_agent_supervisor.SupervisorTests.test_output_limit_type_and_tool_termination_are_enforced) ... ok
+test_phase_and_duplicate_permissions_are_checked_before_adapter_creation (tests.test_agent_supervisor.SupervisorTests.test_phase_and_duplicate_permissions_are_checked_before_adapter_creation) ... ok
+test_prepared_reservation_resumes_without_reallocating_or_repreparing (tests.test_agent_supervisor.SupervisorTests.test_prepared_reservation_resumes_without_reallocating_or_repreparing) ... ok
+test_provider_exception_is_unknown_and_never_retried_on_recovery (tests.test_agent_supervisor.SupervisorTests.test_provider_exception_is_unknown_and_never_retried_on_recovery) ... ok
+test_real_cli_entry_is_fake_only_and_returns_three_accepted_stages (tests.test_agent_supervisor.SupervisorTests.test_real_cli_entry_is_fake_only_and_returns_three_accepted_stages) ... ok
+test_real_wp1_three_stage_fake_cli_executes_distinct_routes_and_canaries (tests.test_agent_supervisor.SupervisorTests.test_real_wp1_three_stage_fake_cli_executes_distinct_routes_and_canaries) ... ok
+test_repeated_agent_size_failure_cannot_reset_repair_limit (tests.test_agent_supervisor.SupervisorTests.test_repeated_agent_size_failure_cannot_reset_repair_limit) ... ok
+test_route_mismatch_stops_before_broker (tests.test_agent_supervisor.SupervisorTests.test_route_mismatch_stops_before_broker) ... ok
+test_same_dispatch_id_and_changed_payload_is_rejected_by_broker_lookup (tests.test_agent_supervisor.SupervisorTests.test_same_dispatch_id_and_changed_payload_is_rejected_by_broker_lookup) ... ok
+test_same_object_threads_cannot_overreserve_budget (tests.test_agent_supervisor.SupervisorTests.test_same_object_threads_cannot_overreserve_budget) ... ok
+test_same_phase_view_change_after_generation_retains_validated_output_only (tests.test_agent_supervisor.SupervisorTests.test_same_phase_view_change_after_generation_retains_validated_output_only) ... ok
+test_short_or_failed_append_poisons_current_supervisor (tests.test_agent_supervisor.SupervisorTests.test_short_or_failed_append_poisons_current_supervisor) ... ok
+test_stale_phase_after_provider_call_does_not_apply (tests.test_agent_supervisor.SupervisorTests.test_stale_phase_after_provider_call_does_not_apply) ... ok
+test_store_lock_prevents_second_writer (tests.test_agent_supervisor.SupervisorTests.test_store_lock_prevents_second_writer) ... ok
+test_two_failed_format_attempts_cannot_reset_the_repair_limit (tests.test_agent_supervisor.SupervisorTests.test_two_failed_format_attempts_cannot_reset_the_repair_limit) ... ok
+test_ambiguous_and_unanchored_ledger_spans_fail (tests.test_support_agents.SupportStoreTests.test_ambiguous_and_unanchored_ledger_spans_fail) ... ok
+test_archived_final_agenda_preserves_missing_phase_history (tests.test_support_agents.SupportStoreTests.test_archived_final_agenda_preserves_missing_phase_history) ... ok
+test_each_author_prompt_is_fresh_and_own_brief_only (tests.test_support_agents.SupportStoreTests.test_each_author_prompt_is_fresh_and_own_brief_only) ... ok
+test_excess_questions_and_unbacked_source_refs_fail (tests.test_support_agents.SupportStoreTests.test_excess_questions_and_unbacked_source_refs_fail) ... ok
+test_failed_attempt_is_preserved_and_never_sent_twice (tests.test_support_agents.SupportStoreTests.test_failed_attempt_is_preserved_and_never_sent_twice) ... ok
+test_full_review_and_revision_invalidates_prior_approval (tests.test_support_agents.SupportStoreTests.test_full_review_and_revision_invalidates_prior_approval) ... ok
+test_ledger_deletion_is_applied_exactly (tests.test_support_agents.SupportStoreTests.test_ledger_deletion_is_applied_exactly) ... ok
+test_ledger_reconstructs_ordered_edits_and_anchored_insertions (tests.test_support_agents.SupportStoreTests.test_ledger_reconstructs_ordered_edits_and_anchored_insertions) ... ok
+test_protected_negation_and_required_exact_citations (tests.test_support_agents.SupportStoreTests.test_protected_negation_and_required_exact_citations) ... ok
+test_questions_have_phase_limits_and_human_dispositions (tests.test_support_agents.SupportStoreTests.test_questions_have_phase_limits_and_human_dispositions) ... ok
+test_source_tampering_is_detected_on_reopen (tests.test_support_agents.SupportStoreTests.test_source_tampering_is_detected_on_reopen) ... ok
+test_unlogged_substantive_edit_is_rejected_and_retained (tests.test_support_agents.SupportStoreTests.test_unlogged_substantive_edit_is_rejected_and_retained) ... ok
+
+----------------------------------------------------------------------
+Ran 85 tests in 13.242s
+
+OK
+runtime retention scan (APPLY)  v1.1.0
+root: C:\Users\micha\AppData\Local\Temp\tmpg7elx9d9
+stores: 4 total, 3 classified, 1 unclassified, 84 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  agents-20261105                                      21 B  2026-11-22 00:13:38  agents
+  codex-old                                            21 B  2026-08-26 01:13:38  unclassified
+  gateway-20261101                                     21 B  2026-10-25 01:13:38  gateway
+  gateway-20261116                                     21 B  2026-11-23 00:13:38  gateway
+
+quarantine plan:
+  kind 'gateway': keep gateway-20261116 (2026-11-23 00:13)
+    -> gateway-20261101 (21 B) : QUARANTINE
+
+summary: 1 older receipt(s), 1 quarantine candidate(s)
+moved: gateway-20261101 -> C:\Users\micha\AppData\Local\Temp\tmpg7elx9d9\_quarantine\gateway-20261101
+apply: moved 1 store(s) into C:\Users\micha\AppData\Local\Temp\tmpg7elx9d9\_quarantine
+runtime retention scan (APPLY)  v1.1.0
+root: C:\Users\micha\AppData\Local\Temp\tmpi69wfs1u
+stores: 1 total, 1 classified, 0 unclassified, 21 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  gateway-20261116                                     21 B  2026-11-23 00:13:38  gateway
+
+quarantine plan:
+  no store shares its kind with another store; nothing to quarantine
+
+summary: 0 older receipt(s), 0 quarantine candidate(s)
+apply: nothing eligible to move
+runtime retention scan (DRY-RUN)  v1.1.0
+root: C:\Users\micha\AppData\Local\Temp\tmpsfs_kwj8
+stores: 2 total, 2 classified, 0 unclassified, 42 B
+protection: stores modified within 7 days are never moved
+
+inventory:
+  gateway-20261101                                     21 B  2026-10-25 01:13:38  gateway
+  gateway-20261116                                     21 B  2026-11-23 00:13:38  gateway
+
+quarantine plan:
+  kind 'gateway': keep gateway-20261116 (2026-11-23 00:13)
+    -> gateway-20261101 (21 B) : QUARANTINE
+
+summary: 1 older receipt(s), 1 quarantine candidate(s)
+dry-run: re-run with --apply to move the candidate(s) into _quarantine

@@ -1,0 +1,16 @@
+[
+  {
+    "flags": 0,
+    "success": false,
+    "winerror": 5,
+    "source_exists": true,
+    "destination_exists": false
+  },
+  {
+    "flags": 2,
+    "success": false,
+    "winerror": 5,
+    "source_exists": true,
+    "destination_exists": false
+  }
+]

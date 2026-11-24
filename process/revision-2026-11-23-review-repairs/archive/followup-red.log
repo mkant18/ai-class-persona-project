@@ -1,0 +1,42 @@
+test_actual_isolation_verification_format_is_settled_only_for_isolation (tests.test_runtime_retention.PlanTests.test_actual_isolation_verification_format_is_settled_only_for_isolation) ... FAIL
+test_windows_idle_owner_files_move_and_locks_stay_held_during_rename (tests.test_runtime_retention.ApplyTests.test_windows_idle_owner_files_move_and_locks_stay_held_during_rename) ... FAIL
+test_cli_reports_retained_candidate_when_rename_fails (tests.test_runtime_retention.ApplyTests.test_cli_reports_retained_candidate_when_rename_fails) ... FAIL
+
+======================================================================
+FAIL: test_actual_isolation_verification_format_is_settled_only_for_isolation (tests.test_runtime_retention.PlanTests.test_actual_isolation_verification_format_is_settled_only_for_isolation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_runtime_retention.py", line 101, in test_actual_isolation_verification_format_is_settled_only_for_isolation
+    self.assertEqual([s['settled'] for s in stores if s['kind'] == 'isolation'], [True, True])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [False, False] != [True, True]
+
+First differing element 0:
+False
+True
+
+- [False, False]
++ [True, True]
+
+======================================================================
+FAIL: test_windows_idle_owner_files_move_and_locks_stay_held_during_rename (tests.test_runtime_retention.ApplyTests.test_windows_idle_owner_files_move_and_locks_stay_held_during_rename)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_runtime_retention.py", line 182, in test_windows_idle_owner_files_move_and_locks_stay_held_during_rename
+    self.assertEqual(len(moved), 1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_cli_reports_retained_candidate_when_rename_fails (tests.test_runtime_retention.ApplyTests.test_cli_reports_retained_candidate_when_rename_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_runtime_retention.py", line 194, in test_cli_reports_retained_candidate_when_rename_fails
+    self.assertIn('retained: gateway-20261101', output.getvalue())
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'retained: gateway-20261101' not found in "runtime retention scan (APPLY)  v1.1.0\nroot: C:\\Users\\micha\\AppData\\Local\\Temp\\tmpt14dj00g\nstores: 2 total, 2 classified, 0 unclassified, 42 B\nprotection: stores modified within 7 days are never moved\n\ninventory:\n  gateway-20261101                                     21 B  2026-10-25 01:03:43  gateway\n  gateway-20261116                                     21 B  2026-11-14 00:03:43  gateway\n\nquarantine plan:\n  kind 'gateway': keep gateway-20261116 (2026-11-14 00:03)\n    -> gateway-20261101 (21 B) : QUARANTINE\n\nsummary: 1 older receipt(s), 1 quarantine candidate(s)\napply: moved 0 store(s) into C:\\Users\\micha\\AppData\\Local\\Temp\\tmpt14dj00g\\_quarantine\n"
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.070s
+
+FAILED (failures=3)

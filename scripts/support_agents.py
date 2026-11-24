@@ -220,7 +220,9 @@ class SupportStore:
 
     @contextmanager
     def _transaction(self):
-        with (self.root / "support-state.lock").open("a+b") as lock:
+        from scripts.runtime_ownership import acquire_lifecycle
+        lock_path = self.root / "support-state.lock"
+        with acquire_lifecycle(lock_path), lock_path.open("a+b") as lock:
             if os.name == "nt":
                 import msvcrt
                 lock.seek(0)

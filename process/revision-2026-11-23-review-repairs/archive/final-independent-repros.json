@@ -1,0 +1,11 @@
+{
+  "nested_broker_blocked": true,
+  "nested_supervisor_blocked": true,
+  "nested_support_blocked": true,
+  "nested_idle_moved": true,
+  "nested_retained_reasons": [],
+  "broker_validation_failure_released_external": true,
+  "broker_validation_failure_released_internal": true,
+  "broker_internal_open_failure_released_external": true,
+  "support_body_failure_released_both": true
+}

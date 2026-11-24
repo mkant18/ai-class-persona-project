@@ -58,6 +58,7 @@ Runtime model (three independent axes — host, model backend, isolation; changi
 - `scripts/run_library.py` / `run_library_web.py` — validated read-only v1 model, corrected Markdown and static offline paired reader; no inference or live status API expansion. See `docs/chamber-run-library.md`; actual browser acceptance remains separately recorded.
 - `scripts/run_bundle.py` / `run_receipts.py` — future v2 tar.xz member validation/restoration and independent content-scoped append-only filing attestations. Human run-filing confirmation stays required; legacy receipt strings cannot attest verification. Existing archives remain unchanged. Archive quarantine and explicit guarded purge are separate actions.
 - `scripts/runtime_retention.py` — stale `.chamber-runtime` store quarantine dry-run; `--apply` moves stores to `_quarantine`, never deletes.
+- `scripts/runtime_ownership.py` — coordinator lifecycle locks under `.chamber-runtime/_ownership`, outside movable stores. Broker, supervisor and support writers retain their original internal locks too. Windows retention of stores containing ownership files additionally requires `--writers-stopped`; stop legacy/different-installation writers before that explicit maintenance acknowledgement. This is coordinated maintenance, not worker isolation.
 
 ## Build and test commands
 

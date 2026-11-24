@@ -11,3 +11,5 @@ Checkpoint protocol: freeze plan first; then each coherent implementation batch 
 Evidence and next action: process/revision-2026-11-23-review-repairs.md and adjacent directory. Workers implementing; coordinator implementing findings 6 and 10. Previous fixture-directory sandbox denial is known; use approved access when necessary, never leave tempfile retry loops running.
 
 Milestone: runtime findings 7–9 fixed and reviewed; seven regressions failed before and all 60 focused tests passed after. Publishing this batch; other owners continue.
+
+Milestone: runtime checkpoint 5aa87d9, surfaces a1c2443 and coordinator boundaries 7ac951d published and fetched with changed-file byte verification. Independent critique resolved socket fallback. Retention Windows rename correction now requires external lifecycle ownership held through move, preserving existing internal locks; archive worker owns helper and three writer integration sites. Full suite waits for final source freeze. GitBook rendering remains inaccessible via administration redirect.

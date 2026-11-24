@@ -2,7 +2,7 @@
 
 Date and timezone: 2026-11-23 America/New_York
 Kind: revision
-Status: implementation in progress; destination receipts tracked separately
+Status: implementation batches published; integrated verification in progress; destination receipts tracked separately
 Repository and base commit: mkant18/ai-class-persona-project / f909a7054c62617cce81c99f9a6b8fa2eb5b7beb
 Notion parent: https://app.notion.com/p/3f9550ccf4a7813a8e4dc51ccc582f48
 
@@ -31,10 +31,16 @@ Checkpoint 0 preserves this plan and task state before implementation batches. S
 
 ## Verification and filing
 
-Pending implementation. Baseline review recorded 332 tests, 328 passed and four Docker skips; those results do not validate forthcoming changes. Previously denied fixture-directory access requires approved execution rather than repeated stuck tempfile creation.
+Runtime fixes passed 60 focused tests after seven red regressions. Surface fixes passed 33 tests, independently repeated. Coordinator ledger/research fixes passed 22 tests after independent critique corrected IPv6 socket fallback. Exact logs and independent reviews are in the corresponding subdirectories. Archive/retention focused and integrated results follow in the final receipt.
 
-Notion sync: pending until exact-content archive and read-back.
+The Windows retention correction required an external lifecycle-lock registry while keeping existing internal owner checks. Native shared-delete and POSIX rename probes both failed when descendant lock handles stayed open. Automatic approval review rejected relying on a documentation-only assumption that every writer uses the new locks. The accepted correction requires explicit `--writers-stopped` acknowledgement before Windows lock-bearing moves; default behavior retains the store with an actionable reason. The flag asserts legacy/different-installation writers are stopped and no new such owners will start. Current writers from this installation remain excluded by external locks throughout the move. Only controlled disposable fixtures exercise the acknowledged path; no real store was moved or purged.
+
+Preliminary real CLI run completed 90 deterministic stages, zero inference calls. Recovery then refused source drift while retention was still being edited, correctly preserving the original run. Exact inputs/outputs are retained in operator-before-final-locking.tar.xz; final creation/recovery uses a fresh directory after source freeze. Initial integrated-test wrapper lacked the repository import path and failed to import all test modules; its diagnostics are retained under runner-import-failed-* and the wrapper was corrected before rerunning. These are not passing acceptance results.
+
+Published and fetched implementation checkpoints: runtime `5aa87d9`, surfaces `a1c2443`, coordinator `7ac951d`. Each checkpoint receipt includes changed committed blob sizes and SHA-256 values. Plan checkpoint: `4120ad2`.
+
+Notion record: https://app.notion.com/p/422550ccf4a7810b88b6fe7a9309dd0b. Exact-content archive and read-back pending final checks.
 GitBook repository publication: checkpoint receipts follow.
-Live GitBook verification: pending check; prior reader redirected to inaccessible administration URL.
+Live GitBook verification: pending. This task's public process reader check again redirected to inaccessible administration URL; destination-check.json retains the URLs and result.
 
 Next: implement, test and independently review each owned batch; commit/push and verify exact remote blobs at each milestone; complete integrated verification and archival filing.

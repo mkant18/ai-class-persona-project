@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 import time
 import unittest
+from unittest.mock import patch
 
 from scripts.archive_run import QUARANTINE, archive, purge, sweep, verified
 from scripts.run_bundle import inventory_tree
@@ -218,6 +219,75 @@ class ArchiveRunTests(unittest.TestCase):
         self.assertTrue(old.exists())
         self.assertEqual(purge(self.root, 7, apply=True, repo=self.repo), [old.name])
         self.assertFalse(old.exists())
+
+    def aged_quarantine(self, name):
+        self.make_run(name)
+        self.sweep()
+        original = next((self.root / QUARANTINE).glob(name + "__*"))
+        old = original.with_name(f"{name}__{int(time.time()) - 9 * 86400}")
+        original.rename(old)
+        return old
+
+    def test_purge_refuses_unavailable_remote_even_with_cached_archive(self):
+        old = self.aged_quarantine("ask-unavailable")
+        git(self.repo, "remote", "set-url", "origin", str(Path(self.tmp.name) / "missing.git"))
+        with patch("scripts.archive_run.shutil.rmtree") as remove:
+            with self.assertRaises(RuntimeError):
+                purge(self.root, 7, apply=True, repo=self.repo)
+            remove.assert_not_called()
+        self.assertTrue(old.exists())
+
+    def test_purge_refuses_deleted_remote_branch_without_trusting_stale_ref(self):
+        old = self.aged_quarantine("ask-deleted-branch")
+        remote = Path(self.tmp.name) / "remote.git"
+        git(remote, "update-ref", "-d", "refs/heads/main")
+        with self.assertRaises(RuntimeError):
+            purge(self.root, 7, repo=self.repo)
+        self.assertTrue(old.exists())
+
+    def test_purge_fetches_remote_removal_before_deleting(self):
+        old = self.aged_quarantine("ask-remote-removal")
+        remote = Path(self.tmp.name) / "remote.git"
+        mirror = Path(self.tmp.name) / "purge-mirror"
+        git(self.repo, "clone", str(remote), str(mirror))
+        git(mirror, "config", "user.email", "t@example.invalid")
+        git(mirror, "config", "user.name", "t")
+        git(mirror, "rm", "process/runs/ask-remote-removal/evidence.tar.xz")
+        git(mirror, "commit", "-m", "remove fixture archive remotely")
+        git(mirror, "push", "origin", "main")
+        # Do not fetch into self.repo: purge must obtain its own fresh snapshot.
+        with self.assertRaises(RuntimeError):
+            purge(self.root, 7, apply=True, repo=self.repo)
+        self.assertTrue(old.exists())
+
+    def test_purge_validates_receipt_destination_and_uses_recorded_branch(self):
+        old = self.aged_quarantine("ask-scope")
+        receipt_path = next((self.root / "_receipts" / "ask-scope").glob("verified-*.json"))
+        receipt = json.loads(receipt_path.read_text())
+        receipt["remote_path"] = "process/runs/another-run"
+        receipt_path.write_text(json.dumps(receipt))
+        with self.assertRaises(RuntimeError):
+            purge(self.root, 7, repo=self.repo)
+        receipt["remote_path"] = "process/runs/ask-scope"
+        receipt_path.write_text(json.dumps(receipt))
+        git(self.repo, "switch", "-c", "local-only-review")
+        self.assertEqual(purge(self.root, 7, repo=self.repo), [old.name])
+
+    def test_purge_verification_stays_bound_to_the_fetched_commit(self):
+        old = self.aged_quarantine("ask-pinned")
+        from scripts import archive_run
+        original = archive_run.verified
+        observed = []
+
+        def verify_after_ref_change(run, repo, *, remote_commit=None):
+            observed.append(remote_commit)
+            git(repo, "update-ref", "-d", "refs/remotes/origin/main")
+            return original(run, repo, remote_commit=remote_commit)
+
+        with patch("scripts.archive_run.verified", side_effect=verify_after_ref_change):
+            self.assertEqual(purge(self.root, 7, repo=self.repo), [old.name])
+        self.assertEqual(observed, [git(self.repo, "rev-parse", "HEAD")])
+        self.assertEqual(git(self.repo, "for-each-ref", "refs/chamber-purge/"), "")
 
     def test_missing_remote_blob_retains_quarantined_copy_on_revalidation(self):
         self.make_run("ask-111")

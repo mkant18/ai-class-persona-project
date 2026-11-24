@@ -1,0 +1,47 @@
+test_purge_refuses_unavailable_remote_even_with_cached_archive (tests.test_archive_run.ArchiveRunTests.test_purge_refuses_unavailable_remote_even_with_cached_archive) ... FAIL
+test_recent_nested_write_protects_old_directory (tests.test_runtime_retention.PlanTests.test_recent_nested_write_protects_old_directory) ... FAIL
+test_apply_rechecks_activity_after_plan (tests.test_runtime_retention.ApplyTests.test_apply_rechecks_activity_after_plan) ... FAIL
+
+======================================================================
+FAIL: test_purge_refuses_unavailable_remote_even_with_cached_archive (tests.test_archive_run.ArchiveRunTests.test_purge_refuses_unavailable_remote_even_with_cached_archive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_archive_run.py", line 235, in test_purge_refuses_unavailable_remote_even_with_cached_archive
+    with self.assertRaises(RuntimeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: RuntimeError not raised
+
+======================================================================
+FAIL: test_recent_nested_write_protects_old_directory (tests.test_runtime_retention.PlanTests.test_recent_nested_write_protects_old_directory)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_runtime_retention.py", line 118, in test_recent_nested_write_protects_old_directory
+    self.assertFalse(any(not item["protected"] and item["store"]["path"] == str(old)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         for item in plan))
+                         ^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_apply_rechecks_activity_after_plan (tests.test_runtime_retention.ApplyTests.test_apply_rechecks_activity_after_plan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_runtime_retention.py", line 129, in test_apply_rechecks_activity_after_plan
+    self.assertEqual(apply_plan(tmp, plan), [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [('gateway-20261101', 'C:\\Users\\micha\\A[61 chars]01')] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+('gateway-20261101', 'C:\\Users\\micha\\AppData\\Local\\Temp\\tmpeeou1w76\\_quarantine\\gateway-20261101')
+
++ []
+- [('gateway-20261101',
+-   'C:\\Users\\micha\\AppData\\Local\\Temp\\tmpeeou1w76\\_quarantine\\gateway-20261101')]
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.241s
+
+FAILED (failures=3)
+ready  ask-unavailable
+moved  ask-unavailable -> _quarantine\ask-unavailable__1795495980 (archive created)

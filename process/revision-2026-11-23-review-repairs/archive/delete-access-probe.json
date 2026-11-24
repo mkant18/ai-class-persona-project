@@ -1,0 +1,6 @@
+{
+  "legacy_open_blocked": true,
+  "legacy_open_error": "[Errno 13] Permission denied: 'M:\\\\Coding_Projects\\\\ai_ap_outcomes\\\\.chamber-runtime\\\\archive-delete-handle-3olrago8\\\\source\\\\runtime.lock'",
+  "directory_rename_succeeded": false,
+  "directory_rename_error": "[WinError 5] Access is denied: 'M:\\\\Coding_Projects\\\\ai_ap_outcomes\\\\.chamber-runtime\\\\archive-delete-handle-3olrago8\\\\source' -> 'M:\\\\Coding_Projects\\\\ai_ap_outcomes\\\\.chamber-runtime\\\\archive-delete-handle-3olrago8\\\\destination'"
+}

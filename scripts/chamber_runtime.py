@@ -11,6 +11,7 @@ import threading
 from pathlib import Path
 
 from scripts.chamber_forum import Forum, MAIN_CHAMBER
+from scripts.runtime_ownership import acquire_lifecycle
 
 
 OPERATIONS = {"post", "read", "advance", "candidate", "supplement", "approve_abstention",
@@ -41,12 +42,18 @@ class BrokerRuntime:
         if mode != "protocol":
             raise RuntimeError("Secure worker and model gateway capability denial unverified; secure invocation blocked")
         self.path = Path(directory)
-        self.path.mkdir(parents=True, exist_ok=True)
         self.lock = threading.RLock()
         self._poisoned = False
         lock_path = self.path / "runtime.lock"
-        self._owner_file = lock_path.open("r+b" if lock_path.exists() else "w+b")
+        self._owner_file = None
+        self._lifecycle_file = None
         try:
+            try:
+                self._lifecycle_file = acquire_lifecycle(lock_path)
+            except OSError as exc:
+                raise RuntimeError("Case store already owned or undergoing retention") from exc
+            self.path.mkdir(parents=True, exist_ok=True)
+            self._owner_file = lock_path.open("r+b" if lock_path.exists() else "w+b")
             if self._owner_file.seek(0, os.SEEK_END) == 0:
                 self._owner_file.write(b"\0")
                 self._owner_file.flush()
@@ -98,13 +105,22 @@ class BrokerRuntime:
 
     def close(self):
         with self.lock:
-            if not self._owner_file.closed:
-                self._owner_file.close()
+            try:
+                if self._owner_file is not None:
+                    self._owner_file.close()
+            finally:
+                if self._lifecycle_file is not None:
+                    self._lifecycle_file.close()
 
     def __del__(self):
         owner = getattr(self, "_owner_file", None)
-        if owner is not None:
-            owner.close()
+        try:
+            if owner is not None:
+                owner.close()
+        finally:
+            lifecycle = getattr(self, "_lifecycle_file", None)
+            if lifecycle is not None:
+                lifecycle.close()
 
     @staticmethod
     def _lines(path):

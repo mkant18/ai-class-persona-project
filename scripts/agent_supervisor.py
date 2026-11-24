@@ -140,28 +140,40 @@ class Supervisor:
                  adapter_factory: Callable[[dict], Any], *, clock: Callable[[], float] = time.time,
                  budget: dict | None = None):
         self.path = Path(directory).resolve()
-        self.path.mkdir(parents=True, exist_ok=True)
         self._lock = threading.RLock()
-        self._owner_file = (self.path / "supervisor.lock").open("a+b")
-        if os.name == "nt":
-            import msvcrt
-            self._owner_file.seek(0, os.SEEK_END)
-            if self._owner_file.tell() == 0:
-                self._owner_file.write(b"\0")
-                self._owner_file.flush()
-            self._owner_file.seek(0)
+        self._owner_file = None
+        self._lifecycle_file = None
+        from scripts.runtime_ownership import acquire_lifecycle
+        try:
             try:
-                msvcrt.locking(self._owner_file.fileno(), msvcrt.LK_NBLCK, 1)
+                self._lifecycle_file = acquire_lifecycle(self.path / "supervisor.lock")
             except OSError as exc:
-                self._owner_file.close()
-                raise RuntimeError("Supervisor attempt store already owned") from exc
-        else:
-            import fcntl
+                raise RuntimeError("Supervisor attempt store already owned or undergoing retention") from exc
+            self.path.mkdir(parents=True, exist_ok=True)
+            self._owner_file = (self.path / "supervisor.lock").open("a+b")
+            if os.name == "nt":
+                import msvcrt
+                self._owner_file.seek(0, os.SEEK_END)
+                if self._owner_file.tell() == 0:
+                    self._owner_file.write(b"\0")
+                    self._owner_file.flush()
+                self._owner_file.seek(0)
+                try:
+                    msvcrt.locking(self._owner_file.fileno(), msvcrt.LK_NBLCK, 1)
+                except OSError as exc:
+                    raise RuntimeError("Supervisor attempt store already owned") from exc
+            else:
+                import fcntl
+                try:
+                    fcntl.flock(self._owner_file.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                except OSError as exc:
+                    raise RuntimeError("Supervisor attempt store already owned") from exc
+        except BaseException:
             try:
-                fcntl.flock(self._owner_file.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
-            except OSError as exc:
-                self._owner_file.close()
-                raise RuntimeError("Supervisor attempt store already owned") from exc
+                self.close()
+            except OSError:
+                pass  # Preserve the original ownership/initialization failure.
+            raise
         self.broker = broker
         self.adapter_factory = adapter_factory
         self.clock = clock
@@ -186,14 +198,21 @@ class Supervisor:
                     os.fsync(stream.fileno())
             self.journal = self.path / "attempts.jsonl"
             self._records = _read_journal(self.journal)
-        except Exception:
-            self.close()
+        except BaseException:
+            try:
+                self.close()
+            except OSError:
+                pass  # Preserve the original configuration/replay failure.
             raise
 
     def close(self) -> None:
         with self._lock:
-            if not self._owner_file.closed:
-                self._owner_file.close()
+            try:
+                if self._owner_file is not None:
+                    self._owner_file.close()
+            finally:
+                if self._lifecycle_file is not None:
+                    self._lifecycle_file.close()
 
     def _record(self, attempt_id: str) -> dict:
         try:
