@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Three query reruns under no-self runoff](revision-2026-11-24-recent-query-reruns.md)
+
 * [No-self voting and one bounded runoff — implementation and findings](revision-2026-11-24-no-self-runoff.md)
 
 * [Supervisor feedback — workflow revision plan and previous-run assessment](revision-2026-11-24-supervisor-feedback.md)

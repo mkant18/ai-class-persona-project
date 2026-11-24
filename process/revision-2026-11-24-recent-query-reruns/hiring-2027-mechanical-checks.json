@@ -1,0 +1,40 @@
+{
+  "query": "hiring-2027",
+  "run_id": "live-38c5c2625b3bdb73f85d1475d3ed4564",
+  "state": "blocked",
+  "phase": "memorandum",
+  "accepted_stages": 29,
+  "attempts": 32,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 224637,
+    "output_tokens": 10474
+  },
+  "nonaccepted_attempts": [
+    {
+      "id": "stage-003-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-013-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-030-1",
+      "state": "unknown",
+      "failure": "GatewayError",
+      "live_failure": null
+    }
+  ],
+  "maximum_prompt_bytes": 30470,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality."
+}

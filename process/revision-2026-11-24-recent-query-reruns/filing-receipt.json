@@ -1,0 +1,96 @@
+{
+  "record": "revision-2026-11-24-recent-query-reruns",
+  "outcomes": {
+    "complete": 2,
+    "blocked": 1,
+    "reason": "Hiring stage 030 unknown GatewayError; no retry"
+  },
+  "archive": {
+    "bytes": 650396,
+    "sha256": "86fa8b487701c9bbf008f7daa34f6440cf20d0468e6476cafce23ac0ad0a58f8",
+    "local_member_readback": "verified",
+    "local_reconstruction": "verified"
+  },
+  "notion": {
+    "status": "verified",
+    "page_id": "422550cc-f4a7-8138-888d-cb7e2d979c1f",
+    "url": "https://app.notion.com/p/422550ccf4a78138888dcb7e2d979c1f?pvs=204",
+    "readable_outcome_checks": [
+      "99 accepted native stages in 99 attempts",
+      "99 accepted native stages in 102 attempts",
+      "stopped in the memorandum phase after 29 accepted stages",
+      "86fa8b487701c9bbf008f7daa34f6440cf20d0468e6476cafce23ac0ad0a58f8"
+    ],
+    "parts": [
+      {
+        "part": 1,
+        "page_id": "422550cc-f4a7-81f7-825a-e36dee93969f",
+        "url": "https://app.notion.com/p/422550ccf4a781f7825ae36dee93969f?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 2,
+        "page_id": "422550cc-f4a7-816d-a1d3-e2b2b7bb65ca",
+        "url": "https://app.notion.com/p/422550ccf4a7816da1d3e2b2b7bb65ca?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 3,
+        "page_id": "422550cc-f4a7-817d-bebb-c1359c9e07b0",
+        "url": "https://app.notion.com/p/422550ccf4a7817dbebbc1359c9e07b0?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 4,
+        "page_id": "422550cc-f4a7-8181-95ea-f101bb25c1f2",
+        "url": "https://app.notion.com/p/422550ccf4a7818195eaf101bb25c1f2?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 5,
+        "page_id": "422550cc-f4a7-81da-bc5d-f2f8525ff1d4",
+        "url": "https://app.notion.com/p/422550ccf4a781dabc5df2f8525ff1d4?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 6,
+        "page_id": "422550cc-f4a7-81e9-bd3b-d76c2d514e90",
+        "url": "https://app.notion.com/p/422550ccf4a781e9bd3bd76c2d514e90?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 7,
+        "page_id": "422550cc-f4a7-8197-aea3-dce2e1116d9d",
+        "url": "https://app.notion.com/p/422550ccf4a78197aea3dce2e1116d9d?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 8,
+        "page_id": "422550cc-f4a7-81b1-9d90-eeb1df2684d6",
+        "url": "https://app.notion.com/p/422550ccf4a781b19d90eeb1df2684d6?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 9,
+        "page_id": "422550cc-f4a7-8176-a7cf-e78d31f8ee73",
+        "url": "https://app.notion.com/p/422550ccf4a78176a7cfe78d31f8ee73?pvs=204",
+        "verified": true
+      },
+      {
+        "part": 10,
+        "page_id": "422550cc-f4a7-8144-bbae-ce709b772b7d",
+        "url": "https://app.notion.com/p/422550ccf4a78144bbaece709b772b7d?pvs=204",
+        "verified": true
+      }
+    ],
+    "method": "Each fetched complete fenced JSON part matched its local object exactly; all parts reconstruct the locally verified archive."
+  },
+  "github": {
+    "status": "pending"
+  },
+  "gitbook": {
+    "status": "pending",
+    "reason": "Previously redirected to inaccessible app.gitbook.com; recheck after publication."
+  },
+  "human_claim_disposition": "pending"
+}

@@ -1,0 +1,505 @@
+{
+  "prior_archive": "ask-002",
+  "original_source_count": 60,
+  "original_text_bytes": 62530,
+  "limit": 24000,
+  "comparison_limit": "Cravath evidence set changed; not an isolated protocol-effect comparison.",
+  "inventory": [
+    {
+      "id": "R01",
+      "title": "The 2026 Am Law 200",
+      "text_sha256": "e07dff637738a80455a8f43cf7e00627d1d6627531e3e1a970d248affc32fe77",
+      "included": true,
+      "web_source_id": "S1",
+      "selection_note": "Large-firm financial context; partial page capture, not full ranking."
+    },
+    {
+      "id": "R02",
+      "title": "After Topping $10 Billion, Kirkland Decides Revenue Rankings Are Gauche",
+      "text_sha256": "3c3509bc527a16d45759a30076201f3b53cf30f386e146d12294dbcee8c6f30d",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R03",
+      "title": "How Australian courts are shaping the way law firms choose AI tools",
+      "text_sha256": "1cc5ed08d6cda32448064a415d329cfc64b57ec12d7fd53010c5714570ee71e6",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R04",
+      "title": "How ChatGPT and Generative AI Systems will Revolutionize Legal Services and the Legal Profession",
+      "text_sha256": "440506d00f7e22ec5be233fa7b59108c1f306eb627ec9d4e6ba068157818414b",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R05",
+      "title": "Generative AI in Legal Education: A Targeted Literature Review of Legal Reasoning, Legal Writing, and Instructional Design Safeguards",
+      "text_sha256": "6d62b94390457b3b86610d59a343a3c5030dbe228e3991243bbb6a5f30e145a0",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R06",
+      "title": "Associate Compensation Scorecard: Biglaw’s 2025 Bonus Blitz",
+      "text_sha256": "b73c8cbe09cb9a933b737a2aa484f05261d383167d049652fd4d87ceb596b9b5",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R07",
+      "title": "Associate Compensation Scorecard: The 2026 Summer Of Salary Increases",
+      "text_sha256": "84c2509ad7a0d0a25a8a295cd1359e3b2e85a8ad24e3624a3b89a113d34b0ffe",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R08",
+      "title": "THE TRANSFORMATIVE ROLE OF ARTIFICIAL INTELLIGENCE IN LEGAL DRAFTING, CLIENT COMMUNICATION, AND LEGAL RESEARCH",
+      "text_sha256": "a33a33eca142cb4957fe4a2b09e82c43a219f65f8e4622e67e581986920ea2bb",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R09",
+      "title": "American Bar Association Issues Formal Opinion on Use of Generative AI Tools",
+      "text_sha256": "19e9d24d91520c7b8f52dfbb978fcd96d40cb02ee63e423f84cf2824ae04acf5",
+      "included": true,
+      "web_source_id": "S2",
+      "selection_note": "Secondary commentary on fees and AI governance; not the underlying ethics opinion."
+    },
+    {
+      "id": "R10",
+      "title": "ABA Addresses Lawyer Generative AI Use: Key Takeaways from ABA's Latest Ethics Opinion",
+      "text_sha256": "b6ad3049300a30058cbb9cb019b9ce090a7f4a824456135cc4ca171592b25e00",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R11",
+      "title": "The Pressures of Billable Hours: Lessons from a Survey of Billing Practices Inside Law Firms",
+      "text_sha256": "8bd70b3f6be9e16a4628222068c73f8a4adf2c311388664a8de54d55b0ceab75",
+      "included": true,
+      "web_source_id": "S3",
+      "selection_note": "Billable-hour incentives; partial historical abstract."
+    },
+    {
+      "id": "R12",
+      "title": "AI could eat Big Law's billable hours. Cooley's boss says bring it on.",
+      "text_sha256": "ea542dd56d5f39e13a8cf033fd5af2bc8b63159c2ee5beb2bfb4565f06f036b1",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R13",
+      "title": "As Partner and Counsel Hiring Hit a Five-Year High, Which Am Law 200 Firms Were Most Active?",
+      "text_sha256": "78c99ce32814181a86b8c801fe2e7e84198c746ab2e03a00da354ff789a9725b",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R14",
+      "title": "U.S. tightens controls on remote access to AI technology amid Nvidia fallout",
+      "text_sha256": "30e53db4ca70bc2189f99e76cc920aa1b2a8544a47fe94e7637055de65d3b86d",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R15",
+      "title": "2024 - Wikipedia",
+      "text_sha256": "b1aeb6dffb57fee55c99c395da3218cf0eb9aa60f998f633f821d5f92a37a844",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R16",
+      "title": "Law firms are feeding their secret sauce into AI",
+      "text_sha256": "a94567135228e36c108a490523d5419983f9a4d43d0e209a6144b07b8a36b980",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R17",
+      "title": "Biglaw Is Officially Running Out Of Summer To Announce Associate Raises",
+      "text_sha256": "3adc99a70f115213ab28c643962e3710e00da11006ed22959486d98fb20ce2ad",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R18",
+      "title": "How The Billable Hour Can Survive Generative AI",
+      "text_sha256": "a089158178952768f4e8909b310d36fc10fa87bcdac93756f74a6932657d525a",
+      "included": true,
+      "web_source_id": "S4",
+      "selection_note": "Counterargument that hourly billing persists; partial abstract."
+    },
+    {
+      "id": "R19",
+      "title": "Billable Hours and Work Flexibility: Navigating the Paradox in Law Firms",
+      "text_sha256": "f2534923b7bc1591b87755082fb6e1ec676a8fe33cac9b226cd949a53389b3ba",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R20",
+      "title": "Digital Technologies, Hiring, Training, and Firm Outcomes",
+      "text_sha256": "051ffe8b195e4532d2f86707a86636f6e8586c513c1b8361b3173d8e5d64c059",
+      "included": true,
+      "web_source_id": "S5",
+      "selection_note": "Hiring and training mechanism; cross-sector evidence, not law-firm causal proof."
+    },
+    {
+      "id": "R21",
+      "title": "Latham's AI-Fluent Junior Associates Prompt Firm to Revamp Training Playbook",
+      "text_sha256": "13cce5019156c4076e0cdcc98cabaa9f9f1245238284e1e21cb9b04749fb1988",
+      "included": true,
+      "web_source_id": "S6",
+      "selection_note": "Large-firm junior training; partial report."
+    },
+    {
+      "id": "R22",
+      "title": "AI Boom Forces Law Firm Tech Leaders To Rethink Training Practices",
+      "text_sha256": "a769b578cbbaf29a82ea53ddf8c564bf2b373dcc0ff002cdfc83e5ae251ccc32",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R23",
+      "title": "Law Firms Have Adopted AI: The Returns Depend on How They Run the Business",
+      "text_sha256": "5f0a35e01b6c678da21e5312502795e0de3c8674f87ae43a6d68c86b220787f5",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R24",
+      "title": "Am Law 100 2026: The Ranking, Revenue, PEP and What Changed",
+      "text_sha256": "47fdbb7b06b4c8c5d54f45e2334a015f5db1e03d9d50ab11a214d164e65eb479",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R25",
+      "title": "Overworked and Overlooked - How Work Allocation Shapes Associate Retention and Firm Performance",
+      "text_sha256": "a575be71a2db19cd22ff32e24c970242777026574242767c9811aa883877ae64",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R26",
+      "title": "Am Law 100 Lateral Partner Hiring Rose in 2024: Report",
+      "text_sha256": "b7e37948efd9a23816c800c95595f5e1beecd562c521178dda5f5872a55f9c3e",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R27",
+      "title": "The 2026 Am Law 100",
+      "text_sha256": "d391ea82552ce0c868834c5522e5a432cec3f8bfebe4da803cd82eb5efb93d3e",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R28",
+      "title": "The Top Biglaw Firms In New York City (2026)",
+      "text_sha256": "83c91ba094118926008e7f2506ff2b6674e90d02bf348b71b867d9217dda1039",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R29",
+      "title": "GPU prices, October 2026: AI compute market report – Otium",
+      "text_sha256": "938cd74004201099e66aeae27830cf9ab1b8d3ab4a71cecf252f8f18f4127b01",
+      "included": true,
+      "web_source_id": "S7",
+      "selection_note": "Compute rent/buy tradeoffs; calculator excerpt, not a future-price forecast."
+    },
+    {
+      "id": "R30",
+      "title": "Local Audit Firm Pricing Responses to Entry of the Big Four Accounting Firms into China",
+      "text_sha256": "163a3a9ac817ac945fddb0dd9f151abc59b37da19645a5add16207e94544a7c6",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R31",
+      "title": "AI Utilization Is 'Skyrocketing,' but Law Firms Aren’t Sweating Consumption Pricing",
+      "text_sha256": "69f60d62ae1be26ed9dd8dd854f90e24a765d4e2fdf1a913e2c609ccd68a5412",
+      "included": true,
+      "web_source_id": "S8",
+      "selection_note": "Counterevidence to inevitable prohibitive AI pricing; partial industry report."
+    },
+    {
+      "id": "R32",
+      "title": "How AI Will Impact the Future of Law Firm Excellence",
+      "text_sha256": "096c7a746450829d9417ab41b158efedb04aaaf7caae8d75b6cccdf64e5d9896",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R33",
+      "title": "Today's Firms, Tomorrow's Workers: The Aggregate Local Effects of Firm Entry",
+      "text_sha256": "9cfd5ceaeaf1fdb8181c6079ea869e385075d2ac3b61fa0ef57e0a1b7626e19b",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R34",
+      "title": "US law firm profits leapt in 2025, but 'warning signs' loom",
+      "text_sha256": "fec8c6b94eefadcf75942ce9d4b9465e57dde22f75ccb4c9ac88095bf7e6c9ee",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R35",
+      "title": "Local accounting firms’ pricing responses to entry of the Big Four accounting firms into China",
+      "text_sha256": "4b64cdd3995258b8099d66e80edb21864a5213d21bbffd242d8a03751d2aeb5e",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R36",
+      "title": "Billable Hours and Lawyer Stress Have Long Been Intertwined. Can AI Provide a Solution?",
+      "text_sha256": "1cf2804a7b6061eb6ef23743cc07803acaf3446061f4d42f981ed607e1d70142",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R37",
+      "title": "Launch HN: PointOne (YC W24) – Automated time tracking for lawyers",
+      "text_sha256": "f25886df8a4990a362449305eb0d5389e14df3c03c5b182c74df1f9121d03728",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R38",
+      "title": "Law firms' lateral frenzy shows self-reinforcing risk",
+      "text_sha256": "3cb5baf0f16710461cd119eacc2c31aedaebaff8375c5d48593cb9c685be5801",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R39",
+      "title": "Clio's 2026 Legal Trends Report reveals record gains in billable time as AI reshapes law firm economics",
+      "text_sha256": "2d20b0828cbaf351b8ce50cc01573704184799941f8e2a9f7cbe6c6c50b5f2ce",
+      "included": true,
+      "web_source_id": "S9",
+      "selection_note": "Vendor-reported firm economics; population differs from elite leverage firms and causality is unverified."
+    },
+    {
+      "id": "R40",
+      "title": "AI Spending and Economic Clouds Threaten the Partner Pay Win Streak",
+      "text_sha256": "04df181cedbb0bdc5474c9c1aadd5f03487eb9ddb9bcde2e61e7395312d1c161",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R41",
+      "title": "The End of the Billable Hour? How AI Can Transform Models of Time and Efficiency in Law",
+      "text_sha256": "e9c273dd34ead7b15adf03d1bf89106a0ecd5c397132b758b6fa1af881e4908e",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R42",
+      "title": "Multi-Agent AI for Indian Lawyers. Is this solving a real pain point?",
+      "text_sha256": "998956d428c51ffd8b66d32ba662ff7bd32cd83adb69333fd8371861c582df49",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R43",
+      "title": "The six-figure club: Associates at elite US legal firms set for bonus boom",
+      "text_sha256": "1b1ef35e18839fcf05403d1ee6178d7e2e2e7a5b8c665bd3b3d6887d45edf007",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R44",
+      "title": "Another Biglaw Bonus Match — And Extra Cash For The Associates Keeping The Lights On",
+      "text_sha256": "6a24cb0bd4396033d8f56ffe63a02f1dd1d89e26d8ae49ec7713d7eee7a898fd",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R45",
+      "title": "First-Year Associate Salary 2026: $235,000, Who Matched and What London Pays",
+      "text_sha256": "b7e6c84641d0f3503181425b33083ed2b6f7797274c9754e26833ed668d3221f",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R46",
+      "title": "Agentic AI Systems in Legal Practice: The Supervision Paradox and the Access Gap Between Solo and Enterprise Law Firms",
+      "text_sha256": "a6f3daa73932e86794889139a749b84a1dc2a8b032fede33ba38a430c021fcb1",
+      "included": true,
+      "web_source_id": "S10",
+      "selection_note": "Supervision and enterprise-scale differences; partial abstract, not verified findings."
+    },
+    {
+      "id": "R47",
+      "title": "AI policy your bar association wrote is for BigLaw; here's what solo, small firms should do instead",
+      "text_sha256": "0fe2f2b2e8548b4ebb312f01eead5a4c8d26856377f4d62eacdbb2e93cebf512",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R48",
+      "title": "New York State Bar Association tells lawyers not to bill for time saved by AI",
+      "text_sha256": "fac46f04bf464cec7dd3556c016091bcd8b987d38bc9b09fae11a2da4b11920f",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R49",
+      "title": "How Harvey’s Legal AI Agents Hit US$15.5bn Valuation",
+      "text_sha256": "131fcc727879c6fca9994d9e90f145e6a098ee18cbc9dcabe20e23899e941f6a",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R50",
+      "title": "The 2025 Am Law 100: Profits Per Equity Partner Ranking",
+      "text_sha256": "aefe5bccf52b035b4ae96ee814508c6138663ae8a8fd7af2cc26b84f1c2c924a",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R51",
+      "title": "Legal Departments Retreat From Secondees, Spend More on Interim Counsel",
+      "text_sha256": "56d94442e80ceafcc3ab5d7b8a27705167497432aca140d1a4acb96e59904129",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R52",
+      "title": "The 2026 Am Law 100: Ranked by Profits Per Equity Partner",
+      "text_sha256": "3bbb79f0bde74671ead8a8251580ab9b44eeede098d9e64885199ba903b020a9",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R53",
+      "title": "The 2025 Am Law 100: Ranked by Profits Per Equity Partner",
+      "text_sha256": "7a86b3ee93e12e8336ca5801c403b89941e08f1e9233ec18a7558404042ca343",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R54",
+      "title": "The 2025 Global 100 Ranked by Profit Per Equity Partner",
+      "text_sha256": "9568b5cbacf615cb2db9bb1e9ae450f2288af1778eb2b15ea067360228b3609b",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R55",
+      "title": "Governing AI in EU Law Enforcement: An Integrated Lifecycle Model for Legal Accountability",
+      "text_sha256": "02f20b4ae72f61d48ead2de7c0aa81e530a42a5c6d8d96984898209d2277bede",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R56",
+      "title": "NOWJ@COLIEE 2026: Adaptive Pipelines for Legal Retrieval and Reasoning",
+      "text_sha256": "e15a860407ca9aabe702a694d6ef013c21540a99e1bc402af93d3d12a4fa893c",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R57",
+      "title": "New Generative AI Study Highlights Adoption, Use and Opportunities in the Legal Industry",
+      "text_sha256": "f9c005e525cfac7b24b8cc047cf57cb8c52f2514545408d2cceaba9463681440",
+      "included": true,
+      "web_source_id": "S11",
+      "selection_note": "Adoption by organization size; sponsor announcement with partial capture."
+    },
+    {
+      "id": "R58",
+      "title": "Summit offered research-based roadmap for law firms seeking to implement generative AI",
+      "text_sha256": "e89d77ea3261f158a6b0035f987dbab32c08a4a4a4d2fbdbcccd980ec1a82def",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    },
+    {
+      "id": "R59",
+      "title": "Artificial intelligence data centers and US electricity demand: Financial implications for generation and grid expansion",
+      "text_sha256": "6df0f715b6f3338c72db062fc034da33f38113be479b6716068d9968730ecddd",
+      "included": true,
+      "web_source_id": "S12",
+      "selection_note": "Possible energy-cost channel; partial secondary research abstract, not a legal-inference price estimate."
+    },
+    {
+      "id": "R60",
+      "title": "The Cost of Intelligence: Impacts of AI Data Centers on US Electricity Prices",
+      "text_sha256": "9671fa0b7983a62c07e652ef7c1b163f4f56c908fe96a2eb31ff0eb535b36140",
+      "included": false,
+      "web_source_id": null,
+      "selection_note": "Excluded from bounded subset: overlapping, off-topic or insufficiently useful captured text; no claim the full underlying source is irrelevant."
+    }
+  ],
+  "checks": [
+    {
+      "query": "ai-proficiency",
+      "source_count": 9,
+      "full_live_packet_bytes": 17342,
+      "question_unchanged": true,
+      "included_source_text_unchanged": true
+    },
+    {
+      "query": "cravath-cost",
+      "source_count": 12,
+      "full_live_packet_bytes": 23491,
+      "question_unchanged": true,
+      "included_source_text_unchanged": true
+    }
+  ]
+}

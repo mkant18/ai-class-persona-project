@@ -1,0 +1,30 @@
+{
+  "attempt_id": "stage-030-1",
+  "broker_request_id": "ce8edfa667a5b48b5e624988a49382f0a9fdc1ee20f8d3a940fa3c2a27382029",
+  "created_at": 1795543635.3739994,
+  "deadline": 1795543875.3739994,
+  "dispatch_sha256": "9a3065d4bab5e14055d2fa4d62fb46fb4e16e4203bd801f6fc1e26692701299d",
+  "dispatched_at": 1795543635.4253302,
+  "failure": "GatewayError",
+  "operation_id": "ce8edfa667a5b48b5e624988a49382f0a9fdc1ee20f8d3a940fa3c2a27382029",
+  "phase": "memorandum",
+  "prompt_sha256": "bbeecfe6f627adce5771943bed88a8df68b54eb68b4b81ce87335af786bf1e53",
+  "reservation": {
+    "cost_microusd": 0,
+    "generations": 1,
+    "output_tokens": 8192
+  },
+  "round": 1,
+  "route_sha256": "787a2b42181cc1b973e3411ef3bb9527b8dad0936a4e4b428a21ed190872b67d",
+  "schema_version": "1.0.0",
+  "session_actor": "justice-disruptors",
+  "state": "unknown",
+  "updated_at": 1795543685.6489196,
+  "diagnosis": "Only GatewayError class retained; no safe specific cause established. No completion or native receipt available for this dispatched call. Unknown outcome was not retried.",
+  "server_stderr_bytes": 0,
+  "code_evidence": [
+    "scripts/agent_supervisor.py:484 records exception class for dispatched unknown outcomes",
+    "scripts/chamber_gateway.py:320 discards native stderr"
+  ],
+  "follow_up": "A future diagnostic change should retain credential-free typed error codes before a separately versioned new hearing; never rewrite this attempt as known failed."
+}

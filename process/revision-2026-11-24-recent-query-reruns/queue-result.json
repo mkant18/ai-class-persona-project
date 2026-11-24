@@ -1,0 +1,50 @@
+[
+  {
+    "query": "ai-proficiency",
+    "id": "live-32c2a5fa20bce469ce591626be065b01",
+    "state": "complete",
+    "phase": "closed",
+    "completed_stages": 99,
+    "can_resume": false,
+    "error": null,
+    "attempts": 99,
+    "tally": {
+      "answer": "candidate-truth-defenders",
+      "counts": {
+        "candidate-disruptors": 4,
+        "candidate-truth-defenders": 5
+      },
+      "ballot_round": 2,
+      "denominator": 9
+    }
+  },
+  {
+    "query": "cravath-cost",
+    "id": "live-16cbbe7987f2be9f889907bb22fc643a",
+    "state": "complete",
+    "phase": "closed",
+    "completed_stages": 99,
+    "can_resume": false,
+    "error": null,
+    "attempts": 102,
+    "tally": {
+      "answer": "candidate-builders",
+      "counts": {
+        "candidate-builders": 5,
+        "candidate-power-critics": 4
+      },
+      "ballot_round": 2,
+      "denominator": 9
+    }
+  },
+  {
+    "query": "hiring-2027",
+    "id": "live-38c5c2625b3bdb73f85d1475d3ed4564",
+    "state": "blocked",
+    "phase": "memorandum",
+    "completed_stages": 29,
+    "can_resume": false,
+    "error": "GatewayError: run stopped; inspect saved attempts before recovery.",
+    "attempts": 32
+  }
+]

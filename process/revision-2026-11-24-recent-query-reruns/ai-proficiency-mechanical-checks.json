@@ -1,0 +1,159 @@
+{
+  "query": "ai-proficiency",
+  "run_id": "live-32c2a5fa20bce469ce591626be065b01",
+  "state": "complete",
+  "phase": "closed",
+  "accepted_stages": 99,
+  "attempts": 99,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 1787708,
+    "output_tokens": 37434
+  },
+  "nonaccepted_attempts": [],
+  "maximum_prompt_bytes": 180305,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality.",
+  "tallies": [
+    {
+      "answer": null,
+      "author": null,
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 1,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I vote for Disruptors because its proposed comparison of portable workflows, independently checked quality, data controls and matter-level value could reward useful capability without making OpenAI or Anthropic access a credential [S1, What in-house counsel can do now; S7, offering; S8, legal listings]. Portability is a designed inference, not a measured access gain. Truth Defenders is the strongest eligible alternative: its emphasis on accuracy, lawyer supervision and client value is well suited to consequential work, but it gives less attention to whether clients can compare and change tools. The vote is conditional and uncalibrated. Limited visibility, unclear savings and divided expectations do not establish growing actual U.S. selection by 2035 [S1, survey summary; S3, key findings]."
+        },
+        "justice-displaced": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "I vote for Humanists’ conditional assessment: clients may increasingly value demonstrated AI proficiency alongside legal expertise, especially in process-heavy matters, without treating OpenAI or Anthropic access as a credential. Its attention to retained lawyer judgment is relevant to professional formation, though worker voice and protected training are my card’s designed conditions, not documented client selection criteria [S2, matter types; S6, pp. 2–3]. Truth Defenders is the strongest eligible alternative: it more explicitly calls for contestable checks of accuracy, confidentiality, supervision and client value [S1, counsel questions; S6, pp. 2–3]. Neither candidate establishes an actual U.S. hiring trend: visibility is limited, savings unclear and near-term expectations divided [S1, survey summary; S3, key findings]."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I vote for power-critics because its contestable procurement approach tests quality, data controls, client value and switching rather than mistaking OpenAI or Anthropic integrations for proficiency. Switching is a designed condition, not an observed client criterion. Builders is the strongest eligible alternative: comparative pilots could test cost, quality and access, but wider access gains are not in source [S1, What in-house counsel can do now; S7, offering; S8, legal listings]. Chambers reports some selection for efficient AI strategies, particularly where work is process-heavy; complex judgment warrants different scrutiny [S2, client-facing capability and matter types]. Limited visibility, unclear savings and divided expectations leave broader actual selection growth through 2035 unproven [S1, survey summary; S3, key findings]."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I favor truth-defenders because it distinguishes demonstrated workflow competence from OpenAI or Anthropic branding and requires matter-level checks of accuracy, confidentiality, supervision and client value. That is a plausible, uncalibrated path to greater client scrutiny by 2030–2035, especially for process-heavy work, not evidence of a broad change in actual hiring [S1, What in-house counsel can do now; S2, client-facing capability and matter types]. Safety-community is the strongest eligible alternative: its correction paths add useful governance, but its candidate gives less emphasis to the gap between procurement suggestions and observed decisions [S1, survey summary; S3, key findings]. Ecological footprints and ecological selection criteria are not in source."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I vote for power-critics because it makes viable switching part of evaluating AI proficiency, consistent with the card’s resilience principle without treating geopolitical motives as documented client behavior. Its conditional forecast distinguishes process-heavy from judgment-intensive matters and demands checked quality, data governance and client value rather than OpenAI or Anthropic credentials [S2, client-facing capability and matter types; S7, offering; S8, legal listings]. Disruptors is the strongest eligible alternative: its portable-workflow approach similarly limits dependence, but it states less explicitly what clients should test when switching providers. Neither proposal establishes future procurement behavior: current visibility is limited, savings unclear and selection expectations divided; representative U.S. hiring trends are not in source [S1, survey summary; S3, key findings]."
+        },
+        "justice-humanists": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I favor the truth-defenders’ conditional answer because it distinguishes demonstrated, matter-level proficiency from vendor branding and treats actual selection growth as unproven. Client questions about accuracy offer a plausible procurement pathway, while reported client selection for efficient AI strategies is qualitative and varies by matter [S1, What in-house counsel can do now; S2, client-facing capability and matter types]. The strongest eligible alternative, safety-community, adds useful correction paths, but its proposed controls likewise lack evidence of adoption as selection criteria [S6, pp. 2–3; S3, key findings]. Limited visibility and divided expectations temper this uncalibrated vote; independently measured quality and representative U.S. hiring trends are not in source [S1, survey summary; S3, limitations]."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I vote for Disruptors because its candidate distinguishes portable, contestable workflows and checked quality from OpenAI or Anthropic branding, while acknowledging that growth in actual selection is unproven. Chambers reports some clients choosing firms for efficient AI strategies, especially where process-heavy work permits comparison; that does not establish a representative procurement trend [S2, client-facing capability and matter types]. The strongest eligible alternative, Truth Defenders, more explicitly names lawyer review, but says less about clients’ ability to switch providers [S6, pp. 2–3]. Limited visibility, unclear savings and divided expectations constrain either forecast; independent quality results and effective portability are not in source [S1, survey summary; S3, key findings]."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I favor truth-defenders because its conditional answer distinguishes demonstrated workflow competence from vendor branding and calls for matter-level checks of quality, confidentiality, lawyer review and client value. That fits client questions about validation and the greater scope for efficiency tests in process-heavy than judgment-intensive matters [S1, What in-house counsel can do now; S2, matter types; S6, pp. 2–3]. The strongest eligible alternative, power-critics, adds valuable switching options, but does not state lawyer review as clearly. Neither candidate establishes a broad change in actual hiring: visibility is limited, reported near-term expectations are divided, and vendor listings prove no proficiency [S1, survey summary; S3, key findings; S7, offering; S8, legal listings]."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for Safety Community because its matter-level checks of quality, confidentiality, supervision, correction and client value make AI proficiency contestable rather than treating OpenAI or Anthropic offerings as credentials. That fits the reported client questions about accuracy validation and the greater caution warranted for judgment-intensive work [S1, What in-house counsel can do now; S2, matter types]. The strongest eligible alternative is Power Critics: viable switching would help prevent vendor dependence, but its effectiveness as a procurement criterion is not in source [S8, legal listings]. This is a conditional, uncalibrated choice, not a finding: limited visibility and divided expectations do not establish growing actual U.S. selection by 2035 [S1, survey summary; S3, key findings]."
+        }
+      },
+      "counts": {
+        "candidate-disruptors": 2,
+        "candidate-humanists": 1,
+        "candidate-power-critics": 2,
+        "candidate-safety-community": 1,
+        "candidate-truth-defenders": 3
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [
+        "candidate-truth-defenders",
+        "candidate-disruptors"
+      ],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    },
+    {
+      "answer": "candidate-truth-defenders",
+      "author": "justice-displaced",
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 2,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "In this runoff I retain my vote for Disruptors. Its conditional answer favors portable workflows, checked quality, data controls and matter-level value over OpenAI or Anthropic branding; portability is a designed inference, not a demonstrated access gain [S7, offering; S8, legal listings; S9, configuration]. Truth Defenders is the strongest eligible alternative: its explicit attention to confidentiality and lawyer review is valuable, especially for judgment-intensive matters, but it says less about clients’ ability to compare or change tools [S2, matter types; S6, pp. 2–3]. Neither answer establishes growing actual U.S. firm selection through 2035: client visibility is limited, savings unclear and near-term expectations divided [S1, survey summary; S3, key findings]."
+        },
+        "justice-displaced": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "In this runoff, I favor Truth Defenders: its conditional answer calls for matter-level checks of quality, confidentiality, lawyer review and client value rather than treating OpenAI or Anthropic offerings as credentials. Lawyer review also matters to professional formation, though worker voice and protected training are my card’s designed conditions, not documented client criteria [S1, counsel questions; S6, pp. 2–3]. Disruptors is the strongest eligible alternative: portable workflows could improve client choice, but effective portability and its use in selection are not in source [S7, offering; S8, legal listings]. Neither answer establishes growing actual U.S. hiring criteria through 2035; visibility, savings and near-term expectations remain mixed [S1, survey summary; S3, key findings]."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders in this runoff. Its candidate makes matter-level checks of workflow quality, confidentiality, lawyer review and client value more important than OpenAI or Anthropic branding. That is a plausible conditional procurement pathway, especially for process-heavy work; complex judgment warrants greater caution [S1, What in-house counsel can do now; S2, client-facing capability and matter types; S6, pp. 2–3]. Disruptors offers the strongest contrasting case for portable workflows and client choice, but it is my own candidate and ineligible for my vote. Portability is also a designed condition, not an observed selection criterion. Limited visibility and divided expectations leave growth in actual U.S. hiring decisions through 2035 unproven [S1, survey summary; S3, key findings]."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders because it makes demonstrated, matter-level workflow competence—not OpenAI or Anthropic branding—the relevant consideration: clients could check accuracy, confidentiality, lawyer review and value alongside legal expertise [S1, What in-house counsel can do now; S6, pp. 2–3]. Disruptors is the strongest eligible alternative: portable workflows could help clients compare firms and avoid dependence, but effective portability is not in source [S7, offering; S8, legal listings]. This is a conditional, uncalibrated choice, not a finding about hiring by 2035. Process-heavy and judgment-intensive matters differ; limited visibility, unclear savings and divided expectations constrain both forecasts [S1, survey summary; S2, matter types; S3, key findings]. Ecological selection criteria are not in source."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I vote for Disruptors in this runoff because its emphasis on portable workflows fits the card’s resilience principle while requiring checked quality, data controls and client value rather than OpenAI or Anthropic credentials. Portability is a proposed safeguard, not an observed procurement criterion [S7, offering; S8, legal listings]. Truth Defenders is the strongest eligible alternative: its explicit lawyer review and matter-level accuracy checks better address consequential work, but it gives less attention to dependence on a provider [S1, What in-house counsel can do now; S6, pp. 2–3]. This conditional vote is uncalibrated: process-heavy and judgment-intensive matters differ, and representative U.S. hiring trends through 2035 are not in source [S2, matter types; S3, key findings]."
+        },
+        "justice-humanists": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I retain my conditional vote for Truth Defenders. Its candidate makes lawyer review, checked workflow quality, confidentiality and client value more explicit than vendor branding, which matters especially where legal judgment must remain accountable [S6, pp. 2–3; S7, offering; S8, legal listings]. Disruptors is the strongest eligible alternative: portable workflows could help clients compare firms and avoid dependence, but effective portability as a selection criterion is not in source [S1, What in-house counsel can do now; S8, legal listings]. Process-heavy matters offer clearer efficiency tests than judgment-intensive work. Limited visibility and divided expectations mean growing actual U.S. hiring effects through 2035 remain unproven [S1, survey summary; S2, matter types; S3, key findings]."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I retain my vote for Disruptors. Its candidate pairs checked quality and data controls with portable workflows and client value, rather than treating OpenAI or Anthropic offerings as credentials. Portability is a designed condition; effective switching is not in source [S7, offering; S8, legal listings]. Truth Defenders is the strongest eligible alternative: it names lawyer review more clearly, particularly valuable for judgment-intensive matters, but gives less attention to clients’ ability to change providers [S2, matter types; S6, pp. 2–3]. Chambers reports some selection for efficient AI strategies, yet limited visibility, unclear savings and divided expectations leave growth in actual U.S. selection through 2035 unproven [S2, client-facing capability; S1, survey summary; S3, key findings]."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I retain my conditional vote for Truth Defenders: its candidate makes checked workflow quality, confidentiality, lawyer review and client value more important than OpenAI or Anthropic branding. That fits client questions about validation and the distinction between process-heavy and judgment-intensive matters [S1, What in-house counsel can do now; S2, matter types; S6, pp. 2–3]. Disruptors is the strongest eligible alternative: portable workflows could preserve client choice, but effective portability is not established by the advertised integrations [S7, offering; S8, legal listings]. This is not a calibrated likelihood or a finding about hiring. Limited visibility and divided expectations leave growth in actual U.S. selection through 2035 unproven [S1, survey summary; S3, key findings]."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I vote for Disruptors, the eligible runoff candidate. Its conditional answer favors portable workflows, checked quality, data controls and matter-level client value over OpenAI or Anthropic branding; it also distinguishes process-heavy work from complex judgment [S2, matter types; S7, offering; S8, legal listings]. Truth Defenders is the strongest substantive alternative: its emphasis on lawyer review and contestable accuracy checks fits the client questions reported by ACC, but I proposed it and cannot vote for it [S1, What in-house counsel can do now]. This is an uncalibrated choice, not a finding: limited visibility, unclear savings and divided expectations leave growth in actual U.S. selection through 2035 unproven [S1, survey summary; S3, key findings]."
+        }
+      },
+      "counts": {
+        "candidate-disruptors": 4,
+        "candidate-truth-defenders": 5
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [
+        "candidate-truth-defenders",
+        "candidate-disruptors"
+      ],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    }
+  ],
+  "ballot_count": 18,
+  "brief_count": 9,
+  "no_self_votes": true,
+  "http_events_equal_saved_export": true,
+  "export_sha256": "558ad014fca4e2c99c56cd1165ba49200e5c30574738d36b289637090d5e4233"
+}

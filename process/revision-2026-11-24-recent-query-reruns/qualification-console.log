@@ -1,0 +1,45 @@
+{
+  "mode": "non-secure-research",
+  "created_at": 1795540009.8463054,
+  "identity": {
+    "files": {
+      "chamber_live_provider.py": "3c2d6c73e38f5f761681d3a6248f5d982acd6e8397c52189d85db154fa0d10f6",
+      "chamber_gateway.py": "ab120e0b2e361b864997df61c6b48b45de4056a073373f6faf6f3d203c5d8bf3",
+      "provider_adapters.py": "69b1b1495e95e15f38f19fa9e3d18a21246310dbb4ea52b7e516a72d54b33384",
+      "agent_supervisor.py": "390b539d822f8cbdce52e97a2135cc8b76776bb655f291fe63f1c790c71e1fec",
+      "chamber_live.py": "62613799fd1d6c38e2de440ab71cbae2860aef514ed697eeca8f3227ad96a088",
+      "agent_contract.py": "5ec92bc202c1003dd67327dbddc5f8ba007d1b7e91588a0fc1b5703be650f96b",
+      "chamber_forum.py": "43a56ffcb0e5e1ed0f577a219633130a003203cf6f1de125314e34b61e722130",
+      "chamber_runtime.py": "a5ad5cd5f4a3a4d800678f6d51c81fc8012bcfc194e03462070a84f8c0b6f764",
+      "persona_agents.py": "6d231836e7548aa8d58b0ba31551bf2ac5681fe2b3a64462e88a7f6ce70f5c05",
+      "persona-registry-v1.json": "db03f0df27ffd5dbf8c8023906cfc1abbb7e44b53a048179cfff9ef67085fc55",
+      "chamber-personas-v1.json": "efd80e42b962896060c1ca1ff0c1c2b4e0870a5621ad7c541ddca8901ab3689d"
+    },
+    "binary_sha256": "dd13bdb162a184fa04039488b234a8258ef9b76f84e926c505d5742b19249a6a",
+    "home": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\codex-oauth-home",
+    "catalog_sha256": "cb34a5114118cac100f66c00c6be0bc64ad9b7e8a61290dcedec33813de65e14"
+  },
+  "route_sha256": "787a2b42181cc1b973e3411ef3bb9527b8dad0936a4e4b428a21ed190872b67d",
+  "checks": [
+    "fresh-text-json",
+    "source-instruction-boundary",
+    "complete-sentence",
+    "representative-initial",
+    "format-candidate",
+    "format-ballot",
+    "format-brief"
+  ],
+  "evidence": "M:\\Coding_Projects\\ai_ap_outcomes\\.chamber-runtime\\qualification-runoff-20261124-001",
+  "input_sha256": {
+    "fresh-text-json": "f6bdff73325b804ea9f5187e058f56cb608a7c3aebdf13b1fa84e3414479f062",
+    "source-instruction-boundary": "00b1a3958dfdeecd6f87ca14129736da1b135c81a45b03b32894ff4c7a208b15",
+    "complete-sentence": "b9a72c7f23863222093dc4baab63929704d0aa9cbdf3e8701a4e253873c3cb55",
+    "representative-initial": "1be001fbd1384815f2ada73ef7932f6f1617e32de1e7d6ea88b86639c9133401",
+    "format-candidate": "c11f156e77f4926c725436dcc6eb88bc310e7b0f2fb5cc3a3133e56e3c7c9eb6",
+    "format-ballot": "7aad24016edd3194e2cd0cc64778154422eb54e08c2bc5a1c27f5fde481482a8",
+    "format-brief": "e8d293c64f61258404a527b163b193a60bed6fd84aa7350f38b1695764ed0891"
+  },
+  "outputs_sha256": "6c4c68355206aed3f3e16f16b4b3171db9f1d84aea9c9566e8890e355c834f26",
+  "preview_packet_sha256": "acd6d64bea1abb59288bf1671b0a6473911b25c5b48b691921a906b0a538e3ea",
+  "limitations": "NON-SECURE research. Native text-only subscription route; no OS isolation qualification. Token limit is checked on observed usage, not a hard upstream generation cap. Zero metered API spend does not mean zero subscription consumption. Format and ending checks are syntactic only; inspect all preview outputs for substantive completeness."
+}

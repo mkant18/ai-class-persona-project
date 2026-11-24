@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-24",
+  "timezone": "America/New_York",
+  "base_commit": "e10e1078bb1609e39af2d6fdff008ec934cad119",
+  "initial_git": "clean; origin fetched; HEAD and origin/main identical",
+  "authorization": [
+    "Ok, re-run the recent queries please.",
+    "Include the older hiring question too"
+  ],
+  "qualification": {
+    "path": ".chamber-runtime/qualification-runoff-20261124-001",
+    "checks": 7,
+    "exit_code": 0,
+    "coordinator_preview_review": "Complete responses; initial preview separates conditional mechanisms from evidence; ballot uses an eligible other-candidate test ID and disclaims an operative vote; brief includes all five sections.",
+    "scope": "NON-SECURE native text route; syntax and bounded canaries are not research validity or isolation."
+  },
+  "server": {
+    "prior_port": 65393,
+    "prior_observation": "Connection refused, WinError 10061; no matching Python chamber_web process found.",
+    "new_pid": 28120,
+    "new_port": 65393,
+    "launch": "Fresh hidden python -m scripts.chamber_web --port 65393; existing data preserved; Open-Chamber.cmd reopened the new desk for the user."
+  },
+  "operator_probe_failures": [
+    "An optional nonexistent process/runs/ask-002.md path produced rg execution error; actual archive was inspected through scripts.run_library.load_run.",
+    "An inspection used the Windows default text encoding and raised UnicodeDecodeError; corrected to explicit UTF-8, with no data mutation.",
+    "Sandbox process inspection was denied; normal-host read-only inspection succeeded."
+  ],
+  "source_policy": "Historical packets only; no refreshed legal advice or source authentication claimed. Cravath uses an explicit 12-of-60 subset with complete included captures.",
+  "native_case_results": "Recorded separately in per-query mechanical checks and queue-result.json after termination.",
+  "gitbook": "Process index HTTP 500 redirect to inaccessible app.gitbook.com; rendered freshness unverified.",
+  "closing_operator_notes": [
+    "Coordinator inspection initially used oversized console output; exact artifacts retained unchanged. A UTF-8 read was retried explicitly after a cp1252 decode failure. Unapplied patch context errors changed no files.",
+    "All three terminal audits passed within their stated scope; hiring unknown call not retried."
+  ]
+}

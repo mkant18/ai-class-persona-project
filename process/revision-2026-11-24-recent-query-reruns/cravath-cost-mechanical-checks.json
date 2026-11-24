@@ -1,0 +1,178 @@
+{
+  "query": "cravath-cost",
+  "run_id": "live-16cbbe7987f2be9f889907bb22fc643a",
+  "state": "complete",
+  "phase": "closed",
+  "accepted_stages": 99,
+  "attempts": 102,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 1856785,
+    "output_tokens": 36167
+  },
+  "nonaccepted_attempts": [
+    {
+      "id": "stage-001-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-015-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-040-1",
+      "state": "failed",
+      "failure": "output-byte-limit",
+      "live_failure": "live-byte-bound"
+    }
+  ],
+  "maximum_prompt_bytes": 171588,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality.",
+  "tallies": [
+    {
+      "answer": null,
+      "author": null,
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 1,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I vote for Disruptors because its candidate answers the leverage question without predicting collapse: costly inference could make financing and supervision more important than junior-hour volume. Its proposal for shared compute gives smaller practices a possible route to capability, matching Builders’ access priority, but usable access is a design goal, not a finding (S7, R29; S10, R46). The strongest eligible alternative is Power Critics, which better addresses concentrated control and clients’ ability to challenge decisions; I favor Disruptors’ more direct access proposal while accepting that risk. Hourly billing may survive, and future prices, staffing ratios and access gains are not in source (S4, R18; S8, R31)."
+        },
+        "justice-displaced": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "I vote for Humanists because their proposal preserves supervised drafting and some independent reasoning alongside useful AI assistance, rather than assuming that expensive inference makes junior lawyers dispensable. That protects a training pathway central to durable worker capability. Latham’s reported curriculum revision shows adaptation, not that associates are losing judgment or jobs (S6, R21). Builders offer the strongest eligible alternative: shared-inference trials could improve client access while training junior reviewers, but their candidate gives less attention to whether juniors retain substantive work and agency (candidate-builders; S6, R21). Neither future compute prices nor staffing effects are in source; hourly billing may survive, and current pricing reports do not establish the stipulated shock (S4, R18; S8, R31)."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-builders",
+          "nomination": "justice-builders",
+          "rationale": "I vote for Builders because its proposed shared-inference pilots test whether smaller providers and clients gain usable access, rather than assuming that expensive AI either destroys or preserves Cravath-style leverage. Its conditional shift toward selective inference and supervised junior work fits the stipulated scenario; training changes are reported, not proof of staffing effects (S6, R21). Power Critics is the strongest eligible alternative: practical switching and client challenge address the risk that capital-rich firms control scarce inference, but its candidate offers less direct testing of shared access (S10, R46). Future prices, leverage ratios and access gains are not in source; current reporting does not establish prohibitive pricing (S8, R31)."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I vote for Power Critics because its candidate addresses the central risk of the stipulated expensive-inference split: leverage may shift toward firms that can finance and supervise scarce capacity, with consequences for clients and smaller practices. Its proposed contestability and switching safeguards are designed commitments, not demonstrated remedies (S10, R46). The strongest eligible alternative is Disruptors: shared compute could widen access, but the rent-versus-buy excerpt does not establish that a commons would be usable or affordable (S7, R29). Neither candidate measures ecological burdens; data-center projections cannot supply legal-AI footprints (S12, R59). Future prices and leverage ratios are not in source (S8, R31)."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "The power-critics candidate best addresses the strategic risk that costly inference shifts Cravath-style leverage toward firms controlling access, without assuming the associate pyramid disappears. Its proposed client challenge and practical switching safeguards would constrain dependence, though their effectiveness is not in source. The strongest eligible alternative, disruptors, proposes portable tools and shared compute that might diversify capacity for smaller practices; usable access is likewise unproven (S7, R29; S10, R46). Neither candidate establishes future prices or staffing effects. An abstract argues hourly billing may survive, and current reporting does not establish massive price hikes (S4, R18; S8, R31)."
+        },
+        "justice-humanists": {
+          "answer": "candidate-displaced",
+          "nomination": "justice-displaced",
+          "rationale": "I vote for Displaced because its conditional account preserves two plausible paths: supervised junior work could remain valuable, or scarce inference could reduce junior roles. Its call for paid training addresses the Humanists’ concern that a financially viable firm might lose the practice through which associates develop judgment. Latham’s reported curriculum change shows adaptation, not displacement or retained competence (S6, R21). Builders is the strongest eligible alternative: comparative access pilots and junior verification training could benefit clients, but their gains remain untested (S2, R09; S6, R21). Hourly billing may survive, current reports do not establish prohibitive prices, and future staffing effects are not in source (S4, R18; S8, R31)."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "The Disruptors’ candidate best addresses who can access scarce inference: portable tools and governed shared compute could give smaller practices a way to compete without reproducing a large associate pyramid. That is a proposed route to practical exit, not an established result; the rent-versus-buy excerpt does not demonstrate affordable access (S7, R29). The strongest eligible alternative is Truth Defenders, whose client challenge and supervised judgment better address accountability, but whose candidate says less about control of compute. Enterprise supervision could instead entrench incumbents (S10, R46). Hourly billing may survive, and future prices, leverage ratios, and commons outcomes are not in source (S4, R18; S8, R31)."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-builders",
+          "nomination": "justice-builders",
+          "rationale": "I vote for Builders because its proposal tests shared inference, junior verification and monitored fallback against client outcomes before expansion. That best preserves correction pathways without assuming expensive AI must replace associates or favor incumbents. These are designed trials, not demonstrated safeguards (S6, R21; S2, R09). Truth Defenders is the strongest eligible alternative: supervised, contestable conclusions protect clients, but its candidate is less explicit about testing access and fallback before deployment (S10, R46). Large firms could still capture scarce capacity, and hourly billing may survive (S4, R18). Future prices, staffing effects and pilot results are not in source; current reports do not establish prohibitive pricing (S8, R31)."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I vote for Power Critics because its conditional account distinguishes a possible shift from junior-hour leverage to control of costly inference from a claim that the Cravath model collapses. Its proposed challenge and switching safeguards fit the Truth Defenders’ concern for contestable judgment, though their effectiveness is not in source. The strongest eligible alternative is Builders: comparative access pilots and junior verification training offer a constructive response, but their benefits are likewise untested. An abstract argues hourly billing may survive, and current industry reporting does not establish prohibitive prices. Future leverage ratios and client outcomes are not in these partial, unverified excerpts (S10, R46; S4, R18; S8, R31)."
+        }
+      },
+      "counts": {
+        "candidate-builders": 2,
+        "candidate-displaced": 1,
+        "candidate-disruptors": 2,
+        "candidate-humanists": 1,
+        "candidate-power-critics": 3
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [
+        "candidate-power-critics",
+        "candidate-builders"
+      ],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    },
+    {
+      "answer": "candidate-builders",
+      "author": "justice-displaced",
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 2,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "In this runoff, Power Critics is the eligible candidate; Builders is my own submission and cannot receive my vote. Power Critics offers a conditional answer: expensive deep inference could shift Cravath-style leverage toward firms able to finance and supervise it, without proving that junior work or hourly billing disappears. Its proposed client challenge and practical switching address the risk that scarce capacity concentrates power, though those remedies are untested (S10, R46; S4, R18). Builders’ comparative access pilots are a valuable but ineligible alternative; their access gains are likewise unproven. Future prices, staffing ratios, and remedy effectiveness are not in source, and current reporting does not establish prohibitive prices (S8, R31)."
+        },
+        "justice-displaced": {
+          "answer": "candidate-builders",
+          "nomination": "justice-builders",
+          "rationale": "I vote for Builders because its proposed trials combine supervised junior work and verification training with tests of client access, rather than treating a thinner associate tier as an automatic gain. Those trials could protect a paid route to professional development, but they do not establish worker voice or durable livelihoods; those outcomes would need to be tested. Power Critics is the strongest eligible alternative: its challenge and switching safeguards address the risk that capital-rich firms control scarce inference, but its candidate offers less direct protection for junior training (S10, R46). Latham’s reported training change proves neither displacement nor improved skills (S6, R21). Future prices and staffing effects are not in source (S8, R31)."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-builders",
+          "nomination": "justice-builders",
+          "rationale": "I vote for Builders in the runoff because its proposed shared-inference trials would test whether smaller providers and clients gain usable access while firms adapt junior training and supervision. That addresses Cravath-style leverage without assuming the associate pyramid disappears; the trials and their benefits are designed, not observed (S6, R21). Power Critics is the strongest eligible alternative: its challenge and switching safeguards confront the risk that capital-rich firms control scarce inference, but its candidate offers less direct testing of shared access (S10, R46). Neither future prices nor staffing and access outcomes are in source; current reporting does not establish prohibitive pricing (S8, R31)."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I retain my vote for Power Critics. Under the stipulated price split, its candidate identifies how financing scarce inference could become a source of leverage over clients and smaller practices, without claiming that junior work disappears. Client challenge and practical switching are proposed safeguards, not demonstrated remedies (S10, R46). Builders is the strongest eligible alternative: shared-capacity trials could test access and supervised junior work, but their benefits are unproven (S6, R21). Neither candidate accounts for measured lifecycle or local resource burdens; data-center electricity projections are not legal-AI footprints (S12, R59). Future inference prices and leverage ratios are not in source, and current reporting does not establish prohibitive pricing (S8, R31)."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I vote for Power Critics because its candidate identifies a strategic risk in the stipulated scenario: firms able to finance scarce inference could gain leverage over clients and smaller practices. Contestable decisions and practical switching are proposed safeguards against dependence, not proven remedies (S10, R46). Builders is the strongest eligible alternative: its shared-capacity pilots could test access and junior training rather than assume benefits, but their outcomes are not established (S6, R21). Neither candidate demonstrates future prices or changes in associate-to-partner ratios. Hourly billing may survive, and current firm leaders reportedly do not anticipate massive AI price increases (S4, R18; S8, R31)."
+        },
+        "justice-humanists": {
+          "answer": "candidate-builders",
+          "nomination": "justice-builders",
+          "rationale": "I vote for Builders in this runoff because its conditional proposal pairs selective use of costly inference with supervised junior work and tests of client access. That gives associates a potential route to develop judgment without treating useful assistance as a threat; the training and access benefits remain proposed, not demonstrated (S6, R21). Power Critics is the strongest eligible alternative: its warning that firms controlling scarce inference could gain power over clients and smaller practices warrants attention, though its proposed switching safeguards are untested (S10, R46). Hourly billing may survive, while future prices, associate staffing and retained competence are not in source (S4, R18; S8, R31)."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-builders",
+          "nomination": "justice-builders",
+          "rationale": "I vote for Builders, the only eligible runoff candidate under the no-self-vote rule. Its proposed shared-inference pilots would test whether clients and smaller providers gain usable access while juniors receive supervision, rather than assume that costly AI ends Cravath-style leverage (S6, R21). Power Critics offers the stronger account of concentrated control and client challenge, but I proposed that candidate and cannot vote for it. Disruptors was the strongest eligible first-ballot alternative: portable tools and shared compute could offer practical exit, though it is not in this runoff and affordability is unproven (S7, R29). Future prices, staffing ratios and pilot outcomes are not in source; current reporting does not establish prohibitive pricing (S8, R31)."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-builders",
+          "nomination": "justice-builders",
+          "rationale": "I vote for Builders in the runoff because its proposed pilots would test shared inference, junior verification and monitored fallback before expansion. That approach fits the Safety Community’s priority of preserving correction pathways without treating a change in Cravath leverage as inevitable; the training report shows adaptation, not pilot effectiveness (S6, R21). Power Critics is the strongest eligible alternative: client challenge and practical switching address the risk that large firms control scarce inference, but those safeguards are untested (S10, R46). Builders’ access gains are also unproven. Future prices, staffing effects and pilot outcomes are not in source; current reporting does not establish prohibitive pricing (S8, R31)."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I retain my vote for Power Critics. Its candidate treats a shift from junior-hour leverage toward control of costly inference as a conditional possibility, not a prediction that the Cravath model collapses. Client challenge and practical switching also address whether AI-assisted legal judgment remains contestable, although their effectiveness is not in source (S10, R46). Builders is the strongest eligible alternative: shared-access pilots and junior verification training could test benefits for clients and smaller practices, but those benefits are unproven (S6, R21). Hourly billing may survive, current reporting does not establish prohibitive prices, and future staffing ratios are not in these partial, unverified excerpts (S4, R18; S8, R31)."
+        }
+      },
+      "counts": {
+        "candidate-builders": 5,
+        "candidate-power-critics": 4
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [
+        "candidate-power-critics",
+        "candidate-builders"
+      ],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    }
+  ],
+  "ballot_count": 18,
+  "brief_count": 9,
+  "no_self_votes": true,
+  "http_events_equal_saved_export": true,
+  "export_sha256": "c270153b94f7f3ae4273ae30efc8ade7212c0260f24feb5d8902d71d9ba8f03a"
+}
