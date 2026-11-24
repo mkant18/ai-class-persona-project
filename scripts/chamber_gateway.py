@@ -472,6 +472,9 @@ class CodexOAuthGateway:
                 receipt["transportBytes"] = bytes_read
                 receipt["transportLimitBytes"] = self._TRANSPORT_LIMIT
                 receipt["itemTypes"] = sorted({item.get("type") for item in items})
+                if output_schema is not None:
+                    receipt['outputSchemaSha256'] = hashlib.sha256(json.dumps(output_schema, ensure_ascii=False,
+                        sort_keys=True, separators=(',', ':'), allow_nan=False).encode('utf-8')).hexdigest()
                 if usage_events:
                     if any(event.get("threadId") != thread_id or event.get("turnId") != data["id"] for event in usage_events):
                         raise GatewayError("native usage thread/turn mismatch")

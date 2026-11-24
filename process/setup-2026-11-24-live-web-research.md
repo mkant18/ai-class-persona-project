@@ -43,6 +43,12 @@ Adjacent `package-evidence.py` freezes implementation, sources, all three run ve
 
 Implementation checkpoints `b3790a2` and `74c022c` are on origin/main. Final evidence and filing commits follow separately. Desk: http://127.0.0.1:65393; `Open-Chamber.cmd` opens the authenticated session. Local computer only; no public hosting configured.
 
+## Complete-text repair and bounded previews
+
+Policy `live-complete-text-v3` removes native decoding string limits, places concise stage guidance in the schema, preserves exact effective schemas/hashes in bundles and receipts, and keeps local byte rejection. Syntactic checks require complete endings and five nonempty sections for analytical posts/briefs; they do not certify reasoning. Existing cards and workflow stay unchanged. Runtime/supervisor and provider/gateway focused tests passed. Browser acceptance now requires the specified new run ID rather than accepting an older completed edition.
+
+Qualification attempt 004 stopped before any model call because the richer source packet includes a limitations field. `preview-packet.json` is an exact question/sources projection, with no changed source text. Attempt 005 passed all seven actual subscription checks. Coordinator AI review observed complete five-section real-source initial reasoning (154 words), a 72-word format-only candidate, a 105-word format-only ballot rationale, and a 532-word five-section format-only brief. These previews cast no votes and invented no winning result. Exact outputs, schemas and review are preserved; human source/claim verification remains pending. A new substantive browser-started run remains required.
+
 ## Filing recovery
 
 Final Notion read-back and GitHub publication are recorded in adjacent `filing-receipt.json` after freezing. Rendered GitBook remains pending: the live URL redirected to an inaccessible authenticated GitBook destination and returned a non-retryable retrieval error. Navigation: process/SUMMARY.md. Destination receipts reference this frozen record without recursive re-archiving.

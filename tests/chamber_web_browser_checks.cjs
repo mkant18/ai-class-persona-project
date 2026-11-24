@@ -1,5 +1,5 @@
 /* Actual local research desk, read-only browser acceptance.
- * node tests/chamber_web_browser_checks.cjs <launch.json> <local-evidence-dir>
+ * node tests/chamber_web_browser_checks.cjs <launch.json> <local-evidence-dir> [expected-run-id]
  * Never starts inference, submits a case, saves cookies or records the launch bearer. */
 'use strict';
 const assert = require('node:assert/strict');
@@ -9,12 +9,17 @@ const crypto = require('node:crypto');
 const {spawnSync} = require('node:child_process');
 const {chromium} = require('C:/Users/micha/.codex/tools/reel10/node_modules/playwright');
 
-if (process.argv.length !== 4) {
-  console.error('Usage: node tests/chamber_web_browser_checks.cjs <launch.json> <local-evidence-dir>');
+if (![4, 5].includes(process.argv.length)) {
+  console.error('Usage: node tests/chamber_web_browser_checks.cjs <launch.json> <local-evidence-dir> [expected-run-id]');
   process.exit(2);
 }
 const project = path.resolve(__dirname, '..');
 const output = path.resolve(process.argv[3]);
+const expectedRunId = process.argv[4];
+if (expectedRunId !== undefined && !/^[A-Za-z0-9_-]{1,100}$/.test(expectedRunId)) {
+  console.error('Expected run ID must be a valid local run identifier.');
+  process.exit(2);
+}
 const localRuntime = path.join(project, '.chamber-runtime');
 const relative = path.relative(localRuntime, output);
 if (!relative || relative.startsWith('..') || path.isAbsolute(relative)) {
@@ -30,7 +35,7 @@ const origin = entry.origin;
 const scrub = text => String(text).replaceAll(launch.url, '[local launch]').replace(/\/launch\/[A-Za-z0-9_-]+/g, '/launch/[redacted]');
 const sha = value => crypto.createHash('sha256').update(value).digest('hex');
 const report = {
-  status: 'running', checks: [], errors: [], blockedMutations: 0,
+  status: 'running', checks: [], errors: [], blockedMutations: 0, expectedRunId,
   scope: 'Real local server and existing archived records; no new case or inference request.',
   limitations: ['Provider status is observed readiness metadata, not a new model call or secure-isolation qualification.', 'Automated Chromium checks do not establish screen-reader or mobile-device acceptance.']
 };
@@ -141,11 +146,19 @@ fs.mkdirSync(output, {recursive: false});
       await page.screenshot({path: path.join(output, 'archive-paired-brief.png')});
       return {archiveId: archive.id, actor, briefCharacters: expected.characters, briefSha256: expected.sha256};
     });
-    const completedRun = state?.runs?.find(run => ['complete', 'completed'].includes(run.state));
-    if (completedRun) await check('Complete live run preserves every ballot and full brief in paired reading', async () => {
+    const completedRun = expectedRunId
+      ? state?.runs?.find(run => run.id === expectedRunId)
+      : state?.runs?.find(run => ['complete', 'completed'].includes(run.state));
+    if (expectedRunId || completedRun) await check('Complete live run preserves every ballot and full brief in paired reading', async () => {
+      assert.ok(completedRun, `Expected run ${expectedRunId} is absent from the actual server`);
+      assert.ok(['complete', 'completed'].includes(completedRun.state), `Selected run is not complete: ${completedRun.state}`);
+      assert.ok(['closed', 'deadlocked'].includes(completedRun.phase), `Selected run is not terminal: ${completedRun.phase}`);
       const response = await context.request.get(origin + '/api/runs/' + encodeURIComponent(completedRun.id));
       assert.equal(response.status(), 200);
       const run = await response.json();
+      assert.equal(run.id, expectedRunId || completedRun.id);
+      assert.ok(['complete', 'completed'].includes(run.state), `Selected run detail is not complete: ${run.state}`);
+      assert.ok(['closed', 'deadlocked'].includes(run.phase), `Selected run detail is not terminal: ${run.phase}`);
       const tally = run.tally || run.result?.tally;
       const ballots = tally.ballots;
       const actors = Object.keys(ballots);

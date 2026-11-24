@@ -1,0 +1,11 @@
+{
+  "record": "third-run-audit.json",
+  "sha256": "3eb0022649cbe668538d1e74cf882be07e48940bd3cd8a68584650aeb02b672d",
+  "bytes": 87509,
+  "notion_page": "https://app.notion.com/p/422550ccf4a781b8963ce760f70891d1",
+  "file_upload_id": "422550cc-f4a7-81d6-9a04-00b2307ddedd",
+  "attachment_write": "confirmed",
+  "download_readback": "exact UTF-8 content match",
+  "github_checkpoint": "a5eba8e",
+  "scope": "Third-run failure audit only; final archive filing remains pending."
+}

@@ -493,11 +493,14 @@ class Supervisor:
 
     @staticmethod
     def _sanitize_receipt(receipt: dict) -> dict:
-        allowed = {"route_id", "route_sha256", "model", "provider", "auth_class", "termination", "usage", "adapter_version"}
+        allowed = {"route_id", "route_sha256", "model", "provider", "auth_class", "termination", "usage", "adapter_version", "output_schema_sha256"}
         sanitized = {key: receipt.get(key) for key in allowed if key in receipt}
         for key in ("route_id", "route_sha256", "model", "provider", "auth_class", "termination", "adapter_version"):
             if key in sanitized and (not isinstance(sanitized[key], str) or len(sanitized[key]) > 256):
                 sanitized[key] = "invalid"
+        if 'output_schema_sha256' in sanitized and (not isinstance(sanitized['output_schema_sha256'], str)
+                or not re.fullmatch(r'[0-9a-f]{64}', sanitized['output_schema_sha256'])):
+            sanitized['output_schema_sha256'] = 'invalid'
         usage = sanitized.get("usage")
         sanitized["usage"] = ({key: (usage[key] if type(usage.get(key)) is int and 0 <= usage[key] <= 10**12 else None)
                                for key in ("input_tokens", "output_tokens", "cost_microusd") if key in usage}

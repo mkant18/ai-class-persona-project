@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 from scripts.agent_contract import fingerprint
 from scripts.agent_supervisor import Supervisor
-from scripts.chamber_live import LIVE_POLICY, LiveChamber, run_live
+from scripts.chamber_live import LIVE_POLICY, LiveChamber, live_output_failure, run_live
 
 
 QUESTION = "How should the supplied research note affect the proposed pilot?"
@@ -37,13 +37,20 @@ class InjectedProvider:
             paragraph = 'The supplied S1 supports only the scoped test statement, not an external finding. ' * 4
             output["body"] = '\n\n'.join(section + ':\n' + paragraph for section in LIVE_POLICY["brief_sections"])
             if self.near_limits:
-                output["body"] += ('Quoted "S1" stays bounded.\\path\n' * 200)[:5900 - len(output["body"])]
+                sentence = ' Quoted "S1" stays bounded.'
+                output["body"] += sentence * ((5900 - len(output["body"])) // len(sentence))
             if self.brief_failures is not None and not self.brief_failures:
                 self.brief_failures.append(True)
                 output["body"] = 'Missing required headings. ' * 60
         elif self.near_limits and "answer" not in output_contract["exact_keys"]:
-            limit = 1000 if "candidate" in assignment else 2000
-            output["body"] = ('Quoted "S1" stays bounded.\\path\n' * 100)[:limit]
+            if "candidate" in assignment:
+                output["body"] = 'Quoted "S1" stays bounded. ' * 36
+            else:
+                output["body"] = '\n\n'.join(section + ':\n' + ('Quoted "S1" stays bounded. ' * 14)
+                                              for section in LIVE_POLICY['brief_sections'])
+        elif 'candidate' not in assignment and 'answer' not in output_contract['exact_keys']:
+            output['body'] = '\n\n'.join(section + ': Injected complete response based on S1; no real inference.'
+                                          for section in LIVE_POLICY['brief_sections'])
         if "answer" in output_contract["exact_keys"]:
             view = json.loads(prompt.split("\n\nAUTHORIZED BROKER HANDOFF\n")[1].split("\n\nOUTPUT CONTRACT\n")[0])
             roster = ["justice-" + slug for slug in ("builders", "displaced", "disruptors", "environmental-critics",
@@ -52,8 +59,10 @@ class InjectedProvider:
             chosen = roster[index // 3] if self.deadlock else roster[0 if index < 5 else 1]
             output = {"answer": "candidate-" + chosen.removeprefix("justice-"), "nomination": chosen,
                       "rationale": "Injected rationale tied to S1, not a substantive research finding."}
+        from scripts.chamber_live_provider import output_schema
         return json.dumps(output), {"route_id": self.route["route_id"], "route_sha256": fingerprint(self.route),
             "model": self.route["model"], "provider": "openai", "auth_class": "chatgpt", "termination": "stop",
+            'output_schema_sha256': fingerprint(output_schema(prompt)),
             "usage": {"input_tokens": 100, "output_tokens": 30, "cost_microusd": 0}}
 
 
@@ -220,7 +229,7 @@ class LiveCoordinatorTests(unittest.TestCase):
         self.assertEqual(result["phase"], "closed")
         self.assertEqual(result["reservations"]["generations"], 91)
         journal = [json.loads(line) for line in (self.path / "supervisor" / "attempts.jsonl").read_text(encoding="utf-8").splitlines()]
-        rejected = [row for row in journal if row.get("live_failure") == "brief-sections-missing"]
+        rejected = [row for row in journal if row.get("live_failure") == "required-sections-missing"]
         self.assertEqual(len(rejected), 1)
         self.assertEqual(rejected[0]["failure"], "output-fields-mismatch")
         self.assertIn("Missing required headings", rejected[0]["completion"])
@@ -233,19 +242,21 @@ class LiveCoordinatorTests(unittest.TestCase):
         self.assertFalse(self.path.exists())
         self.assertFalse(self.calls)
 
-    def test_v2_accepts_1600_byte_body_without_modifying_output(self):
+    def test_complete_1600_byte_body_is_accepted_without_modifying_output(self):
         calls = self.calls
+        body = '\n\n'.join(section + ': Complete evidence-limited sentence.' for section in LIVE_POLICY['brief_sections'])
+        body += ' ' + 'x' * (1600 - len(body) - 2) + '.'
         class Body1600(InjectedProvider):
             def complete(self, prompt):
                 _, receipt = super().complete(prompt)
-                return json.dumps({"body": "x" * 1600}), receipt
+                return json.dumps({"body": body}), receipt
         run = self.new(provider_factory=lambda selected: Body1600(selected, calls))
         try:
             row = run.stage(run.entries[0], "initial")
             self.assertEqual(row["state"], "broker-applied")
-            self.assertEqual(run.broker.forum.events[-1]["body"], "x" * 1600)
+            self.assertEqual(run.broker.forum.events[-1]["body"], body)
             self.assertEqual(len(calls), 1)
-            self.assertEqual(run.manifest["live_policy"]["version"], "live-text-bounds-v2")
+            self.assertEqual(run.manifest["live_policy"]["version"], "live-complete-text-v3")
         finally:
             run.close()
 
@@ -278,6 +289,78 @@ class LiveCoordinatorTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "blocked at failed"):
             run_live(self.path, resume=True, **self.options())
         self.assertEqual(len(calls), 73)
+
+    def test_syntactic_backstop_rejects_fragments_empty_sections_and_multibyte_overshoot(self):
+        valid = '\n\n'.join(section + ': Complete sentence.' for section in LIVE_POLICY['brief_sections'])
+        self.assertIsNone(live_output_failure('post', {'body': valid}))
+        for text in ('...', 'This ends mid', 'A clipped ending,\u200c'):
+            self.assertIsNotNone(live_output_failure('candidate', {'body': text}))
+        for text in (valid.replace('Methods: Complete sentence.', 'Methods: '),
+                     valid.replace('Mechanism: Complete sentence.', 'Mechanism:\n'),
+                     valid.replace('Position: Complete sentence.', 'Position: ...')):
+            self.assertIsNotNone(live_output_failure('post', {'body': text}))
+        oversized = valid + '\n' + '界' * 700 + '.'
+        self.assertLess(len(oversized), LIVE_POLICY['body_bytes'])
+        self.assertEqual(live_output_failure('post', {'body': oversized})[0], 'output-byte-limit')
+
+    def test_saved_schema_tamper_stops_recovery_before_provider(self):
+        run = self.new()
+        try:
+            run.stage(run.entries[0], 'initial')
+        finally:
+            run.close()
+        path = self.path / 'bundles/justice.initial.builders/output-schema.json'
+        schema = json.loads(path.read_text(encoding='utf-8'))
+        schema['properties']['body']['description'] = 'tampered'
+        path.write_text(json.dumps(schema), encoding='utf-8')
+        reopened = LiveChamber(self.path, resume=True, **self.options())
+        try:
+            with self.assertRaisesRegex(RuntimeError, 'different content'):
+                reopened.stage(reopened.entries[0], 'initial')
+            self.assertEqual(reopened.adapter_calls, 0)
+            self.assertEqual(len(self.calls), 1)
+        finally:
+            reopened.close()
+
+    def test_effective_schema_mismatch_is_not_automatically_retried(self):
+        class WrongSchema(InjectedProvider):
+            def complete(self, prompt):
+                text, receipt = super().complete(prompt)
+                receipt['output_schema_sha256'] = '0' * 64
+                return text, receipt
+        run = self.new(provider_factory=lambda selected: WrongSchema(selected, self.calls))
+        try:
+            with self.assertRaisesRegex(RuntimeError, 'blocked at failed'):
+                run.run()
+            self.assertEqual(len(self.calls), 1)
+            self.assertEqual(len(run.broker.forum.events), 1)
+            self.assertEqual(next(iter(run.supervisor._records.values()))['failure'], 'output-schema-mismatch')
+        finally:
+            run.close()
+
+    def test_recovery_checks_validated_text_before_broker_application(self):
+        class Fragment(InjectedProvider):
+            def complete(self, prompt):
+                _, receipt = super().complete(prompt)
+                return json.dumps({'body': 'This response ends before'}), receipt
+        run = self.new(provider_factory=lambda selected: Fragment(selected, self.calls))
+        try:
+            with patch.object(run.supervisor, '_apply_validated', side_effect=RuntimeError('interrupt')):
+                with self.assertRaisesRegex(RuntimeError, 'interrupt'):
+                    run.stage(run.entries[0], 'initial')
+            self.assertEqual(next(iter(run.supervisor._records.values()))['state'], 'validated')
+        finally:
+            run.close()
+        reopened = LiveChamber(self.path, resume=True, **self.options())
+        try:
+            row = reopened.stage(reopened.entries[0], 'initial')
+            self.assertEqual(row['state'], 'broker-applied')
+            self.assertEqual(reopened.supervisor._records['stage-001-1']['live_failure'], 'incomplete-text-ending')
+            self.assertEqual(len(reopened.broker.forum.events), 2)
+            self.assertNotIn('ends before', reopened.broker.forum.events[-1]['body'])
+            self.assertEqual(len(self.calls), 2)
+        finally:
+            reopened.close()
 
 
 if __name__ == "__main__":
