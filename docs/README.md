@@ -2,6 +2,8 @@
 
 Version 0.2, 15 October 2026. Michael is sole author. Start with the [research brief](project-brief.md) and [research method](legal-research-method.md): U.S. legal profession through 2035, 2030 checkpoint, corporate services central. Hypotheses and scenarios remain distinct from findings.
 
+24 November 2026: [supervisor-feedback workflow plan v0.1](supervisor-feedback-workflow-plan-v0.1.md) proposes four candidate scenarios and non-voting perspective stress tests for Michael's decision. It is a draft; the current discussion protocol and adopted cards remain unchanged.
+
 ## From evidence to manuscript
 
 0. Coordinators start at [coordinator guide](coordinator-guide.md) and run `python -m scripts.project_doctor --profile coordinator --json --tier 0`. Track platform work on [orchestration Kanban](orchestration/kanban.md).

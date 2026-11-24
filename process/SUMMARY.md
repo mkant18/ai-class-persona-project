@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Supervisor feedback — workflow revision plan and previous-run assessment](revision-2026-11-24-supervisor-feedback.md)
+
 * [Real-data live research desk](setup-2026-11-24-live-web-research.md)
 
 * [Both web apps and main reconciliation](verification-2026-11-24-web-main.md)

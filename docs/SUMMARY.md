@@ -1,6 +1,7 @@
 # Workflow and methods
 
 * [Workflow](README.md)
+* [Supervisor feedback — proposed scenario and stress-test workflow](supervisor-feedback-workflow-plan-v0.1.md)
 * [Coordinator guide (tool-agnostic entry)](coordinator-guide.md)
 * [Worktree integration plan — steps 1–3 executed, 4–6 pending](worktree-merge-plan-v0.1.md)
 * [Current agent infrastructure and qualification](agent-infrastructure.md)

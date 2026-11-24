@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "docs/supervisor-feedback-workflow-plan-v0.1.md",
+      "bytes": 17045,
+      "sha256": "4878ea402e79348df4965b3dc66266ee3d68dd9dcf071ea4715e12206854b7fa"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 4767,
+      "sha256": "8bd057eac2f64b6c919ba5f3690bd05c54e6b6d228ce48d515a97011cca53e9b"
+    },
+    {
+      "path": "docs/SUMMARY.md",
+      "bytes": 1711,
+      "sha256": "daaedd5b08770b93858fe9a49227d9f161747404e0cc3d4df62c60ee07b5ac8f"
+    },
+    {
+      "path": "process/SUMMARY.md",
+      "bytes": 13046,
+      "sha256": "bfe1f77c72febf658861e85ff8c32641dd9df42b09e63813f9ca29f1c51baef5"
+    },
+    {
+      "path": "process/revision-2026-11-24-supervisor-feedback.md",
+      "bytes": 4766,
+      "sha256": "de9e93891e3659e8c3d5dadf4f2f0fb2c5546cab34e324312788f5cbfbaef671"
+    },
+    {
+      "path": "task-state.md",
+      "bytes": 1753,
+      "sha256": "07a01edf45c55f16bdbdfcb25786db240c9f7917ffb2773697d4feee810d52e6"
+    },
+    {
+      "path": "process/revision-2026-11-24-supervisor-feedback/feedback.md",
+      "bytes": 2512,
+      "sha256": "670720b2f583458290c41f8f2279c9ce985ccb195329ee1d709ffc1680260880"
+    },
+    {
+      "path": "process/revision-2026-11-24-supervisor-feedback/previous-task-state.md",
+      "bytes": 3706,
+      "sha256": "4b125cd51e0a2f447e0ae1fac94a52e27585ea15dd86621dd8c062db1e0de1f7"
+    },
+    {
+      "path": "process/revision-2026-11-24-supervisor-feedback/source-check.md",
+      "bytes": 4137,
+      "sha256": "f3ee84ea9868df40e3d1e002a21604f83f2cf0190ba9617936983fbea6ffdc0b"
+    },
+    {
+      "path": "process/revision-2026-11-24-supervisor-feedback/verification.json",
+      "bytes": 3164,
+      "sha256": "7375b23618cc1a5bb029587bc2db1dc24f255791b9385ad6fadb46a9099dedff"
+    }
+  ],
+  "archive_sha256": "41746600e5b12ff7cc93ccbf6f685dad65977b882bf6f814ce3bf1799c6194d7"
+}

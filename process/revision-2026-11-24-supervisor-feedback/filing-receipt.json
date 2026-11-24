@@ -1,0 +1,26 @@
+{
+  "record": "process/revision-2026-11-24-supervisor-feedback.md",
+  "date": "2026-11-24",
+  "notion": {
+    "status": "verified",
+    "url": "https://app.notion.com/p/422550ccf4a781dab318c2c820f96f46",
+    "exact_archive_readback": true,
+    "files": 10,
+    "archive_sha256": "ab47cbd055d39c553901f3d6240569944f129545c948d96875e7b060b0084c5a"
+  },
+  "github": {
+    "status": "pending",
+    "branch": "main"
+  },
+  "gitbook_live": {
+    "status": "pending",
+    "url": "https://mk-hls.gitbook.io/mk-hls-docs/process/records",
+    "reason": "HTTP 500 redirect to authenticated app.gitbook.com; inaccessible through web tool"
+  },
+  "checks": {
+    "git_diff_check": "pass",
+    "local_document_links": "pass",
+    "tier0_preflight": "running; not claimed passed"
+  },
+  "scope": "Documentation proposal only; no runtime change or persona dispatch."
+}
