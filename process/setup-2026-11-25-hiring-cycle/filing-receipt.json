@@ -1,0 +1,19 @@
+{
+  "record": "setup-2026-11-25-hiring-cycle",
+  "archive": "hearing-evidence.tar.xz",
+  "archive_sha256": "56b26f72da5f0b5c1705326fac66d8dd5e37b53e03c8a44f9074318dd3967218",
+  "archive_bytes": 1327912,
+  "archive_members": 2968,
+  "notion": {
+    "status": "pending exact archive read-back",
+    "page": "https://app.notion.com/p/423550ccf4a7814886b4d8ee3885f1c0"
+  },
+  "github": {
+    "status": "pending final content publication"
+  },
+  "gitbook": {
+    "status": "pending final rendered content check"
+  },
+  "human_verification": "pending",
+  "original_runtime_stores": "retained; no quarantine or deletion"
+}

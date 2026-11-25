@@ -1,0 +1,40 @@
+{
+  "query": "q5",
+  "run_id": "live-c96ed9a76eb5989a01426ca3ab496b07",
+  "state": "blocked",
+  "phase": "argument",
+  "accepted_stages": 54,
+  "attempts": 57,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 490392,
+    "output_tokens": 19181
+  },
+  "nonaccepted_attempts": [
+    {
+      "id": "stage-012-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-017-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-024-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    }
+  ],
+  "maximum_prompt_bytes": 68477,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality."
+}

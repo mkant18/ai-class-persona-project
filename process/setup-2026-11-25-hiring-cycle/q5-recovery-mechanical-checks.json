@@ -1,0 +1,178 @@
+{
+  "query": "q5-recovery",
+  "run_id": "live-c96ed9a76eb5989a01426ca3ab496b07",
+  "state": "complete",
+  "phase": "closed",
+  "accepted_stages": 99,
+  "attempts": 102,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 1644329,
+    "output_tokens": 38443
+  },
+  "nonaccepted_attempts": [
+    {
+      "id": "stage-012-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-017-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-024-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    }
+  ],
+  "maximum_prompt_bytes": 170863,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality.",
+  "tallies": [
+    {
+      "answer": null,
+      "author": null,
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 1,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for truth-defenders because its rule distinguishes reduced starts under persistent spare capacity, unchanged starts when work or verification absorbs savings, and expansion when additional staffed work exceeds released capacity. It also tests prices, client sourcing, backlog and transaction-cycle explanations rather than treating billed hours as matter counts [S3, expense/demand discussion; Figure 3 caption]. The strongest eligible alternative, displaced, adds a valuable commitment to paid training and worker voice, but gives less explicit attention to the threshold for expansion [S1, pp. 2–3]. Neither candidate establishes AI productivity, demand elasticity or client-sourcing responses; those are not in source. My own builders candidate is ineligible under the no-self rule."
+        },
+        "justice-displaced": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "I vote for Humanists, not my own Displaced candidate. It preserves junior learning while allowing fewer starts when verified net savings leave persistent spare capacity; rising comparable work or verification could instead sustain hiring. That conditional rule addresses worker formation without protecting every existing task. Truth Defenders is the strongest eligible alternative: its explicit test of added staffed work against released capacity is especially clear, but it gives less attention to the training route that cuts could close. Neither candidate establishes an AI hiring effect. Billed hours are not matter counts, recruiting offers are not entry hires, and demand elasticity and client-sourcing responses are not in source [S3, Figure 3 caption; S1, pp. 2–3]."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I vote for power-critics because its conditional hiring rule preserves contestable entry and client-sourcing decisions without assuming that saved hours eliminate jobs. At flat comparable-matter volume, verified net savings justify fewer starts only if spare capacity persists; rising firm-sourced work or verification may absorb those hours. Its price and client-switching mechanisms are hypotheses, not in source. The strongest eligible alternative, truth-defenders, more clearly distinguishes offers from hires and emphasizes measurement, but says less about who can challenge sourcing decisions [S1, pp. 2–3]. Neither candidate can infer an AI hiring effect from reported billable time, which is not a matter count [S3, Figure 3 caption]."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for safety-community because it makes hiring reductions conditional on persistent spare capacity after review, while allowing rising comparable work to sustain or expand starts. Its reversible approach avoids treating saved hours as an automatic hiring forecast. The strongest eligible alternative, truth-defenders, states the same capacity test and more explicitly separates offers from hires; safety-community better preserves verification as a possible use of released hours [S1, pp. 2–3]. Neither establishes that lower prices attract matters or that clients change providers: those effects, verified AI productivity and demand elasticity are not in source. Transaction cycles and budgets remain rival explanations, and billed hours are not matter counts [S3, expense/demand discussion; Figure 3 caption]."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for truth-defenders because its rule preserves entry capacity without treating it as immune to sustained spare capacity: flat comparable work can justify fewer starts, verification can absorb savings, and expansion requires added staffed work beyond released capacity. It also distinguishes offers from hires and billed hours from matter counts [S1, pp. 2–3; S3, Figure 3 caption]. The strongest eligible alternative is safety-community, whose reversible plans and attention to review protect against premature cuts, but its candidate states the hiring thresholds less precisely. Neither submission establishes AI productivity, price elasticity or client-sourcing responses; those effects are not in source. Transaction cycles and budgets remain rival explanations [S3, expense/demand discussion]."
+        },
+        "justice-humanists": {
+          "answer": "candidate-displaced",
+          "nomination": "justice-displaced",
+          "rationale": "I vote for Displaced because it makes persistent spare capacity, not saved time alone, the condition for reducing associate starts while preserving paid training and worker voice. Its flat-versus-rising matter comparison allows verification and additional work to absorb released hours. The strongest eligible alternative, Truth Defenders, states the reduce, hold and expand rule more explicitly and distinguishes offers from hires, but gives less weight to how junior lawyers develop judgment. Neither candidate establishes that AI will change hiring: billed hours are not matter counts, summer offers are not entry hires, and verified productivity, demand elasticity and client-sourcing responses are not in source [S3, Figure 3 caption; S1, pp. 2–3]."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for safety-community because its reversible staffing rule does not equate saved hours with lost associate jobs: cuts require persistent spare capacity after review, while added firm work can sustain or expand hiring. It also recognizes that prices, verification and client sourcing can change the result. The strongest eligible alternative is displaced, which better protects paid training and worker voice, but gives less explicit weight to reversibility when evidence changes. Neither candidate establishes an AI hiring effect: billed hours are not matter counts, recruiting offers are not entry hires, and verified productivity, demand elasticity and sourcing responses are not in source [S3, Figure 3 caption; S1, pp. 2–3]."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "The truth-defenders candidate gives the clearest conditional staffing rule: reduce starts only for persistent spare capacity after verified savings, hold them when review or added work absorbs savings, and expand only when additional staffed work exceeds released capacity. It also distinguishes offers from hires and proposes checking prices, sourcing and backlog against transaction cycles and budgets [S1, pp. 2–3; S3, expense/demand discussion and Figure 3 caption]. The strongest eligible alternative, builders, states the decision years explicitly and likewise separates flat from rising volume, but offers fewer concrete sourcing and recruiting checks. Neither candidate establishes AI productivity, demand elasticity or client responses; those are not in source."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for safety-community because it conditions hiring cuts on verified, persistent spare capacity after review and keeps staffing decisions reversible. With comparable complexity fixed, it distinguishes flat volume from rising work and recognizes that prices, verification and client sourcing can change the result. Power-critics is the strongest eligible alternative: its insistence on contestable staffing and sourcing decisions better protects affected people, but it is less explicit about reversible plans and review before cuts. Neither candidate establishes an AI hiring effect. Demand elasticity, verified productivity and sourcing responses are not in source; transaction cycles and budgets remain rival explanations. Billed hours are not matter counts [S3, expense/demand discussion; Figure 3 caption]."
+        }
+      },
+      "counts": {
+        "candidate-displaced": 1,
+        "candidate-humanists": 1,
+        "candidate-power-critics": 1,
+        "candidate-safety-community": 3,
+        "candidate-truth-defenders": 3
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [
+        "candidate-safety-community",
+        "candidate-truth-defenders"
+      ],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    },
+    {
+      "answer": "candidate-truth-defenders",
+      "author": "justice-builders",
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 2,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for truth-defenders because it states the clearest conditional rule: reduce starts only when verified net savings leave persistent spare capacity, hold them when verification or added work absorbs savings, and expand only when additional staffed work exceeds released capacity. It calls for checking prices, sourcing and backlog against transaction cycles and budgets, while distinguishing recruiting offers from hires and billed hours from matter counts [S1, pp. 2–3; S3, expense/demand discussion; Figure 3 caption]. Safety-community is the strongest eligible alternative: its emphasis on review and reversible decisions guards against premature cuts, but its expansion threshold is less precise. Neither candidate establishes AI productivity, demand elasticity or client-sourcing responses; those are not in source."
+        },
+        "justice-displaced": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders in this runoff; my first-ballot Humanists choice is unavailable, and my own Displaced candidate is not eligible. Truth Defenders gives the clearer hiring threshold: preserve entry starts unless verified savings leave persistent spare capacity, and expand only when additional staffed work exceeds released capacity. Safety Community is the strongest eligible alternative. Its reversible plans and review before cuts are valuable protections, but its candidate says less about the threshold for expansion and the distinction between recruiting offers and hires. Neither establishes an AI hiring effect or the consequences for paid training. Demand elasticity and client-sourcing responses are not in source; billed hours are not matter counts [S1, pp. 2–3; S3, Figure 3 caption]."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for truth-defenders in this runoff because its conditional rule tests whether additional staffed work exceeds released capacity and explicitly tracks prices and client sourcing. That matters to a disruptors perspective: cheaper tools may help clients bring work in-house or switch providers rather than increase hiring at the original firm, but that response is not in source. Safety-community is the strongest eligible alternative: its review and reversible plans guard against premature cuts, though its candidate gives less detail on testing sourcing against transaction cycles and budgets. Neither candidate establishes an AI hiring effect; billed hours are not matter counts, and offers are not entry hires [S3, Figure 3 caption; S1, pp. 2–3]."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I retain my vote for safety-community. Its reversible rule reduces planned starts only when verified savings leave persistent spare capacity after review; rising firm work can instead sustain or expand hiring. Truth-defenders is the strongest eligible alternative: it states the expansion threshold more precisely and distinguishes recruiting offers from hires [S1, pp. 2–3]. I favor safety-community’s explicit attention to review before cuts. Neither candidate establishes AI productivity, demand elasticity or client-sourcing responses; those effects are not in source. Transaction cycles and budgets remain rival explanations, while billed hours are not matter counts [S3, expense/demand discussion; Figure 3 caption]. Ecological effects are also not in source."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I retain my vote for truth-defenders. Its candidate gives the clearer conditional rule: reduce starts only when verified net savings leave persistent spare capacity at flat comparable-matter volume, hold them when verification or added work absorbs savings, and expand only when additional staffed work exceeds released capacity. It separates recruiting offers from hires and billed hours from matter counts [S1, pp. 2–3; S3, Figure 3 caption]. Safety-community is the strongest eligible alternative: its emphasis on review and reversible staffing decisions guards against premature cuts, though its expansion threshold is less precise. Neither candidate establishes AI productivity, demand elasticity or client-sourcing responses; these are not in source. Transaction cycles and budgets remain rival explanations [S3, expense/demand discussion]."
+        },
+        "justice-humanists": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "In this runoff, I vote for Safety Community because its review-before-cuts and reversible staffing plans leave room to protect junior learning while testing whether saved hours actually create persistent spare capacity. Rising firm work can instead absorb that capacity. Truth Defenders is the strongest eligible alternative: it states the reduce, hold and expand thresholds more precisely and checks sourcing and backlog, but says less about reversibility. My first-ballot choice, Displaced, is unavailable in this runoff; my substantive concern for paid training remains. Neither finalist establishes AI-driven hiring effects: verified productivity, demand elasticity and sourcing responses are not in source, and billed hours are not matter counts [S3, Figure 3 caption]."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for safety-community because its reversible staffing rule requires persistent spare capacity after review before reducing starts. It allows verification or rising firm work to absorb released hours, rather than treating saved time as lost jobs. Truth-defenders is the strongest eligible alternative: it states the reduce, hold and expand thresholds more precisely and calls for checking prices, sourcing and backlog against transaction cycles. I favor the explicit review and reversibility safeguard, though neither candidate addresses contestable client-sourcing decisions as directly as I would. Verified AI productivity, demand elasticity and sourcing responses are not in source; billed hours are not matter counts [S3, expense/demand discussion; Figure 3 caption]."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for truth-defenders in the runoff. Its rule reduces starts only when verified savings leave persistent spare capacity, holds them when verification or additional work absorbs savings, and expands only when added staffed work exceeds released capacity. It also distinguishes recruiting offers from hires and proposes checking prices, sourcing and backlog against transaction cycles and budgets [S1, pp. 2–3; S3, expense/demand discussion and Figure 3 caption]. Safety-community makes a strong case for reversible plans and review, but it is my own candidate and ineligible; no other runoff alternative is eligible. AI productivity, demand elasticity and client-sourcing responses are not in source."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for safety-community, the only eligible runoff candidate under the no-self rule. It conditions reduced starts on verified, persistent spare capacity after review, allows rising firm work to absorb released hours, and keeps staffing plans reversible. Truth-defenders offers a more precise expansion threshold and distinguishes recruiting offers from hires, but I proposed it and cannot vote for it; there is no other eligible runoff alternative. This is a conditional choice, not evidence of an AI hiring effect. Verified productivity, demand elasticity and client-sourcing responses are not in source. Transaction cycles and budgets remain rival explanations, and billed hours are not matter counts [S1, pp. 2–3; S3, expense/demand discussion; Figure 3 caption]."
+        }
+      },
+      "counts": {
+        "candidate-safety-community": 4,
+        "candidate-truth-defenders": 5
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [
+        "candidate-safety-community",
+        "candidate-truth-defenders"
+      ],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    }
+  ],
+  "ballot_count": 18,
+  "brief_count": 9,
+  "no_self_votes": true,
+  "http_events_equal_saved_export": true,
+  "export_sha256": "05092f7438099325ad67dbbc5e1a35d412b78c33d466231fa5f990b3c20fa4c2"
+}

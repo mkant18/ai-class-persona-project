@@ -1,0 +1,1662 @@
+[
+  {
+    "path": ".chamber-runtime/research-desk/jobs/live-c96ed9a76eb5989a01426ca3ab496b07.json",
+    "bytes": 6241,
+    "sha256": "af19be79d51493a2209c2fd7532cd07f9484fe29f6c2f23ecbb3b9ce03509a44"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/broker/config.json",
+    "bytes": 3561,
+    "sha256": "e1c7e7c8814de1d902328aaf780ed0b07d433ddcbca3f7f68d1afdb5718a40df"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/broker/operations.jsonl",
+    "bytes": 84105,
+    "sha256": "ce0dca25463486ac573d2f07d6ad229530c383040cfd020f8c60c4c81007c228"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/broker/sessions.jsonl",
+    "bytes": 7653,
+    "sha256": "ef16e1c4e0b4b0d8fb86f9d97bd749e8f6511ff7ac818cd167f290373c51b7b9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.builders/complete.json",
+    "bytes": 165,
+    "sha256": "3f0f2f36ea99e5ecf7b8438e7eff182156737266d516cd6bd4c1f81887f333f6"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.builders/dispatch.json",
+    "bytes": 128609,
+    "sha256": "6fb9c800027e1cc1e4d283244172b2d0ff3b364e48832a638aad787395c0f471"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.builders/loop-receipt.json",
+    "bytes": 502,
+    "sha256": "9be1a5523d5e153e53b7e23d72238cbbf133faead101701f10d4fcdf7913014c"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.builders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.builders/prompt.txt",
+    "bytes": 16687,
+    "sha256": "6e7ae07cb34c29a967d629ad02f23ba706d12cdad3654b4abb8eadc2e04a9fe6"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.displaced/complete.json",
+    "bytes": 165,
+    "sha256": "83f58f4106a45082ccba9137c1f819313197d38e7b619a6388506a5b9d84292d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.displaced/dispatch.json",
+    "bytes": 128915,
+    "sha256": "56b5e4a71fdb3ab702eeabf070e45c428057cb6032784ffaa02ef572301e46e2"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.displaced/loop-receipt.json",
+    "bytes": 505,
+    "sha256": "85d4da62e060dfad5347eaa3c17873baac4177dd9c47d6703e59da0a9ec9fa67"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.displaced/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.displaced/prompt.txt",
+    "bytes": 16826,
+    "sha256": "62e5338a0e78ae94c42f40f32700134b13e9bb8df981aa8271fa1863c5d21da1"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.disruptors/complete.json",
+    "bytes": 165,
+    "sha256": "cd8481a607ce9ac9c52569cdecfcaf4abf6edbf61f8f24719efbdfd6b093f17c"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.disruptors/dispatch.json",
+    "bytes": 128941,
+    "sha256": "ab74f68ff7fc04db7652cf330d8eae8f6d6204c4fbf82c8588f07ec8822786a9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.disruptors/loop-receipt.json",
+    "bytes": 508,
+    "sha256": "cc79c1db9ea79ce9495854732ff235a087700810f827639d029e9fc3b1f0c5de"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.disruptors/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.disruptors/prompt.txt",
+    "bytes": 16825,
+    "sha256": "33be24ff18a1f09128056c6d79c7e264b89fc2e56ecf59bce1f925293b79e711"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.environmental-critics/complete.json",
+    "bytes": 165,
+    "sha256": "472bb45ed95bbad7256989989318c66aa0125d9dcfe11a472ecbdb8d2baf262b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.environmental-critics/dispatch.json",
+    "bytes": 129553,
+    "sha256": "bb8605cf94fc27b2a10f0043316a94694ad935683440794f245c920aeddc328e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.environmental-critics/loop-receipt.json",
+    "bytes": 541,
+    "sha256": "7e4082869201d00aa96090075268aa21bb7d0b0e924bdf86a359922cf7d0a799"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.environmental-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.environmental-critics/prompt.txt",
+    "bytes": 16977,
+    "sha256": "e967631f1bbd76d0e7243515bfc898a461e3f2e36125e5c998d06035c87b0f40"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.geopolitical-hawks/complete.json",
+    "bytes": 165,
+    "sha256": "a004d0670925842817a46f78c409a338a5f299b23af19bc6055e290d35e0b7d8"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.geopolitical-hawks/dispatch.json",
+    "bytes": 129285,
+    "sha256": "41efae03d394f5f436a2b64e93c8b1aa2538278515641cff6642da7dd971e5a1"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.geopolitical-hawks/loop-receipt.json",
+    "bytes": 532,
+    "sha256": "583fa221b8f6e66b9034181d0352534706ef9c86baa7304106cc6f0900c5b237"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.geopolitical-hawks/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.geopolitical-hawks/prompt.txt",
+    "bytes": 16885,
+    "sha256": "ea435d0f0f1353311b909c315d2e905bc9bdbb5b925a71f6d7853b30b3ca0fad"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.humanists/complete.json",
+    "bytes": 165,
+    "sha256": "89ac88628b4ce67ecda50e2c6736c5e0da3b35220444e5b18ee75db08b0e92a4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.humanists/dispatch.json",
+    "bytes": 128811,
+    "sha256": "b12dab836739a919702ed50356e18648636663028ee2a95864c785f8dbd1afce"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.humanists/loop-receipt.json",
+    "bytes": 505,
+    "sha256": "de5eec81513957dc12cc9c7d318d11a5deafeabc0b2dc5bc11f7d35f153509d9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.humanists/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.humanists/prompt.txt",
+    "bytes": 16774,
+    "sha256": "601290f24443f3c693d81cb23c802b1b045a2849542e3bb925d6fcec49a1652b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.power-critics/complete.json",
+    "bytes": 165,
+    "sha256": "e9dbc76b53ef46149f2de5630148a6f5f9a960428df2bd1821add8808b8dfff6"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.power-critics/dispatch.json",
+    "bytes": 128987,
+    "sha256": "e0795275090a1ca7c99c4d2ce58e3774e9df1837c9c5d74c46a503d6868b3b5f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.power-critics/loop-receipt.json",
+    "bytes": 517,
+    "sha256": "1998c558bad41a42a8bfcebf585003f5ef5a518906dd8997cf0e3d4e4c34fb32"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.power-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.power-critics/prompt.txt",
+    "bytes": 16806,
+    "sha256": "b6812d8038a31004443543fd3c3076716132e1b6702ddb11e2c8bc69eddf6cc3"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.safety-community/complete.json",
+    "bytes": 165,
+    "sha256": "7fe2df4c45b224046de56e87efd073dd2162b0d7f5c1da51f243a8d87a5376eb"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.safety-community/dispatch.json",
+    "bytes": 129503,
+    "sha256": "d8322b74a079c942f50855f8c5fe9c2167a1620ff19accc72bad2aae0d1342d7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.safety-community/loop-receipt.json",
+    "bytes": 526,
+    "sha256": "78732b019fb7bfb4c65e0fa288d83038b2ed343d34c31b3b9048a1906b4422e9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.safety-community/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.safety-community/prompt.txt",
+    "bytes": 17022,
+    "sha256": "ff34106b2850424de0405a5dd83d96a87d98457ade5f89de817d9bb1fc040901"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.truth-defenders/complete.json",
+    "bytes": 165,
+    "sha256": "43d20b86292381cd474362d0a6d49f852da140bc08072d6b7236438c44731868"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.truth-defenders/dispatch.json",
+    "bytes": 129099,
+    "sha256": "9a4a301f3e67bdd450866b8597c619fff3a54aaf6e066fbfc2d0f94303160967"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.truth-defenders/loop-receipt.json",
+    "bytes": 523,
+    "sha256": "c2707c4a5c2ac4c8c1425cbaf3daf701014fedeecf2dfd26992fd03dbfe70004"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.truth-defenders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.opposing.truth-defenders/prompt.txt",
+    "bytes": 16834,
+    "sha256": "6c09390086a276dddf29cb6885d9ff1a24e0e33b98d91ea80f008e53c5f90991"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.builders/complete.json",
+    "bytes": 165,
+    "sha256": "ba0507974bd9749a0ba67db809438c209575f217648f840b132c6fdbcffd2184"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.builders/dispatch.json",
+    "bytes": 128630,
+    "sha256": "0ea56ff9531a72054a9852c460d243b9783a6feee2d845ccc5ad25ae709d7d0f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.builders/loop-receipt.json",
+    "bytes": 506,
+    "sha256": "8f65a09d5f7d12802c83f841da96547f65ed03da61c40b082f6f32bc643d6ef7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.builders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.builders/prompt.txt",
+    "bytes": 16696,
+    "sha256": "dcef050b3f3bae9507c59fa3c7bf7bcbcf47bd7257e1fe5b4a3f09f9b0ececf9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.displaced/complete.json",
+    "bytes": 165,
+    "sha256": "2ac48711ea99a11f9f6094227cf05ac9a286fcc103dcc95263456db5bda76458"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.displaced/dispatch.json",
+    "bytes": 128936,
+    "sha256": "1000482c27451079d88b58f8e6b5de850001314544554b37d8fb71d305a2d793"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.displaced/loop-receipt.json",
+    "bytes": 509,
+    "sha256": "4b9d84ab1040486fee04727c775f6b85de58cf31940623c2c8b566abd05b54a1"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.displaced/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.displaced/prompt.txt",
+    "bytes": 16835,
+    "sha256": "852d2586538717a0aa9cfebd69f6db47aca73e6437803b790260a511cb1528cc"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.disruptors/complete.json",
+    "bytes": 165,
+    "sha256": "d23d58c0da927dea5f0359af1e08e3afe0b70c068113b5b7456f7d75ab45b1f0"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.disruptors/dispatch.json",
+    "bytes": 128962,
+    "sha256": "46cc7187cde5dcdc0bb786694e22e9c1680dbd3bd5583aa9a6035a953424b604"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.disruptors/loop-receipt.json",
+    "bytes": 512,
+    "sha256": "b1b3ccd92aaae4ae4d33ee9a54c57f7db14f3f2761b029ef8a6ea7afd8804142"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.disruptors/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.disruptors/prompt.txt",
+    "bytes": 16834,
+    "sha256": "7b6609b288de8483cb1578c6d0886f70e85e3dd563c8ee55bcaa47d09cd0f56d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.environmental-critics/complete.json",
+    "bytes": 165,
+    "sha256": "5e48c799b7539d4490822aa50cc9ebbebafaee1df7049b9f50fd73a88be79dfb"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.environmental-critics/dispatch.json",
+    "bytes": 129574,
+    "sha256": "423b2f688a137110d6de0279ebba9a3e3599e68f5a669b97157092f1da66902a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.environmental-critics/loop-receipt.json",
+    "bytes": 545,
+    "sha256": "166975a2710a625fdf73e96189102c62cd7a2eca0b580ba5e8bffed49160598e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.environmental-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.environmental-critics/prompt.txt",
+    "bytes": 16986,
+    "sha256": "a3257e1f84fe911bf060b9011ffaa7b430e79664ba2c4285e651b367adbe10ec"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.geopolitical-hawks/complete.json",
+    "bytes": 165,
+    "sha256": "7b0426ade4ace16b39919712455d36d0f9dfb43384e1a75116593125713d9d2a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.geopolitical-hawks/dispatch.json",
+    "bytes": 129306,
+    "sha256": "87aac3ef959e7da93182ba4fa3e7b059cbe76c21c93993eb1347f8a67526fa38"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.geopolitical-hawks/loop-receipt.json",
+    "bytes": 536,
+    "sha256": "e027932f5939f8bb2ec4070675d35bb6dead626024d66f6ab56c16293715be00"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.geopolitical-hawks/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.geopolitical-hawks/prompt.txt",
+    "bytes": 16894,
+    "sha256": "d62e784476820f108fb43c7bf878c7ada3d54dc2bff499d3cd5bca2e2c165ba1"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.humanists/complete.json",
+    "bytes": 165,
+    "sha256": "dee1fce3a46d7e0eafd569cb3fda015e293f59bb4449f154203aed088a82814c"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.humanists/dispatch.json",
+    "bytes": 128832,
+    "sha256": "7a1c73343ce187a9a0bcf042940412dc19b9a6f2c418d7ff3df4ea874289c3f5"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.humanists/loop-receipt.json",
+    "bytes": 509,
+    "sha256": "3ad5dcc09dbf64ed5ba3da9eefcf94d6bc7a893cbe1ef4bd6966c63293ce841d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.humanists/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.humanists/prompt.txt",
+    "bytes": 16783,
+    "sha256": "924c847cf57f9dbadcb92e83508cd507769a71a8de55fc456ac8b2418ebba6b1"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.power-critics/complete.json",
+    "bytes": 165,
+    "sha256": "11a6aec8d727380966598bae601c41642cbeb6c394ecfbe0ff41bf114a25191c"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.power-critics/dispatch.json",
+    "bytes": 129008,
+    "sha256": "2cb5378a6d51f70ed4a8dbc9f46f19a080529cbb9ce2d2a93eaebe6b7e44c593"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.power-critics/loop-receipt.json",
+    "bytes": 521,
+    "sha256": "c9ece3a1e101c3893a4937463ea3fd2d70fbcdb06fee367be4fda71b444aa6b4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.power-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.power-critics/prompt.txt",
+    "bytes": 16815,
+    "sha256": "731dd9a790029485d371d1f821125f98dd96f34051894589b3ea238f8cff79c4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.safety-community/complete.json",
+    "bytes": 165,
+    "sha256": "1df0e5c426694bdf13772f9756bb25a425b68fbd583c508bed0c3466d19177cc"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.safety-community/dispatch.json",
+    "bytes": 129524,
+    "sha256": "78d047cbe51651bd16abf57189df74de43b4b5f526dbd04fac71f5c6c072fc5e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.safety-community/loop-receipt.json",
+    "bytes": 530,
+    "sha256": "0a175913eb84398a4b246a53818564395f73a9a47e2224eeb6d679d59a2e5358"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.safety-community/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.safety-community/prompt.txt",
+    "bytes": 17031,
+    "sha256": "785074cbd111faed6ee53a5bba7caf2ae11e27cec8f295a42743bd1ad286ec54"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.truth-defenders/complete.json",
+    "bytes": 165,
+    "sha256": "d747b50e0a1e29c6a6d537fb80cd0d40c70bd7a74a90b6a0a0977e4bb2ecb1fb"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.truth-defenders/dispatch.json",
+    "bytes": 129120,
+    "sha256": "8c4a41359400f9dbc6044ba8cc31a850f86009091d196137333ef099c94c1a0f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.truth-defenders/loop-receipt.json",
+    "bytes": 527,
+    "sha256": "cf7c8304aa626434271b0d0fe48e278e068db0c9348af0947448b10aad52c86f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.truth-defenders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/clerk.supporting.truth-defenders/prompt.txt",
+    "bytes": 16843,
+    "sha256": "6e916ccb00d8c0e88d790838e514c62da4eb5bd319a3b6105461267af54755e5"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.builders/complete.json",
+    "bytes": 165,
+    "sha256": "9771b9285168b09dca98db7cf423a1c91f41e88dfb7a128c16e005a361472e0a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.builders/dispatch.json",
+    "bytes": 180078,
+    "sha256": "609a4dd8d63a1b5f68dd139d492873a14f0110d269697bd051e76578ecd7f253"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.builders/loop-receipt.json",
+    "bytes": 499,
+    "sha256": "fb638d4efdce44ddf73bc82d65f7299980cd9dec737c48019fd70511173eb9bd"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.builders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.builders/prompt.txt",
+    "bytes": 68166,
+    "sha256": "5dba25c60037950e1f537e3a647189b1dd83ad4984153abc48ca4e79dba85f7d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.displaced/complete.json",
+    "bytes": 165,
+    "sha256": "8aa603561880e823a39ed8f2bed7cef4ddd24f20c8980e77dbd9e243b291d347"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.displaced/dispatch.json",
+    "bytes": 180348,
+    "sha256": "53014014af144c1215485152d2cd62bf2c310e22f0a45ea1e69342e4dacfc047"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.displaced/loop-receipt.json",
+    "bytes": 502,
+    "sha256": "6649eff6ba93c3aa5e897d7c74d19a3fb8fa6a8c03b12eb27efd1e58b4d54316"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.displaced/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.displaced/prompt.txt",
+    "bytes": 68271,
+    "sha256": "75ec8ee80cd4622f9eab50799c3c52dbcc250c9b5cbfab427af161b8f7b072a1"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.disruptors/complete.json",
+    "bytes": 165,
+    "sha256": "b022e7752ce841ca4519e077794360f9a069b85db6c4dd4c03f9ac9192aec707"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.disruptors/dispatch.json",
+    "bytes": 180341,
+    "sha256": "702593adb2e827ee22a27d033b7dadcd59a357561859e9610f275fb5eb977257"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.disruptors/loop-receipt.json",
+    "bytes": 505,
+    "sha256": "341f43f5fbbfcc5a6579cfce0b51ea56d4fae2ab64796982a008aa9c126a5bb1"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.disruptors/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.disruptors/prompt.txt",
+    "bytes": 68239,
+    "sha256": "56b3bb80472afb2252cb7d8a5d3fa5a9cebb0dbec7a035702f3e5ff920faf79f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.environmental-critics/complete.json",
+    "bytes": 165,
+    "sha256": "ee517dafb293ab905b11bd8248d3f6bc736d1f6dafc61c347fee20faa2562ec7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.environmental-critics/dispatch.json",
+    "bytes": 180977,
+    "sha256": "4b1342fc6cf96badd604f16cae08376c85ab1e6da6b1ec0104287e775827cef4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.environmental-critics/loop-receipt.json",
+    "bytes": 538,
+    "sha256": "d1abc8b7275f5017ab891f9f7bb817244cde112c68f984be0a1322eed93bfb7f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.environmental-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.environmental-critics/prompt.txt",
+    "bytes": 68437,
+    "sha256": "4d0bcb0531d2f3b14acedf26d36639b6a8a8ab35b0bd8a3d962ee496a4bf33b9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.geopolitical-hawks/complete.json",
+    "bytes": 165,
+    "sha256": "ebc7ed53d99073d8e303b5bc50f6c809b0731e6dac1874f82bab6651fe63ea43"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.geopolitical-hawks/dispatch.json",
+    "bytes": 180753,
+    "sha256": "f2b43198d8eacdc4b98bec8044ebfe0c3c22e2139569c49104f0e9adea974317"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.geopolitical-hawks/loop-receipt.json",
+    "bytes": 529,
+    "sha256": "9743d7a678ce7e81b0837b4f7259aea516ce13a950fc8c149d3d48d7afd6df66"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.geopolitical-hawks/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.geopolitical-hawks/prompt.txt",
+    "bytes": 68383,
+    "sha256": "c45c5f4e5c66c814867d8faaed8a9df6bea9620eafb6e1b810f3dceb85d189c9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.humanists/complete.json",
+    "bytes": 165,
+    "sha256": "9a26bb9521b7f6bef505d9b990cbd3c1dd34724d84754e26003f460b7d81f9c2"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.humanists/dispatch.json",
+    "bytes": 180294,
+    "sha256": "f4a8f17884a87244054edd79a9c0d4a179363b30ac99a267c73ff1dd1d900858"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.humanists/loop-receipt.json",
+    "bytes": 502,
+    "sha256": "615e7de3c2a9ea5eaefb635fe3a1577ab5b2f69e2526686605efbe6fc6d2b6d0"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.humanists/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.humanists/prompt.txt",
+    "bytes": 68269,
+    "sha256": "6b40f0f2290bb28c00067a981a0065d021da41f4c29658773f0c02fd88e09b4a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.power-critics/complete.json",
+    "bytes": 165,
+    "sha256": "6f3ec61708fa0658949530fd3f342a417f8b4a9ced0058749039d90952448c2b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.power-critics/dispatch.json",
+    "bytes": 180453,
+    "sha256": "b7fbe3f40172d8d8db72d4df8530b31892d69d78dfdddead166882c297545d55"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.power-critics/loop-receipt.json",
+    "bytes": 514,
+    "sha256": "91540a677728831546601372f1079efab5a4d24704f4abf4b0fe3af7b5e5caa2"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.power-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.power-critics/prompt.txt",
+    "bytes": 68292,
+    "sha256": "d9d22b441109a9210df9f3fea300cd29113fbd81c1bfd76885c3b002347b067d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.safety-community/complete.json",
+    "bytes": 165,
+    "sha256": "c3055abb13444e25f370d5869471042440fad5d8cd846bf86133dbe2ae2a9c8a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.safety-community/dispatch.json",
+    "bytes": 180932,
+    "sha256": "fb822a9fe44c2aef50e74319b25e3f2e2fce838b57b3fc28222189f45405abb9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.safety-community/loop-receipt.json",
+    "bytes": 523,
+    "sha256": "6764b56872a3555937e42813d1d002600a5d0910084d676fad3c3accda14c3eb"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.safety-community/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.safety-community/prompt.txt",
+    "bytes": 68477,
+    "sha256": "f52dc4513d7a5596abe168ee21a5aa01dbe7e9020570c2eb6bb7275e11382703"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.truth-defenders/complete.json",
+    "bytes": 165,
+    "sha256": "a7ac7da27543f6eac30e0354eb6e0a99aa758b0d246ed5eb2c0aeb2c7684a483"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.truth-defenders/dispatch.json",
+    "bytes": 180528,
+    "sha256": "cc7f3885ced7fd5bb1a18673f64e75b41043219f601c11c4298d9432dc5e3af4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.truth-defenders/loop-receipt.json",
+    "bytes": 520,
+    "sha256": "cbfe8f2931df8b92ca7ba2546847e91c0dd34981bd89cc4fc549dcd76cee4067"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.truth-defenders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.argument-1.truth-defenders/prompt.txt",
+    "bytes": 68287,
+    "sha256": "b1597fc79f9db8bcbdf14b068f5a8adf8e812003d983bd7bf1f1b5dc38e5ccb4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.builders/complete.json",
+    "bytes": 165,
+    "sha256": "782058763a028d1ec3793da553a724d8764dcd778a908b10f93e0c336ac2741b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.builders/dispatch.json",
+    "bytes": 179217,
+    "sha256": "8e1a917c8b105753d442955fac4539c94a753ad57cddb2a3e6cd6774cfdf9a42"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.builders/loop-receipt.json",
+    "bytes": 498,
+    "sha256": "53c2269f18967b2384fa0aae409ea8c57c503654e5f684806a5b74147ef8a5a4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.builders/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.builders/prompt.txt",
+    "bytes": 67319,
+    "sha256": "1bf8eaf33969e7a97880593d398a85f135700afa5eb10cf05326cf9452de696a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.displaced/complete.json",
+    "bytes": 165,
+    "sha256": "5324fb5befbfd308d9b7fc0048d8e58de9d843828818a2387855e9dfd17ba3d2"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.displaced/dispatch.json",
+    "bytes": 179523,
+    "sha256": "a6491455a1321a851249462fdc04fad149f23b566ffe4f0a9cf424b80bbaa56b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.displaced/loop-receipt.json",
+    "bytes": 501,
+    "sha256": "fa080343e059712d3ba4d001813247fd74415fb417c3e6e9f21e6a5aaedf3089"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.displaced/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.displaced/prompt.txt",
+    "bytes": 67458,
+    "sha256": "84f2296e98737fd7d53d974c94c48390e53895ec78f5c0b257caabc0c5c510ce"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.disruptors/complete.json",
+    "bytes": 165,
+    "sha256": "fd3333959ed18f6cd67f4b46c1882029fc808753edb13d24b180ec6f1f81eb78"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.disruptors/dispatch.json",
+    "bytes": 179549,
+    "sha256": "1b3e19af856163887508169f23f63d96d38e826e5d432de4433745a87e06369f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.disruptors/loop-receipt.json",
+    "bytes": 504,
+    "sha256": "67a46d7ff7ba482f27a24ac692082386fbe4b925b51dd68a13ebe9758222c5cb"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.disruptors/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.disruptors/prompt.txt",
+    "bytes": 67457,
+    "sha256": "ac51b9e1a4499107ade32ec0b16bdf5f2c8c1433118e7abd9afed98c1fbd6f02"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.environmental-critics/complete.json",
+    "bytes": 165,
+    "sha256": "f1cfcfc2135a65d0e1bcb9bd6a4148b8d68667efdd7c8449749f4a1e48ff654d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.environmental-critics/dispatch.json",
+    "bytes": 180161,
+    "sha256": "fca7ba16a72631cfd30c7f7a06b3c6d254283ccbb0b28bd41af5e54651c64cc6"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.environmental-critics/loop-receipt.json",
+    "bytes": 537,
+    "sha256": "5e74330c6b71aead51e8dd0ce8a05935b3f46c24ab494ede5d7bcb045044d888"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.environmental-critics/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.environmental-critics/prompt.txt",
+    "bytes": 67609,
+    "sha256": "e6b4f91ba3f90ba93864aabe4ead2547caf2a86819a3180bc37a0ff783a4613a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.geopolitical-hawks/complete.json",
+    "bytes": 165,
+    "sha256": "7c6eb1640567f84ff65b57a27961d128798fd730207aada34670f21bf1900f73"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.geopolitical-hawks/dispatch.json",
+    "bytes": 179893,
+    "sha256": "cc9d24611e3f848fe7c9063aeeed2b6fa2f29279f4cd666d9e91199bcd24f134"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.geopolitical-hawks/loop-receipt.json",
+    "bytes": 528,
+    "sha256": "652180e3510658d078bba78956f12dfa32cbfcee13c3698fff4c77b68150cd13"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.geopolitical-hawks/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.geopolitical-hawks/prompt.txt",
+    "bytes": 67517,
+    "sha256": "88de9dba0bbcfe062743f80c52d941f43ed1511c740e85152128bb1a4ad2f6d9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.humanists/complete.json",
+    "bytes": 165,
+    "sha256": "465095d46671308862c9cfa91e1ea4a4c13d22d29e92731dda967133cd82482e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.humanists/dispatch.json",
+    "bytes": 179419,
+    "sha256": "e5f350dc108ba044f3f43fca0afe032b4d2f768dc28161eb08773e61519a3427"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.humanists/loop-receipt.json",
+    "bytes": 501,
+    "sha256": "34695a0a98acc051f2e4a4b5514ee0718701f5ef85511398cde08f4b9d34a402"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.humanists/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.humanists/prompt.txt",
+    "bytes": 67406,
+    "sha256": "e5fcd75acfcdfcf135d5232ad05f49c6a8380c110e83d7625c8806ebef56cf87"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.power-critics/complete.json",
+    "bytes": 165,
+    "sha256": "15b961b499921b72bf3c148026aa580b154a37fd32b239fdedd5546f351046c7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.power-critics/dispatch.json",
+    "bytes": 179595,
+    "sha256": "921e34a0b662cb10e777871c70b2a2dcf3744bee681aa3a4fe3d76970cd798d9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.power-critics/loop-receipt.json",
+    "bytes": 513,
+    "sha256": "f0c023b42b2bfa3833e48ce116467d2ca20b1443905bfb1aafc2525776002734"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.power-critics/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.power-critics/prompt.txt",
+    "bytes": 67438,
+    "sha256": "595c223331fc44b7f73dfcb86470dd6fc240c5827482f21c1695c6cfa1b8e7b3"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.safety-community/complete.json",
+    "bytes": 165,
+    "sha256": "8700c6b43f548795e5139c371386203af2539dec9003f46a92a9fdec0805b055"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.safety-community/dispatch.json",
+    "bytes": 180111,
+    "sha256": "ccf5d8819b8b1035c217a897ab728a4150144558d47f6974e37d01fd3f361891"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.safety-community/loop-receipt.json",
+    "bytes": 522,
+    "sha256": "b9d1acc105ec2aabe264c803b2d3d4bea6a580c3592b2c399c018e70b35fa433"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.safety-community/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.safety-community/prompt.txt",
+    "bytes": 67654,
+    "sha256": "41f5b61d697d3b8b6292d3a41a867ba475aab8b75409b55f16db127b71d138d4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.truth-defenders/complete.json",
+    "bytes": 165,
+    "sha256": "7c323689dbb9aeb6711a93f216e194a2874188e50c6c249a22ba176ba91bbe98"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.truth-defenders/dispatch.json",
+    "bytes": 179707,
+    "sha256": "d762633fa1b6113f9be7aa2e1708ade914b286166003d7b9902209c553b162ba"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.truth-defenders/loop-receipt.json",
+    "bytes": 519,
+    "sha256": "fc13e58513dc4ca1dc94bd54e8286d85368fbc82fd7321c9724c66bbdfcd4165"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.truth-defenders/output-schema.json",
+    "bytes": 471,
+    "sha256": "46299da141f4c94e8230d20abae615334985f5cd89c1d9ed4e39dd992d7e3c01"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.candidate.truth-defenders/prompt.txt",
+    "bytes": 67466,
+    "sha256": "360b8b9b82bbe033b8e344f54c42695d758c02f522401e0b7d0f1e9e928285a9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.builders/complete.json",
+    "bytes": 165,
+    "sha256": "d9eb1edafbb5cb4b698e8c5cf3ebeaec821725a87f30248b2c3e646fe1d05f2e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.builders/dispatch.json",
+    "bytes": 128566,
+    "sha256": "7c4ce18cd28d0c17423b9550c9233d7918fae7b12d695197782568fbdfe26510"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.builders/loop-receipt.json",
+    "bytes": 496,
+    "sha256": "931b7140cab211fba8151809b734bc01c5f33d46f28f738a678550d00289d516"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.builders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.builders/prompt.txt",
+    "bytes": 16660,
+    "sha256": "bc3db1c176f1f30e609e1da1627eee990b578fb7763a81681c46b7d2776e2ca5"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.displaced/complete.json",
+    "bytes": 165,
+    "sha256": "745c51925077f06acafd3c6074c67a52d68c5c7bc6c5b366ad08e0f8a0338717"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.displaced/dispatch.json",
+    "bytes": 128872,
+    "sha256": "844324d68726b99a6086d6a67464b6e99c5570be74a0272d441f9d4a37875ba4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.displaced/loop-receipt.json",
+    "bytes": 499,
+    "sha256": "87d4312d66e513e2726030c529673e398b8c14f379fb0b3acd1c61dab8489e61"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.displaced/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.displaced/prompt.txt",
+    "bytes": 16799,
+    "sha256": "c4d195c00f535d82beb813a4133b455c7a7288913892a1d50d5728efba812ec6"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.disruptors/complete.json",
+    "bytes": 165,
+    "sha256": "1f2f60ffac749e6deb314907d5093ca6dc6d89576961087d885ac65afcf015bb"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.disruptors/dispatch.json",
+    "bytes": 128898,
+    "sha256": "5325f38c60c12b9c13656c2508b6e75d4d8a6aa5767813f070222eb907b7410d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.disruptors/loop-receipt.json",
+    "bytes": 502,
+    "sha256": "46a5b7d36e385f48f16557c45130a7b6e9b7c7a6364e1d43715eb9097a5c9310"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.disruptors/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.disruptors/prompt.txt",
+    "bytes": 16798,
+    "sha256": "8021b1f82d47100d530c64279e6478bc21d4f6a22348db73270dd0104bca629c"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.environmental-critics/complete.json",
+    "bytes": 165,
+    "sha256": "3666626e09d052817a8b4a120919bc00616733e6ae69a6a6c7bfc3a0882850ba"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.environmental-critics/dispatch.json",
+    "bytes": 129510,
+    "sha256": "b7f6b6a23a4e2d7234f9ac696b6a2bbc1c78c48b02c7ce0711835f7aaae75274"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.environmental-critics/loop-receipt.json",
+    "bytes": 535,
+    "sha256": "ce2f46ff1c136b5f7b306225a6fbc1afd0301ea111260c328eb8878bff571570"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.environmental-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.environmental-critics/prompt.txt",
+    "bytes": 16950,
+    "sha256": "e8fbd5a956cf54f1269374e40c2bee7af39dbb43e1bc53b397ce32c1861f6a2f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.geopolitical-hawks/complete.json",
+    "bytes": 165,
+    "sha256": "07238e3f9dcff4473ca733596df2841cb3e9306a5254523c39f746dc02afc4a1"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.geopolitical-hawks/dispatch.json",
+    "bytes": 129242,
+    "sha256": "3cc02963e65eee21ea5bb1340e1b8be5e898e3ef208dc700cec49cb3a874260c"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.geopolitical-hawks/loop-receipt.json",
+    "bytes": 526,
+    "sha256": "310cd3d064b4031c3fc251504285490ed9203d1d731cd88a52ead340bc1bdcc5"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.geopolitical-hawks/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.geopolitical-hawks/prompt.txt",
+    "bytes": 16858,
+    "sha256": "5440adf2f98e7d8d1064d583d6c337a010edfb24c259b1237d9466c2442b5a29"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.humanists/complete.json",
+    "bytes": 165,
+    "sha256": "cc0fe775ca441ffe9d27289b656828315a12d4deb939b69aed9b1154b93f359d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.humanists/dispatch.json",
+    "bytes": 128768,
+    "sha256": "4944f5202a48781aac495e3d6c49602e547a70c52eaefb9859b76fb066a7e8c5"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.humanists/loop-receipt.json",
+    "bytes": 499,
+    "sha256": "12f835189546fc657c315fe5dd39143a578347ebd353b30a572c9b8bfef541ec"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.humanists/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.humanists/prompt.txt",
+    "bytes": 16747,
+    "sha256": "fba11c5ea2dca05c665f29bad5bdc160473effe8371db0847e3b71e94a9619a3"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.power-critics/complete.json",
+    "bytes": 165,
+    "sha256": "27a56915888a9c7d408716797983064161231d92ad7da08a763015bb555b286e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.power-critics/dispatch.json",
+    "bytes": 128944,
+    "sha256": "8466c7b1fc6b679bc02e04afa5666eae999fff01a7100b3b06d0fa29aa4c8181"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.power-critics/loop-receipt.json",
+    "bytes": 511,
+    "sha256": "39b35d9cefde7c021d67bdfd283ddc76e942a05d4915ad017542a487912f4242"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.power-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.power-critics/prompt.txt",
+    "bytes": 16779,
+    "sha256": "1c37b655b422e5514351012c0b4a8cedb4f92f5ace67d64a30b491f74e091429"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.safety-community/complete.json",
+    "bytes": 165,
+    "sha256": "13859128defb9c4caf36faf978f799a3ef10d32aecdc23b653f8f2fcac7a08af"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.safety-community/dispatch.json",
+    "bytes": 129460,
+    "sha256": "12caa76e05239b90364559cd23076402f9b02df7384f8502d68e6c7483e027c8"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.safety-community/loop-receipt.json",
+    "bytes": 520,
+    "sha256": "0cbbedcdb27b8cf24aa3a700d13b0c352387e490fe92e471c11a8709a6510a0d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.safety-community/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.safety-community/prompt.txt",
+    "bytes": 16995,
+    "sha256": "00fa2d1291a6377f5ad0e52f812889eee00a937d546df1371bb9790817d66b1a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.truth-defenders/complete.json",
+    "bytes": 165,
+    "sha256": "ef30e868fb37f4c0451c9bc2514a9ac7acb4e2b00ede4d5e78964230f1b0541d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.truth-defenders/dispatch.json",
+    "bytes": 129056,
+    "sha256": "47d9a0b5c2ece9161246b7f2f15873eaa89d73277f8be2744ff7830ca2cda344"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.truth-defenders/loop-receipt.json",
+    "bytes": 517,
+    "sha256": "1637552da4950d0db66980d73399226ba82a1efb917a511b294960c8b17aa852"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.truth-defenders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.initial.truth-defenders/prompt.txt",
+    "bytes": 16807,
+    "sha256": "e4770780bdd5ba0c82672fcdb9b70e5be1d53522310ffc3ad64ddd65dea2a9c5"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.builders/complete.json",
+    "bytes": 165,
+    "sha256": "b9baeb6a805f80f609650a9178a0229ca05bba1c77ac4b9d75436155c3edc04b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.builders/dispatch.json",
+    "bytes": 133014,
+    "sha256": "d06e37d4630a370c665af13bf4d933c15fbdc67e525675e67b3c2915c8327198"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.builders/loop-receipt.json",
+    "bytes": 499,
+    "sha256": "d91e6f1ecc919c24df7155352a27ced549b8122ab4f2a80ce59a448bb6dab784"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.builders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.builders/prompt.txt",
+    "bytes": 21090,
+    "sha256": "86eabdaf8f62247f38ff8f909069c1caa9fc44b3be0fc6c7a2186367aae7868d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.displaced/complete.json",
+    "bytes": 165,
+    "sha256": "6f3cb7518107e4221b79735dcc4c5ebb08a581f6d9006c0feddd9eba4ffa2219"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.displaced/dispatch.json",
+    "bytes": 132979,
+    "sha256": "f07838a8e649cfe382a26301444c5c9feeabfefb5f9aba50bf641610b80c3a65"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.displaced/loop-receipt.json",
+    "bytes": 502,
+    "sha256": "c0d14baac5d82e1fac2e01438f68e9997cbef74b317d12b68dcee66ae5f848ed"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.displaced/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.displaced/prompt.txt",
+    "bytes": 20888,
+    "sha256": "79fc72e525be51cb7706295f266ec49d5b8b19cb05b6d16838856c6ad8963d18"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.disruptors/complete.json",
+    "bytes": 165,
+    "sha256": "679f61c170e1970ffeeca59f170eaaa4ad44d06413f8dde6e5432a44307ed848"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.disruptors/dispatch.json",
+    "bytes": 133267,
+    "sha256": "6db76de3c393ce042326a08129092209393820b907a3b45b88b0b97b9df0d47b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.disruptors/loop-receipt.json",
+    "bytes": 505,
+    "sha256": "19a8ea71d1aa5faa7a1e33769edad4e094a6dce428d81faf765e2a6bda089c30"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.disruptors/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.disruptors/prompt.txt",
+    "bytes": 21149,
+    "sha256": "b90a4d979b1c09b3a8d730558c7af523683fa8dc5709b68b6c1f1f1f75d46a1f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.environmental-critics/complete.json",
+    "bytes": 165,
+    "sha256": "ffb01b30cbae1ffd70f44dc9c607e460816bb6afebf6e874c7ff26efcdc05419"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.environmental-critics/dispatch.json",
+    "bytes": 134115,
+    "sha256": "d7086fda783eaadcf851424ad4ab893317c38de905772a5a02d70183992c1624"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.environmental-critics/loop-receipt.json",
+    "bytes": 538,
+    "sha256": "bdfbfd69737a278a0e3fd1ebf33ecbb91fb1021ed182283829213eb7986ea6db"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.environmental-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.environmental-critics/prompt.txt",
+    "bytes": 21537,
+    "sha256": "f968c31bf391d839c625f0f467969057f34b76b81363bd16a4a88e526f72cb0a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.geopolitical-hawks/complete.json",
+    "bytes": 165,
+    "sha256": "559924cc0bd1b7d61887e26cfd00db0e399fca058157a1a26c806abac278652d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.geopolitical-hawks/dispatch.json",
+    "bytes": 133707,
+    "sha256": "54fcc8960e211dc961d8972edc122f28186d7c1bd7d2bb9e820103de189f0677"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.geopolitical-hawks/loop-receipt.json",
+    "bytes": 529,
+    "sha256": "71ddbeaf0be5b89db7376b6fd3bb29cf934254afd86f8fe02519bcbf9cc09040"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.geopolitical-hawks/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.geopolitical-hawks/prompt.txt",
+    "bytes": 21305,
+    "sha256": "c00a69fbcc3c07cc91d41318967017156948970e9fc1372b5100ede9a106588b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.humanists/complete.json",
+    "bytes": 165,
+    "sha256": "72d7dec214ed0ae0236e501187e2b6da37ec00829fa1d5647b2d454d7734ede2"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.humanists/dispatch.json",
+    "bytes": 132963,
+    "sha256": "e245b2559eeae8d1fdfd757c724b56dd1c21eeaff1fd88ea60094578e2b942fc"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.humanists/loop-receipt.json",
+    "bytes": 502,
+    "sha256": "39116b4fed570f7f867e1494d7bdfddb2ebdefc9fdf14561d97cf5d49410f56e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.humanists/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.humanists/prompt.txt",
+    "bytes": 20924,
+    "sha256": "e4be2aece1f2f0e62e9846d9bdcd0e539b899366a9edd7892a215ca3e037c053"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.power-critics/complete.json",
+    "bytes": 165,
+    "sha256": "22772361cc25e251b922851f600626d4220d5206c8bb535baca3c6ae6bca857e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.power-critics/dispatch.json",
+    "bytes": 133008,
+    "sha256": "de687ad3bccfee53336f25a9e82289999b0392118d78daba963061e9699bbb95"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.power-critics/loop-receipt.json",
+    "bytes": 514,
+    "sha256": "91ed8325d229f099bcddbc4eb6a7182331d05d9aba73794a491aa6036440dd59"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.power-critics/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.power-critics/prompt.txt",
+    "bytes": 20825,
+    "sha256": "2eac3c0a20a3d74f0e88679b66afbab73899dd58b1ca8382a304be645311cf38"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.safety-community/complete.json",
+    "bytes": 165,
+    "sha256": "f902ec32e359aae34902e66885722bca43b936eb9db7b73b9aca44b6baedcf8f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.safety-community/dispatch.json",
+    "bytes": 133837,
+    "sha256": "f06293630cf0814fb0b7ac5e1887f7f3fa13b07f6521a78a74b2ba6642fe9069"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.safety-community/loop-receipt.json",
+    "bytes": 523,
+    "sha256": "8264769551b5fd8a022c1c559ef3d11e232026f9c31ed1d16216774ab6661afa"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.safety-community/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.safety-community/prompt.txt",
+    "bytes": 21354,
+    "sha256": "3b26405064a94621061188af7350c6bade0db97a95b304f31fc775580918d81d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.truth-defenders/complete.json",
+    "bytes": 165,
+    "sha256": "1009876bf444c75a5c19c77e613c8930cbc00b61a3be5436aae0f73c985c9647"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.truth-defenders/dispatch.json",
+    "bytes": 133229,
+    "sha256": "c754fcb7e861a8bbe5c527152732269f37b0d28a935c08bd6e4a16b063efb4c4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.truth-defenders/loop-receipt.json",
+    "bytes": 520,
+    "sha256": "d95a8e0a2738ea7217630677f0e35924fbb03b46dbb291ac88d996f0fdd6aa98"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.truth-defenders/output-schema.json",
+    "bytes": 683,
+    "sha256": "bc869ecf9391f74a8468c4d176d12df74042b4fd24095b53cebecbf19be4b341"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/bundles/justice.memorandum.truth-defenders/prompt.txt",
+    "bytes": 20962,
+    "sha256": "a5ce4f7bdaed763abe9e6d9406f9bf22b8f0d3866040a7d2821004fc4a3efb7d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/live-run.json",
+    "bytes": 17941,
+    "sha256": "07edcee344abd03883838c86cefe13007e8bb8112f7dd0f6430d35a7026290ab"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/status.json",
+    "bytes": 12370,
+    "sha256": "5d45f66b18873219bc650734fd5109d6d90085eb8bc87d9b9ec749fdaa516452"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-001-1.json",
+    "bytes": 3484,
+    "sha256": "6f5a63d8b6544cf5707abfb63d3c1adfc52d2cdfa0b1b976d9f17bb2f2f6c5f7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-002-1.json",
+    "bytes": 3013,
+    "sha256": "3f4329c97454e197dd2f188adc867b1a3f748d61bc7d33b9cff3503ea572d63c"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-003-1.json",
+    "bytes": 3146,
+    "sha256": "768b7646473068559222bb44f1e8fb7b3887e49fc32ca2a004706a8e6c69010b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-004-1.json",
+    "bytes": 3605,
+    "sha256": "0f58ca94a3dc5d5ea4ca3df109ceaef498c7958462c4310a8ffae6e9d884cefc"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-005-1.json",
+    "bytes": 3244,
+    "sha256": "10a6317b017203510bd5badd1e32c4bfe0678c89c29fc0734f2e97e1fa5471fb"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-006-1.json",
+    "bytes": 3107,
+    "sha256": "5c981c115534cb927d47f3b72fecd4abab0ea0f1ef50a01a0f2edf5acea92779"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-007-1.json",
+    "bytes": 2969,
+    "sha256": "e0fc1c976c60e6ccff4ff8cdc19b0ef24d237c393ae8d70f788223d233ac4282"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-008-1.json",
+    "bytes": 3396,
+    "sha256": "327c991eeb83ac3c3820a1b61ebf1adc384e731bc15a09e108c41c8f38514c2b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-009-1.json",
+    "bytes": 3166,
+    "sha256": "48822696ac06f453fd4a95ae8b02757fe901d69e6d699e3890362d849e5f6e79"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-010-1.json",
+    "bytes": 3278,
+    "sha256": "60becadf25215187fc4b38da487758df89cd903d2d138584a97530ec543408f4"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-011-1.json",
+    "bytes": 2905,
+    "sha256": "c43d9da46cdfd136e87c58cc96bad19ebdc2d2f32d1e6dd5af4646948f44a587"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-012-2.json",
+    "bytes": 3066,
+    "sha256": "34a18ad9038640126ff2b7ffa18e3321c0ee45d3c0acb6b4c65a859707acfb26"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-013-1.json",
+    "bytes": 3063,
+    "sha256": "6c35dd2e566c6a6ca056e8f59ea5aecce528ee756043635b09a8d28d4a9d6ffc"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-014-1.json",
+    "bytes": 3162,
+    "sha256": "18df302ea07ec985b88195e88bbdeced9010ea261adea8af1ca849dc34fa50cf"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-015-1.json",
+    "bytes": 3055,
+    "sha256": "dae4e4b04a89d859e4aefe12916952dcf11980729b5d4ab945ba815bbcd3ab19"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-016-1.json",
+    "bytes": 2905,
+    "sha256": "9b0f39f8277efd01761d48f5816141f6cafc07260ed794be3de6a0ae0540d2d0"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-017-2.json",
+    "bytes": 3116,
+    "sha256": "0b1f18b6b19fe06a5c7727e043ccce2c2dcabcc03e09214aedd954b80696be77"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-018-1.json",
+    "bytes": 2957,
+    "sha256": "21a26e3837909727ea83bb8910f64152865d38230a1d63e099edadc61399adab"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-019-1.json",
+    "bytes": 3002,
+    "sha256": "3eb7796218490597971c91e0c12ade677b070469daec79f264bc8ecc9cf87940"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-020-1.json",
+    "bytes": 3155,
+    "sha256": "9ad2da260d196d2e2bd575a105d03cc65a7e1c1058a5e3dd258f093912ee2350"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-021-1.json",
+    "bytes": 3376,
+    "sha256": "5bcf9f2ec0419ac8b54ac291eee673e5d8061dca33a48ab85ec49b29b62f81ff"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-022-1.json",
+    "bytes": 3293,
+    "sha256": "5fda7c950d2c488ddea94d7c313a4c834343e486ba2512ba33321b2a06921180"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-023-1.json",
+    "bytes": 3302,
+    "sha256": "e2bf2c9fc8934e32d85cb5fe1915d1e9ce8258fc4eab96f7fb2818b571f09664"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-024-2.json",
+    "bytes": 3087,
+    "sha256": "9e4fd2bc08bd34b3fda32e59ed6bb0844c44dc27210d80872bbf0339fdfdd58b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-025-1.json",
+    "bytes": 3077,
+    "sha256": "b1bf0d3e3481b73ffbe8f3e2eef215f0c4c4b6ea035a61c90951bdc5d24c8a75"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-026-1.json",
+    "bytes": 3038,
+    "sha256": "fffd8d2a5bbd80a62024927d8bd375685bb4ccc18c82fcc5fa68fbdc05c5f194"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-027-1.json",
+    "bytes": 3027,
+    "sha256": "e323b1ace1527ad3fcca476f0d2f549b197d9fcfbe34ceb6679dd3f60d21efe7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-028-1.json",
+    "bytes": 3190,
+    "sha256": "05294bc2626f3140cba237407b71273797a916c54955c59dd19ca705efe2a054"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-029-1.json",
+    "bytes": 3171,
+    "sha256": "11d87b94a2b9be4b48dc264222e89421ebf930409ba92cb34d1f2c6b674b8154"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-030-1.json",
+    "bytes": 3000,
+    "sha256": "44f24772259d0ee8c25bf93e06205a43d2113dd548b56dd9801d7f09176f96e9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-031-1.json",
+    "bytes": 3333,
+    "sha256": "6ae8b731e17635c3c0a2480b024965f0470793921f2a482a9edbdcddde040496"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-032-1.json",
+    "bytes": 3110,
+    "sha256": "37bfc029a1eaa3c71d5282bebdd88e1c4ba88bcb2459197771db78ed9ce36f0f"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-033-1.json",
+    "bytes": 3219,
+    "sha256": "d5fcfd77bd08448590012559b591914a2dc53ed06b2dda00e3a9f0f5e21347aa"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-034-1.json",
+    "bytes": 3061,
+    "sha256": "4d98f0b8294488f0674861c443934e93d63110f142143e2910eb1d2d357205b7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-035-1.json",
+    "bytes": 3552,
+    "sha256": "7c54c91847d644d381659568d9e4d060425e0a1ff9cb829ce1057841d15ce444"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-036-1.json",
+    "bytes": 3477,
+    "sha256": "6d6272be19da626ee3c006a80a3f7a69dc23a2bc61b71cec91434e6f99ee5037"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-037-1.json",
+    "bytes": 1983,
+    "sha256": "912122f0bf8a99ce467dfd5359603bfc0fe233e76c0265551d305a184e9eb0c7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-038-1.json",
+    "bytes": 1912,
+    "sha256": "f19960d0270b5b6bbf5a84f630edfae90419929272499055daf3b7ce7cb21bb2"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-039-1.json",
+    "bytes": 1847,
+    "sha256": "7af7b2725725099fe5caf62b8e6404d434e0cdda324116f5a956302eec2bd460"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-040-1.json",
+    "bytes": 1906,
+    "sha256": "74a3a43be0f3af2a34190015322675a3f7ceda6fc296a437f1e483c3431ec11d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-041-1.json",
+    "bytes": 1991,
+    "sha256": "6d81aed857b769438af645d8b638de69e500dd73b155a0d868ec1969ded5c871"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-042-1.json",
+    "bytes": 2012,
+    "sha256": "cabaf2a45877003d64280e5c975d340f8ceeb40d5b6dc49456cc37992981ab5b"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-043-1.json",
+    "bytes": 1982,
+    "sha256": "fdf933c8af759b97316395b72b8f7b61954af4d7d8af18d68f9267cd82c564a7"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-044-1.json",
+    "bytes": 1911,
+    "sha256": "80127f14da17f145cec67bf026759b652b6b3e70f670b8ebae894a6cf30a4bc8"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-045-1.json",
+    "bytes": 1910,
+    "sha256": "36946385b0ab03f9d3cea3bc1460267b0c1b54a6bc552a4c45448449555d6af9"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-046-1.json",
+    "bytes": 3158,
+    "sha256": "a8f5eac5eddc69726c80e997640a7e8dc5ecf000f510a0823dae8c225c729726"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-047-1.json",
+    "bytes": 3244,
+    "sha256": "2a614de529e56547e2ccff2d77f601910e66f0c5d5077a829e298c8ca21c5054"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-048-1.json",
+    "bytes": 3262,
+    "sha256": "364947d39f0886cd59458ad4f9d003b8017cf1430effd1b31062327653131c21"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-049-1.json",
+    "bytes": 3458,
+    "sha256": "c58c06dacf94079a231caf923118610b8bc07af217d4b1abd64aa74f9499ae3e"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-050-1.json",
+    "bytes": 3188,
+    "sha256": "ed08b9e28dfbf484a75a1998e76210cf5de2162bd72afdfa8990e8d550f74d4a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-051-1.json",
+    "bytes": 3082,
+    "sha256": "0ab691a76b2cc3ced7041344f5f74a6b71bd83b6397f98cea2b8286ff81dc99d"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-052-1.json",
+    "bytes": 3508,
+    "sha256": "b5cd46be86127a991a13aab67a64f16612a23f2903f3ccdff88e8e076fc6a85a"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-053-1.json",
+    "bytes": 3336,
+    "sha256": "b813510a278f5a3d1bab31bc8def9a7de0ee34261f6c867523c50d7da5ed1228"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/accepted-stage-054-1.json",
+    "bytes": 3514,
+    "sha256": "d87a8e1322af8255b018e667db5e36b3ed7ff6aa9c9e599ec0bc17b92ebf51bd"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/attempts.jsonl",
+    "bytes": 42224614,
+    "sha256": "a90502e6de4a4fda79e804c3d80ca84c3c5e6990735ae89e2c2344610e8f2dd3"
+  },
+  {
+    "path": ".chamber-runtime/research-desk/runs/live-c96ed9a76eb5989a01426ca3ab496b07/supervisor/budget.json",
+    "bytes": 80,
+    "sha256": "4a046ea386af324f2aa9540bf014713fd0b24b9f165cf0a805c8ed01b5b48583"
+  }
+]

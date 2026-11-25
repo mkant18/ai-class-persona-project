@@ -1,0 +1,90 @@
+[
+  {
+    "question": "q1",
+    "id": "live-d453dae6d732ee1943b764d9fa0c073d",
+    "state": "complete",
+    "phase": "closed",
+    "completed_stages": 99,
+    "can_resume": false,
+    "error": null,
+    "attempts": 103,
+    "tally": {
+      "answer": "candidate-truth-defenders",
+      "counts": {
+        "candidate-safety-community": 3,
+        "candidate-truth-defenders": 6
+      },
+      "ballot_round": 2,
+      "denominator": 9
+    }
+  },
+  {
+    "question": "q2",
+    "id": "live-c9508ff7c8ae57791d417a87f159c3b9",
+    "state": "complete",
+    "phase": "closed",
+    "completed_stages": 90,
+    "can_resume": false,
+    "error": null,
+    "attempts": 93,
+    "tally": {
+      "answer": "candidate-humanists",
+      "counts": {
+        "candidate-geopolitical-hawks": 1,
+        "candidate-humanists": 5,
+        "candidate-power-critics": 3
+      },
+      "ballot_round": 1,
+      "denominator": 9
+    }
+  },
+  {
+    "question": "q3",
+    "id": "live-980485d2e469af944fa5d9f3aefcd55b",
+    "state": "complete",
+    "phase": "closed",
+    "completed_stages": 90,
+    "can_resume": false,
+    "error": null,
+    "attempts": 91,
+    "tally": {
+      "answer": "candidate-power-critics",
+      "counts": {
+        "candidate-disruptors": 2,
+        "candidate-power-critics": 7
+      },
+      "ballot_round": 1,
+      "denominator": 9
+    }
+  },
+  {
+    "question": "q4",
+    "id": "live-30b4c3421fd60f6f562a26dce0c31063",
+    "state": "complete",
+    "phase": "closed",
+    "completed_stages": 90,
+    "can_resume": false,
+    "error": null,
+    "attempts": 95,
+    "tally": {
+      "answer": "candidate-truth-defenders",
+      "counts": {
+        "candidate-displaced": 2,
+        "candidate-disruptors": 2,
+        "candidate-truth-defenders": 5
+      },
+      "ballot_round": 1,
+      "denominator": 9
+    }
+  },
+  {
+    "question": "q5",
+    "result_key": "q5-recovery",
+    "id": "live-c96ed9a76eb5989a01426ca3ab496b07",
+    "state": "complete",
+    "phase": "closed",
+    "completed_stages": 99,
+    "attempts": 102,
+    "recovered_from": "q5-terminal-http.json"
+  }
+]

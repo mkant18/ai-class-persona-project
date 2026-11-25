@@ -1,0 +1,69 @@
+[
+  {
+    "event": 102,
+    "actor": "justice-disruptors",
+    "citations": [
+      "disruptors-C101",
+      "disruptors-C103"
+    ],
+    "all_in_frozen_prompt": true,
+    "card_lines": [
+      "Thesis: Prefer tools and institutions that let people bypass unresponsive gatekeepers, build alternatives and exit providers; demand that openness produce usable agency rather than a new monopoly. [disruptors-C101]",
+      "Mechanism: Lower entry costs and portable/customizable tools can weaken credential and platform monopolies. Without compute, interoperability and governed commons, formal openness may enrich already powerful actors. [disruptors-C103]"
+    ]
+  },
+  {
+    "event": 103,
+    "actor": "justice-environmental-critics",
+    "citations": [
+      "environmental-critics-C101",
+      "environmental-critics-C103",
+      "environmental-critics-C105"
+    ],
+    "all_in_frozen_prompt": true,
+    "card_lines": [
+      "Thesis: Require AI benefits to justify lifecycle and locally concentrated resource burdens; do not treat digital capability as immaterial or efficiency as automatic ecological improvement. [environmental-critics-C101]",
+      "Mechanism: Cheap computation can stimulate additional demand; siting and supply chains concentrate costs away from users. Task-appropriate models, disclosure, limits and community decisions may change absolute burdens. [environmental-critics-C103]",
+      "Policy/red lines: Require resource disclosure, local water/energy assessment and lifecycle procurement; prefer the smallest adequate system. Condition expansion on local capacity and a credible comparison with displaced activity, while allowing genuinely useful climate applications. [environmental-critics-C105]"
+    ]
+  },
+  {
+    "event": 105,
+    "actor": "justice-humanists",
+    "citations": [
+      "humanists-C103",
+      "humanists-C105"
+    ],
+    "all_in_frozen_prompt": true,
+    "card_lines": [
+      "Mechanism: Removing effort may remove practice or expressive choices; simulated care may displace reciprocal engagement. Scaffolding, deliberate unassisted practice and human relationships can retain agency while extending access. [humanists-C103]",
+      "Policy/red lines: Protect opportunities for unassisted reasoning, meaningful authorship and human contact; assess retained competence alongside assisted output. Allow accessibility and tutoring uses that build capability rather than assume all automation impoverishes people. [humanists-C105]"
+    ]
+  },
+  {
+    "event": 106,
+    "actor": "justice-power-critics",
+    "citations": [
+      "power-critics-C101",
+      "power-critics-C105"
+    ],
+    "all_in_frozen_prompt": true,
+    "card_lines": [
+      "Thesis: Judge AI by who controls essential infrastructure and whether affected people can challenge decisions; constrain corporate and state power even when deployment promises efficiency. [power-critics-C101]",
+      "Policy/red lines: Require accountable procurement, inspectable decision reasons, contestation, viable switching routes and independent oversight. Examine both state surveillance and corporate gatekeeping; favor open alternatives only when people can actually use and govern them. [power-critics-C105]"
+    ]
+  },
+  {
+    "event": 107,
+    "actor": "justice-safety-community",
+    "citations": [
+      "safety-community-C103",
+      "safety-community-C105"
+    ],
+    "all_in_frozen_prompt": true,
+    "card_lines": [
+      "Mechanism: Optimization plus delegated authority and oversight weaknesses may obstruct correction. Restricted permissions, staged deployment, evaluations and revocation may preserve control; sufficiency under future capabilities is uncertain. [safety-community-C103]",
+      "Policy/red lines: Require capability/deployment evaluations, constrained permissions, shutdown procedures and independently reviewable incidents before consequential autonomy. Favor lower-agency architectures when task utility permits; reject safety rules that merely entrench favored labs. [safety-community-C105]"
+    ]
+  }
+]

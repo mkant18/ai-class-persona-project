@@ -1,0 +1,12 @@
+{
+  "run_id": "live-c96ed9a76eb5989a01426ca3ab496b07",
+  "unchanged_frozen_files": 327,
+  "all_original_journal_bytes_preserved_as_prefix": true,
+  "all_57_prior_attempt_records_unchanged": true,
+  "first_new_model_stage": 55,
+  "new_provider_calls": 45,
+  "completed_http_state": "complete",
+  "http_events_equal_export": true,
+  "historical_job_error_retained": "PermissionError: run stopped; inspect saved attempts before recovery.",
+  "snapshot_sha256": "a65dad41066bfa10ed149ffd7f65472705a16fc1af13697c01a5222244e01ba4"
+}

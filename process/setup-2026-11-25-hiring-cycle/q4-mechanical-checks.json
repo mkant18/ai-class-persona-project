@@ -1,0 +1,121 @@
+{
+  "query": "q4",
+  "run_id": "live-30b4c3421fd60f6f562a26dce0c31063",
+  "state": "complete",
+  "phase": "closed",
+  "accepted_stages": 90,
+  "attempts": 95,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 1422540,
+    "output_tokens": 38498
+  },
+  "nonaccepted_attempts": [
+    {
+      "id": "stage-015-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-022-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-024-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-038-1",
+      "state": "failed",
+      "failure": "output-byte-limit",
+      "live_failure": "live-byte-bound"
+    },
+    {
+      "id": "stage-051-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    }
+  ],
+  "maximum_prompt_bytes": 159224,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality.",
+  "tallies": [
+    {
+      "answer": "candidate-truth-defenders",
+      "author": "justice-displaced",
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 1,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "Candidate-disruptors best balances selective access to experienced capacity with an entry pipeline: it permits substitution only for matched vacancies filled promptly by retained hires at manageable compensation and onboarding cost. It distinguishes one firm’s transfers from market-wide supply and treats the 2032–2034 cohort as a later consequence, not a near-term forecast. Candidate-truth-defenders is the strongest eligible alternative because it specifies reversal if fill times or retention worsen, but it less clearly states the firm-size scope and evidence gap. Neither candidate establishes improved client access or AI causation. Reported lateral growth does not show entrant displacement; size-specific cohort and integration data are not in source [S2, Lateral Hiring and sample; S3, expense/demand paragraphs]."
+        },
+        "justice-displaced": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders’ conditional rule: matched laterals must repeatedly fill vacancies, stay, and justify pay and onboarding costs before entry hiring is reduced. It distinguishes one firm’s recruitment from market-wide supply and treats 2032–2034 as a pipeline consequence, not a near-term source of hires. The strongest eligible alternative, Disruptors, more explicitly protects entry pathways and identifies firm-size evidence gaps, but gives no equally clear reversal signpost. My displaced-worker view also requires credible career choices and protected training, which the selected answer does not fully specify. Reported lateral growth proves no entrant displacement; cohort flows and worker outcomes are not in source [S2, Lateral Hiring and sample; S1, pp. 2–3; S3, expense/demand paragraphs]."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "Truth Defenders gives the clearest conditional rule: retain entry hiring unless matched laterals repeatedly fill vacancies, stay, and justify pay and onboarding costs. It distinguishes a firm’s recruitment gain from market-wide supply, identifies the 2032–2034 consequence of fewer 2029 entrants, tests non-AI rivals, and names worsening fill times or retention as reversal signs. Displaced is the strongest eligible alternative because it protects training and workers’ career choices, but its candidate offers no equally explicit reversal sign or test of those rivals. Neither answer establishes substitution: reported lateral growth counts transfers, summer offers are not entry hires, and size-specific cohort flows are not in source [S2, Lateral Hiring; S1, pp. 2–3; S3, expense/demand paragraphs]."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-displaced",
+          "nomination": "justice-displaced",
+          "rationale": "The displaced candidate best protects the entry-training pipeline while allowing practice-matched laterals to substitute when vacancies fill promptly and hires remain. It recognizes that transfers can benefit one firm without creating market-wide experienced supply and asks who bears shifted training costs. The strongest eligible alternative, disruptors, more explicitly tests client insourcing, partner moves and training quality and flags missing size-specific evidence; I favor displaced for its clearer attention to workers’ career choices. Neither candidate establishes substitution: reported lateral growth measures hiring, not displaced entrants, and summer offers are not entry starts. Cohort flows, integration costs and ecological effects are not in source [S2, Lateral Hiring; S1, pp. 2–3; S3, expense/demand paragraphs]."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "This candidate gives the clearest conditional rule: preserve entry hiring unless matched laterals repeatedly fill vacancies, stay, and justify pay and onboarding costs. It distinguishes a firm’s gains from market-wide supply and treats the 2032–2034 cohort as a consequence of cutting 2029 starts, not a near-term forecast. It also tests non-AI rivals and names a reversal signpost. The strongest eligible alternative, candidate-safety-community, similarly protects training and specifies when to reverse cuts, but omits the explicit 2029 pipeline consequence. Neither submission establishes substitution: S2 reports lateral movement, not entrant displacement; cohort flows and integration outcomes are not in source [S2, Lateral Hiring; S3, expense/demand discussion]."
+        },
+        "justice-humanists": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I favor truth-defenders because it makes substitution conditional on matched vacancies, retention, compensation and onboarding, while preserving the earlier entry-cohort pipeline. It distinguishes a firm’s lateral gain from market-wide supply and gives a signpost for reversing entry cuts. Its strongest eligible alternative, disruptors, more clearly specifies the firm-size scope and acknowledges missing size-specific evidence, but does not state as direct a reversal test. As a Humanist, I would also assess whether reduced entry training weakens retained judgment; that outcome is not in source. Reported lateral growth establishes neither entry displacement nor AI causation, and practice demand offers a non-AI rival [S2, Lateral Hiring and sample; S3, expense/demand paragraphs]."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-displaced",
+          "nomination": "justice-displaced",
+          "rationale": "The displaced candidate makes substitution conditional on matched vacancies, retention and credible career choices, while asking whether a firm shifts training costs onto workers or other firms. That best preserves contestable entry pathways without ruling out useful lateral hiring. Its strongest eligible alternative, candidate-disruptors, more explicitly tests compensation, onboarding and non-AI explanations, but says less about who bears development costs. Earlier cohorts, diminished by attrition and mismatches, supply laterals; transfers do not create market-wide experienced lawyers. These are conditional mechanisms, not measured cohort flows. Reported lateral growth does not prove entrant displacement, and summer offers are not actual entry hires [S2, Lateral Hiring; S1, pp. 2–3]."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "The Truth Defenders candidate offers a reversible rule: preserve entry hiring unless matched laterals repeatedly fill vacancies, stay, and justify pay and onboarding costs; reverse cuts if fill times or retention worsen. It distinguishes one firm’s transfers from market-wide supply and identifies the 2032–2034 consequence of cutting 2029 starts. The strongest eligible alternative, Disruptors, also protects entry pathways and tests non-AI explanations, but states no comparably explicit reversal signpost. Neither establishes that laterals displace entrants: S2 reports transfers, S1’s summer offers are not entry hires, and S3’s demand observations do not establish staffing causes. Cohort flows and size-specific feasibility are not in source [S2, Lateral Hiring; S1, pp. 2–3; S3, expense/demand paragraphs]."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I favor candidate-disruptors because it conditions limited substitution on matched vacancies, retention, compensation and onboarding while preserving entry pathways. It distinguishes a firm’s lateral gains from market-wide supply and identifies the 2032–2034 pipeline consequence of fewer 2029 entrants. Its strongest eligible alternative, candidate-humanists, better protects training and independent judgment, but does not explicitly distinguish offers, summers and entry hires. Neither candidate establishes that laterals displaced entrants or that AI caused staffing changes. Cohort attrition, mobility, practice and geographic fit, and outcomes by firm size are not in source. The evidence consists of coordinator-paraphrased public excerpts, with human verification pending [S1, pp. 1–3; S2, sample and Lateral Hiring; S3, expense/demand paragraphs]."
+        }
+      },
+      "counts": {
+        "candidate-displaced": 2,
+        "candidate-disruptors": 2,
+        "candidate-truth-defenders": 5
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    }
+  ],
+  "ballot_count": 9,
+  "brief_count": 9,
+  "no_self_votes": true,
+  "http_events_equal_saved_export": true,
+  "export_sha256": "9a5c1a67e332f724a7fb2521f2eb940f1ff9ece4cb31582139af1e87a863593b"
+}

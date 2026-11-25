@@ -15,7 +15,7 @@ def read(path):
 archive = HERE / 'hearing-evidence.tar.xz'
 if archive.exists():
     raise RuntimeError('Existing evidence is immutable; use a new version')
-results = read(HERE / 'queue-result.json')
+results = read(HERE / 'completion-result.json')
 if len(results) != 5:
     raise RuntimeError('All five requested hearings require recorded outcomes before final freeze')
 excluded = {'artifact-manifest.json', 'filing-receipt.json', archive.name, 'launch.json'}

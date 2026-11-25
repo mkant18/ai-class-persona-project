@@ -6,6 +6,8 @@
   * [Q1 — Full briefs and vote explanations](setup-2026-11-25-hiring-cycle/q1-briefs.md)
   * [Q2 — Full briefs and vote explanations](setup-2026-11-25-hiring-cycle/q2-briefs.md)
   * [Q3 — Full briefs and vote explanations](setup-2026-11-25-hiring-cycle/q3-briefs.md)
+  * [Q4 — Full briefs and vote explanations](setup-2026-11-25-hiring-cycle/q4-briefs.md)
+  * [Q5 — Full briefs and vote explanations after inspected recovery](setup-2026-11-25-hiring-cycle/q5-recovery-briefs.md)
   * [Source preparation and evidence limits](setup-2026-11-25-hiring-cycle/research-log.md)
   * [Free reading and billing verification](setup-2026-11-25-hiring-cycle/free-reading-verification.md)
 

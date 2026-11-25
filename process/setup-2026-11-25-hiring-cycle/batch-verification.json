@@ -1,0 +1,91 @@
+{
+  "state": "all-five-complete",
+  "runs": [
+    {
+      "question": 1,
+      "result_key": "q1",
+      "run_id": "live-d453dae6d732ee1943b764d9fa0c073d",
+      "accepted_stages": 99,
+      "attempts": 103,
+      "ballots": 18,
+      "briefs": 9,
+      "winner": "candidate-truth-defenders",
+      "counts": {
+        "candidate-safety-community": 3,
+        "candidate-truth-defenders": 6
+      }
+    },
+    {
+      "question": 2,
+      "result_key": "q2",
+      "run_id": "live-c9508ff7c8ae57791d417a87f159c3b9",
+      "accepted_stages": 90,
+      "attempts": 93,
+      "ballots": 9,
+      "briefs": 9,
+      "winner": "candidate-humanists",
+      "counts": {
+        "candidate-geopolitical-hawks": 1,
+        "candidate-humanists": 5,
+        "candidate-power-critics": 3
+      }
+    },
+    {
+      "question": 3,
+      "result_key": "q3",
+      "run_id": "live-980485d2e469af944fa5d9f3aefcd55b",
+      "accepted_stages": 90,
+      "attempts": 91,
+      "ballots": 9,
+      "briefs": 9,
+      "winner": "candidate-power-critics",
+      "counts": {
+        "candidate-disruptors": 2,
+        "candidate-power-critics": 7
+      }
+    },
+    {
+      "question": 4,
+      "result_key": "q4",
+      "run_id": "live-30b4c3421fd60f6f562a26dce0c31063",
+      "accepted_stages": 90,
+      "attempts": 95,
+      "ballots": 9,
+      "briefs": 9,
+      "winner": "candidate-truth-defenders",
+      "counts": {
+        "candidate-displaced": 2,
+        "candidate-disruptors": 2,
+        "candidate-truth-defenders": 5
+      }
+    },
+    {
+      "question": 5,
+      "result_key": "q5-recovery",
+      "run_id": "live-c96ed9a76eb5989a01426ca3ab496b07",
+      "accepted_stages": 99,
+      "attempts": 102,
+      "ballots": 18,
+      "briefs": 9,
+      "winner": "candidate-truth-defenders",
+      "counts": {
+        "candidate-safety-community": 4,
+        "candidate-truth-defenders": 5
+      }
+    }
+  ],
+  "totals": {
+    "accepted_stages": 468,
+    "attempts": 484,
+    "ballot_count": 63,
+    "brief_count": 45
+  },
+  "rejected_attempts": {
+    "required-sections-missing": 13,
+    "live-byte-bound": 3
+  },
+  "all_no_self_votes": true,
+  "unknown_provider_outcomes": 0,
+  "human_verification": "pending",
+  "notes": "One inspected Q5 recovery; no accepted model calls repeated. Every hearing has sequential prior-brief exposure0..8. Source summaries are coordinator paraphrases; no causal AI effect estimate."
+}

@@ -1,6 +1,6 @@
 # Hiring-cycle findings and limits
 
-Working coordinator synthesis, 25 November 2026. NON-SECURE AI-generated deliberation and AI editorial review, not a finding about the future or human claim disposition. All five questions use the same limited historical packet. Separate hearings test reasoning under those limits; agreement is not independent empirical corroboration.
+Completed-hearing coordinator synthesis, 25 November 2026. NON-SECURE AI-generated deliberation and AI editorial review, not a finding about the future or human claim disposition. All five questions use the same limited historical packet. Separate hearings test reasoning under those limits; agreement is not independent empirical corroboration.
 
 Exposure limitation: frozen Q2 prompts confirm that later separate-brief authors receive earlier complete briefs from the same hearing. The runtime uses successive public broker snapshots. These are separately authored responses, not blinded independent replications; agreement can reflect shared evidence and sequential exposure. `audit-brief-exposure.py` checks exact prior full text against immutable prompts and records per-case evidence. The batch's frozen protocol is preserved; no mid-run repair or retrospective rewriting is performed.
 
@@ -36,6 +36,32 @@ The packet establishes neither the learning value of legacy repetitive work nor 
 
 Read [full paired briefs](q3-briefs.md), [exact transcript](q3-transcript.md), [editorial QA](q3-editorial-review.md), [mechanical checks](q3-mechanical-checks.json) and [brief exposure evidence](q3-brief-exposure-check.json).
 
-## Remaining hearings
+## Q4 — Lateral substitution and cohort lags
 
-Q4–Q5 are in the authorized sequential queue. Their results will be recorded only after actual terminal evidence exists. Human source and recommendation disposition remains pending for every proposed manuscript claim.
+Completed 90 accepted stages in 95 attempts. Truth Defenders selected with five first-ballot votes; Displaced and Disruptors received two each. Nine full briefs, nine ballots, no self-votes. Four missing-section and one oversized attempt were rejected and repaired within the existing bounds. No unknown provider outcome. Frozen input, accepted output/schema and HTTP-export checks passed; earlier-brief exposure again ranges from zero to eight.
+
+The selected answer proposes preserving entry hiring unless appropriately experienced, practice-matched laterals repeatedly fill vacancies, remain and justify compensation and onboarding costs. It correctly distinguishes a firm's recruiting gains from creation of experienced lawyers. The approximate cohort arithmetic is explicit inference: 2029 starts reach three to five years' experience around 2032–2034, beyond the near-term lateral strategy. The packet supplies no cohort-flow magnitude or causal AI effect.
+
+Editorial qualification: preserving current entry hiring is a normative default, not an established optimum; independently falling demand may justify cuts. Protecting entry places can perpetuate ineffective training and cannot meet an immediate need for experienced lawyers. Conversely, lateral recruitment can shift training costs elsewhere, and retention alone does not demonstrate meaningful worker choice or effective training. Transfers do not create lawyers, but sector moves and participation can change the supply available to large firms. Define that market boundary before using a fixed-pool argument.
+
+Fill times, vacancies, pay, retention and integration costs are measurable, but thresholds and comparative costs are missing. Reversing entry cuts is not an immediate remedy for an experienced-lawyer shortage: a contingency must account for the training lag. These qualifications matter more than the five-vote selection count.
+
+Read [full paired briefs](q4-briefs.md), [exact transcript](q4-transcript.md), [editorial QA](q4-editorial-review.md), [mechanical checks](q4-mechanical-checks.json) and [brief exposure evidence](q4-brief-exposure-check.json).
+
+## Q5 — Demand, prices and staffing
+
+Completed 99 accepted stages in 102 attempts. Truth Defenders selected 5–4 over Safety Community after one runoff. Eighteen reasoned ballots, nine full briefs and no self-votes. Three missing-section repairs were preserved. A later PermissionError stopped execution after 54 accepted stages, before the next argument-round release. A status-file replacement collision is plausible; the exact failure mechanism was not retained and remains unconfirmed. Explicit inspected recovery reused all prior calls and continued from stage 55 with unchanged code and normal qualification. All 57 original attempt records, 327 frozen files and the original journal prefixes remained unchanged. The interrupted snapshot, partial transcript and original HTTP error remain archived alongside the completed result; this was not an unknown provider outcome or voting deadlock.
+
+The selected answer proposes a capacity-based rule: reduce planned starts when verified net time savings leave persistent spare capacity; hold when review or added work absorbs the savings; expand when additional work exceeds the released capacity. It separates comparable-matter volume, complexity, hours by seniority, realized prices, revenue, client sourcing and backlog. Lower prices might attract more work, while insourcing or switching providers might reduce an individual firm's work; neither response is established by the packet.
+
+The winning brief treats affordable access as a design objective, not an observed benefit. It preserves the distinction between market-wide matter growth and hiring at a particular firm. Transaction cycles, interest rates, client budgets and market-share shifts remain rival explanations. Productivity, elasticity, client sourcing responses and firm-size effects require evidence. Editorial QA identifies a limited transaction-versus-litigation comparison and undefined thresholds. Aggregate spare hours can conceal seniority-specific shortages. Define net savings after review and rework so those costs are not deducted twice; staffing responses must also account for the recruiting lag. Persona claim IDs in several briefs were checked against their frozen cards: these are designed commitments, not additional market evidence. Environmental Critics' local-consent language interprets its card's local-capacity and community-decision commitments; it is not an established legal requirement.
+
+Read [full paired briefs](q5-recovery-briefs.md), [complete transcript](q5-recovery-transcript.md), [editorial QA](q5-editorial-review.md), [mechanical checks](q5-recovery-mechanical-checks.json), [preservation checks](q5-recovery-integrity-check.json) and [the interruption/recovery review](q5-recovery-review.md). The original [partial transcript](q5-transcript.md) remains separate.
+
+## What the batch establishes
+
+All five hearings completed: 468 accepted stages, 484 attempts, 63 reasoned ballots and 45 full briefs. Sixteen rejected formats were repaired within the existing bounds: 13 missing-section and three byte-bound failures. There were no unknown provider outcomes or self-votes. Q1 and Q5 used one runoff each. The [batch receipt](batch-verification.json) and individual checks preserve exact counts and evidence identity; they do not establish that any recommendation is correct.
+
+The useful combined output is a measurement agenda for decisions, not a numerical hiring outlook. Track actual cohorts from offers to starts; evaluate assessments over a feasible validation horizon; compare competence and review capacity across training designs; model experienced-lawyer supply with cohort lags and explicit market boundaries; and separate matter volume, labor hours, prices and client sourcing. “Preserve current hiring” repeatedly appears as a normative precaution, not an evidence-based optimum. Cuts caused by falling demand must remain possible without proving AI savings.
+
+The five question packets, original outputs, accepted and rejected attempts, ballots, briefs, editorial reviews and Q5 interrupted evidence are preserved. Every retained factual claim and recommendation still requires Michael's source check and retain/revise/reject disposition. Separately authored briefs were exposed to earlier briefs; their agreement is not blinded independent corroboration. The final filing receipt distinguishes exact Notion read-back, GitHub publication and actual GitBook rendering.

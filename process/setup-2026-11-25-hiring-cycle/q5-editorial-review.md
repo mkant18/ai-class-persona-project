@@ -1,0 +1,13 @@
+# Q5 editorial review
+
+Outside-chamber AI editorial review; not human verification or a persona contribution. Reviewed the complete q5-recovery-terminal-http.json, original frozen packet, all nine candidates, all eighteen ballot rationales and all nine full briefs. The earlier blocked terminal result is not treated as completed research.
+
+Truth Defenders' selected rule reduces planned starts only when verified savings leave persistent spare capacity, holds starts when additional work or verification absorbs savings, and expands when additional staffed work exceeds released capacity (candidate 48; Builders, winning brief 100). The flat/rising-volume comparison holds complexity, service standards and sourcing constant before relaxing pricing and sourcing separately. It correctly distinguishes firm demand from market-wide work and matter counts from billed hours or revenue. These are conditional mechanisms, not measured AI effects or an optimal staffing policy.
+
+The strongest objection is premature cuts that sacrifice training or oversight; the counter-objection is preserving costly idle capacity without improving client access. Safety Community emphasizes reversible decisions; Displaced and Humanists protect paid formation and judgment, Power Critics contestability, and Environmental Critics resource burdens (briefs 101, 103, 105–107). All substantially agree with the selected capacity rule; the disagreement concerns safeguards and priorities.
+
+No fabricated quantitative productivity, elasticity or hiring estimate was found. S1–S3 chiefly delimit evidence. The coordinator verified persona IDs in briefs 102–103 and 105–107 against frozen prompts and adopted cards (q5-persona-citation-check.json). They support designed commitments; Environmental Critics' local-consent language is interpretation, not a measured or legal fact. Human source verification remains pending.
+
+Signposts—complexity-adjusted matters, seniority-specific hours, prices, sourcing, backlog and turnaround—are useful, but thresholds and observation windows remain unspecified. Define net savings after review and rework to avoid subtracting verification twice. Aggregate hours cannot establish capacity at the needed seniority or practice. The answer offers little operational contrast between transactions and commercial litigation; restoring hiring also has a recruitment lag. Its AI-specific restriction should not exclude demand-driven cuts unrelated to productivity.
+
+Both finalists honestly identify their sole eligible runoff alternative under the no-self rule while separately stating substantive agreement (ballots 97–98; briefs 107–108). The 5–4 result is not probability. Later briefs disclose cumulative exposure, so convergence is not independent replication.

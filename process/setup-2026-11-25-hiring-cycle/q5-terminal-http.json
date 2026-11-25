@@ -1,0 +1,617 @@
+{
+  "attempts": [
+    {
+      "attempt_id": "stage-001-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1436,
+      "prompt_bytes": 16660,
+      "stage": "justice.initial.builders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-002-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1200,
+      "prompt_bytes": 16799,
+      "stage": "justice.initial.displaced",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-003-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1266,
+      "prompt_bytes": 16798,
+      "stage": "justice.initial.disruptors",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-004-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1490,
+      "prompt_bytes": 16950,
+      "stage": "justice.initial.environmental-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-005-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1311,
+      "prompt_bytes": 16858,
+      "stage": "justice.initial.geopolitical-hawks",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-006-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1247,
+      "prompt_bytes": 16747,
+      "stage": "justice.initial.humanists",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-007-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1176,
+      "prompt_bytes": 16779,
+      "stage": "justice.initial.power-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-008-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1388,
+      "prompt_bytes": 16995,
+      "stage": "justice.initial.safety-community",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-009-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1273,
+      "prompt_bytes": 16807,
+      "stage": "justice.initial.truth-defenders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-010-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1331,
+      "prompt_bytes": 16696,
+      "stage": "clerk.supporting.builders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-011-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1144,
+      "prompt_bytes": 16835,
+      "stage": "clerk.supporting.displaced",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-012-1",
+      "failure": "output-fields-mismatch",
+      "gateway_failure": null,
+      "live_failure": "required-sections-missing",
+      "output_bytes": 1249,
+      "prompt_bytes": 16834,
+      "stage": "clerk.supporting.disruptors",
+      "state": "failed"
+    },
+    {
+      "attempt_id": "stage-012-2",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1224,
+      "prompt_bytes": 16834,
+      "stage": "clerk.supporting.disruptors",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-013-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1217,
+      "prompt_bytes": 16986,
+      "stage": "clerk.supporting.environmental-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-014-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1268,
+      "prompt_bytes": 16894,
+      "stage": "clerk.supporting.geopolitical-hawks",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-015-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1219,
+      "prompt_bytes": 16783,
+      "stage": "clerk.supporting.humanists",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-016-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1142,
+      "prompt_bytes": 16815,
+      "stage": "clerk.supporting.power-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-017-1",
+      "failure": "output-fields-mismatch",
+      "gateway_failure": null,
+      "live_failure": "required-sections-missing",
+      "output_bytes": 1157,
+      "prompt_bytes": 17031,
+      "stage": "clerk.supporting.safety-community",
+      "state": "failed"
+    },
+    {
+      "attempt_id": "stage-017-2",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1246,
+      "prompt_bytes": 17031,
+      "stage": "clerk.supporting.safety-community",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-018-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1167,
+      "prompt_bytes": 16843,
+      "stage": "clerk.supporting.truth-defenders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-019-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1193,
+      "prompt_bytes": 16687,
+      "stage": "clerk.opposing.builders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-020-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1269,
+      "prompt_bytes": 16826,
+      "stage": "clerk.opposing.displaced",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-021-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1379,
+      "prompt_bytes": 16825,
+      "stage": "clerk.opposing.disruptors",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-022-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1332,
+      "prompt_bytes": 16977,
+      "stage": "clerk.opposing.environmental-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-023-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1338,
+      "prompt_bytes": 16885,
+      "stage": "clerk.opposing.geopolitical-hawks",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-024-1",
+      "failure": "output-fields-mismatch",
+      "gateway_failure": null,
+      "live_failure": "required-sections-missing",
+      "output_bytes": 1180,
+      "prompt_bytes": 16774,
+      "stage": "clerk.opposing.humanists",
+      "state": "failed"
+    },
+    {
+      "attempt_id": "stage-024-2",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1235,
+      "prompt_bytes": 16774,
+      "stage": "clerk.opposing.humanists",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-025-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1228,
+      "prompt_bytes": 16806,
+      "stage": "clerk.opposing.power-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-026-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1207,
+      "prompt_bytes": 17022,
+      "stage": "clerk.opposing.safety-community",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-027-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1202,
+      "prompt_bytes": 16834,
+      "stage": "clerk.opposing.truth-defenders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-028-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1287,
+      "prompt_bytes": 21090,
+      "stage": "justice.memorandum.builders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-029-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1277,
+      "prompt_bytes": 20888,
+      "stage": "justice.memorandum.displaced",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-030-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1191,
+      "prompt_bytes": 21149,
+      "stage": "justice.memorandum.disruptors",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-031-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1352,
+      "prompt_bytes": 21537,
+      "stage": "justice.memorandum.environmental-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-032-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1242,
+      "prompt_bytes": 21305,
+      "stage": "justice.memorandum.geopolitical-hawks",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-033-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1301,
+      "prompt_bytes": 20924,
+      "stage": "justice.memorandum.humanists",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-034-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1220,
+      "prompt_bytes": 20825,
+      "stage": "justice.memorandum.power-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-035-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1464,
+      "prompt_bytes": 21354,
+      "stage": "justice.memorandum.safety-community",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-036-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1427,
+      "prompt_bytes": 20962,
+      "stage": "justice.memorandum.truth-defenders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-037-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 693,
+      "prompt_bytes": 67319,
+      "stage": "justice.candidate.builders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-038-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 657,
+      "prompt_bytes": 67458,
+      "stage": "justice.candidate.displaced",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-039-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 624,
+      "prompt_bytes": 67457,
+      "stage": "justice.candidate.disruptors",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-040-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 648,
+      "prompt_bytes": 67609,
+      "stage": "justice.candidate.environmental-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-041-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 692,
+      "prompt_bytes": 67517,
+      "stage": "justice.candidate.geopolitical-hawks",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-042-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 707,
+      "prompt_bytes": 67406,
+      "stage": "justice.candidate.humanists",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-043-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 690,
+      "prompt_bytes": 67438,
+      "stage": "justice.candidate.power-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-044-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 653,
+      "prompt_bytes": 67654,
+      "stage": "justice.candidate.safety-community",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-045-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 653,
+      "prompt_bytes": 67466,
+      "stage": "justice.candidate.truth-defenders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-046-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1274,
+      "prompt_bytes": 68166,
+      "stage": "justice.argument-1.builders",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-047-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1317,
+      "prompt_bytes": 68271,
+      "stage": "justice.argument-1.displaced",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-048-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1326,
+      "prompt_bytes": 68239,
+      "stage": "justice.argument-1.disruptors",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-049-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1424,
+      "prompt_bytes": 68437,
+      "stage": "justice.argument-1.environmental-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-050-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1289,
+      "prompt_bytes": 68383,
+      "stage": "justice.argument-1.geopolitical-hawks",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-051-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1236,
+      "prompt_bytes": 68269,
+      "stage": "justice.argument-1.humanists",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-052-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1449,
+      "prompt_bytes": 68292,
+      "stage": "justice.argument-1.power-critics",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-053-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1363,
+      "prompt_bytes": 68477,
+      "stage": "justice.argument-1.safety-community",
+      "state": "broker-applied"
+    },
+    {
+      "attempt_id": "stage-054-1",
+      "failure": null,
+      "gateway_failure": null,
+      "live_failure": null,
+      "output_bytes": 1452,
+      "prompt_bytes": 68287,
+      "stage": "justice.argument-1.truth-defenders",
+      "state": "broker-applied"
+    }
+  ],
+  "completed_stages": 54,
+  "error": "PermissionError: run stopped; inspect saved attempts before recovery.",
+  "human_verification": "pending",
+  "mode": "non-secure-live",
+  "phase": "argument",
+  "protocol": "chamber-personas-v1; no-self-runoff-v1",
+  "round": 1,
+  "secure_admission": "blocked",
+  "stage": null,
+  "state": "blocked",
+  "id": "live-c96ed9a76eb5989a01426ca3ab496b07",
+  "question": "Q5: Does saved time reduce hiring or create more work?\n\nFor corporate transactions and commercial litigation during 2028–2030, under what demand, pricing and client-sourcing conditions would AI productivity reduce associate hiring, leave it unchanged or support expansion at large U.S. firms?\n\nCompare flat and rising comparable-matter volume while stating what is held constant. Trace whether released hours become spare capacity, lower client prices, more matters or higher verification effort. Under what conditions do clients move work in-house or to another provider? Distinguish billable-hour demand, matter volume, complexity and revenue.\n\nSignposts: comparable matter counts and complexity; hours/staffing by seniority; realized prices; client sourcing; backlog and turnaround. Rivals: transaction and disputes cycles, interest rates, client budgets and market-share shifts. Gap: no demand elasticity, verified AI productivity estimate or client sourcing experiment is admitted.\n\n\nShared assignment:\nScope: U.S. offices of firms with more than 250 lawyers; distinguish 251–1,000 from 1,001+ where evidence permits. Corporate legal services, especially transactions and commercial litigation. Decisions during 2027–2029 affecting summer programs, entry starts and associate staffing in 2028–2030. Identify offer year, summer year and entry year separately. Do not silently equate an offer with an actual hire or office counts with firm totals.\n\nProduce a conditional decision rule, not a point forecast. Separate observed conditions, assumptions, causal hypotheses and recommendations. Cite supplied source IDs and locators; unsupported propositions are “not in source.” Test the strongest non-AI explanation. Identify missing data and an observable signpost that would reverse your recommendation. Numeric examples must be labeled illustrative assumptions, not estimates. No probabilities or claims that vote shares describe likelihood. Preserve each brief's substantive position independently of its constrained ballot. Existing five-section stage/brief contracts and byte limits govern.\n",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "NALP (2026-01-26), Law Student Recruiting Moves Earlier as Employer-Sponsored Hiring Expands",
+      "locator": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+      "text": "Coordinator summary: For the 2025 recruiting cycle serving 2026 2L summers, NALP reports 80% of offers came through employer-sponsored recruitment and 85% preceded July. It changed reporting categories in 2025, complicating comparisons with older OCI categories. Individual offices averaged eight 2L summer associates in 2025, versus nine in 2024. The return-offer rate from summer 2025 was 97%. Offers for summer 2026 were nearly unchanged in aggregate, up 0.4%, while the median per office was four. These describe different measures and cohorts. Office data are distinguished from some multi-office or firm-wide submissions. Locators: p1 reporting categories; p2 program outcomes and offer volumes; p3 timing. Limits: descriptive respondent data, not a census or an AI causal study; no firm-level AI exposure or future hiring estimate. Source existence and these reported figures checked by coordinator; human verification pending.",
+      "read_scope": "Public press release, pages 1–3 read as extracted text on 2026-11-25; full paid report not accessed. Summary below is coordinator paraphrase, not verbatim source text.",
+      "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf"
+    },
+    {
+      "id": "S2",
+      "title": "NALP (May 2026), U.S. Law Firm Lateral Hiring Shows Broad Growth in 2025",
+      "locator": "https://www.nalp.org/0526research",
+      "text": "Coordinator summary: NALP reports lateral hiring rose 16.4% from 2024 to 2025 in 305 responding offices/firms reporting both years, covering 3,535 lateral hires. Associate lateral hiring rose 17.1%. The sample was concentrated in larger firms: 34% of respondents were from firms of 251–1,000 lawyers and 56% from firms above 1,000. Regional and firm-size results varied. The share recruiting 3Ls rose from 14% to 22%; the publisher identifies rescinded federal offers as one possible contributor. Locators: introduction/sample paragraphs, Lateral Hiring and 3L Hiring. Limits: respondent composition and reporting unit matter; lateral hires are movements, not net job creation. These observations cannot establish AI substitution for entrants, a future shortage or its cause. Earlier entry cohorts supply later experienced hires. Human verification pending.",
+      "read_scope": "Public article introduction, sample description and Key Findings sections read on 2026-11-25; no underlying microdata. Coordinator paraphrase, not verbatim.",
+      "url": "https://www.nalp.org/0526research"
+    },
+    {
+      "id": "S3",
+      "title": "Thomson Reuters Institute (2026-11-03), Law Firm Financial Index Q3 2026: Expense pressure dampens law firms’ hottest summer",
+      "locator": "https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure",
+      "text": "Coordinator summary: The publisher reports weekday-adjusted demand growth of 3.2% in Q3 2026 alongside rising expenses. Its discussion gives combined counter-cyclical practice growth of 3.4%, compared with transactional growth of 2.8%. It describes demand weakening in September after stronger July and August. Figure 3 covers billable time on non-contingent matters, all timekeepers. Locators: Key takeaways, expense/demand paragraphs and Figure 3 caption. Limits: these are publisher-reported market observations; hours billed are not interchangeable with matter counts, quality, revenue or entry-level hiring. Practice mix and macroeconomic conditions are rival explanations for staffing changes. Thomson Reuters sells legal technology, a relevant commercial interest. No causal AI productivity or hiring effect is established. Human verification pending.",
+      "read_scope": "Public article key takeaways, introductory expense/demand discussion and Figure 3 caption read on 2026-11-25; full dataset/report not independently audited. Coordinator paraphrase.",
+      "url": "https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure"
+    }
+  ],
+  "events": [],
+  "result": null,
+  "tally": null,
+  "content_audit": null,
+  "can_resume": false
+}

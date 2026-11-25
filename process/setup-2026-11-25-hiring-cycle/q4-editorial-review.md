@@ -1,0 +1,13 @@
+# Q4 editorial review
+
+Outside-chamber AI editorial review; not human verification or a persona contribution. Reviewed the completed terminal result, frozen packet, all nine candidates, all nine ballot rationales and all nine full briefs.
+
+Truth Defenders' selected rule preserves entry hiring unless appropriately experienced laterals repeatedly fill matched vacancies, remain, and justify compensation and onboarding costs; worsening fill times or retention reverse the proposed cuts (candidate 48; Displaced, winning brief 89). This is a normative precautionary default, not evidence that current entrant numbers are optimal. The briefs correctly distinguish one firm's recruitment gains from creation of additional experienced lawyers.
+
+The strongest substantive objection cuts both ways: entry preservation can perpetuate ineffective training and cannot meet an immediate need for three years' experience, while successful lateral recruitment can externalize development costs and leave workers without credible career choices. Displaced and Power Critics require worker-choice and training safeguards beyond retention (candidate 41; briefs 89, 95); Humanists requires sustained independent judgment (brief 94). Builders favors more explicit entry-pathway preservation and firm-size evidence limits (brief 90). These are mostly qualifications to a shared conditional approach.
+
+No invented hiring estimate or AI causal effect was found. The cited 17.1% associate-lateral increase matches S2's respondent comparison, not displacement. The approximate 2023–2025 cohorts supplying 2028 hires and 2025–2027 cohorts supplying 2030 hires are labeled calendar implications. The 2029-to-2032–2034 consequence is correctly outside near-term supply; its magnitude depends on unobserved attrition, mobility and other entrants. Transfers do not create lawyers, but changes in participation or movement across sectors can change supply available to large firms; the market boundary needs definition.
+
+Vacancies, fill times, retention, pay and integration burden are actionable indicators, but thresholds and comparative costs are unspecified. Restoring entry hiring cannot immediately replace missing experienced capacity: reversal requires a lag-aware contingency. Candidate default language should not preclude cuts justified independently by demand.
+
+Truth Defenders explicitly separates its prohibited self-vote from substantive agreement and additional preference for Disruptors (ballot 87; brief 97). Five votes are not probability. Sequential briefs disclose earlier-brief exposure; convergence is not independent replication. Human verification remains pending.
