@@ -22,7 +22,7 @@ The [source/search record](setup-2026-11-25-hiring-cycle/research-log.md) and [i
 
 ## Free reading and publication
 
-Use [the reading guide](../docs/reading-and-storage.md) or [GitHub's process index](https://github.com/mkant18/ai-class-persona-project/blob/main/process/SUMMARY.md) with sign-in. Local Markdown and existing repository rendering require no new publication service. GitBook's prior Publish & start trial click remains unverified after browser URL safety stopped control; no charge or cancellation is claimed. The project will not depend on trial features or purchase an upgrade. Git Sync, GitHub publication and rendered access remain separate statuses.
+Use [the reading guide](../docs/reading-and-storage.md) or [GitHub's process index](https://github.com/mkant18/ai-class-persona-project/blob/main/process/SUMMARY.md) with sign-in. The delegated browser check switched GitBook to Basic / Free and verified Published/Public, Git Sync Synced and retained signed-in content. Stripe showed the remaining organization trial scheduled to cancel 2 December with $0 due and no payment method; the GitBook app's conflicting $288 figure is preserved, not silently resolved. Basic hides public site sections. Public navigation completeness is unverified. See [exact verification report](setup-2026-11-25-hiring-cycle/free-reading-verification.md). No paid upgrade or payment was made. Git Sync, GitHub publication and rendered content freshness remain separate statuses.
 
 ## Exact inputs and artifacts
 
