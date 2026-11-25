@@ -1,0 +1,22 @@
+# Exploratory source and question preparation
+
+25 November 2026, America/New_York. Coordinator used Academic Research Suite's scoping and source-verification guidance, not a systematic review or complete ARS pipeline. Explicit instruction to develop five questions and pass to the existing chamber determines the deliverable; no new persona adoption, writer roles or scientific approval is inferred. Later user reply: “Continue through completed results.”
+
+Search boundary: English-language U.S. legal hiring, recruitment and practice-demand observations, published 2025–2026, freely accessible primary publishers. Browser search engine via web tool; returned result coverage only, no exhaustive database search. Full paid NALP report, private firm data and paywalled datasets not purchased. Search titles/URLs were leads until primary page passages were opened. Semantic Scholar optional API not invoked; publisher pages establish existence for these non-journal reports. No journal peer review or independently corroborated microdata claimed. No separate corrections registry searched; no correction notice observed in the passages read, which is not proof of no corrections.
+
+Exact hiring search queries:
+
+1. `site.nalp.org 2025 recruiting summer associate offers 2026 2025 survey`
+2. `site.nalp.org "2025" "January 26, 2026" recruiting`
+3. `site.thomsonreuters.com 2026 state legal market report demand headcount AI law firms`
+4. `site.law.umn.edu AI legal analysis randomized study time quality 2025`
+
+Admitted sources and exact dispatched representations are in sources.json. S1: NALP's public 26 January 2026 press release, pages 1–3, extracted text read; describes 2025 recruiting and 2026 summers. S2: NALP May 2026 article, introduction/sample and Key Findings, describes 2024–2025 lateral and 3L hiring. S3: Thomson Reuters 3 November 2026 public article, introductory discussion and figure caption, describes Q3 2026 billable-time demand and costs. S1/S2 are descriptive professional-association reporting; S3 is descriptive commercial-provider reporting. None establishes a causal AI hiring effect. Population, reporting units, dates, locators, conflicts and limits travel with each packet. Coordinator summaries are clearly labeled, not misrepresented as original excerpts. Human verification is pending for every retained proposition.
+
+S1 provides earlier recruiting and smaller office summer cohorts without assuming total hiring collapse. S2 challenges an undifferentiated decline story with lateral growth, while preserving respondent selection and the difference between transfers and new jobs. S3 supplies current practice-demand and expense alternatives to an AI-only explanation. No causal effect, AI capability trajectory, optimal class size, training efficacy or demand elasticity is supplied. Each question explicitly asks the panel to recognize these gaps rather than invent evidence.
+
+Excluded discovery leads: secondary law-firm marketing/aggregator articles, Reddit and general news were not admitted because accessible primary NALP/TR passages were available. Older 2024 NALP figures were not mixed into the newer reporting categories. UK/European and government legal reports were out of scope. The Minnesota-targeted query produced no admitted experiment; no benchmark performance claim was used. The January 2026 TR market report was a lead; the November quarterly article supplies the fresher, narrower observation. No full-text literature coverage or effect estimate is claimed.
+
+Storage/pricing queries (not chamber evidence): `site.gitbook.com docs pricing free plan unpublished trial internal documentation`; `site.gitbook.com/docs "trial ends" "Free"`. Opened https://www.gitbook.com/pricing on 25 November: $0 individual plan, Git Sync included, published authenticated access and consolidated content paid. This is a product description, not verification of this account's entitlement. Read-only source inspection did not cancel or activate billing.
+
+Verification boundaries: source existence and faithful reported observations were checked against primary pages; independent replication and Michael's human review were not. Questions were independently critiqued by a fresh implementation/research reviewer, whose exact response is reviewer.md. That review is not a blind chamber contribution. Actual native chamber workers get only frozen question, supplied source representations, their own adopted card and phase-authorized handoffs. No previous hearing results are supplied.

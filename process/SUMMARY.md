@@ -1,5 +1,7 @@
 # Table of contents
 
+* [Five grounded hiring-cycle questions and chamber hearings](setup-2026-11-25-hiring-cycle.md)
+
 * [GitBook sync verified and unpublished reader diagnosed](verification-2026-11-25-gitbook-access.md)
 
 * [Three query reruns under no-self runoff](revision-2026-11-24-recent-query-reruns.md)
