@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-25",
+  "timezone": "America/New_York",
+  "record": "verification-2026-11-25-gitbook-access",
+  "notion": {
+    "url": "https://app.notion.com/p/423550ccf4a7814ba548f7f773deeca7",
+    "status": "verified",
+    "exact_file_contents_readback": true
+  },
+  "github": {
+    "commit": "66c9ea8a55190f599a22e272af1c8b47490e508d",
+    "branch": "origin/main",
+    "status": "verified",
+    "archive_json_equal": true,
+    "note": "Git normalized archive container CRLF to LF; parsed archived file contents and hashes match exactly."
+  },
+  "gitbook": {
+    "sync": "verified",
+    "authenticated_rendering": "verified",
+    "new_record_rendered": true,
+    "url": "https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/",
+    "public_site": "not_published",
+    "configured_audience": "Public",
+    "publication_action": "none; explicit access-expansion confirmation required"
+  },
+  "limitations": [
+    "Authenticated rendered record checks are not archive download verification.",
+    "Notion normalized update matching; exact JSON contents were subsequently fetched and compared.",
+    "Initial evidence refresh hit Windows default encoding; retried with explicit UTF-8.",
+    "First diff check found extra task-state EOF blank line; corrected before publication."
+  ]
+}
