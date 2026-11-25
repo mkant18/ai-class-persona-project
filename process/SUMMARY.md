@@ -1,5 +1,7 @@
 # Table of contents
 
+* [GitBook sync verified and unpublished reader diagnosed](verification-2026-11-25-gitbook-access.md)
+
 * [Three query reruns under no-self runoff](revision-2026-11-24-recent-query-reruns.md)
 
 * [No-self voting and one bounded runoff — implementation and findings](revision-2026-11-24-no-self-runoff.md)

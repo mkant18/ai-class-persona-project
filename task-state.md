@@ -1,9 +1,7 @@
-# Current task: brief positions and gateway diagnostics
+# Current task: GitBook access verification
 
-Requested fix implemented and verified. Neutral separate briefs preserve substantive positions independently of no-self ballots. Safe allowlisted gateway diagnostics preserve unknown-attempt/no-retry boundaries. Adopted persona cards and historical runs unchanged. Base e2640c246003c45c9727ea951ce78725fcff0697.
+25 November 2026, America/New_York. Verified authenticated GitBook sync and rendered recent rerun/repair records, including successful 90-stage hiring. Connection matches mkant18/ai-class-persona-project/main. Site is Not published, audience Public. Old reader redirects to invalid administration path. No sync reset or access/publication setting changed. Public publication requires explicit confirmation.
 
-Fresh hiring live-be5b33a12b3d77cb1730016dc8d96265 completed 90 stages in 90 attempts, no repairs. Truth Defenders won six of nine votes; Builders wrote winning brief; eight neutral separate briefs. Exact HTTP/export, prompt/source, output-hash and schema checks passed. Truth Defenders supports its winning answer despite required other-candidate ballot. Human verification remains pending.
+Evidence: process/verification-2026-11-25-gitbook-access.md and adjacent evidence.json / filing-receipt.json. docs/gitbook-metadata.md now provides working signed-in links. Historical evidence remains unchanged. Prior repair complete; human claim disposition remains pending.
 
-Software: 440 full-suite passes and four Docker skips, one HTTP deadline failure resolved by focused 99-stage recheck after test-only deadline increase; combined 441 passes. Original logs retained. Bounded tier-0 doctor passed (69 tests plus broker and historical self-tests); supplementary full-doctor timeout preserved. Seven native previews qualified before live run. No production edits after qualification. Desk PID 52308, port 65393, source-current; no hearing active.
-
-Evidence: process/revision-2026-11-24-brief-position-gateway-diagnostics.md and adjacent findings.md, verification.json, audit, exact run and qualification archive. Notion page https://app.notion.com/p/422550ccf4a781cb9b73c097ef177482. Next action: freeze exact archive, verify Notion read-back and private GitHub bytes; record destination outcomes separately in adjacent filing-receipt.json. That receipt is authoritative for post-freeze publication status. GitBook rendered synchronization remains unverified until separately checked. Preserve the prior unknown hiring attempt; never resubmit it.
+Next: exact Notion filing, GitHub publication and new record render check. Separate filing-receipt.json is authoritative for post-freeze outcomes.
