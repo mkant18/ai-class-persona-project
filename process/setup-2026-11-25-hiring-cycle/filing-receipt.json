@@ -5,15 +5,168 @@
   "archive_bytes": 1327912,
   "archive_members": 2968,
   "notion": {
-    "status": "pending exact archive read-back",
-    "page": "https://app.notion.com/p/423550ccf4a7814886b4d8ee3885f1c0"
+    "status": "verified",
+    "page": "https://app.notion.com/p/423550ccf4a7814886b4d8ee3885f1c0",
+    "archive_page": "https://app.notion.com/p/423550ccf4a781269999f1df8bf8cf0b",
+    "parts": [
+      {
+        "part": 1,
+        "page_id": "423550cc-f4a7-817f-bbed-ce4dbbdc3975",
+        "url": "https://app.notion.com/p/423550ccf4a7817fbbedce4dbbdc3975?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 2,
+        "page_id": "423550cc-f4a7-811c-b435-fe2797cd6be5",
+        "url": "https://app.notion.com/p/423550ccf4a7811cb435fe2797cd6be5?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 3,
+        "page_id": "423550cc-f4a7-81ba-b4c0-fed8770c874f",
+        "url": "https://app.notion.com/p/423550ccf4a781bab4c0fed8770c874f?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 4,
+        "page_id": "423550cc-f4a7-8152-9f4d-c776a817e28b",
+        "url": "https://app.notion.com/p/423550ccf4a781529f4dc776a817e28b?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 5,
+        "page_id": "423550cc-f4a7-8141-8248-d6dda7668c08",
+        "url": "https://app.notion.com/p/423550ccf4a781418248d6dda7668c08?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 6,
+        "page_id": "423550cc-f4a7-81bb-a0bb-efd7710170ca",
+        "url": "https://app.notion.com/p/423550ccf4a781bba0bbefd7710170ca?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 7,
+        "page_id": "423550cc-f4a7-81f2-a35e-ee2a5d2d76fa",
+        "url": "https://app.notion.com/p/423550ccf4a781f2a35eee2a5d2d76fa?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 8,
+        "page_id": "423550cc-f4a7-81a5-8452-c0a7e6a6551e",
+        "url": "https://app.notion.com/p/423550ccf4a781a58452c0a7e6a6551e?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 9,
+        "page_id": "423550cc-f4a7-8130-a323-dd84e553cc45",
+        "url": "https://app.notion.com/p/423550ccf4a78130a323dd84e553cc45?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 10,
+        "page_id": "423550cc-f4a7-81c5-a336-c4e93614cbd3",
+        "url": "https://app.notion.com/p/423550ccf4a781c5a336c4e93614cbd3?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 11,
+        "page_id": "423550cc-f4a7-817b-a15e-fc2a68c6b8da",
+        "url": "https://app.notion.com/p/423550ccf4a7817ba15efc2a68c6b8da?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 12,
+        "page_id": "423550cc-f4a7-818d-8ab8-d19a7badb38c",
+        "url": "https://app.notion.com/p/423550ccf4a7818d8ab8d19a7badb38c?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 13,
+        "page_id": "423550cc-f4a7-81b8-b712-dd59b23dd8a6",
+        "url": "https://app.notion.com/p/423550ccf4a781b8b712dd59b23dd8a6?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 14,
+        "page_id": "423550cc-f4a7-8165-9af8-c8c457ee6d47",
+        "url": "https://app.notion.com/p/423550ccf4a781659af8c8c457ee6d47?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 15,
+        "page_id": "423550cc-f4a7-8100-bb48-ca852e928227",
+        "url": "https://app.notion.com/p/423550ccf4a78100bb48ca852e928227?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 16,
+        "page_id": "423550cc-f4a7-8186-a196-ef6b0f0da168",
+        "url": "https://app.notion.com/p/423550ccf4a78186a196ef6b0f0da168?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 17,
+        "page_id": "423550cc-f4a7-81f6-b141-f1deba4a5f78",
+        "url": "https://app.notion.com/p/423550ccf4a781f6b141f1deba4a5f78?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 18,
+        "page_id": "423550cc-f4a7-8176-92b3-c4ead2ee2a94",
+        "url": "https://app.notion.com/p/423550ccf4a7817692b3c4ead2ee2a94?pvs=204",
+        "exact_json_readback": true
+      },
+      {
+        "part": 19,
+        "page_id": "423550cc-f4a7-8156-8fda-c4badbc7cca4",
+        "url": "https://app.notion.com/p/423550ccf4a781568fdac4badbc7cca4?pvs=204",
+        "exact_json_readback": true
+      }
+    ],
+    "reconstructed_bytes": 1327912,
+    "reconstructed_sha256": "56b26f72da5f0b5c1705326fac66d8dd5e37b53e03c8a44f9074318dd3967218",
+    "all_2968_member_hashes_verified": true,
+    "final_readable_findings_fetched": true,
+    "initial_upload_failure": {
+      "attempt": "20-page bulk create",
+      "result": "INVALID_ARGUMENT",
+      "parent_readback_no_archive_children": true
+    }
   },
   "github": {
-    "status": "pending final content publication"
+    "status": "published",
+    "repository": "mkant18/ai-class-persona-project",
+    "branch": "main",
+    "content_commit": "c7928887e5302b628da53c55354d387f2635844f",
+    "remote_commit_verified": true,
+    "archive_bytes_equal_local_and_notion": true
   },
   "gitbook": {
-    "status": "pending final rendered content check"
+    "status": "verified",
+    "scope": "signed-in desktop content and navigation",
+    "public_navigation": "unverified",
+    "findings_url": "https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/setup-2026-11-25-hiring-cycle/findings",
+    "report": "Signed-in GitBook rendering verified against the current repository records. This was actual content/navigation inspection, not reliance on “Synced.”\n\n[Process record](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/) renders “all five hearings completed” and **468 accepted stages, 484 attempts, 63 reasoned ballots, 45 full briefs**. It also renders Q5’s stop after 54 accepted stages, recovery from stage 55, preservation of 57 prior attempts and 327 frozen files, and the unconfirmed PermissionError cause. Displayed modification time: 25 November, 12:17 PM.\n\n[Complete assignments](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/setup-2026-11-25-hiring-cycle/questions) is reachable from the sidebar. Observed all five questions, shared scope, subquestions, signposts and evidence gaps. Q4 expressly places the 2029 entrant’s experienced cohort in 2032–2034; Q5 includes the missing productivity, elasticity and sourcing evidence.\n\nTraversed all five paired readers through nine author sections, ballot explanations and full briefs, including the final Truth Defenders Methods:\n\n[Q1 reader](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/setup-2026-11-25-hiring-cycle/q1-briefs): selected answer begins “Maintain a provisional 2029 entry class”; 99 accepted stages; 18 ballots; Disruptors winning brief. Final Methods preserves pending human verification and separate publication/render checks.\n\n[Q2 reader](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/setup-2026-11-25-hiring-cycle/q2-briefs): bounded early offers and accessible later channel; 90 stages; nine ballots; Builders winning brief. Final Methods explicitly acknowledges earlier-brief exposure.\n\n[Q3 reader](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/setup-2026-11-25-hiring-cycle/q3-briefs): retain substantive junior work while testing alternatives; 90 stages; nine ballots; Displaced winning brief. Final Methods states human verification and causal testing remain pending.\n\n[Q4 reader](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/setup-2026-11-25-hiring-cycle/q4-briefs): conditional lateral substitution; 90 stages; nine ballots; Displaced winning brief. Final Methods labels cohort timing inference and matching/integration assumptions.\n\n[Recovered Q5 reader](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/setup-2026-11-25-hiring-cycle/q5-recovery-briefs): reduce/hold/expand capacity rule; 99 stages; 18 ballots; Builders winning brief; 5–4 runoff. Final Methods preserves preceding-brief exposure and pending human verification.\n\n[Findings](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/spYe5MomsY19s8rgebdP/setup-2026-11-25-hiring-cycle/findings) renders sequential exposure rather than independent corroboration; Q3’s Methods-count correction; Q5’s inspected recovery; limited transaction/litigation comparison; seniority-specific shortages; net savings after review/rework to prevent double deduction; recruiting lag; and the persona-card/local-consent qualification.\n\n[Reading guide](https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR/s/es99fTzhYYrhRQqm3UV9/reading-and-storage) explicitly says these five new native hearings are **not automatically imported into the older Run Library**. It directs readers to the latest records or research desk and distinguishes local access from phone access.\n\nScope limits: verified signed-in desktop rendering and sidebar navigation; no byte-for-byte rendering comparison, exhaustive inline-link audit, public-site check or phone check. No settings, files, memberships or publication controls changed. Other tabs preserved; Chrome left on the reading guide."
   },
   "human_verification": "pending",
-  "original_runtime_stores": "retained; no quarantine or deletion"
+  "original_runtime_stores": "retained; no quarantine or deletion",
+  "results": {
+    "hearings": 5,
+    "accepted_stages": 468,
+    "attempts": 484,
+    "briefs": 45,
+    "ballots": 63,
+    "self_votes": 0,
+    "unknown_provider_outcomes": 0,
+    "format_repairs": 16
+  },
+  "limitations": [
+    "Human source and claim/recommendation disposition remains pending.",
+    "Separate-brief prompts expose earlier briefs; agreement is not independent corroboration.",
+    "Q5 required explicit unchanged-code recovery; all prior attempts and frozen evidence preserved. Original HTTP job error remains as historical metadata.",
+    "GitBook Basic/Free observed; public navigation completeness unverified. Stripe remaining organization trial cancels 2 December 2026 with $0 due/no payment method; GitBook app displayed conflicting $288 quote."
+  ],
+  "checked_at_utc": "2026-11-25 17:24:56 UTC",
+  "frozen_source_members_still_match": 2968
 }
