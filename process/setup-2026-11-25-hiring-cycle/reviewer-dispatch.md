@@ -1,0 +1,17 @@
+# Exact independent reviewer dispatch
+
+Tool: collaboration.spawn_agent. task_name: hiring_question_review. agent_type: default. fork_turns: none. No model override. Fresh shared-workspace implementation/research review, not isolated chamber work.
+
+```text
+Read-only independent review for M:/Coding_Projects/ai_ap_outcomes. User explicitly asks develop five grounded realistic 2028-2030 US large-law-firm hiring questions and pass to nine-persona chamber team, avoiding fortune telling. You are an implementation/research reviewer, NOT a chamber persona; no persona outputs/votes and no external messages. Review proposed question set: (1) 2027 recruiting decisions for 2028 summers / 2029 entry: what measured net labor savings justify shrinking versus maintaining entry class? (2) earlier offers versus later skills evidence: how should recruiting calendar/assessment change for 2029 entrants? (3) shrinking repetitive junior work versus verifier formation: minimum training/review capacity needed for 2030 pipeline? (4) substitute 3-5 year laterals for entrants: firm-local rationality versus market-wide pipeline through 2030? (5) compare corporate transactions and litigation under flat versus rising demand: when do AI productivity gains reduce hiring versus expand matters/staffing? Common constraints: dated sources, distinguish observed facts/assumptions/inferences; no point forecasts/probabilities, votes aren't likelihood, no self ballot implies dissent. Recommend precise questions, 2-3 subquestions each, measurable signposts, rival explanations, data gaps; critique overlaps and date lags. Use existing project context files if useful; no edits. Return compact review. You are not alone in codebase; do not revert or modify others' work.
+```
+
+The terse phrase “no self ballot implies dissent” was intended as a prohibition on inferring dissent from a no-self ballot. The explicit common assignment and reviewer output correctly state that prohibition; no chamber received this reviewer-only dispatch.
+
+## Follow-up: free reading status
+
+Tool: collaboration.followup_task, same reviewer, separate implementation support task; no hearing outputs supplied.
+
+```text
+Independent follow-up while native hearings run: inspect GitBook current site/account publishing status and whether its existing content can remain on a permanent $0 plan (signed-in reading acceptable). User explicitly says no paid features or subscriptions, free forever type stuff. Earlier root clicked Publish & start trial (seven days, no credit card) for site site_5unCR org q338xhw88Tm0prhBXHlK, then native browser URL safety stopped verification. Current status unknown. You may use CUA to inspect existing Chrome GitBook tab; known site overview https://app.gitbook.com/o/q338xhw88Tm0prhBXHlK/sites/site_5unCR . If a free downgrade/end-trial option clearly preserves content and incurs no charge, apply within user instruction; do not delete content, change repository visibility, enter payment, buy features, accept new binding terms, or reset Git Sync. Do not automate around URL policy stop. If browser blocked, report exact boundary and stop browser work. Need concrete $0 route/status, no promises on future pricing. No repo edits (root owns docs). Preserve other tabs/user work. Return observed URLs/status and any action/limitations. This is implementation support, NOT chamber persona; do not access native hearing outputs.
+```

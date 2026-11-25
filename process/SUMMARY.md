@@ -1,6 +1,11 @@
 # Table of contents
 
 * [Five grounded hiring-cycle questions and chamber hearings](setup-2026-11-25-hiring-cycle.md)
+  * [Results and editorial limits](setup-2026-11-25-hiring-cycle/findings.md)
+  * [Complete five-question assignments](setup-2026-11-25-hiring-cycle/questions.md)
+  * [Q1 — Full briefs and vote explanations](setup-2026-11-25-hiring-cycle/q1-briefs.md)
+  * [Source preparation and evidence limits](setup-2026-11-25-hiring-cycle/research-log.md)
+  * [Free reading and billing verification](setup-2026-11-25-hiring-cycle/free-reading-verification.md)
 
 * [GitBook sync verified and unpublished reader diagnosed](verification-2026-11-25-gitbook-access.md)
 

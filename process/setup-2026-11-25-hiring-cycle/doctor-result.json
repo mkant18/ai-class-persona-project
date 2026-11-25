@@ -1,0 +1,9 @@
+{
+  "command": "python -m scripts.project_doctor --profile coordinator --json --tier 0",
+  "exit_code": 0,
+  "overall": "pass",
+  "quick": false,
+  "tier": 0,
+  "git_head": "74a871bad663cac843ac7226add1ea0692964fdf",
+  "evidence_scope": "Observed terminal JSON overall pass; returned display truncated to 500 tokens, full stdout not retained. No exact test count claimed. Tier zero does not qualify Docker or secure isolation."
+}

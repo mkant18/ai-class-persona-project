@@ -1,0 +1,184 @@
+{
+  "query": "q1",
+  "run_id": "live-d453dae6d732ee1943b764d9fa0c073d",
+  "state": "complete",
+  "phase": "closed",
+  "accepted_stages": 99,
+  "attempts": 103,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 1673463,
+    "output_tokens": 38229
+  },
+  "nonaccepted_attempts": [
+    {
+      "id": "stage-009-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-018-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-026-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-041-1",
+      "state": "failed",
+      "failure": "output-byte-limit",
+      "live_failure": "live-byte-bound"
+    }
+  ],
+  "maximum_prompt_bytes": 172868,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality.",
+  "tallies": [
+    {
+      "answer": null,
+      "author": null,
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 1,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for Safety Community’s conditional rule: maintain provisional 2029 starts, changing them only after comparable matters establish net junior-labor savings against demand, attrition and supervisory capacity. It distinguishes 2027 offers, 2028 summers, actual starts and later recruitment, and tests demand and overhiring as non-AI explanations. Truth Defenders is the strongest eligible alternative because it calls for independently reviewable records and separately tracks accepted offers; I favor Safety Community’s explicit reviewer-workload and start-record threshold. Neither candidate establishes a numerical class target or causal AI savings. The supplied recruiting, lateral and demand summaries are descriptive, with human verification pending (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-displaced": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "I vote for Humanists because its conditional rule counts junior development alongside net labor savings, demand and supervisory capacity. It separates 2027 offers, 2028 summers and actual 2029 starts, and tests demand cycles, overhiring, outsourcing and retention before attributing reduced work to AI. The strongest eligible alternative is Safety Community: it more explicitly requires reviewer-workload and start records, but gives less weight to whether entrants retain professional judgment. Worker voice remains important under the adopted Displaced card, although neither candidate specifies a negotiated transition. S1–S3 are limited, pending-verification summaries; causal AI savings, training effects and a numerical target are not in source (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I vote for power-critics because its conditional rule makes the evidence and staffing decision contestable by affected entrants, preserving a route into the profession without ruling out a measured reduction. It distinguishes 2027 offers for 2028 summers from actual 2029 starts and later recruitment, and requires net savings, demand and supervisory capacity to be tested. The strongest eligible alternative, truth-defenders, more explicitly requires independently reviewable records and tests non-AI explanations; I favor power-critics’ added attention to entrants’ ability to challenge the decision. Demand cycles, earlier overhiring, outsourcing and retention remain rival explanations. Causal AI savings and a numerical class target are not in source (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I favor independently reviewable, comparable-matter records before changing the provisional 2029 class. The candidate nets junior hours against review, rework, exceptions, training and technology costs; tests demand, overhiring, outsourcing and retention; and separates 2027 offers, 2028 summers, accepted offers and actual starts. The strongest eligible alternative, candidate-safety-community, offers a similarly careful rule and explicitly requires start records, but makes independent review less explicit. Neither candidate measures lifecycle or locally concentrated AI resource burdens, which my adopted card would require assessing before expansion; those burdens are not in source. S1–S3 establish neither causal AI savings nor a numerical class target (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "Truth Defenders offers the strongest eligible rule: maintain the class provisionally, then change it only on independently reviewable, comparable-matter evidence of net savings or unmet staffing need. It separates 2027 offers, 2028 summers, accepted offers and actual 2029 starts, and tests demand, overhiring, outsourcing and retention before attributing changes to AI. Safety Community is the strongest alternative: it also specifies reviewer workload, quality and later recruitment, but does not expressly require independently reviewable records. Neither candidate establishes a numerical target. S1 reports recruiting measures, S2 lateral movements and S3 demand; none establishes causal AI savings (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-humanists": {
+          "answer": "candidate-displaced",
+          "nomination": "justice-displaced",
+          "rationale": "I vote for Displaced, not my own candidate. Its conditional rule protects supervised training and worker voice while permitting fewer 2029 starts if comparable matters show durable net savings beyond demand and attrition needs. It also separates 2027 offers, 2028 summers and actual starts, and tests demand, overhiring, outsourcing and retention before attributing changes to AI. Truth Defenders is the strongest eligible alternative: independently reviewable records and separate accepted-offer tracking would make the decision more accountable. Its candidate, however, does not explicitly protect training. Neither candidate has evidence of causal AI savings, retained judgment effects or a numerical class target; those findings are not in source (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "Truth Defenders’ independently reviewable, comparable-matter records best support a contestable staffing decision without treating gross junior-hour reductions as net savings. Its rule counts review, rework, exceptions, training and technology costs; separates 2027 offers, 2028 summers and actual 2029 starts; and tests demand, overhiring, outsourcing and retention before attributing a change to AI. Safety Community is the strongest eligible alternative: it offers a similarly cautious rule and explicitly includes later recruitment, but is less explicit about independent review. Neither candidate specifies how affected entrants could challenge the decision. Causal AI savings and a numerical target are not in source; S1–S3 are limited, coordinator-paraphrased observations pending human verification (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders because independently reviewable, comparable-matter records make a provisional class decision correctable. Its rule counts reviewer time, rework, exceptions, training and technology costs before treating fewer junior hours as savings; it also separates 2027 offers, 2028 summers and actual 2029 starts. The strongest eligible alternative, Disruptors, likewise tests net savings and non-AI explanations, but does not expressly require independently reviewable records. A genuine demand contraction could justify fewer entrants without any AI effect. The supplied recruiting, lateral and demand summaries establish neither causal AI savings nor a numerical class target; human verification remains pending (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I vote for Safety Community’s conditional rule: maintain provisional 2029 starts, and change them only after comparable matters show net junior-labor savings or unmet staffing needs, accounting for review, rework, exceptions, training, technology costs, demand, attrition and supervision. It distinguishes 2027 offers, 2028 summers, actual starts and later recruitment, and tests non-AI explanations. The strongest eligible alternative, Power Critics, adds a valuable route for affected entrants to contest the decision, but its candidate states the rival explanations less explicitly. Neither proposal establishes a class size: office recruiting, lateral movement and billed-time demand do not identify causal AI savings. Matched quality, workload and start records remain necessary (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        }
+      },
+      "counts": {
+        "candidate-displaced": 1,
+        "candidate-humanists": 1,
+        "candidate-power-critics": 1,
+        "candidate-safety-community": 2,
+        "candidate-truth-defenders": 4
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [
+        "candidate-truth-defenders",
+        "candidate-safety-community"
+      ],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    },
+    {
+      "answer": "candidate-truth-defenders",
+      "author": "justice-disruptors",
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 2,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I retain my vote for Safety Community. Its conditional rule keeps 2029 starts provisional, requires comparable-matter net savings after review, rework, exceptions, training and technology costs, and tests demand, attrition and supervisory capacity before changing the class. It separates 2027 offers, 2028 summers, actual starts and later recruitment. Truth Defenders is the strongest eligible alternative: independently reviewable records and separate accepted-offer tracking strengthen accountability. I favor Safety Community’s explicit start-record threshold, though its candidate is less explicit about independent review. Demand shifts and earlier overhiring remain rival explanations. Causal AI savings, access gains and a numerical target are not in source; human verification is pending (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-displaced": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "My first-ballot choice, Humanists, is unavailable in this runoff. I choose Safety Community because its conditional rule requires matched hours, quality, reviewer-workload and start records before changing the class for AI reasons. It separates 2027 offers for 2028 summers from actual 2029 starts and later recruitment, and tests demand, overhiring, outsourcing and retention as rival explanations. Truth Defenders is the strongest eligible alternative: independently reviewable records would improve accountability, but its candidate is less explicit about reviewer workload and start-record requirements. Neither candidate expressly protects worker voice or training routes. Causal AI savings and a numerical class target are not in source; the supplied summaries await human verification (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders in this runoff. Its independently reviewable, comparable-matter records would let affected people challenge an entry-class decision rather than accept an untested claim of AI savings. It counts review, rework, exceptions, training and technology costs; separates 2027 offers, 2028 summers and actual 2029 starts; and tests demand, overhiring, outsourcing and retention as rival explanations. Safety Community is a strong eligible alternative: it explicitly calls for reviewer-workload and start records and permits correction as evidence develops. I favor Truth Defenders’ stronger reviewability requirement, though neither candidate expressly gives entrants a right to contest the decision. Causal AI savings and a numerical target are not in source; the supplied summaries await human verification (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders because independently reviewable, comparable-matter records provide the clearest basis for revising a provisional 2029 entry class. Its rule nets junior-hour savings against review, rework, exceptions, training and technology costs; tests demand, overhiring, outsourcing and retention; and distinguishes 2027 offers, 2028 summers, accepted offers and actual starts. Safety Community is the strongest eligible alternative: it also requires matched quality, reviewer-workload and start records, but does not expressly require independent review. Neither candidate assesses lifecycle or locally concentrated AI resource burdens, a designed commitment of my adopted card. Those burdens, causal AI savings and a numerical class target are not in source (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I retain my first-ballot preference for Truth Defenders. Its independently reviewable, comparable-matter records provide a stronger basis for revising provisional 2029 starts than unverified junior-hour reductions. The rule accounts for reviewer time, rework, exceptions, training and technology costs; separates 2027 offers, 2028 summers, accepted offers and actual starts; and tests demand cycles, earlier overhiring, outsourcing and retention. Safety Community is the strongest eligible alternative: it explicitly requires quality, reviewer-workload and start records and distinguishes later recruitment, but does not expressly require independent review. Neither supplies a numerical target or establishes causal AI savings; the supplied summaries remain subject to human verification (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-humanists": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "In this runoff I choose Truth Defenders; my first-ballot choice, Displaced, is ineligible here. Independently reviewable, comparable-matter records would make a decision affecting entrants and their training more accountable. Its rule nets junior-work savings against review, rework, exceptions, training and technology costs, separates 2027 offers, 2028 summers and actual 2029 starts, and tests non-AI explanations. Safety Community is the strongest eligible alternative: it explicitly requires reviewer-workload and start records and distinguishes later recruitment, but does not expressly require independent review. Neither candidate explicitly tests retained judgment. Causal AI savings, judgment effects and a numerical class target are not in source; the supplied summaries await human verification (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "In this runoff, I retain my vote for Truth Defenders. Independently reviewable, comparable-matter records make the staffing decision more contestable while testing junior-hour savings net of review, rework, exceptions, training and technology costs. The candidate separates 2027 offers, 2028 summers, accepted offers and actual 2029 starts, and tests demand, overhiring, outsourcing and retention before attributing changes to AI. Safety Community is the strongest eligible alternative: it explicitly distinguishes later recruitment and requires workload and start records, but is less explicit about independent review. Neither specifies how affected entrants can challenge a decision. Causal AI savings and a numerical target are not in source; S1–S3 are limited summaries pending human verification (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-truth-defenders",
+          "nomination": "justice-truth-defenders",
+          "rationale": "I vote for Truth Defenders in this runoff. Its independently reviewable, comparable-matter records would make changes to a provisional 2029 entry class correctable. The rule counts review, rework, exceptions, training and technology costs; separates 2027 offers, 2028 summers and actual starts; and tests non-AI explanations. Safety Community is the strongest other runoff proposal: it also requires net-savings and staffing tests, but is ineligible for my vote under the no-self rule and does not expressly require independent review. A demand contraction could justify fewer entrants without AI savings. S1–S3 establish neither causal AI savings nor a numerical target; human verification remains pending (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-safety-community",
+          "nomination": "justice-safety-community",
+          "rationale": "I retain my first-ballot vote for Safety Community, the only eligible runoff candidate under the no-self rule. Its provisional 2029 plan requires comparable-matter evidence of durable net savings, accounting for review, rework, exceptions, training and technology costs alongside demand, attrition and supervision. It separates 2027 offers, 2028 summers, actual starts and later recruitment, and tests non-AI explanations. Truth Defenders is the strongest substantive alternative: independently reviewable records would improve scrutiny, but I proposed it and cannot vote for it. Neither candidate supplies a numerical target or establishes causal AI savings; matched quality, reviewer-workload and start records remain necessary, and human verification is pending (S1, pp. 1–3; S2, Lateral Hiring; S3, Figure 3)."
+        }
+      },
+      "counts": {
+        "candidate-safety-community": 3,
+        "candidate-truth-defenders": 6
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [
+        "candidate-truth-defenders",
+        "candidate-safety-community"
+      ],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    }
+  ],
+  "ballot_count": 18,
+  "brief_count": 9,
+  "no_self_votes": true,
+  "http_events_equal_saved_export": true,
+  "export_sha256": "cfdd990f723f4ce0069839abf335998fc7446cad825fbbb01b3c7b357abb4e68"
+}

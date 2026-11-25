@@ -32,4 +32,6 @@ The former desk was no longer listening. A new server loaded current code; nativ
 
 ## Verification and filing recovery
 
+Q1 is complete: 99 accepted stages/103 attempts, Truth Defenders selected 6–3 in a runoff against Safety Community, nine full briefs and no self-votes. [Results and editorial qualifications](setup-2026-11-25-hiring-cycle/findings.md) distinguish the normative provisional-plan default from observed evidence and explain why the constrained ballot is not a substantive disagreement count. Q2–Q5 remain in the sequential run queue. [Q1 paired reading](setup-2026-11-25-hiring-cycle/q1-briefs.md) preserves all full briefs and both rounds of vote explanations.
+
 Completion, attempts, ballots, source identity, transcript completeness, substantive limits and destination receipts will be recorded after the hearings stop. Unknown provider calls remain preserved and non-retried. Human verification and claim/recommendation disposition remain pending for all manuscript retention. The final receipt will distinguish Notion exact read-back, private origin/main publication and actual GitBook rendering.

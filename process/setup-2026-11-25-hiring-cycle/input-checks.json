@@ -1,0 +1,13 @@
+{
+  "five_distinct_questions": true,
+  "identical_common_sources": true,
+  "all_packets_under_live_byte_bound": true,
+  "packet_sha256": {
+    "q1": "242e27b4d27c08907f795ba019cb60a9ab58db0df083c7ddd18210550e85be7f",
+    "q2": "143d11beff1f91d52d703c81bbf02abf6fb53be4e27a4cc74d791b9ec27082ce",
+    "q3": "18c29b199f7f047cfcab7a7b7eb146b14a07c4d13e3b6352832ae975450ecd7e",
+    "q4": "b5498b3326ff44a1dc87bed7e8f6001df2d993836d7441cf98032cf1c13c8be5",
+    "q5": "983c806da4852871a053ff2406544b1779eb66b5985ef9435286816098d4bb48"
+  },
+  "checks_scope": "Pure input consistency only; no evidence validity or research conclusion inferred."
+}
