@@ -33,6 +33,8 @@ Completed calls replay from durable receipts. An interrupted reservation can res
 
 New `live-complete-text-v4` hearings use a neutral separate-brief assignment for every author except the selected winning author. Position explains substantive agreement or disagreement and any difference from the forced ballot. Existing historical concurrence/dissent labels remain verbatim; the new stage does not rewrite old briefs. See [the repair record](../process/revision-2026-11-24-brief-position-gateway-diagnostics.md) for current qualification and execution evidence.
 
+25 November exposure check: each brief stage uses a fresh native session, but its public broker snapshot includes earlier accepted briefs from the same hearing. Exact complete-text matches in frozen Q1/Q2 prompts confirm sequential exposure. Separate briefs are not blinded independent replications; “independent of the ballot” describes substantive position, not absence of peer-brief exposure. The current five-question batch preserves its frozen workflow. See [findings and exposure receipts](../process/setup-2026-11-25-hiring-cycle/findings.md).
+
 This route uses `gpt-6-sol` via ChatGPT subscription. Actual input/output token counts are recorded. Metered API spend is zero; subscription consumption is not zero. Native token limits are checked on observed usage and bounded by timeout/transport, because this API exposes no hard upstream generation-token cap. The paid API case ceiling is unchanged; no paid API is used by this entry point.
 
 Starting a run does not publish it. Michael's editorial approval, human claim disposition, GitHub publication, Notion read-back and rendered GitBook verification remain distinct. See the dated process record for actual live/browser evidence and limitations.

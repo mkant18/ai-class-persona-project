@@ -1,0 +1,109 @@
+{
+  "query": "q2",
+  "run_id": "live-c9508ff7c8ae57791d417a87f159c3b9",
+  "state": "complete",
+  "phase": "closed",
+  "accepted_stages": 90,
+  "attempts": 93,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 1351773,
+    "output_tokens": 36580
+  },
+  "nonaccepted_attempts": [
+    {
+      "id": "stage-007-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-014-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    },
+    {
+      "id": "stage-027-1",
+      "state": "failed",
+      "failure": "output-fields-mismatch",
+      "live_failure": "required-sections-missing"
+    }
+  ],
+  "maximum_prompt_bytes": 157155,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality.",
+  "tallies": [
+    {
+      "answer": "candidate-humanists",
+      "author": "justice-builders",
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 1,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "Humanists offers the strongest eligible conditional rule: honor existing commitments, retain both channels, and test independent issue spotting alongside verification of flawed AI output using common tools and coaching. It makes later supervised judgment, equitable access, conversion and vacancy costs conditions for changing future selection, not assumptions about a superior channel. Power Critics is the strongest alternative: its disclosed later channel and scoring-review route add valuable procedural safeguards, but its candidate does not explicitly test independent issue spotting. Neither proposed sample is validated; offer timing is not offer-to-start conversion, and firm-size-specific outcomes and any binding recruitment rule are not in source (S1, pp. 1–3; S2, introduction/sample)."
+        },
+        "justice-displaced": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "I vote for Humanists, not my own Displaced proposal. Its independent issue spotting alongside verification of flawed AI output tests a capability worth developing through supervised entry work, while common tools and coaching reduce the risk of mistaking resource access for judgment. It preserves 2027 offers for 2028 summers, keeps a later channel for uncommitted 2029 places, and conditions future changes on performance, conversion and vacancy costs. Builders is the strongest eligible alternative: its escalation task usefully tests when a junior lawyer seeks help, but says less about independent issue spotting. Neither assessment is validated; competition, school signals and reputation may explain recruiting outcomes instead. Offers are not starts (S1, pp. 2–3; S2, 3L Hiring)."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I vote for power-critics because its disclosed later channel and route to challenge scoring make access and gatekeeping contestable, while preserving existing commitments and a 2027-offer, 2028-summer core for anticipated 2029 entrants. Its proposed common-tool work sample checks whether candidates can verify flawed AI output; future selection changes depend on equitable access, consistent scores, later supervised performance, conversion and vacancy costs. Humanists is the strongest eligible alternative: independent issue spotting would better distinguish judgment from polished AI output, but it offers no explicit scoring challenge. Neither assessment is validated, and offers are not starts. Competition, school signals and reputation remain rival explanations (S1, pp. 1–3; S2, introduction/sample)."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "Humanists offers the clearest way to distinguish legal judgment from tool access: candidates identify issues independently, then verify and correct flawed AI output using common tools and coaching. It preserves existing commitments, separates 2027 offers from 2028 summers and anticipated 2029 entry, and makes later selection conditional on supervised performance, equitable access, conversion and vacancy costs. The strongest eligible alternative, Power Critics, adds a valuable scoring-review route, but does not specify independent issue spotting. Neither assessment is validated in the packet; its resource footprint is also not in source. Early recruiting figures are descriptive, not evidence that either channel produces better entrants (S1, pp. 2–3; S2, 3L Hiring)."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "Humanists adds independent issue spotting to verification of flawed AI output, helping distinguish legal judgment from polished tool use. Its common tools and coaching, comparison with later supervised work, and attention to conversion and vacancy costs make the proposed channel balance conditional rather than a claim that later hiring is superior. The strongest eligible alternative, Builders, explicitly asks candidates when to escalate, a valuable addition; Humanists more directly tests judgment before reliance on AI. Honor existing offers and distinguish 2027 offers, 2028 summers and 2029 starts. Neither test validity nor firm-size-specific results are in source; early recruiting alone establishes no superior channel (S1, pp. 1–3; S2, introduction/sample)."
+        },
+        "justice-humanists": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics offers the strongest eligible alternative: it preserves existing commitments, pairs a defined core of 2027 offers for 2028 summers with a disclosed later channel for uncommitted 2029 places, and adds review of assessment scores. Common tools and preparation help distinguish verification from purchased access, while later supervised performance, conversion and vacancy costs govern any change. Its sample should also test independent issue spotting, not just correction of AI output. Competition, school signals and reputation could explain recruiting outcomes without AI. S1 documents early offers, not 2029 starts; neither test validity nor a binding recruitment rule is in source (S1, pp. 1–3; S2, introduction/sample)."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-humanists",
+          "nomination": "justice-humanists",
+          "rationale": "I cannot vote for the power-critics candidate I proposed. Humanists offers the strongest eligible design: honor existing commitments, distinguish 2027 offers, 2028 summers and anticipated 2029 entry, and retain an accessible later channel. Its supervised sample tests independent issue spotting as well as verification of flawed AI output under common tools and coaching. Future selection changes depend on consistent scores predicting supervised judgment, equitable access, conversion and vacancy costs. Truth Defenders is the strongest alternative because it explicitly separates offers from starts and tests school signals alongside competition and reputation; it says less about assessing independent judgment. Neither sample is validated, and size-specific outcomes and binding rules are not in source (S1, pp. 1–3; S2, introduction and 3L Hiring)."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-geopolitical-hawks",
+          "nomination": "justice-geopolitical-hawks",
+          "rationale": "This candidate preserves existing commitments, distinguishes 2027 offers from 2028 summers and 2029 entry, and conditions any shift toward later recruitment on supervised performance, equitable access and vacancy costs. Its verification exercise is a proposed test, not a validated measure of judgment. It also calls for tracking offer-to-start conversion and testing competition, school signals, reputation and practice mix rather than attributing staffing changes to AI. The strongest eligible alternative, candidate-humanists, adds independent issue spotting, which could reveal judgment missed by citation checks. I favor the broader rival-explanation checks, while recognizing that neither candidate establishes test validity or firm-size-specific outcomes; those are not in source (S1, pp. 1–3; S2, introduction/sample; S3, expense/demand discussion)."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics offers the strongest eligible evidence-first design: common tools and preparation, supervised verification of flawed AI output, explained corrections, and a route to challenge scoring. It preserves existing commitments, separates 2027 offers from 2028 summers and anticipated 2029 entry, and conditions future changes on access-checked scores, subsequent supervised work, conversion and vacancy costs. Humanists is the strongest alternative because independent issue spotting may reveal judgment that a verification task misses; it does not explicitly provide scoring review. Neither test is validated in the packet. Competition, school signals and reputation could explain channel differences without AI; offers are not starts (S1, pp. 1–3; S2, 3L Hiring)."
+        }
+      },
+      "counts": {
+        "candidate-geopolitical-hawks": 1,
+        "candidate-humanists": 5,
+        "candidate-power-critics": 3
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    }
+  ],
+  "ballot_count": 9,
+  "brief_count": 9,
+  "no_self_votes": true,
+  "http_events_equal_saved_export": true,
+  "export_sha256": "7ad3eb03824e056ba26020da5ca9b96f33fd5c141c6aa849f83a609e44e3bf62"
+}

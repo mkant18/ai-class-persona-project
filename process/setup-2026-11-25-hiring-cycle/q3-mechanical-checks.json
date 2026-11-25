@@ -1,0 +1,96 @@
+{
+  "query": "q3",
+  "run_id": "live-980485d2e469af944fa5d9f3aefcd55b",
+  "state": "complete",
+  "phase": "closed",
+  "accepted_stages": 90,
+  "attempts": 91,
+  "usage": {
+    "cost_microusd": 0,
+    "input_tokens": 1340398,
+    "output_tokens": 34145
+  },
+  "nonaccepted_attempts": [
+    {
+      "id": "stage-042-1",
+      "state": "failed",
+      "failure": "output-byte-limit",
+      "live_failure": "live-byte-bound"
+    }
+  ],
+  "maximum_prompt_bytes": 163969,
+  "all_accepted_completion_hashes_match": true,
+  "all_accepted_local_format_checks_pass": true,
+  "all_observed_native_schema_hashes_match_frozen_schema": true,
+  "question_and_source_contents_match_frozen_input": true,
+  "human_verification": "pending",
+  "content_review_scope": "Mechanical checks do not verify research claims or argument quality.",
+  "tallies": [
+    {
+      "answer": "candidate-power-critics",
+      "author": "justice-displaced",
+      "ballot_policy": "no-self-runoff-v1",
+      "ballot_round": 1,
+      "ballots": {
+        "justice-builders": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I vote for candidate-disruptors, not my own candidate. It preserves access to substantive junior work while permitting replacement only after supervised alternatives show comparable verification gains within available review time. Its comparison covers retained work, protected exercises and AI-assisted assignments; it assigns review to lawyers, costs to firms and accountability to responsible lawyers. It also tests weak existing training, partner incentives and unequal allocation before blaming AI. The strongest eligible alternative, candidate-power-critics, adds a valuable way for juniors to challenge unfair assignment allocation, but states the rival-cause test less explicitly. Neither candidate’s training mechanism is established: assignment-level learning and replacement effectiveness are not in source [S1, pp. 1–3; S2, introduction; S3, Figure 3]."
+        },
+        "justice-displaced": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics best preserves juniors’ access to substantive practice while making assignment allocation contestable, a safeguard against firms capturing savings while juniors lose opportunities to develop judgment. Its proposal compares retained work, protected exercises and AI-assisted checks; firms fund senior review and accountable lawyers approve client work. The strongest eligible alternative, Disruptors, also conditions replacement on demonstrated verification within available review time and explicitly compares firm-size bands. Power Critics more directly addresses unequal access, though neither proposal establishes that its training design works. Assignment-level learning, replacement effectiveness and AI causation are not in source; recruiting offers, lateral movements and billed demand cannot establish them [S1, pp. 1–3; S2, introduction and Key Findings; S3, Figure 3]."
+        },
+        "justice-disruptors": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "I cannot vote for the disruptors’ candidate under the no-self rule. Power Critics is the strongest eligible choice because it tests retained work, protected exercises and AI-assisted source checks against independent competency and access measures, while letting juniors challenge unfair assignment allocation. That contestability matters when partner incentives, rather than AI, may restrict practice. Firms fund senior review and accountable lawyers approve client work; capacity follows office workload and available reviewers, not an invented minimum. Safety Community is a strong alternative, but its default of retaining work until replacements prove comparable risks preserving ineffective gatekeeping. Neither legacy learning effects nor replacement effectiveness is in source; recruiting, lateral and demand summaries establish no AI training effect [S1, pp. 1–3; S2, introduction; S3, Figure 3]."
+        },
+        "justice-environmental-critics": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics offers the strongest eligible rule: retain supervised work while testing protected and AI-assisted alternatives against independently assessed judgment, error detection, assignment access and reviewer hours. Its provision for juniors to challenge unfair allocation addresses a serious rival to AI-driven learning loss. Firms fund review and accountable lawyers approve client work. Safety Community is the strongest alternative: it specifies qualified reviewers and compares learning within available review time, but does not address who receives substantive assignments as directly. Neither candidate can establish which tasks teach verification or whether replacements work; AI causation and resource burdens are not in source [S1, pp. 1–3; S2, Key Findings; S3, Figure 3]."
+        },
+        "justice-geopolitical-hawks": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics offers the strongest eligible rule: preserve supervised work while testing protected and AI-assisted alternatives against independent verification and fair access. Its provision for juniors to challenge assignment allocation addresses a plausible non-AI cause of weak training, while firm-funded senior review makes responsibility explicit. Safety Community is a strong alternative because it ties replacement to demonstrated competence within available review time, but its candidate gives less attention to unequal access and partner incentives. Neither candidate can claim that particular assignments teach judgment or that replacements work: those effects are not in source. Recruiting, lateral and billed-demand observations establish no AI training effect [S1, pp. 1–3; S2, Key Findings; S3, Figure 3]."
+        },
+        "justice-humanists": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics best protects independent judgment while making access to practice contestable: juniors can challenge unfair assignment allocation, and alternatives expand only after assessed competence and access hold up. Its funded senior review also keeps client-work accountability with lawyers. Safety Community is the strongest eligible alternative: it specifies protected unassisted checks and conditions replacement on comparable verification within available review time, but says less about who can challenge unequal access. Neither candidate’s training mechanism is proven. The packet establishes neither which assignments teach verification nor whether replacements work; recruiting, lateral and demand observations cannot establish AI-caused learning loss [S1, pp. 1–3; S2, introduction and Key Findings; S3, Figure 3]."
+        },
+        "justice-power-critics": {
+          "answer": "candidate-disruptors",
+          "nomination": "justice-disruptors",
+          "rationale": "I vote for Disruptors’ conditional rule: preserve access to substantive junior work, but permit replacements that demonstrate comparable verification within available review time. Its attention to gatekeeping and unequal allocation fits the Power Critics’ concern about who gets practice, although it does not explicitly give juniors a way to challenge allocation decisions. Safety Community is the strongest eligible alternative: it likewise requires demonstrated learning and names review accountability, but says less about gatekeeping. Neither candidate’s proposed training effect is established. The supplied recruiting, lateral and demand summaries cannot identify AI-caused losses or show which assignments teach judgment; human verification remains pending [S1, pp. 1–3; S2, introduction; S3, Figure 3]."
+        },
+        "justice-safety-community": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics offers a reversible rule: retain supervised work while testing protected and AI-assisted alternatives, expanding them only if independently assessed competency holds without reducing access. Its provision for juniors to challenge unfair allocation addresses a training failure that AI need not cause. Disruptors is the strongest eligible alternative: it explicitly tests existing training weaknesses and partner incentives before attributing losses to AI, but gives less attention to whether juniors can contest access to practice. Neither candidate establishes which assignments teach verification or whether substitutes work; those effects are not in source. Recruiting, lateral and demand observations cannot establish AI causation [S1, pp. 1–3; S2, Key Findings; S3, Figure 3]."
+        },
+        "justice-truth-defenders": {
+          "answer": "candidate-power-critics",
+          "nomination": "justice-power-critics",
+          "rationale": "Power Critics offers the strongest eligible rule: retain substantive junior work while testing protected and AI-assisted verification against independent assessments, available review hours and fair assignment access. Its provision for juniors to challenge allocation makes the evidence used to judge learning more contestable. Firms fund senior review; accountable lawyers approve client work. Safety Community is a strong alternative because it specifies source checks and defended corrections, but its candidate says less about unequal access to those opportunities. Neither candidate can establish which assignments teach judgment or whether replacements work; those effects are not in source. Recruiting, lateral and billed-demand observations cannot establish an AI training effect [S1, pp. 1–3; S2, Key Findings; S3, Figure 3]."
+        }
+      },
+      "counts": {
+        "candidate-disruptors": 2,
+        "candidate-power-critics": 7
+      },
+      "denominator": 9,
+      "nominations": {},
+      "runoff_candidates": [],
+      "shortlist_rule": "count descending, then frozen proposer roster order"
+    }
+  ],
+  "ballot_count": 9,
+  "brief_count": 9,
+  "no_self_votes": true,
+  "http_events_equal_saved_export": true,
+  "export_sha256": "940c0a242bec5698959498d408e0240f8f650972a56f2dd04e9c7bc41a91c9ed"
+}

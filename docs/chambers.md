@@ -64,6 +64,8 @@ Every other justice produces its own concurrence, dissent, mixed concurrence/dis
 
 Release winning brief first, then collect all other briefs against that exact version. Material answer changes invalidate the old ballot and reopen hearing; editorial changes get a new brief version with diff. Close only after every required output, failure/deviation record, exact prompt, research request/result, clerk note, initial thought, memorandum, transcript, candidate, ballot, tally, brief, Methods and verification is archived and filed.
 
+Observed live-route limitation, 25 November 2026: later separate-brief prompts also include previously accepted separate briefs through successive public broker snapshots. Fresh sessions therefore do not establish blind independent brief drafting. This differs from the explicit independent-initial and sealed-ballot barriers above. Report sequential exposure when interpreting agreement; preserve exact prompt versions. The [five hiring hearings](../process/setup-2026-11-25-hiring-cycle/findings.md) record the check without changing the frozen batch or claiming independent corroboration.
+
 24 November repair: new live hearings using `live-complete-text-v4` assign every non-winning author a neutral `separate` brief. Its Position states substantive agreement, disagreement or mixed views independently of the constrained ballot, preserves the actual vote and explains any difference caused by the no-self rule. The coordinator no longer infers concurrence or dissent from that vote. This is a brief assignment change, not persona revision, self-vote permission or a new vote. Historical labels/text and the legacy `single-v1` brief rules remain unchanged.
 
 ## Filing and operation

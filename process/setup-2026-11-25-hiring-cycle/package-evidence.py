@@ -20,9 +20,10 @@ if len(results) != 5:
     raise RuntimeError('All five requested hearings require recorded outcomes before final freeze')
 excluded = {'artifact-manifest.json', 'filing-receipt.json', archive.name, 'launch.json'}
 paths = {p for p in HERE.iterdir() if p.is_file() and p.name not in excluded and not p.name.startswith('evidence-part-')}
-paths.update(ROOT / name for name in ('task-state.md', 'process/SUMMARY.md',
+paths.update(ROOT / name for name in ('.gitattributes', 'task-state.md', 'process/SUMMARY.md',
     'process/setup-2026-11-25-hiring-cycle.md', 'docs/SUMMARY.md',
-    'docs/reading-and-storage.md', 'docs/gitbook-metadata.md', 'overview/README.md'))
+    'docs/reading-and-storage.md', 'docs/gitbook-metadata.md', 'overview/README.md',
+    'docs/live-research-desk.md', 'docs/chambers.md'))
 qualification = Path(read(HERE / 'provider-admission.json')['qualification']['evidence'])
 paths.update(p for p in qualification.rglob('*') if p.is_file())
 for result in results:

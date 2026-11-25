@@ -4,6 +4,8 @@
   * [Results and editorial limits](setup-2026-11-25-hiring-cycle/findings.md)
   * [Complete five-question assignments](setup-2026-11-25-hiring-cycle/questions.md)
   * [Q1 — Full briefs and vote explanations](setup-2026-11-25-hiring-cycle/q1-briefs.md)
+  * [Q2 — Full briefs and vote explanations](setup-2026-11-25-hiring-cycle/q2-briefs.md)
+  * [Q3 — Full briefs and vote explanations](setup-2026-11-25-hiring-cycle/q3-briefs.md)
   * [Source preparation and evidence limits](setup-2026-11-25-hiring-cycle/research-log.md)
   * [Free reading and billing verification](setup-2026-11-25-hiring-cycle/free-reading-verification.md)
 

@@ -1,0 +1,248 @@
+{
+  "run_id": "live-d453dae6d732ee1943b764d9fa0c073d",
+  "method": "Exact entire prior brief text, raw or JSON-escaped, matched against frozen prompt. Establishes exposure, not cognitive influence.",
+  "rows": [
+    {
+      "actor": "justice-disruptors",
+      "event_id": 100,
+      "frozen_prompt_sha256": "fd605e009f72ce93ed195db3d6e710c8f8adeaf800d6994d7088f5f1aa6c612e",
+      "prior_complete_briefs_in_frozen_prompt": []
+    },
+    {
+      "actor": "justice-builders",
+      "event_id": 101,
+      "frozen_prompt_sha256": "1198f58ffd0f1ec1aeae18d59d490b5a54d6d26f451adad80a09a33aa46fdc31",
+      "prior_complete_briefs_in_frozen_prompt": [
+        {
+          "actor": "justice-disruptors",
+          "event_id": 100,
+          "kind": "winning"
+        }
+      ]
+    },
+    {
+      "actor": "justice-displaced",
+      "event_id": 102,
+      "frozen_prompt_sha256": "8eea393152759c93fe3b3bdd55f540457df24396e417135a0237fdbe75683935",
+      "prior_complete_briefs_in_frozen_prompt": [
+        {
+          "actor": "justice-disruptors",
+          "event_id": 100,
+          "kind": "winning"
+        },
+        {
+          "actor": "justice-builders",
+          "event_id": 101,
+          "kind": "separate"
+        }
+      ]
+    },
+    {
+      "actor": "justice-environmental-critics",
+      "event_id": 103,
+      "frozen_prompt_sha256": "43336ffdaea231f6a9b271d418a1df1d7a6fcfabcf44d151351376b6d783d588",
+      "prior_complete_briefs_in_frozen_prompt": [
+        {
+          "actor": "justice-disruptors",
+          "event_id": 100,
+          "kind": "winning"
+        },
+        {
+          "actor": "justice-builders",
+          "event_id": 101,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-displaced",
+          "event_id": 102,
+          "kind": "separate"
+        }
+      ]
+    },
+    {
+      "actor": "justice-geopolitical-hawks",
+      "event_id": 104,
+      "frozen_prompt_sha256": "4639930584f41e83b027276596b129e7fe326d71dd2195c93578ffc5185b6f9d",
+      "prior_complete_briefs_in_frozen_prompt": [
+        {
+          "actor": "justice-disruptors",
+          "event_id": 100,
+          "kind": "winning"
+        },
+        {
+          "actor": "justice-builders",
+          "event_id": 101,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-displaced",
+          "event_id": 102,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-environmental-critics",
+          "event_id": 103,
+          "kind": "separate"
+        }
+      ]
+    },
+    {
+      "actor": "justice-humanists",
+      "event_id": 105,
+      "frozen_prompt_sha256": "a2f476a0a6a0ca6421f191b076e0e6a284e375c17f3080a928a649b85dd6571b",
+      "prior_complete_briefs_in_frozen_prompt": [
+        {
+          "actor": "justice-disruptors",
+          "event_id": 100,
+          "kind": "winning"
+        },
+        {
+          "actor": "justice-builders",
+          "event_id": 101,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-displaced",
+          "event_id": 102,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-environmental-critics",
+          "event_id": 103,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-geopolitical-hawks",
+          "event_id": 104,
+          "kind": "separate"
+        }
+      ]
+    },
+    {
+      "actor": "justice-power-critics",
+      "event_id": 106,
+      "frozen_prompt_sha256": "f4e1879127472ae9722366db5c1cee6d6fc7814a4b3f6d4993391bea9356953a",
+      "prior_complete_briefs_in_frozen_prompt": [
+        {
+          "actor": "justice-disruptors",
+          "event_id": 100,
+          "kind": "winning"
+        },
+        {
+          "actor": "justice-builders",
+          "event_id": 101,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-displaced",
+          "event_id": 102,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-environmental-critics",
+          "event_id": 103,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-geopolitical-hawks",
+          "event_id": 104,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-humanists",
+          "event_id": 105,
+          "kind": "separate"
+        }
+      ]
+    },
+    {
+      "actor": "justice-safety-community",
+      "event_id": 107,
+      "frozen_prompt_sha256": "998c071a543d09258e292a4757377c0e4c8385c8fce7743b1be41cceb5605c12",
+      "prior_complete_briefs_in_frozen_prompt": [
+        {
+          "actor": "justice-disruptors",
+          "event_id": 100,
+          "kind": "winning"
+        },
+        {
+          "actor": "justice-builders",
+          "event_id": 101,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-displaced",
+          "event_id": 102,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-environmental-critics",
+          "event_id": 103,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-geopolitical-hawks",
+          "event_id": 104,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-humanists",
+          "event_id": 105,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-power-critics",
+          "event_id": 106,
+          "kind": "separate"
+        }
+      ]
+    },
+    {
+      "actor": "justice-truth-defenders",
+      "event_id": 108,
+      "frozen_prompt_sha256": "0aad80b8cf3aba099e1742bdd3749d3cc9cf3202d248058b905c4afe4c27a213",
+      "prior_complete_briefs_in_frozen_prompt": [
+        {
+          "actor": "justice-disruptors",
+          "event_id": 100,
+          "kind": "winning"
+        },
+        {
+          "actor": "justice-builders",
+          "event_id": 101,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-displaced",
+          "event_id": 102,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-environmental-critics",
+          "event_id": 103,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-geopolitical-hawks",
+          "event_id": 104,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-humanists",
+          "event_id": 105,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-power-critics",
+          "event_id": 106,
+          "kind": "separate"
+        },
+        {
+          "actor": "justice-safety-community",
+          "event_id": 107,
+          "kind": "separate"
+        }
+      ]
+    }
+  ]
+}

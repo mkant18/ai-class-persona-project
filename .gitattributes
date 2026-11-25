@@ -45,3 +45,5 @@ process/setup-2026-11-24-live-web-research/** -text whitespace=cr-at-eol
 process/setup-2026-11-24-live-web-research.md -text whitespace=cr-at-eol
 process/setup-2026-11-24-live-web-research/implementation-snapshots/blobs/*.txt binary
 process/revision-2026-11-19-worktree-integration/visualization-uncarried-edits.diff -text whitespace=-blank-at-eol,cr-at-eol
+process/setup-2026-11-25-hiring-cycle/** -text whitespace=cr-at-eol
+process/setup-2026-11-25-hiring-cycle.md -text whitespace=cr-at-eol
