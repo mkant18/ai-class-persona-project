@@ -200,3 +200,5 @@
 * [Repair ten review findings and verified GitHub checkpoints](revision-2026-11-23-review-repairs.md)
 - [Separate brief positions and actionable gateway failures](revision-2026-11-24-brief-position-gateway-diagnostics.md)
 * [PR 2 scratch-file cleanup review](verification-2026-12-07-pr2-review.md)
+
+* [Active-project Graphify without historical evidence](setup-2026-12-07-active-project-graph.md)

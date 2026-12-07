@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "selected_files": 340,
+  "semantic_files": 227,
+  "nodes": 4542,
+  "links": 10654,
+  "communities": 251,
+  "dangling_links": 0,
+  "excluded_source_files": 0,
+  "selected_file_hashes_match": true,
+  "all_selected_sources_represented": true,
+  "historical_references_removed": 48,
+  "viewer": "search and node inspection passed in visible Codex browser",
+  "graph_sha256": "dce8401d653d91383c0fabc940583edc5548cd51b71c99a90a161100fed08c5b",
+  "graph_html_sha256": "f5b4936ea396cb1ec3e0356c7d67e0fc3ae08f720136a8d0ee795e51c61f2629",
+  "build_manifest_sha256": "f943e8788bb8378a0334b64ddf89b5152e27e6866e7ad9bb1ff1289549198ee9",
+  "external_paid_api_calls": 0,
+  "token_usage": null
+}

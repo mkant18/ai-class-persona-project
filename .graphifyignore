@@ -1,0 +1,21 @@
+# Active-project graph only. Historical evidence remains in the repository.
+/process/
+/rounds/
+/personas/history/
+/personas/historical-placeholders/
+/personas/groups/historical-placeholders.md
+/personas/placeholder-a.md
+/personas/placeholder-b.md
+/TEST-REPORT.md
+/task-state.md
+# Generated copies of source documents and diagrams.
+/output/
+/floorplan/
+# Unrelated local test copy; never index runtime state or scratch work.
+/tmpe4llstc1/
+/.reticle/
+/.chamber-runtime/
+/.worktrees/
+/.skillopt-sleep/
+/tmp/
+/graphify-out/
