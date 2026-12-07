@@ -1,0 +1,46 @@
+{
+  "record": "process/setup-2026-12-07-active-project-graph.md",
+  "record_sha256": "109582fa24f52a159f8679a246e6d2e5bcd103c624d065290723ecbd2c88cc55",
+  "verified_at_utc": "2026-12-07T21:39:56.493032+00:00",
+  "notion": {
+    "status": "verified",
+    "page_url": "https://app.notion.com/p/42f550ccf4a781369067ff9122dec1db",
+    "readback_fields": "title,scope,counts,exclusions,verification,attachment",
+    "attachment_bytes": 2752599,
+    "attachment_sha256": "e1fbe3639b7c9a898d8736f376da4c06acec9149996e2c23bb6a325786090af0",
+    "attachment_download_matches_local": true
+  },
+  "github": {
+    "status": "published",
+    "commit": "b37d6f98eb6cc9dfe74f24990893f48b2607b03e",
+    "branch": "main",
+    "origin_archive_bytes_verified": true
+  },
+  "live_gitbook": {
+    "status": "unavailable",
+    "url": "https://mk-hls.gitbook.io/ai-outcomes-legal-profession-futures/process/records/setup-2026-12-07-active-project-graph",
+    "result": "Rendered URL was not accessible to web tool; repository publication is not rendering proof."
+  },
+  "viewer": {
+    "status": "verified",
+    "url": "http://127.0.0.1:58004/graph.html",
+    "portable_html": "graphify-out/graph.html",
+    "checks": [
+      "rendered canvas",
+      "search",
+      "node source and neighbors"
+    ]
+  },
+  "active_graph": {
+    "files": 340,
+    "nodes": 4542,
+    "links": 10654,
+    "communities": 251,
+    "excluded_historical_reference_edges": 48,
+    "original_historical_files_preserved": true,
+    "original_graph_backup": ".chamber-runtime/graphify-20261207/previous-graphify-out"
+  },
+  "unrelated_work_preserved": [
+    "tmpe4llstc1/"
+  ]
+}
