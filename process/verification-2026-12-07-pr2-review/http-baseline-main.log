@@ -1,0 +1,29 @@
+test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider (tests.test_chamber_web.WebHTTPTests.test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider) ... ERROR
+
+======================================================================
+ERROR: test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider (tests.test_chamber_web.WebHTTPTests.test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_web.py", line 206, in test_http_entry_runs_real_supervisor_runoff_with_injected_text_only_provider
+    status, _, body = self.request('/api/runs/' + ident)
+                      ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "M:\Coding_Projects\ai_ap_outcomes\tests\test_chamber_web.py", line 117, in request
+    response = connection.getresponse()
+  File "C:\Python314\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+
+----------------------------------------------------------------------
+Ran 1 test in 90.140s
+
+FAILED (errors=1)
