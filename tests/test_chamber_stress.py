@@ -3,6 +3,7 @@ import json
 import tempfile
 import threading
 import unittest
+import unittest.mock
 from contextlib import redirect_stderr, redirect_stdout
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -196,6 +197,25 @@ class StressRunTests(unittest.TestCase):
             stress.run(self.packet, out, stress.fake_route(), resume=True, log=lambda _: None)
         self.assertEqual(len(calls), 1)
 
+    def test_local_is_default_and_unset_model_is_a_clear_error(self):
+        resolve = stress.local_settings_from
+        self.assertEqual(resolve(None, None, environ={}, config={'local_llm_endpoint': 'http://127.0.0.1:1234/v1',
+                                                                'local_llm_model': 'm1'}),
+                         ('http://127.0.0.1:1234/v1', 'm1'))
+        self.assertEqual(resolve(None, None, environ={'CHAMBER_LOCAL_ENDPOINT': 'http://h/v1', 'CHAMBER_LOCAL_MODEL': 'm2'},
+                                 config={'local_llm_endpoint': 'x', 'local_llm_model': 'y'}), ('http://h/v1', 'm2'))
+        self.assertEqual(resolve('http://f/v1', 'm3', environ={'CHAMBER_LOCAL_MODEL': 'm2'}, config={}),
+                         ('http://f/v1', 'm3'))
+        with self.assertRaisesRegex(ValueError, 'no local model configured'):
+            resolve(None, None, environ={}, config={'local_llm_endpoint': 'http://h/v1'})
+        err = io.StringIO()
+        with redirect_stderr(err), unittest.mock.patch.dict('os.environ', {}, clear=True), \
+                unittest.mock.patch('scripts.project_config.load_local_config', return_value={}):
+            code = stress.main(['run', '--packet', str(self.packet), '--output', str(self.dir / 'o')])
+        self.assertEqual(code, 1)
+        self.assertIn('no local model configured', err.getvalue())
+        self.assertFalse((self.dir / 'o').exists())
+
     def test_review_flags_and_truncation_warning(self):
         flags = stress.review_flags('World B is more plausible than World A; I would vote for it, 70% likely.')
         self.assertIn('probability or likelihood word', flags)
@@ -210,8 +230,6 @@ class StressRunTests(unittest.TestCase):
         with redirect_stdout(io.StringIO()):
             self.assertEqual(stress.main(['init-packet', str(target)]), 0)
         self.assertIn('TODO', target.read_text(encoding='utf-8'))
-        with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
-            stress.main(['run', '--packet', str(self.packet), '--output', str(self.dir / 'o'), '--backend', 'local'])
         with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
             stress.main(['run', '--packet', str(self.packet), '--output', str(self.dir / 'o'), '--backend', 'codex',
                          '--model', 'x'])

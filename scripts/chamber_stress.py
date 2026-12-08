@@ -7,12 +7,15 @@ voted on or retried automatically. Outputs are saved untouched for Michael to re
 
   python -m scripts.chamber_stress init-packet writing/stress-test/packet-v1.json
   python -m scripts.chamber_stress models --endpoint http://127.0.0.1:11434/v1
-  python -m scripts.chamber_stress run --packet FILE --output DIR \\
-      --backend local --endpoint http://127.0.0.1:11434/v1 --model qwen3:14b
+  python -m scripts.chamber_stress run --packet FILE --output DIR
   python -m scripts.chamber_stress run ... --prompts-only   # freeze prompts, call nothing
 
-Backends: local (any OpenAI-compatible server), codex (native gpt-6-sol route) and
-fake (offline test double). Switching backend never changes the prompt or packet.
+The default backend is local: any OpenAI-compatible server (Ollama, LM Studio,
+Lemonade, llama.cpp, vLLM). Its address and model come from --endpoint/--model, else
+CHAMBER_LOCAL_ENDPOINT/CHAMBER_LOCAL_MODEL, else local_llm_endpoint/local_llm_model in
+.chamber-runtime/local.json. There is no built-in model: unset means a clear error, never
+a silent fallback. --backend codex opts into the native gpt-6-sol route; fake is an
+offline test double. Switching backend never changes the prompt or packet.
 """
 from __future__ import annotations
 
@@ -270,19 +273,34 @@ def run(packet_path, output, route, *, prompts_only=False, resume=False, adapter
     return manifest
 
 
+def local_settings_from(args_endpoint, args_model, *, environ=os.environ, config=None):
+    """Resolve the default local model: flags, then environment, then .chamber-runtime/local.json."""
+    if config is None:
+        from scripts.project_config import load_local_config
+        config = load_local_config(ROOT)
+    endpoint = args_endpoint or environ.get('CHAMBER_LOCAL_ENDPOINT') or config.get('local_llm_endpoint')
+    model = args_model or environ.get('CHAMBER_LOCAL_MODEL') or config.get('local_llm_model')
+    if not endpoint or not model:
+        raise ValueError('no local model configured. Set local_llm_endpoint and local_llm_model in '
+                         '.chamber-runtime/local.json (or CHAMBER_LOCAL_ENDPOINT/CHAMBER_LOCAL_MODEL, or pass '
+                         '--endpoint and --model). Use --backend codex only if you mean gpt-6-sol.')
+    return endpoint, model
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest='command', required=True)
     init = commands.add_parser('init-packet', help='write a blank packet template to fill in')
     init.add_argument('path', type=Path)
     models = commands.add_parser('models', help='list models a local server offers')
-    models.add_argument('--endpoint', required=True)
+    models.add_argument('--endpoint', help='default: the configured local endpoint')
     go = commands.add_parser('run', help='run or freeze the nine blind memos')
     go.add_argument('--packet', type=Path, required=True)
     go.add_argument('--output', type=Path, required=True)
-    go.add_argument('--backend', choices=('local', 'codex', 'fake'), required=True)
-    go.add_argument('--endpoint', help='local server base URL ending in /v1')
-    go.add_argument('--model', help='exact local model name, as the models command lists it')
+    go.add_argument('--backend', choices=('local', 'codex', 'fake'), default='local',
+                    help='default local; codex opts into gpt-6-sol')
+    go.add_argument('--endpoint', help='local server base URL ending in /v1 (default: configured)')
+    go.add_argument('--model', help='exact local model name, as the models command lists it (default: configured)')
     go.add_argument('--temperature', type=float)
     go.add_argument('--top-p', type=float)
     go.add_argument('--seed', type=int)
@@ -296,15 +314,15 @@ def main(argv=None):
             _write_json_new(args.path, packet_template())
             print('Wrote ' + str(args.path) + '. Replace every TODO before running.')
         elif args.command == 'models':
-            adapter = LocalOpenAIAdapter(local_route(args.endpoint, 'model-list-probe', timeout_seconds=15))
+            endpoint = args.endpoint or local_settings_from(None, 'model-list-probe')[0]
+            adapter = LocalOpenAIAdapter(local_route(endpoint, 'model-list-probe', timeout_seconds=15))
             print('\n'.join(adapter.list_models()))
         else:
             if args.backend == 'local':
-                if not args.endpoint or not args.model:
-                    parser.error('--backend local needs --endpoint and --model')
+                endpoint, model = local_settings_from(args.endpoint, args.model)
                 settings = {k: v for k, v in (('temperature', args.temperature), ('top_p', args.top_p),
                                               ('seed', args.seed)) if v is not None}
-                route = local_route(args.endpoint, args.model, output_tokens=args.output_tokens,
+                route = local_route(endpoint, model, output_tokens=args.output_tokens,
                                     timeout_seconds=args.timeout, settings=settings)
             elif args.backend == 'codex':
                 if args.endpoint or args.model:
