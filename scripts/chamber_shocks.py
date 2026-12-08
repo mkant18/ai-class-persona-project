@@ -22,8 +22,10 @@ import argparse
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.parse
 from pathlib import Path
@@ -49,8 +51,9 @@ RESOLVER_MARKERS = {
     'arxiv': ('export.arxiv.org', 'arxiv_client'),
 }
 DEFAULT_ARS_DIR = Path.home() / '.ars' / 'academic-research-skills'
-ALLOWED_TOOLS = ('Skill', 'Read', 'Write', 'Edit', 'Glob', 'Grep', 'WebFetch', 'Bash(python3:*)', 'Bash(python:*)',
-                 'Bash(curl:*)')
+# Task and Agent let the plugin's own subagents run (unverified on Qwen); their tool calls still land in the log.
+ALLOWED_TOOLS = ('Skill', 'Task', 'Agent', 'Read', 'Write', 'Edit', 'Glob', 'Grep', 'WebFetch', 'Bash(python3:*)',
+                 'Bash(python:*)', 'Bash(py:*)', 'Bash(curl:*)')
 
 PROMPT_TEMPLATE = (
     'You are the {PERSONA NAME} composite perspective described in the attached card. You do not represent real '
@@ -87,6 +90,7 @@ COUNTABLE_PATTERNS = {
     'closest-to-card comparison': r'\b(closest|most closely) (to|matches)\b',
 }
 URL_PATTERN = re.compile(r'https?://[^\s<>)\]|]+')
+URL_TRAILING = '.,;:!?\'"*_`'
 
 
 def packet_template():
@@ -189,6 +193,28 @@ def _blocks(event):
     return [block for block in content if isinstance(block, dict)] if isinstance(content, list) else []
 
 
+def _names_skill(inputs):
+    """True when the Skill call names deep-research itself, bare or plugin-qualified, not merely mentions it."""
+    if not isinstance(inputs, dict):
+        return False
+    for key in ('skill', 'command', 'name'):
+        value = inputs.get(key)
+        if isinstance(value, str):
+            value = value.strip().lstrip('/')
+            if value == SKILL_NAME or value.endswith(':' + SKILL_NAME):
+                return True
+    return False
+
+
+def _result_text(result):
+    content = result.get('content')
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        return ' '.join(str(part.get('text', '')) for part in content if isinstance(part, dict))
+    return ''
+
+
 def _resolvers_in(text):
     return {name for name, markers in RESOLVER_MARKERS.items() if any(marker in text for marker in markers)}
 
@@ -212,8 +238,7 @@ def evaluate_gate(events, memo):
     def add(name, ok, detail):
         checks.append({'name': name, 'ok': bool(ok), 'detail': detail})
 
-    skill_uses = [(i, b) for i, b in uses if b.get('name') == 'Skill'
-                  and SKILL_NAME in json.dumps(b.get('input', {}), ensure_ascii=False)]
+    skill_uses = [(i, b) for i, b in uses if b.get('name') == 'Skill' and _names_skill(b.get('input'))]
     loaded = [(i, b) for i, b in skill_uses if b.get('id') in results and not results[b['id']].get('is_error')]
     add('skill_invoked', loaded, 'Skill tool call for ' + SKILL_NAME + ' answered without error'
         if loaded else 'no successful Skill tool call for ' + SKILL_NAME)
@@ -232,7 +257,9 @@ def evaluate_gate(events, memo):
         if block.get('name') not in ('Bash', 'WebFetch'):
             continue
         result = results.get(block.get('id'))
-        if result is None or result.get('is_error'):
+        # An empty answer is not an answer: the pinned resolver clients have no command line entry point, so
+        # running one as a script exits 0 and prints nothing.
+        if result is None or result.get('is_error') or not _result_text(result).strip():
             continue
         for name in _resolvers_in(json.dumps(block.get('input', {}), ensure_ascii=False)):
             answered[name] = answered.get(name, 0) + 1
@@ -246,7 +273,7 @@ def evaluate_gate(events, memo):
     lowered = memo.casefold()
     missing = [h for h in REQUIRED_HEADINGS if h.casefold() not in lowered]
     add('required_sections', not missing, 'missing: ' + ', '.join(missing) if missing else 'Citations and Methods present')
-    urls = URL_PATTERN.findall(memo)
+    urls = list(dict.fromkeys(url.rstrip(URL_TRAILING) for url in URL_PATTERN.findall(memo)))
     unmarked = [url for url in urls
                 if not any(re.search(r'\b(un)?verified\b', line, re.IGNORECASE) for line in memo.splitlines()
                            if url in line)]
@@ -274,14 +301,18 @@ def anthropic_base(endpoint):
 
 
 def session_env(endpoint, model, config_dir, environ=os.environ):
-    env = {k: v for k, v in environ.items() if not k.startswith(('ANTHROPIC_', 'CLAUDE_'))}
+    keep = {'CLAUDE_CODE_GIT_BASH_PATH'}  # Windows: Claude Code needs Git Bash and may only find it through this
+    env = {k: v for k, v in environ.items()
+           if k in keep or not (k.startswith(('ANTHROPIC_', 'CLAUDE_')) or k == 'CLAUDECODE')}
     base = anthropic_base(endpoint)
     host = urllib.parse.urlsplit(endpoint).hostname or 'localhost'
     env.update({'ANTHROPIC_BASE_URL': base, 'ANTHROPIC_AUTH_TOKEN': 'ollama', 'ANTHROPIC_API_KEY': '',
                 'ANTHROPIC_MODEL': model, 'ANTHROPIC_SMALL_FAST_MODEL': model,
                 'ANTHROPIC_DEFAULT_HAIKU_MODEL': model, 'ANTHROPIC_DEFAULT_SONNET_MODEL': model,
-                'ANTHROPIC_DEFAULT_OPUS_MODEL': model, 'CLAUDE_CONFIG_DIR': str(config_dir),
-                'CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC': '1'})
+                'ANTHROPIC_DEFAULT_OPUS_MODEL': model, 'CLAUDE_CODE_SUBAGENT_MODEL': model,
+                'CLAUDE_CONFIG_DIR': str(config_dir), 'CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC': '1',
+                # Blindness: no CLAUDE.md or auto memory from the user or any parent folder reaches the persona.
+                'CLAUDE_CODE_DISABLE_CLAUDE_MDS': '1', 'CLAUDE_CODE_DISABLE_AUTO_MEMORY': '1'})
     # The local model must not go through a proxy; the resolvers still may.
     no_proxy = ','.join(part for part in (environ.get('NO_PROXY', ''), 'localhost', '127.0.0.1', host) if part)
     env['NO_PROXY'] = env['no_proxy'] = no_proxy
@@ -294,9 +325,25 @@ def session_command(claude_bin, ars_dir, model, max_turns):
             '--allowedTools', ' '.join(ALLOWED_TOOLS), '--permission-mode', 'default', '--max-turns', str(max_turns)]
 
 
+def resolve_claude(claude_bin):
+    """Full path to the claude command. On Windows an npm install is claude.cmd, which a bare name will not start."""
+    found = shutil.which(str(claude_bin))
+    if not found:
+        raise ValueError('claude command not found: ' + str(claude_bin) + '; install Claude Code or pass --claude-bin')
+    return found
+
+
+def _text(value):
+    return value.decode('utf-8', 'replace') if isinstance(value, bytes) else (value or '')
+
+
 def subprocess_runner(command, env, cwd, prompt, timeout):
-    result = subprocess.run(command, input=prompt, capture_output=True, text=True, env=env, cwd=str(cwd),
-                            timeout=timeout)
+    try:
+        result = subprocess.run(command, input=prompt, capture_output=True, text=True, encoding='utf-8',
+                                errors='replace', env=env, cwd=str(cwd), timeout=timeout)
+    except subprocess.TimeoutExpired as error:
+        # Keep what the session wrote before the timeout; the gate then fails on the missing final result.
+        return _text(error.stdout), -1, 'timed out after ' + str(timeout) + ' seconds. ' + _text(error.stderr)
     return result.stdout, result.returncode, result.stderr
 
 
@@ -307,13 +354,19 @@ def final_memo(events):
 
 
 def _attempt_number(out, slug):
-    folder = out / 'failures'
-    return 1 + (len(list(folder.glob(slug + '-attempt-*.json'))) if folder.is_dir() else 0)
+    """Counts logs as well as failures, so an attempt interrupted after its log was written is not reused."""
+    seen = [0]
+    for folder, suffix in (('logs', '.jsonl'), ('failures', '.json')):
+        for path in (out / folder).glob(slug + '-attempt-*' + suffix) if (out / folder).is_dir() else ():
+            number = path.name[len(slug + '-attempt-'):-len(suffix)]
+            if number.isdigit():
+                seen.append(int(number))
+    return max(seen) + 1
 
 
 def run(packet_path, output, *, ars_dir=DEFAULT_ARS_DIR, endpoint=DEFAULT_LOCAL_ENDPOINT, model=DEFAULT_LOCAL_MODEL,
         claude_bin='claude', max_turns=60, timeout=3600, prompts_only=False, resume=False, only=None,
-        shocks=SHOCKS, runner=subprocess_runner, root=ROOT, log=print, verify_ars=True):
+        shocks=SHOCKS, runner=subprocess_runner, root=ROOT, log=print, verify_ars=True, work_root=None):
     packet = load_packet(packet_path)
     out = Path(output)
     people = personas(root)
@@ -325,6 +378,8 @@ def run(packet_path, output, *, ars_dir=DEFAULT_ARS_DIR, endpoint=DEFAULT_LOCAL_
     if not shocks or any(key not in SHOCKS for key in shocks):
         raise ValueError('--shocks takes some of 1, 2, 3')
     pin = verify_ars_checkout(ars_dir) if verify_ars else ARS_PIN
+    if not prompts_only and runner is subprocess_runner:
+        claude_bin = resolve_claude(claude_bin)
     prompts = {p['slug']: build_prompt(p, packet, shocks) for p in people}
     manifest = {
         'mode': MODE, 'plan': PLAN, 'packet_id': packet['id'], 'packet_sha256': _sha(_canonical(packet)),
@@ -361,10 +416,12 @@ def run(packet_path, output, *, ars_dir=DEFAULT_ARS_DIR, endpoint=DEFAULT_LOCAL_
             log(json.dumps({'persona': slug, 'status': 'memo already kept, not called again'}))
             continue
         attempt = _attempt_number(out, slug)
-        work = out / 'work' / (slug + '-attempt-' + str(attempt))
+        # The working folder sits outside the repository and outside the output folder, so the session cannot find
+        # other personas' memos next to it or pick up a parent CLAUDE.md. Blindness depends on it.
+        work = Path(tempfile.mkdtemp(prefix='shocks-' + slug + '-attempt-' + str(attempt) + '-', dir=work_root))
         config = work / '.claude-config'
         folder = work / 'cwd'
-        folder.mkdir(parents=True)  # empty working folder; blindness depends on it
+        folder.mkdir()
         config.mkdir()
         started = time.time()
         try:
@@ -383,7 +440,7 @@ def run(packet_path, output, *, ars_dir=DEFAULT_ARS_DIR, endpoint=DEFAULT_LOCAL_
             gate['passed'] = False
         receipt = {'persona': slug, 'attempt': attempt, 'prompt_sha256': _sha(prompts[slug]),
                    'log': 'logs/' + log_name, 'log_sha256': _sha(stdout), 'seconds': round(time.time() - started, 1),
-                   'gate': gate, 'model': model, 'ars_commit': pin}
+                   'gate': gate, 'model': model, 'ars_commit': pin, 'work_folder': str(work)}
         if gate['passed']:
             receipt['output_sha256'] = _sha(memo)
             receipt['review_flags'] = review_flags(memo)
@@ -406,6 +463,7 @@ def main(argv=None):
     init.add_argument('path', type=Path)
     check = commands.add_parser('check-install', help='check the pinned skill checkout and the claude command')
     check.add_argument('--ars-dir', type=Path)
+    check.add_argument('--claude-bin', default='claude')
     go = commands.add_parser('run', help='run or freeze the persona sessions')
     go.add_argument('--packet', type=Path, required=True)
     go.add_argument('--output', type=Path, required=True)
@@ -427,7 +485,8 @@ def main(argv=None):
             print('Wrote ' + str(args.path) + '. Replace every TODO before running.')
         elif args.command == 'check-install':
             print('academic-research-skills at pinned commit ' + verify_ars_checkout(ars_dir)[:12])
-            version = subprocess.run(['claude', '--version'], capture_output=True, text=True, timeout=30)
+            version = subprocess.run([resolve_claude(args.claude_bin), '--version'], capture_output=True, text=True,
+                                     timeout=30)
             print('claude: ' + (version.stdout.strip() or version.stderr.strip()))
         else:
             endpoint, model = local_settings_from(args.endpoint, args.model)

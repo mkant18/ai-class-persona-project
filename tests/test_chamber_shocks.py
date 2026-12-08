@@ -22,9 +22,9 @@ def tool_use(use_id, name, **inputs):
     return {'type': 'tool_use', 'id': use_id, 'name': name, 'input': inputs}
 
 
-def tool_result(use_id, error=False):
+def tool_result(use_id, error=False, content='ok'):
     return {'type': 'user', 'message': {'content': [{'type': 'tool_result', 'tool_use_id': use_id,
-                                                      'is_error': error, 'content': 'ok'}]}}
+                                                      'is_error': error, 'content': content}]}}
 
 
 def good_events(memo=GOOD_MEMO):
@@ -108,6 +108,31 @@ class GateTests(unittest.TestCase):
         events[-1] = {'type': 'result', 'subtype': 'error_max_turns', 'is_error': True, 'result': ''}
         self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'session_finished'))
 
+    def test_skill_merely_mentioned_in_args_does_not_count(self):
+        events = good_events()
+        events[0] = assistant(tool_use('t1', 'Skill', skill='academic-pipeline', args='then deep-research'))
+        self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'skill_invoked'))
+
+    def test_bare_and_slash_skill_names_count(self):
+        for name in ('deep-research', '/academic-research-skills:deep-research'):
+            events = good_events()
+            events[0] = assistant(tool_use('t1', 'Skill', command=name))
+            self.assertTrue(passed(cs.evaluate_gate(events, GOOD_MEMO), 'skill_invoked'), name)
+
+    def test_empty_resolver_output_is_not_counted(self):
+        events = good_events()
+        events[3] = tool_result('t2', content='')
+        self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
+
+    def test_resolver_output_as_text_blocks_counts(self):
+        events = good_events()
+        events[3] = tool_result('t2', content=[{'type': 'text', 'text': '{"title": "x"}'}])
+        self.assertTrue(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
+
+    def test_trailing_punctuation_on_body_link_still_matches_table_row(self):
+        memo = 'See https://doi.org/10.1000/xyz.\n\n' + GOOD_MEMO
+        self.assertTrue(passed(cs.evaluate_gate(good_events(memo), memo), 'citations_marked'))
+
     def test_review_flags_report_but_do_not_gate(self):
         flags = cs.review_flags('It is likely, about 30% of firms. This is closest to my card.')
         self.assertIn('probability or likelihood word', flags)
@@ -156,6 +181,19 @@ class PromptAndEnvTests(unittest.TestCase):
         self.assertEqual(env['CLAUDE_CONFIG_DIR'], '/tmp/cfg')
         self.assertNotIn('CLAUDE_CODE_OAUTH_TOKEN', env)
         self.assertEqual(env['PATH'], '/bin')
+
+    def test_session_env_keeps_git_bash_and_blocks_memory_files(self):
+        env = cs.session_env('http://127.0.0.1:11434/v1', 'qwen-x', '/tmp/cfg',
+                             environ={'CLAUDE_CODE_GIT_BASH_PATH': 'C:/Git/bin/bash.exe', 'CLAUDECODE': '1'})
+        self.assertEqual(env['CLAUDE_CODE_GIT_BASH_PATH'], 'C:/Git/bin/bash.exe')
+        self.assertNotIn('CLAUDECODE', env)
+        self.assertEqual(env['CLAUDE_CODE_DISABLE_CLAUDE_MDS'], '1')
+        self.assertEqual(env['CLAUDE_CODE_SUBAGENT_MODEL'], 'qwen-x')
+        self.assertEqual(env['ANTHROPIC_DEFAULT_HAIKU_MODEL'], 'qwen-x')
+
+    def test_missing_claude_command_is_refused(self):
+        with self.assertRaises(ValueError):
+            cs.resolve_claude('no-such-claude-binary-xyz')
 
     def test_command_loads_pinned_plugin_and_mandate(self):
         command = cs.session_command('claude', '/ars', 'qwen-x', 60)
@@ -211,6 +249,8 @@ class RunTests(unittest.TestCase):
         self.packet = self.dir / 'packet.json'
         self.packet.write_text(json.dumps(packet), encoding='utf-8')
         self.calls = []
+        self.work = self.dir / 'scratch'
+        self.work.mkdir()
 
     def runner(self, bad=()):
         def fake(command, env, cwd, prompt, timeout):
@@ -224,7 +264,7 @@ class RunTests(unittest.TestCase):
 
     def go(self, out, **kwargs):
         return cs.run(self.packet, self.dir / out, verify_ars=False, log=lambda _: None, only=['builders', 'displaced'],
-                      runner=kwargs.pop('runner', self.runner()), **kwargs)
+                      runner=kwargs.pop('runner', self.runner()), work_root=self.work, **kwargs)
 
     def test_prompts_only_calls_nothing(self):
         self.go('a', prompts_only=True)
@@ -274,6 +314,28 @@ class RunTests(unittest.TestCase):
             return as_log(good_events()), 1, 'boom'
         outcome = self.go('f', runner=broken)
         self.assertEqual(sorted(outcome['failed']), ['builders', 'displaced'])
+
+    def test_working_folder_is_outside_the_output_folder(self):
+        self.go('i')
+        out = (self.dir / 'i').resolve()
+        for call in self.calls:
+            self.assertNotIn(out, call['cwd'].resolve().parents)
+            self.assertEqual(list(call['cwd'].iterdir()), [])
+
+    def test_interrupted_attempt_with_log_is_not_reused(self):
+        self.go('j', prompts_only=True)
+        (self.dir / 'j' / 'logs').mkdir()
+        (self.dir / 'j' / 'logs' / 'builders-attempt-1.jsonl').write_text('', encoding='utf-8')
+        self.go('j', resume=True)
+        self.assertTrue((self.dir / 'j' / 'logs' / 'builders-attempt-2.jsonl').is_file())
+
+    def test_timeout_keeps_partial_log(self):
+        import sys
+        command = [sys.executable, '-c', 'import sys, time; print("{}"); sys.stdout.flush(); time.sleep(30)']
+        stdout, code, stderr = cs.subprocess_runner(command, None, self.dir, '', 2)
+        self.assertEqual(code, -1)
+        self.assertIn('{}', stdout)
+        self.assertIn('timed out', stderr)
 
     def test_existing_output_dir_refused(self):
         self.go('g')
