@@ -6,3 +6,5 @@
 * [Paper plan: what to write and submit v2.1](plan/what-to-submit-2026-12-07-v2.1.md)
 * [Paper plan: persona stress-test outline v2.1](plan/persona-outline-2026-12-07-v2.1.md)
 * [Independent review of the paper plan, 7 Dec](plan/independent-review-2026-12-07.md)
+* [Paper plan: what to write and submit v2.2](plan/what-to-submit-2026-12-08-v2.2.md)
+* [Paper plan: persona stress-test outline v2.2](plan/persona-outline-2026-12-08-v2.2.md)
