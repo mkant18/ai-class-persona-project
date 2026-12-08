@@ -1,0 +1,31 @@
+{
+  "route_id": "local-stress-v1",
+  "route_sha256": "0b067332a4f8b8d72aea5d5697ac9cdd52db6b23b15272c6bec99ab51c0bbb79",
+  "provider": "local",
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "auth_class": "none",
+  "termination": "stop",
+  "usage": {
+    "input_tokens": 2443,
+    "output_tokens": 2684,
+    "cost_microusd": 0
+  },
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "loopback": true,
+  "settings": {
+    "reasoning_effort": "none"
+  },
+  "raw_content_sha256": "1256b8e0fd6b9e2f5dd6b557f200787e389a8a69e5883709e69846616d54c6b5",
+  "persona": "power-critics",
+  "world_order": "CAB",
+  "prompt_sha256": "9feeef308293c020d604c753c59983b697d2bff9482ea059a8edd1c4815dafdb",
+  "output_sha256": "1256b8e0fd6b9e2f5dd6b557f200787e389a8a69e5883709e69846616d54c6b5",
+  "seconds": 55.9,
+  "review_flags": {
+    "missing_headings": [],
+    "percentage": [
+      "16%"
+    ],
+    "words": 2047
+  }
+}

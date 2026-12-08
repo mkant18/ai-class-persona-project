@@ -1,0 +1,93 @@
+{
+  "mode": "non-voting-stress-test-v1",
+  "plan": "writing/plan/persona-outline-2026-12-08-v2.2.md",
+  "packet_id": "exploratory-pre-freeze-2026-12-08",
+  "packet_sha256": "539fddee24e8c556f9dd1470771f20a335a6ea8ff393fbcd159aaf51e4310b63",
+  "route": {
+    "route_id": "local-stress-v1",
+    "adapter": "local",
+    "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+    "auth_class": "none",
+    "status": "candidate",
+    "endpoint": "http://127.0.0.1:11434/v1",
+    "limits": {
+      "input_bytes": 262144,
+      "output_bytes": 65536,
+      "output_tokens": 8192,
+      "context_tokens": 32768,
+      "timeout_seconds": 900,
+      "max_cost_microusd": 0
+    },
+    "settings": {
+      "reasoning_effort": "none"
+    }
+  },
+  "route_sha256": "0b067332a4f8b8d72aea5d5697ac9cdd52db6b23b15272c6bec99ab51c0bbb79",
+  "prompt_template_sha256": "23ba252f36f428b9dcb2ba0b33244700f72b2e1faa353222ef24bddab6472d4c",
+  "personas": [
+    {
+      "slug": "builders",
+      "name": "Builders",
+      "card_sha256": "87b028f4084b7490a4eeec2ed2d3a34196072648212e3d68a0ff2d6f3d87272f",
+      "world_order": "ABC",
+      "prompt_sha256": "5c18a81d45067230550e44d0944d2cdb1b993faf6a7f8accf92bbf501f5395ac"
+    },
+    {
+      "slug": "displaced",
+      "name": "Displaced",
+      "card_sha256": "385609ab534f69fbb2e14e3de363e32418be8bf5be591f8579a0ab1f888ae788",
+      "world_order": "ABC",
+      "prompt_sha256": "5bdfb7cd3fa269c94df819adfde4233468ea13b97745ec592db6172562e545bb"
+    },
+    {
+      "slug": "disruptors",
+      "name": "Disruptors",
+      "card_sha256": "4c89f4a1dbae008b968493da52dace622caaf5fa5c037f77cc64ba6350e0af99",
+      "world_order": "ABC",
+      "prompt_sha256": "bb5e045e50605e4b184d225fecc5b63f33a2cb39cdbb015c7d15f23ff0e9d93d"
+    },
+    {
+      "slug": "environmental-critics",
+      "name": "Environmental Critics",
+      "card_sha256": "0875c6203fa205ae3d2103f7397e128ab0d93a26f8a113a9ef931a3ffedaf47b",
+      "world_order": "BCA",
+      "prompt_sha256": "0e821e8a866bb686ac4c7a8a2bc137a4e679bda41477e1feb804fbc362f1ca5b"
+    },
+    {
+      "slug": "geopolitical-hawks",
+      "name": "Geopolitical Hawks",
+      "card_sha256": "11e91ba4f88368ca83e81d59c31223f1260bcc6f6f519f919033a08d9e4f34f5",
+      "world_order": "BCA",
+      "prompt_sha256": "e44159548946fecf8137f3f9ffe8f1f707272fc72c29bd800cb5bcdce63eb4e3"
+    },
+    {
+      "slug": "humanists",
+      "name": "Humanists",
+      "card_sha256": "e610a1b6790b1c29298b0382030d532657294ddb46f435be44be999d793a20cf",
+      "world_order": "BCA",
+      "prompt_sha256": "65f591d9adba72b5359c84a6b2b6d254aa65888cd1659fdb5bc9e0715128877f"
+    },
+    {
+      "slug": "power-critics",
+      "name": "Power Critics",
+      "card_sha256": "c8c8b102e829edb2d750e3f93b9d36166072c43e6ad9f96de1301ece81c7494e",
+      "world_order": "CAB",
+      "prompt_sha256": "9feeef308293c020d604c753c59983b697d2bff9482ea059a8edd1c4815dafdb"
+    },
+    {
+      "slug": "safety-community",
+      "name": "Safety Community",
+      "card_sha256": "49497b5600b0122149e0e8655e6f3c8ddb5e40363b9a38818fe20f23c6bbd977",
+      "world_order": "CAB",
+      "prompt_sha256": "fd1a9709b1b3bf34830c8f2f4e89a31a2c1e7ba52dcd43bdb3e01145f3f16364"
+    },
+    {
+      "slug": "truth-defenders",
+      "name": "Truth Defenders",
+      "card_sha256": "9ea1ca423f7ea1ba31593b9d2c0f6d9852865332c1e3b0240907230876321639",
+      "world_order": "CAB",
+      "prompt_sha256": "09116bd62983160c209f3afbcbd2390c8eb46e0a240d1fd0d77efa2e2a2495c9"
+    }
+  ],
+  "rules": "One blind round. Fresh single-message context per persona. No ballots, tally, ranking, Round 2 or automatic retry. Review flags are reading aids and reject nothing."
+}

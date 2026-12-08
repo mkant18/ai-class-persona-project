@@ -1,0 +1,38 @@
+{
+  "route_id": "local-stress-v1",
+  "route_sha256": "0b067332a4f8b8d72aea5d5697ac9cdd52db6b23b15272c6bec99ab51c0bbb79",
+  "provider": "local",
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "auth_class": "none",
+  "termination": "stop",
+  "usage": {
+    "input_tokens": 2431,
+    "output_tokens": 2212,
+    "cost_microusd": 0
+  },
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "loopback": true,
+  "settings": {
+    "reasoning_effort": "none"
+  },
+  "raw_content_sha256": "79da9ae6f2e64c48e6cb324270d7733454ffa2f81e09a8a0c6e434d112be96a6",
+  "persona": "humanists",
+  "world_order": "BCA",
+  "prompt_sha256": "65f591d9adba72b5359c84a6b2b6d254aa65888cd1659fdb5bc9e0715128877f",
+  "output_sha256": "79da9ae6f2e64c48e6cb324270d7733454ffa2f81e09a8a0c6e434d112be96a6",
+  "seconds": 45.7,
+  "review_flags": {
+    "missing_headings": [],
+    "probability or likelihood word": [
+      "probability"
+    ],
+    "percentage": [
+      "16%",
+      "3.2%"
+    ],
+    "ranking or vote": [
+      "ranking"
+    ],
+    "words": 1742
+  }
+}
