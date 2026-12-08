@@ -1,0 +1,56 @@
+{
+  "persona": "builders",
+  "attempt": 1,
+  "prompt_sha256": "5b066ac227a37525325b54b48c83c5e28b193f7ccfaf306374edad6bb443b5b5",
+  "log": "logs/builders-attempt-1.jsonl",
+  "log_sha256": "d26a77462aa143d8014765b40654d554304321845053fa5bfffc78c5cc28a165",
+  "seconds": 3634.3,
+  "gate": {
+    "passed": false,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": false,
+        "detail": "final result event: missing"
+      },
+      {
+        "name": "required_sections",
+        "ok": false,
+        "detail": "missing: Citations, Methods"
+      },
+      {
+        "name": "citations_marked",
+        "ok": false,
+        "detail": "memo has no links"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      },
+      {
+        "name": "exit_code",
+        "ok": false,
+        "detail": "claude exited -1: timed out after 1800 seconds. [claude-code:unrecognized_model] {\"model\":\"qwen4-35b-a3b-abliterated:iq4_xs\",\"query_source\":\"sdk\"}"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-builders-attempt-1-9bayl6a9"
+}
