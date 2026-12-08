@@ -251,12 +251,13 @@ class RunTests(unittest.TestCase):
         self.calls = []
         self.work = self.dir / 'scratch'
         self.work.mkdir()
+        self.model_in_log = cs.DEFAULT_LOCAL_MODEL
 
     def runner(self, bad=()):
         def fake(command, env, cwd, prompt, timeout):
             self.calls.append({'command': command, 'env': env, 'cwd': Path(cwd), 'prompt': prompt})
             slug = next(s for s in ('builders', 'displaced') if s.title() in prompt or s in prompt.lower())
-            events = good_events()
+            events = [{'type': 'system', 'subtype': 'init', 'model': self.model_in_log}] + good_events()
             if slug in bad:
                 events = [e for e in events if not any(b.get('name') == 'Skill' for b in cs._blocks(e))]
             return as_log(events), 0, ''
@@ -336,6 +337,77 @@ class RunTests(unittest.TestCase):
         self.assertEqual(code, -1)
         self.assertIn('{}', stdout)
         self.assertIn('timed out', stderr)
+
+    def test_cloud_model_in_log_fails_gate(self):
+        self.model_in_log = 'claude-sonnet-5-5'
+        outcome = self.go('q')
+        self.assertEqual(sorted(outcome['failed']), ['builders', 'displaced'])
+        failure = json.loads((self.dir / 'q' / 'failures' / 'builders-attempt-1.json').read_text(encoding='utf-8'))
+        check = next(c for c in failure['gate']['checks'] if c['name'] == 'only_local_model')
+        self.assertIn('claude-sonnet-5-5', check['detail'])
+
+    def test_only_model_check(self):
+        model = cs.DEFAULT_LOCAL_MODEL
+        self.assertTrue(cs.only_model_check([{'model': model}, {'message': {'model': model}}], model)['ok'])
+        self.assertFalse(cs.only_model_check([{'model': model}, {'modelUsage': {'claude-haiku-5-5': {}}}], model)['ok'])
+        self.assertFalse(cs.only_model_check([], model)['ok'])
+
+    def test_stop_on_fail_runs_no_later_persona(self):
+        outcome = self.go('k', runner=self.runner(bad=('builders',)), stop_on_fail=True)
+        self.assertEqual(outcome['failed'], ['builders'])
+        self.assertEqual(len(self.calls), 1)
+
+    def test_checkpoint_after_freeze_and_every_persona(self):
+        messages = []
+        self.go('l', runner=self.runner(bad=('displaced',)), checkpoint=messages.append)
+        self.assertEqual(len(messages), 3)
+        self.assertIn('prompts', messages[0])
+        self.assertIn('builders attempt 1: gate passed', messages[1])
+        self.assertIn('displaced attempt 1: gate failed', messages[2])
+
+    def test_pass_two_revises_only_own_memo(self):
+        self.go('m', runner=self.runner(bad=('displaced',)))
+        (self.dir / 'm' / 'round1' / 'builders.md').write_bytes(b'')  # keep the file, not reused below
+        (self.dir / 'm' / 'round1' / 'builders.md').write_text('BUILDERS FIRST PASS TEXT\n', encoding='utf-8')
+        self.calls.clear()
+        outcome = self.go('m2', pass_number=2, pass1_dir=self.dir / 'm')
+        self.assertEqual(outcome['failed'], [])
+        self.assertEqual(len(self.calls), 1)  # displaced kept no pass-1 memo, so it is not revised
+        prompt = self.calls[0]['prompt']
+        self.assertIn('BUILDERS FIRST PASS TEXT', prompt)
+        self.assertIn('not a debate', prompt)
+        self.assertIn('What changed', prompt)
+        out = self.dir / 'm2'
+        self.assertTrue((out / 'pass2' / 'builders.md').is_file())
+        manifest = json.loads((out / 'manifest.json').read_text(encoding='utf-8'))
+        self.assertEqual(manifest['pass'], 2)
+        self.assertEqual(list(manifest['pass1']['memo_sha256']), ['builders'])
+
+    def test_pass_two_needs_matching_pass_one(self):
+        with self.assertRaisesRegex(ValueError, 'needs --pass1'):
+            self.go('n', pass_number=2)
+        self.go('o')
+        changed = json.loads(self.packet.read_text(encoding='utf-8'))
+        changed['evidence_sheet'] = 'E2.'
+        self.packet.write_text(json.dumps(changed), encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'same packet'):
+            self.go('p', pass_number=2, pass1_dir=self.dir / 'o')
+
+    def test_git_checkpoint_commits_and_logs_push_failure(self):
+        import subprocess
+        repo = self.dir / 'repo'
+        repo.mkdir()
+        run = lambda *a: subprocess.run(['git', *a], cwd=repo, capture_output=True, text=True, check=True)
+        run('init', '-q')
+        run('config', 'user.email', 't@example.com')
+        run('config', 'user.name', 't')
+        out = repo / 'run'
+        out.mkdir()
+        (out / 'a.md').write_text('x', encoding='utf-8')
+        logs = []
+        cs.git_checkpoint(out, 'some-branch', log=logs.append)('checkpoint one')
+        self.assertIn('checkpoint one', run('log', '--oneline').stdout)
+        self.assertIn('push failed', logs[-1])  # no remote: logged, not raised
 
     def test_existing_output_dir_refused(self):
         self.go('g')
