@@ -53,6 +53,8 @@ Runtime model (three independent axes — host, model backend, isolation; changi
 - `scripts/agent_supervisor.py` — durable coordinator-owned supervisor (reservation, dispatch, validation, broker application, accepted handoff; two-attempt format-repair bound).
 - `scripts/persona_agents.py` — strict resolver for the adopted persona registry; every invocation constructs a fresh adapter; personas receive no tools or delegation.
 - `scripts/provider_adapters.py` — candidate text adapters; the public factory accepts fake routes only.
+- `scripts/chamber_stress.py` — NON-SECURE non-voting stress test for paper plan v2.2: nine fresh single-message persona calls, rotated world order, identical prompt, no ballots/tally/retry. Backends `local`, `codex` (pinned gpt-6-sol) or `fake`. See `docs/stress-test-local-llm.md`.
+- `scripts/local_provider.py` — local OpenAI-compatible text route (Ollama, LM Studio, Lemonade, llama.cpp, vLLM), kept outside `provider_adapters.py` so the reviewed Codex route hashes are unchanged.
 - `scripts/agent_qualification.py` — fingerprints implementation/schemas/workflows/host; `probe-host` uses synthetic canaries and loopback HTTP only. Never opens secure admission.
 - `scripts/project_doctor.py` / `project_config.py` — unified preflight and cross-platform operator paths.
 - `scripts/new_process_record.py` — scaffolds a new `process/` record from `templates/process-document.md`.
