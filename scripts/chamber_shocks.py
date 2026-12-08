@@ -396,14 +396,40 @@ def _text(value):
     return value.decode('utf-8', 'replace') if isinstance(value, bytes) else (value or '')
 
 
-def subprocess_runner(command, env, cwd, prompt, timeout):
+def _kill_tree(process):
+    """Stop the session and every child it started. On Windows a plain kill reaches only the claude.cmd wrapper."""
     try:
-        result = subprocess.run(command, input=prompt, capture_output=True, text=True, encoding='utf-8',
-                                errors='replace', env=env, cwd=str(cwd), timeout=timeout)
+        if os.name == 'nt':
+            subprocess.run(['taskkill', '/PID', str(process.pid), '/T', '/F'], capture_output=True, timeout=30)
+        else:
+            import signal
+            os.killpg(os.getpgid(process.pid), signal.SIGKILL)
+    except (OSError, subprocess.SubprocessError):
+        pass
+    try:
+        process.kill()
+    except OSError:
+        pass
+
+
+def subprocess_runner(command, env, cwd, prompt, timeout):
+    options = {'creationflags': getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)} if os.name == 'nt' \
+        else {'start_new_session': True}
+    process = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                               text=True, encoding='utf-8', errors='replace', env=env, cwd=str(cwd), **options)
+    try:
+        stdout, stderr = process.communicate(prompt, timeout=timeout)
     except subprocess.TimeoutExpired as error:
-        # Keep what the session wrote before the timeout; the gate then fails on the missing final result.
-        return _text(error.stdout), -1, 'timed out after ' + str(timeout) + ' seconds. ' + _text(error.stderr)
-    return result.stdout, result.returncode, result.stderr
+        # Kill the whole tree, then keep what the session wrote before the timeout; the gate fails on the missing
+        # final result.
+        partial_out, partial_err = _text(error.stdout), _text(error.stderr)
+        _kill_tree(process)
+        try:
+            more_out, more_err = process.communicate(timeout=30)
+        except (subprocess.TimeoutExpired, OSError, ValueError):
+            more_out, more_err = '', ''
+        return (_text(more_out) or partial_out), -1, 'timed out after ' + str(timeout) + ' seconds. ' + (_text(more_err) or partial_err)
+    return stdout, process.returncode, stderr
 
 
 def models_seen(events):

@@ -409,6 +409,18 @@ class RunTests(unittest.TestCase):
         self.assertIn('checkpoint one', run('log', '--oneline').stdout)
         self.assertIn('push failed', logs[-1])  # no remote: logged, not raised
 
+    def test_timeout_kills_child_processes_too(self):
+        import sys, time
+        marker = self.dir / 'child-alive.txt'
+        child = ('import subprocess, sys, time\n'
+                 'subprocess.Popen([sys.executable, "-c", "import time, pathlib\\n'
+                 'time.sleep(6)\\npathlib.Path(" + repr(' + repr(str(marker)) + ') + ").write_text(\\"alive\\")"])\n'
+                 'print("{}", flush=True)\ntime.sleep(60)\n')
+        stdout, code, stderr = cs.subprocess_runner([sys.executable, '-c', child], None, self.dir, '', 2)
+        self.assertEqual(code, -1)
+        time.sleep(8)
+        self.assertFalse(marker.exists(), 'grandchild survived the timeout')
+
     def test_existing_output_dir_refused(self):
         self.go('g')
         with self.assertRaises(FileExistsError):
