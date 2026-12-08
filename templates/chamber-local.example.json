@@ -4,5 +4,6 @@
   "codex_cli": "",
   "codex_home": ".chamber-runtime/codex-oauth-home",
   "local_llm_endpoint": "http://127.0.0.1:11434/v1",
-  "local_llm_model": ""
+  "local_llm_model": "",
+  "local_llm_reasoning_effort": ""
 }

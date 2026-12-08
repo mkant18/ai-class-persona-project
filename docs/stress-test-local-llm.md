@@ -16,10 +16,15 @@ Put the address and exact model name in the gitignored `.chamber-runtime/local.j
 
 ```json
 "local_llm_endpoint": "http://127.0.0.1:11434/v1",
-"local_llm_model": "EXACT-MODEL-NAME"
+"local_llm_model": "EXACT-MODEL-NAME",
+"local_llm_reasoning_effort": "none"
 ```
 
-`CHAMBER_LOCAL_ENDPOINT` and `CHAMBER_LOCAL_MODEL` override the file, and `--endpoint`/`--model` override both. With none set, the run stops with a clear error; it never falls back to gpt-6-sol. Use `--backend codex` to choose gpt-6-sol on purpose.
+Michael's setup (8 Dec 2026): Ollama 0.40.21 in WSL Ubuntu on the Windows PC, reachable only at `http://127.0.0.1:11434/v1` from that PC (LAN and Tailscale addresses refuse port 11434), model `qwen4-35b-a3b-abliterated:iq4_xs`, `num_ctx` 512,000, no auth. If it is down: `wsl -d Ubuntu -- sudo systemctl start ollama`. So the stress test must run on the PC itself.
+
+`reasoning_effort` (`none`, `low`, `medium`, `high`) is passed through for thinking models; `none` matches the tested call. Any thinking text the server returns is saved to `reasoning/`, never in the memo. Whatever you choose, keep it the same for all nine and record it; the manifest does.
+
+`CHAMBER_LOCAL_ENDPOINT` and `CHAMBER_LOCAL_MODEL` override the file, and `--endpoint`/`--model` override both. With none set, the built-in default is Michael's PC model below with `reasoning_effort` `none`. If that server or model is missing, the run stops with a clear error; it never falls back to gpt-6-sol. Use `--backend codex` to choose gpt-6-sol on purpose.
 
 ## Steps
 

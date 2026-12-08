@@ -13,9 +13,9 @@ voted on or retried automatically. Outputs are saved untouched for Michael to re
 The default backend is local: any OpenAI-compatible server (Ollama, LM Studio,
 Lemonade, llama.cpp, vLLM). Its address and model come from --endpoint/--model, else
 CHAMBER_LOCAL_ENDPOINT/CHAMBER_LOCAL_MODEL, else local_llm_endpoint/local_llm_model in
-.chamber-runtime/local.json. There is no built-in model: unset means a clear error, never
-a silent fallback. --backend codex opts into the native gpt-6-sol route; fake is an
-offline test double. Switching backend never changes the prompt or packet.
+.chamber-runtime/local.json, else Michael's PC model below. A missing or wrong model is a
+clear error, never a silent fallback. --backend codex opts into the native gpt-6-sol
+route; fake is an offline test double. Switching backend never changes the prompt or packet.
 """
 from __future__ import annotations
 
@@ -68,6 +68,10 @@ COUNTABLE_PATTERNS = {
     'comparison between worlds': r'\b(more|less) (plausible|realistic|desirable) than\b',
 }
 PLACEHOLDER = 'TODO'
+# Michael's Ollama (WSL on the Windows PC, 8 Dec 2026). Reachable only from that PC's localhost.
+DEFAULT_LOCAL_ENDPOINT = 'http://127.0.0.1:11434/v1'
+DEFAULT_LOCAL_MODEL = 'qwen4-35b-a3b-abliterated:iq4_xs'
+DEFAULT_REASONING_EFFORT = 'none'  # matches his tested call; override per run if wanted
 CODEX_ROUTE = {
     'route_id': 'native-codex-stress-v1', 'adapter': 'codex', 'model': 'gpt-6-sol', 'auth_class': 'chatgpt',
     'status': 'candidate',
@@ -278,13 +282,20 @@ def local_settings_from(args_endpoint, args_model, *, environ=os.environ, config
     if config is None:
         from scripts.project_config import load_local_config
         config = load_local_config(ROOT)
-    endpoint = args_endpoint or environ.get('CHAMBER_LOCAL_ENDPOINT') or config.get('local_llm_endpoint')
-    model = args_model or environ.get('CHAMBER_LOCAL_MODEL') or config.get('local_llm_model')
+    endpoint = (args_endpoint or environ.get('CHAMBER_LOCAL_ENDPOINT') or config.get('local_llm_endpoint')
+                or DEFAULT_LOCAL_ENDPOINT)
+    model = args_model or environ.get('CHAMBER_LOCAL_MODEL') or config.get('local_llm_model') or DEFAULT_LOCAL_MODEL
     if not endpoint or not model:
         raise ValueError('no local model configured. Set local_llm_endpoint and local_llm_model in '
                          '.chamber-runtime/local.json (or CHAMBER_LOCAL_ENDPOINT/CHAMBER_LOCAL_MODEL, or pass '
                          '--endpoint and --model). Use --backend codex only if you mean gpt-6-sol.')
     return endpoint, model
+
+
+def _configured_reasoning_effort():
+    from scripts.project_config import load_local_config
+    return (os.environ.get('CHAMBER_LOCAL_REASONING_EFFORT') or load_local_config(ROOT).get('local_llm_reasoning_effort')
+            or DEFAULT_REASONING_EFFORT)
 
 
 def main(argv=None):
@@ -304,6 +315,8 @@ def main(argv=None):
     go.add_argument('--temperature', type=float)
     go.add_argument('--top-p', type=float)
     go.add_argument('--seed', type=int)
+    go.add_argument('--reasoning-effort', choices=('none', 'low', 'medium', 'high'),
+                    help='for thinking models; default: local_llm_reasoning_effort in local.json, else none')
     go.add_argument('--output-tokens', type=int, default=8192)
     go.add_argument('--timeout', type=int, default=900, help='seconds per persona')
     go.add_argument('--prompts-only', action='store_true', help='freeze all nine prompts without calling a model')
@@ -321,7 +334,8 @@ def main(argv=None):
             if args.backend == 'local':
                 endpoint, model = local_settings_from(args.endpoint, args.model)
                 settings = {k: v for k, v in (('temperature', args.temperature), ('top_p', args.top_p),
-                                              ('seed', args.seed)) if v is not None}
+                                              ('seed', args.seed), ('reasoning_effort', args.reasoning_effort
+                                               or _configured_reasoning_effort())) if v is not None}
                 route = local_route(endpoint, model, output_tokens=args.output_tokens,
                                     timeout_seconds=args.timeout, settings=settings)
             elif args.backend == 'codex':

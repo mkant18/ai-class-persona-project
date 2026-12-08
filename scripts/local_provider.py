@@ -45,6 +45,7 @@ def canonical_local_route(route: Mapping) -> tuple[dict, str]:
     return value, hashlib.sha256(encoded).hexdigest()
 
 
+_REASONING_EFFORTS = ("none", "low", "medium", "high")
 _LOCAL_SETTINGS = {"temperature": (0.0, 2.0), "top_p": (0.0, 1.0), "seed": (0, 2**31 - 1)}
 
 
@@ -63,9 +64,13 @@ def _check_local_route(value):
     if model != value["model"] or model.casefold() in {"auto", "latest", "default"}:
         raise GatewayError("local route requires an exact model name")
     settings = value.get("settings", {})
-    if not isinstance(settings, Mapping) or set(settings) - set(_LOCAL_SETTINGS):
-        raise GatewayError("local settings allow only temperature, top_p and seed")
+    if not isinstance(settings, Mapping) or set(settings) - set(_LOCAL_SETTINGS) - {"reasoning_effort"}:
+        raise GatewayError("local settings allow only temperature, top_p, seed and reasoning_effort")
+    if "reasoning_effort" in settings and settings["reasoning_effort"] not in _REASONING_EFFORTS:
+        raise GatewayError("reasoning_effort must be one of " + ", ".join(_REASONING_EFFORTS))
     for key, number in settings.items():
+        if key == "reasoning_effort":
+            continue
         low, high = _LOCAL_SETTINGS[key]
         kinds = (int,) if key == "seed" else (int, float)
         if (isinstance(number, bool) or not isinstance(number, kinds) or not math.isfinite(number)

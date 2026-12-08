@@ -80,6 +80,8 @@ class LocalAdapterTests(unittest.TestCase):
         sent = FakeServer.requests[0]
         self.assertEqual(sent['messages'], [{'role': 'user', 'content': 'hello'}])
         self.assertEqual((sent['temperature'], sent['seed'], sent['stream']), (0.2, 7, False))
+        self.adapter(reasoning_effort='none').complete('hi')
+        self.assertEqual(FakeServer.requests[-1]['reasoning_effort'], 'none')
         self.assertNotIn('tools', sent)
         self.assertEqual(receipt['model'], 'qwen3:14b')
         self.assertTrue(receipt['loopback'])
@@ -105,6 +107,13 @@ class LocalAdapterTests(unittest.TestCase):
         text, receipt = self.adapter().complete('x')
         self.assertEqual(text, 'Memo text')
         self.assertEqual(receipt['reasoning_text'], 'plan')
+        def ollama_reasoning(body):  # Ollama returns thinking in message.reasoning
+            reply = completion(body, content='Memo text')
+            reply['choices'][0]['message']['reasoning'] = 'thought'
+            return reply
+        FakeServer.reply = ollama_reasoning
+        text, receipt = self.adapter().complete('x')
+        self.assertEqual((text, receipt['reasoning_text']), ('Memo text', 'thought'))
 
     def test_unreachable_server(self):
         adapter = LocalOpenAIAdapter(stress.local_route('http://127.0.0.1:9/v1', 'm', timeout_seconds=2))
@@ -115,7 +124,8 @@ class LocalAdapterTests(unittest.TestCase):
         base = stress.local_route(self.endpoint, 'm')
         for change in ({'endpoint': 'http://127.0.0.1:1/api'}, {'endpoint': 'http://u:p@host/v1'},
                        {'endpoint': 'file:///v1'}, {'auth_class': 'chatgpt'}, {'model': 'latest'},
-                       {'settings': {'temperature': 9}}, {'settings': {'num_ctx': 4}}):
+                       {'settings': {'temperature': 9}}, {'settings': {'num_ctx': 4}},
+                       {'settings': {'reasoning_effort': 'max'}}):
             with self.subTest(change=change), self.assertRaises(GatewayError):
                 canonical_local_route({**base, **change})
         with self.assertRaises(GatewayError):
@@ -197,7 +207,7 @@ class StressRunTests(unittest.TestCase):
             stress.run(self.packet, out, stress.fake_route(), resume=True, log=lambda _: None)
         self.assertEqual(len(calls), 1)
 
-    def test_local_is_default_and_unset_model_is_a_clear_error(self):
+    def test_local_is_default_and_resolution_order(self):
         resolve = stress.local_settings_from
         self.assertEqual(resolve(None, None, environ={}, config={'local_llm_endpoint': 'http://127.0.0.1:1234/v1',
                                                                 'local_llm_model': 'm1'}),
@@ -206,15 +216,8 @@ class StressRunTests(unittest.TestCase):
                                  config={'local_llm_endpoint': 'x', 'local_llm_model': 'y'}), ('http://h/v1', 'm2'))
         self.assertEqual(resolve('http://f/v1', 'm3', environ={'CHAMBER_LOCAL_MODEL': 'm2'}, config={}),
                          ('http://f/v1', 'm3'))
-        with self.assertRaisesRegex(ValueError, 'no local model configured'):
-            resolve(None, None, environ={}, config={'local_llm_endpoint': 'http://h/v1'})
-        err = io.StringIO()
-        with redirect_stderr(err), unittest.mock.patch.dict('os.environ', {}, clear=True), \
-                unittest.mock.patch('scripts.project_config.load_local_config', return_value={}):
-            code = stress.main(['run', '--packet', str(self.packet), '--output', str(self.dir / 'o')])
-        self.assertEqual(code, 1)
-        self.assertIn('no local model configured', err.getvalue())
-        self.assertFalse((self.dir / 'o').exists())
+        self.assertEqual(resolve(None, None, environ={}, config={}),
+                         ('http://127.0.0.1:11434/v1', 'qwen4-35b-a3b-abliterated:iq4_xs'))
 
     def test_review_flags_and_truncation_warning(self):
         flags = stress.review_flags('World B is more plausible than World A; I would vote for it, 70% likely.')
