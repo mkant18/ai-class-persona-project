@@ -131,6 +131,54 @@ class GateTests(unittest.TestCase):
         detail = next(c for c in gate['checks'] if c['name'] == 'resolver_calls')
         self.assertFalse(detail['ok'], detail)  # only crossref answered; semantic-scholar returned an error
 
+    DISPLACED_SCRIPT = (
+        'from semantic_scholar_client import SemanticScholarClient\nfrom openalex_client import OpenAlexClient\n'
+        'from crossref_client import CrossrefClient\nfrom arxiv_client import ArxivClient\n'
+        'print("   ", label, "->", json.dumps(keys))\nshow("s2", s2.lookup({"title": title}))\n'
+        'oa.title_search(title="Generative AI at Work")\n')
+    DISPLACED_OUTPUT = (
+        '== Dahl et al Large Legal Fictions\n'
+        '    openalex -> {"title": "Large Legal Fictions: Profiling", "doi": "https://doi.org/10.1093/jla/laae003", '
+        '"id": "https://openalex.org/W4400047099"}\n'
+        '    crossref -> {"title": ["Large Legal Fictions: Profiling"], "container-title": ["Journal of Legal Analysis"]}\n'
+        '    arxiv -> {"title": "Large Legal Fictions: Profiling", "year": 2024}\n'
+        '    s2 ERROR SemanticScholarUnavailable S2 API HTTP 429 after 3 retries\n'
+        '== Hui Reshef Zhou\n    openalex -> None\n    crossref -> None\n    arxiv -> None\n')
+
+    def test_displaced_labelled_lines_pass_on_three_resolvers(self):
+        gate = self.run_scripts(('_verify.py', self.DISPLACED_SCRIPT, self.DISPLACED_OUTPUT))
+        detail = next(c for c in gate['checks'] if c['name'] == 'resolver_calls')
+        self.assertTrue(detail['ok'], detail)
+        for name in ('openalex', 'crossref', 'arxiv'):
+            self.assertIn(name, detail['detail'])
+
+    def test_none_err_and_not_matched_lines_never_count(self):
+        output = ('    openalex -> None\n    crossref -> None\n    arxiv -> None\n'
+                  '    s2 ERROR SemanticScholarUnavailable S2 API HTTP 429 after 3 retries\n'
+                  '    s2 -> {"matched": false, "paperId": null}\n    crossref ERR URLError boom\n')
+        gate = self.run_scripts(('_verify.py', self.DISPLACED_SCRIPT, output))
+        self.assertFalse(passed(gate, 'resolver_calls'))
+
+    def test_one_labelled_resolver_alone_is_not_enough(self):
+        output = ('    openalex -> {"title": "Generative AI at Work", "id": "https://openalex.org/W4407142724"}\n'
+                  '    crossref -> None\n    arxiv -> None\n')
+        gate = self.run_scripts(('_verify.py', self.DISPLACED_SCRIPT, output))
+        self.assertFalse(passed(gate, 'resolver_calls'))
+
+    def test_full_crossref_record_with_doi_counts(self):
+        output = ('    crossref -> {"indexed": {"version": "4.11.3"}, "publisher": "University of Chicago Press", '
+                  '"DOI": "10.1086/718327", "title": ["AI and Jobs"]}\n'
+                  '    openalex -> {"id": "https://openalex.org/W4224990248", "title": "AI and Jobs"}\n')
+        gate = self.run_scripts(('_verify2.py', self.DISPLACED_SCRIPT, output))
+        self.assertTrue(passed(gate, 'resolver_calls'))
+
+    def test_labelled_line_typed_into_script_does_not_count(self):
+        script = self.DISPLACED_SCRIPT + '# W4400047099 and "Journal of Legal Analysis" and 10.1093/jla/laae003\n'
+        output = ('    openalex -> {"title": "x" , "id": "https://openalex.org/W4400047099"}\n'
+                  '    crossref -> {"title": ["Large Legal Fictions: Profiling"], "container-title": ["Journal of Legal Analysis"]}\n')
+        gate = self.run_scripts(('_verify.py', script, output))
+        self.assertFalse(passed(gate, 'resolver_calls'))
+
     def test_script_without_the_client_import_does_not_count(self):
         gate = self.run_scripts(('resolver_check.py', 'print("hello")\n', self.CHECK_OUTPUT),
                                 ('resolver_round2.py', 'print("hello")\n', self.ROUND2_OUTPUT))

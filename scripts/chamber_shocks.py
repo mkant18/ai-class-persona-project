@@ -287,8 +287,47 @@ def _result_text(result):
     return ''
 
 
+LABELLED_LINE = re.compile(
+    r'^[\s>*\-]*(openalex|crossref|arxiv|s2|semantic[-_ ]?scholar)\s*(?:->|=>|:)\s*(.+)$', re.IGNORECASE)
+NEGATIVE_PAYLOAD = re.compile(r'^(none|null|nan|err\w*|error\w*|unavailable|not found|\{\s*\}|\[\s*\])\b|'
+                              r'"(?:hit|matched)"\s*:\s*false|"paperId"\s*:\s*null', re.IGNORECASE)
+DOI_VALUE = re.compile(r'"DOI"\s*:\s*"(10\.\d{4,9}/[^"]+)"')
+OPENALEX_ID = re.compile(r'openalex\.org/(W\d{6,})')
+S2_ID = re.compile(r'"paperId"\s*:\s*"([0-9a-f]{20,})"')
+FILLED_TITLE = re.compile(r'"title"\s*:\s*(?:\[\s*)?"[^"]{8,}"')
+JOURNAL_FIELD = re.compile(r'"(?:container-title|short-container-title|publisher)"\s*:\s*(?:\[\s*)?"([^"]{3,})"')
+
+
+def _labelled_evidence(name, payload, script_text):
+    """True when one printed `<resolver> -> <payload>` line holds that resolver's own answer, not text the persona typed."""
+    if NEGATIVE_PAYLOAD.search(payload.strip()):
+        return False
+    if name == 'openalex':
+        match = OPENALEX_ID.search(payload)
+        return bool(match and match.group(1) not in script_text)
+    if name == 'semantic-scholar':
+        match = S2_ID.search(payload)
+        return bool(match and match.group(1) not in script_text)
+    if name == 'crossref':
+        doi = DOI_VALUE.search(payload)
+        if doi:
+            return doi.group(1) not in script_text
+        journal = JOURNAL_FIELD.search(payload)
+        return bool(FILLED_TITLE.search(payload) and journal and journal.group(1) not in script_text)
+    if name == 'arxiv':
+        # arXiv answers carry a title and a year. The title is usually the query, so the line as a whole must be new.
+        return bool(FILLED_TITLE.search(payload) and re.search(r'"year"\s*:\s*(?:19|20)\d\d', payload)
+                    and payload.strip() not in script_text)
+    return False
+
+
 def script_answers(output, script_text):
-    """Resolvers whose own answer is printed by a script that imports their client (see SCRIPT_EVIDENCE)."""
+    """Resolvers whose own answer is printed by a script that imports their client.
+
+    Two shapes count: `index: crossref-* hit: true` objects (SCRIPT_EVIDENCE), and one printed line per resolver that
+    starts with the resolver's name and an arrow (`crossref -> {...}`). Null, ERR, and not-matched lines never count,
+    and an error on one line cannot cancel another resolver's real answer.
+    """
     imported = _resolvers_in(script_text)
     answered = set()
     for name, pattern in SCRIPT_EVIDENCE.items():
@@ -299,6 +338,14 @@ def script_answers(output, script_text):
             if not typed_by_persona:
                 answered.add(name)
                 break
+    for line in output.splitlines():
+        match = LABELLED_LINE.match(line)
+        if not match:
+            continue
+        label = match.group(1).lower()
+        name = 'semantic-scholar' if label == 's2' or 'scholar' in label else label
+        if name in imported and name not in answered and _labelled_evidence(name, match.group(2), script_text):
+            answered.add(name)
     return answered
 
 
