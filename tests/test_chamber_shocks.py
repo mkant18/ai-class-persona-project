@@ -82,6 +82,42 @@ class GateTests(unittest.TestCase):
         events[4] = assistant(tool_use('t3', 'Bash', command='python3 scripts/semantic_scholar_client.py again'))
         self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
 
+    def script_run_events(self, script, output, command='python -I resolver_check.py'):
+        events = good_events()
+        del events[2:6]  # drop the two direct resolver calls
+        events[2:2] = [
+            assistant(tool_use('w1', 'Write', file_path='/tmp/work/resolver_check.py', content=script)),
+            tool_result('w1'),
+            assistant(tool_use('b1', 'Bash', command=command)), tool_result('b1', content=output)]
+        return events
+
+    SCRIPT = ('from crossref_client import CrossrefClient\nfrom openalex_client import OpenAlexClient\n'
+              'print(CrossrefClient().get("10.1093/jla/laae003"), OpenAlexClient().get("W4400047099"))\n')
+
+    def test_resolver_clients_run_from_a_script_the_persona_wrote_count(self):
+        events = self.script_run_events(self.SCRIPT, 'crossref: 10.1093/jla/laae003 ok; openalex: W4400047099 ok')
+        gate = cs.evaluate_gate(events, GOOD_MEMO)
+        self.assertTrue(passed(gate, 'resolver_calls'), gate)
+
+    def test_script_resolvers_need_an_answer_in_the_output(self):
+        for output in ('done', 'Traceback (most recent call last): ImportError crossref'):
+            gate = cs.evaluate_gate(self.script_run_events(self.SCRIPT, output), GOOD_MEMO)
+            self.assertFalse(passed(gate, 'resolver_calls'), output)
+
+    def test_script_that_never_imports_a_resolver_does_not_count(self):
+        events = self.script_run_events('print("crossref openalex 10.1000/xyz")\n', 'crossref openalex 10.1000/xyz')
+        self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
+
+    def test_script_run_by_a_name_it_never_wrote_does_not_count(self):
+        events = self.script_run_events(self.SCRIPT, 'crossref: 10.1093/jla/laae003 openalex ok',
+                                        command='python -I other_script.py')
+        self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
+
+    def test_one_resolver_in_a_script_is_still_not_enough(self):
+        script = 'from crossref_client import CrossrefClient\nprint(CrossrefClient().get("10.1/x"))\n'
+        events = self.script_run_events(script, 'crossref: 10.1093/jla/laae003')
+        self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
+
     def test_long_argument_before_skill_fails(self):
         events = [assistant({'type': 'text', 'text': 'word ' * 400})] + good_events()
         self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'skill_before_argument'))

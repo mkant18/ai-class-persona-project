@@ -53,11 +53,17 @@ ARS_PLUGIN_NAME = 'academic-research-skills'
 SKILL_NAME = 'deep-research'
 MIN_RESOLVERS = 2  # distinct bibliographic resolvers that must answer without error
 RESOLVER_MARKERS = {
-    'semantic-scholar': ('api.semanticscholar.org', 'semantic_scholar_client'),
-    'openalex': ('api.openalex.org', 'openalex_client'),
-    'crossref': ('api.crossref.org', 'crossref_client'),
-    'arxiv': ('export.arxiv.org', 'arxiv_client'),
+    'semantic-scholar': ('api.semanticscholar.org', 'semantic_scholar_client', 'SemanticScholarClient'),
+    'openalex': ('api.openalex.org', 'openalex_client', 'OpenAlexClient'),
+    'crossref': ('api.crossref.org', 'crossref_client', 'CrossrefClient'),
+    'arxiv': ('export.arxiv.org', 'arxiv_client', 'ArxivClient'),
 }
+# A script the persona wrote counts only if it imports a resolver client and its output looks like an answer
+# (a DOI, an OpenAlex work id, or the resolver named) with no traceback. Added 9 Dec 2026 after Builders attempt 2:
+# Qwen called the skill's own clients from a script it wrote, which the command-text check could not see.
+ANSWER_PATTERN = re.compile(r'10\.\d{4,9}/\S+|\bW\d{6,}\b|crossref|openalex|semantic ?scholar|arxiv', re.IGNORECASE)
+ERROR_PATTERN = re.compile(r'Traceback \(most recent call last\)|ModuleNotFoundError|ImportError|HTTPError|URLError')
+SCRIPT_NAME = re.compile(r'([\w.\-]+\.py)\b')
 DEFAULT_ARS_DIR = Path.home() / '.ars' / 'academic-research-skills'
 # Task and Agent let the plugin's own subagents run (unverified on Qwen); their tool calls still land in the log.
 ALLOWED_TOOLS = ('Skill', 'Task', 'Agent', 'Read', 'Write', 'Edit', 'Glob', 'Grep', 'WebFetch', 'Bash(python3:*)',
@@ -309,6 +315,14 @@ def evaluate_gate(events, memo):
     add('skill_before_argument', first_skill is not None and early_words <= 150,
         'words written before the skill ran: ' + str(early_words))
 
+    written = {}  # basename -> text of scripts the persona wrote in this session (Write, then any Edit text)
+    for _, block in uses:
+        inputs = block.get('input') if isinstance(block.get('input'), dict) else {}
+        path = inputs.get('file_path') or inputs.get('path')
+        if block.get('name') in ('Write', 'Edit') and isinstance(path, str) and path.endswith('.py'):
+            name = re.split(r'[\\/]', path)[-1]
+            text = inputs.get('content') if block.get('name') == 'Write' else inputs.get('new_string')
+            written[name] = (written.get(name, '') + '\n' + text) if isinstance(text, str) else written.get(name, '')
     answered = {}
     for _, block in uses:
         if block.get('name') not in ('Bash', 'WebFetch'):
@@ -318,7 +332,13 @@ def evaluate_gate(events, memo):
         # running one as a script exits 0 and prints nothing.
         if result is None or result.get('is_error') or not _result_text(result).strip():
             continue
-        for name in _resolvers_in(json.dumps(block.get('input', {}), ensure_ascii=False)):
+        found = _resolvers_in(json.dumps(block.get('input', {}), ensure_ascii=False))
+        output = _result_text(result)
+        command = block['input'].get('command') if isinstance(block.get('input'), dict) else None
+        if isinstance(command, str) and not ERROR_PATTERN.search(output) and ANSWER_PATTERN.search(output):
+            for script in SCRIPT_NAME.findall(command):
+                found |= _resolvers_in(written.get(script, ''))
+        for name in found:
             answered[name] = answered.get(name, 0) + 1
     add('resolver_calls', len(answered) >= MIN_RESOLVERS,
         'resolvers answered without error: ' + (', '.join(sorted(answered)) or 'none') + ' (need '

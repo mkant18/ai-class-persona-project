@@ -8,3 +8,7 @@
 - Gate: a memo is kept only if the session log shows the skill invoked before any argument and at least two bibliographic resolvers answering. If the skill fails on Qwen, the run stops and is reported; the gate is not loosened.
 - Model: local Ollama `qwen4-35b-a3b-abliterated:iq4_xs` on Michael's PC; exact settings in each `manifest.json`.
 - Human verification: none. Every claim and citation in the memos is unchecked.
+
+## Gate change after a failure (9 Dec 2026, for the appendix log)
+
+Builders pass-1 attempt 2 (54 minutes, Qwen-only, skill invoked first) failed two checks: `resolver_calls` and `citations_marked`. The first was a detection gap, not a missing lookup: Qwen called the skill's own Crossref, OpenAlex and Semantic Scholar clients from a small script it wrote, and the gate only read command text. Michael approved widening detection on the decision card ("Widen detection, rerun Builders"). The change: a lookup also counts when a `.py` file the persona wrote in the same session imports a resolver client, the persona runs it, and its output has no traceback and shows an answer (a DOI, an OpenAlex work id or the resolver named). The bar is unchanged: at least two distinct resolvers, an error-free session, and strict citation marking. The `citations_marked` failure (a mistyped TechCrunch link with no verified/unverified mark) is a real failure and was not touched. The attempt 2 log is kept in `pass1/failures/` and was judged by the old gate; the first memo that counts is the first to pass under the widened gate.
