@@ -40,7 +40,7 @@ Pass 2 is done when every persona with a kept pass-1 memo has either a kept pass
 
 ## 5. Review of pass-2 memos (any model may do this)
 
-Use the review record template in section 9 of the standing SOP, plus three pass-2 checks: (a) every change listed under "What changed" is real, (b) nothing was added that the research check does not support, (c) the added objection and answer for each branch is a real objection, not a restatement. Compare against the pass-1 memo and quote the exact text that changed. Reviewers do not edit persona memos.
+Use the review record template in section 9 of the standing SOP, plus three pass-2 checks: (a) every change listed under "What changed" is real, (b) nothing was added that the research check does not support, (c) the added objection and answer for each branch is a real objection, not a restatement. Compare against the pass-1 memo and quote the exact text that changed. Reviewers do not edit persona memos. A reviewer who is not Claude Code may re-check sources through the portable route (`python -m scripts.ars_portable verify`, then `check-memo`; see `docs/ars-portable.md`). A passing receipt shows the lookups ran, not that a source says what the memo claims, so quote the source text yourself.
 
 ## 6. Handoff note (write it every time you stop, even mid-run)
 
@@ -59,6 +59,8 @@ Append to `process/setup-2026-12-08-shocks-exploratory/README.md` under a dated 
 2. Check whether the process is alive (process list on the PC, the log's last write time). A PC restart (5 AM Eastern, no auto-login) kills undetached work and leaves no log for the interrupted persona.
 3. If alive, change nothing and report. If dead, start with `--resume`, same flags, and say so in the note.
 4. Never start a second run into the same output folder while one is alive.
+
+Persona text in pass 2 still comes only from Qwen through the plugin route above. The portable route is for review, new citation checks and writing support, not for generating persona memos.
 
 ## 8. Stop and ask Michael when
 
