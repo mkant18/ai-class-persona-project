@@ -6,6 +6,7 @@
 * [Coordinator guide (tool-agnostic entry)](coordinator-guide.md)
 * [SOP: three-shock persona work for any model or agent](sop-three-shocks-multi-agent.md)
 * [Portable research skill: ARS deep-research for any model or provider](ars-portable.md)
+* [Handoff SOP: pass 2 for any agent or model](sop-pass2-handoff.md)
 * [Worktree integration plan — steps 1–3 executed, 4–6 pending](worktree-merge-plan-v0.1.md)
 * [Current agent infrastructure and qualification](agent-infrastructure.md)
 * [Chamber artifact schemas](chamber-artifacts.md)
