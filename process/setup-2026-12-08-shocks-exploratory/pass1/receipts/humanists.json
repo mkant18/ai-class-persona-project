@@ -1,0 +1,59 @@
+{
+  "persona": "humanists",
+  "attempt": 1,
+  "prompt_sha256": "47f6ea5391906fd660ff3a419da871ce7a134d17e81d1b35a97e2431e9f16521",
+  "log": "logs/humanists-attempt-1.jsonl",
+  "log_sha256": "edacaf9845b9e9c25682998e91e58828b87d8cb8c126874add39e8ddf86998f3",
+  "seconds": 1333.9,
+  "gate": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: crossref, openalex (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": true,
+        "detail": "final result event: success"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_marked",
+        "ok": true,
+        "detail": "3 links; unmarked: none"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-humanists-attempt-1-4ptdwzyp",
+  "output_sha256": "2866a59071fe4e86c53f562018a35d639fa0e28af19107e8570c800e97feeb54",
+  "review_flags": {
+    "missing_headings": [],
+    "probability or likelihood word": [
+      "likely"
+    ],
+    "words": 1824
+  }
+}
