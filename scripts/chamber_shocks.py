@@ -58,11 +58,20 @@ RESOLVER_MARKERS = {
     'crossref': ('api.crossref.org', 'crossref_client', 'CrossrefClient'),
     'arxiv': ('export.arxiv.org', 'arxiv_client', 'ArxivClient'),
 }
-# A script the persona wrote counts only if it imports a resolver client and its output looks like an answer
-# (a DOI, an OpenAlex work id, or the resolver named) with no traceback. Added 9 Dec 2026 after Builders attempt 2:
-# Qwen called the skill's own clients from a script it wrote, which the command-text check could not see.
-ANSWER_PATTERN = re.compile(r'10\.\d{4,9}/\S+|\bW\d{6,}\b|crossref|openalex|semantic ?scholar|arxiv', re.IGNORECASE)
-ERROR_PATTERN = re.compile(r'Traceback \(most recent call last\)|ModuleNotFoundError|ImportError|HTTPError|URLError')
+# A script the persona wrote counts for a resolver only if it imports that resolver's client AND its output holds
+# that resolver's own answer. Added 9 Dec 2026 after Builders attempt 2: Qwen called the skill's own clients from a
+# script it wrote, which the command-text check could not see. Evidence per resolver, read from the printed JSON:
+#   crossref        an object with index crossref-* and "hit": true and a DOI
+#   openalex        an OpenAlex work id (openalex.org/W...) that is not typed into the script itself
+#   semantic-scholar "matched": true with a real paperId that is not typed into the script itself
+# Unrelated failures in the same output (a dead web link, another index rate-limited) do not cancel a resolver's own
+# answer. arXiv has no script path: only a direct command counts for it.
+SCRIPT_EVIDENCE = {
+    'crossref': re.compile(r'"index"\s*:\s*"crossref[\w-]*"\s*,\s*"hit"\s*:\s*true.{0,400}?"DOI"\s*:\s*"10\.\d{4,9}/[^"]+"',
+                           re.DOTALL),
+    'openalex': re.compile(r'openalex\.org/(W\d{6,})'),
+    'semantic-scholar': re.compile(r'"matched"\s*:\s*true\s*,\s*"paperId"\s*:\s*"([0-9a-f]{20,})"'),
+}
 SCRIPT_NAME = re.compile(r'([\w.\-]+\.py)\b')
 DEFAULT_ARS_DIR = Path.home() / '.ars' / 'academic-research-skills'
 # Task and Agent let the plugin's own subagents run (unverified on Qwen); their tool calls still land in the log.
@@ -278,6 +287,21 @@ def _result_text(result):
     return ''
 
 
+def script_answers(output, script_text):
+    """Resolvers whose own answer is printed by a script that imports their client (see SCRIPT_EVIDENCE)."""
+    imported = _resolvers_in(script_text)
+    answered = set()
+    for name, pattern in SCRIPT_EVIDENCE.items():
+        if name not in imported:
+            continue
+        for match in pattern.finditer(output):
+            typed_by_persona = match.groups() and match.group(1) in script_text
+            if not typed_by_persona:
+                answered.add(name)
+                break
+    return answered
+
+
 def _resolvers_in(text):
     return {name for name, markers in RESOLVER_MARKERS.items() if any(marker in text for marker in markers)}
 
@@ -335,9 +359,10 @@ def evaluate_gate(events, memo):
         found = _resolvers_in(json.dumps(block.get('input', {}), ensure_ascii=False))
         output = _result_text(result)
         command = block['input'].get('command') if isinstance(block.get('input'), dict) else None
-        if isinstance(command, str) and not ERROR_PATTERN.search(output) and ANSWER_PATTERN.search(output):
+        if isinstance(command, str):
             for script in SCRIPT_NAME.findall(command):
-                found |= _resolvers_in(written.get(script, ''))
+                if script in written:
+                    found |= script_answers(output, written[script])
         for name in found:
             answered[name] = answered.get(name, 0) + 1
     add('resolver_calls', len(answered) >= MIN_RESOLVERS,

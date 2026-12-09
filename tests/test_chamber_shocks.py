@@ -91,31 +91,62 @@ class GateTests(unittest.TestCase):
             assistant(tool_use('b1', 'Bash', command=command)), tool_result('b1', content=output)]
         return events
 
-    SCRIPT = ('from crossref_client import CrossrefClient\nfrom openalex_client import OpenAlexClient\n'
-              'print(CrossrefClient().get("10.1093/jla/laae003"), OpenAlexClient().get("W4400047099"))\n')
+    CHECK_SCRIPT = ('from crossref_client import CrossrefClient\n'
+                    'from semantic_scholar_client import SemanticScholarClient\nITEMS = []\n')
+    ROUND2_SCRIPT = ('from openalex_client import OpenAlexClient\n'
+                     'from semantic_scholar_client import SemanticScholarClient\nprint("x")\n')
+    # Shapes taken from Builders attempt 2 (9 Dec 2026): real answers beside a dead link and a rate-limited index.
+    CHECK_OUTPUT = (
+        '[{"id": "E2", "checks": [{"index": "crossref-doi", "hit": false, "title": null, "DOI": null},\n'
+        ' {"index": "crossref-title", "hit": true, "title": ["Large Legal Fictions"], "DOI": "10.1093/jla/laae003"},\n'
+        ' {"index": "semantic-scholar", "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"},\n'
+        ' {"index": "url", "url": "https://crosby.com/x", "status": -1, '
+        '"snippet": "network error: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"}]}]')
+    ROUND2_OUTPUT = (
+        '{"openalex": [{"id": "E2", "hit": true, "id_field": "https://openalex.org/W4400047099", "year": 2024}],\n'
+        ' "s2": [{"id": "E2", "result": {"matched": true, "paperId": "3d3a55074000b375625c6233332f08648430d413"}}]}')
 
-    def test_resolver_clients_run_from_a_script_the_persona_wrote_count(self):
-        events = self.script_run_events(self.SCRIPT, 'crossref: 10.1093/jla/laae003 ok; openalex: W4400047099 ok')
-        gate = cs.evaluate_gate(events, GOOD_MEMO)
-        self.assertTrue(passed(gate, 'resolver_calls'), gate)
+    def run_scripts(self, *runs):
+        events = good_events()
+        del events[2:6]
+        extra = []
+        for number, (name, script, output) in enumerate(runs):
+            extra += [assistant(tool_use('w%d' % number, 'Write', file_path='/tmp/work/' + name, content=script)),
+                      tool_result('w%d' % number),
+                      assistant(tool_use('b%d' % number, 'Bash', command='cd /tmp/work && python -I ' + name + ' 2>&1 | tail -80')),
+                      tool_result('b%d' % number, content=output)]
+        events[2:2] = extra
+        return cs.evaluate_gate(events, GOOD_MEMO)
 
-    def test_script_resolvers_need_an_answer_in_the_output(self):
-        for output in ('done', 'Traceback (most recent call last): ImportError crossref'):
-            gate = cs.evaluate_gate(self.script_run_events(self.SCRIPT, output), GOOD_MEMO)
-            self.assertFalse(passed(gate, 'resolver_calls'), output)
+    def test_attempt_two_shape_passes_on_crossref_and_openalex_despite_dead_link(self):
+        gate = self.run_scripts(('resolver_check.py', self.CHECK_SCRIPT, self.CHECK_OUTPUT),
+                                ('resolver_round2.py', self.ROUND2_SCRIPT, self.ROUND2_OUTPUT))
+        detail = next(c for c in gate['checks'] if c['name'] == 'resolver_calls')
+        self.assertTrue(detail['ok'], detail)
+        self.assertIn('crossref', detail['detail'])
+        self.assertIn('openalex', detail['detail'])
 
-    def test_script_that_never_imports_a_resolver_does_not_count(self):
-        events = self.script_run_events('print("crossref openalex 10.1000/xyz")\n', 'crossref openalex 10.1000/xyz')
-        self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
+    def test_rate_limited_resolver_alone_does_not_count(self):
+        gate = self.run_scripts(('resolver_check.py', self.CHECK_SCRIPT, self.CHECK_OUTPUT))
+        detail = next(c for c in gate['checks'] if c['name'] == 'resolver_calls')
+        self.assertFalse(detail['ok'], detail)  # only crossref answered; semantic-scholar returned an error
 
-    def test_script_run_by_a_name_it_never_wrote_does_not_count(self):
-        events = self.script_run_events(self.SCRIPT, 'crossref: 10.1093/jla/laae003 openalex ok',
-                                        command='python -I other_script.py')
-        self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
+    def test_script_without_the_client_import_does_not_count(self):
+        gate = self.run_scripts(('resolver_check.py', 'print("hello")\n', self.CHECK_OUTPUT),
+                                ('resolver_round2.py', 'print("hello")\n', self.ROUND2_OUTPUT))
+        self.assertFalse(passed(gate, 'resolver_calls'))
 
-    def test_one_resolver_in_a_script_is_still_not_enough(self):
-        script = 'from crossref_client import CrossrefClient\nprint(CrossrefClient().get("10.1/x"))\n'
-        events = self.script_run_events(script, 'crossref: 10.1093/jla/laae003')
+    def test_ids_typed_into_the_script_do_not_count(self):
+        script = self.ROUND2_SCRIPT + '# W4400047099 3d3a55074000b375625c6233332f08648430d413\n'
+        gate = self.run_scripts(('resolver_check.py', self.CHECK_SCRIPT, self.CHECK_OUTPUT),
+                                ('resolver_round2.py', script, self.ROUND2_OUTPUT))
+        self.assertFalse(passed(gate, 'resolver_calls'))  # openalex and s2 evidence was typed, not fetched; crossref alone
+
+    def test_unrun_or_unwritten_script_does_not_count(self):
+        events = good_events()
+        del events[2:6]
+        events[2:2] = [assistant(tool_use('b0', 'Bash', command='python -I never_written.py')),
+                       tool_result('b0', content=self.ROUND2_OUTPUT + self.CHECK_OUTPUT)]
         self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
 
     def test_long_argument_before_skill_fails(self):
