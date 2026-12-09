@@ -70,7 +70,7 @@ Status: v1, 9 Dec 2026. Applies to every person, model and agent that contribute
 - The PC restarts at 5 AM Eastern and does not auto-login, so a run that was not started detached dies with the restart. Start runs detached, and after any restart check the worktree and `git status` before assuming anything survived. Work done in a dead attempt leaves no log, so rerun it with `--resume`.
 - The plugin's resolver clients have no command line. Personas call them from a short script they write, and the gate reads lines like `crossref -> {...}` from the output. A line ending in `None`, an error or `matched: false` never counts. Semantic Scholar HTTP 429 means "unavailable", not "no match"; the gate needs two other databases to answer.
 - `--max-turns` (60) is frozen into the run's manifest, so `--resume` cannot change it. Changing it means a new run folder, and that is Michael's call.
-- Non-Claude agents that follow the skill by reading its files and calling its scripts must say so in their review record as "followed the protocol", never "used the skill". They do not produce persona text or new citation work.
+- Non-Claude agents use the portable route (rule 1, `docs/ars-portable.md`) and say so in their record as "followed the ARS deep-research protocol via ars_portable" with the receipt hash, never "invoked the skill". With a passing `check-memo` they may do new citation work; they never produce persona text (rule 2).
 
 ## 9. Review record template
 
