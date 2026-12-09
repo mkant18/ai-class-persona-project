@@ -1,0 +1,49 @@
+{
+  "mode": "non-voting-shocks-ars-v1",
+  "plan": "writing/plan/outline-three-shocks-2026-12-08-v3.md",
+  "pass": 1,
+  "packet_id": "shocks-exploratory-pre-freeze-2026-12-08",
+  "packet_sha256": "58f8a8ef2a0f4b4991520910803df6564e610f07e4d67ac964e87ea681ea3968",
+  "shocks": [
+    "1",
+    "2",
+    "3"
+  ],
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "endpoint": "http://172.17.197.146:11434/v1",
+  "skill": {
+    "repo": "https://github.com/imbad0202/academic-research-skills",
+    "commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+    "plugin": "academic-research-skills",
+    "skill": "deep-research",
+    "min_resolvers": 2,
+    "allowed_tools": [
+      "Skill",
+      "Task",
+      "Agent",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "Bash(python3:*)",
+      "Bash(python:*)",
+      "Bash(py:*)",
+      "Bash(curl:*)"
+    ],
+    "max_turns": 100
+  },
+  "prompt_template_sha256": "ddd486c79c88739d1f50747a952218cff588f7e1644160b623a61e288a3b2ddc",
+  "system_mandate_sha256": "0c515706fbe60391ddd26c6ecfcbfdb6a8fa7f7d763c3d7c94efb7ad67aa62c8",
+  "personas": [
+    {
+      "slug": "truth-defenders",
+      "name": "Truth Defenders",
+      "card_sha256": "9ea1ca423f7ea1ba31593b9d2c0f6d9852865332c1e3b0240907230876321639",
+      "shock_order": "312",
+      "prompt_sha256": "8d1cf935f408ee3395e40f6f92e4c99bd775a478946489486f6dbe79d22ea53c"
+    }
+  ],
+  "rules": "One blind round. Fresh Claude Code session, config folder and empty working folder per persona. The deep-research skill is mandatory and checked by a gate on the session log. A failed gate keeps no memo, records the checks, and never retries automatically. No ballots, tally, ranking or Round 2."
+}
