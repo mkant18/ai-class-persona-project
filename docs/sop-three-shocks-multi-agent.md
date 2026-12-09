@@ -48,7 +48,7 @@ Status: v1, 9 Dec 2026. Applies to every person, model and agent that contribute
 
 ## 6. Hand-offs between agents and models
 
-- Work only on your own branch (`claude/<topic>`), push often, never force-push, never rewrite history, merge by PR only.
+- Work only on your own branch (`claude/<topic>`), push often. The one shared exception is the run's checkpoint branch (`claude/project-thread-6xe0vv` for the Dec 2026 run): the runner pushes memos, logs and receipts there, so fetch and merge before you push to it, never force-push, never rewrite history, merge by PR only.
 - Start each session by reading this file, the run's README, and `git log` for the last checkpoint. End by adding one line to the run's README log: who, what, which files, what is unfinished.
 - A second agent that finds a problem writes it into a review note and tells Michael. It does not silently fix another agent's memo or loosen a check.
 - If two agents touch the same file, the later one fetches, merges and re-runs the tests before pushing.
@@ -59,3 +59,23 @@ Status: v1, 9 Dec 2026. Applies to every person, model and agent that contribute
 - **The skill will not load on the model:** stop, report, do not work around.
 - **The PC goes offline:** the run may die partway. Everything already pushed is safe; restart with `--resume`.
 - **Unsure:** mark "unverified" and ask Michael once, with a default plan attached.
+
+## 8. Operator notes for the PC (as of 9 Dec 2026, check before relying on them)
+
+- Ollama runs inside WSL. Start it with `wsl -d Ubuntu -- sudo systemctl start ollama`. The old Windows port forward on 11434 is gone, so the runner passes the WSL address as `--endpoint http://<wsl-ip>:11434/v1` (it was 172.17.197.146 and can change after a restart; get it with `wsl -d Ubuntu hostname -I`). Never expose Ollama beyond Tailscale: WSL's own Tailscale node is the only outside route, and the LAN address must keep refusing.
+- The PC restarts at 5 AM Eastern and does not auto-login, so a run that was not started detached dies with the restart. Start runs detached, and after any restart check the worktree and `git status` before assuming anything survived. Work done in a dead attempt leaves no log, so rerun it with `--resume`.
+- The plugin's resolver clients have no command line. Personas call them from a short script they write, and the gate reads lines like `crossref -> {...}` from the output. A line ending in `None`, an error or `matched: false` never counts. Semantic Scholar HTTP 429 means "unavailable", not "no match"; the gate needs two other databases to answer.
+- `--max-turns` (60) is frozen into the run's manifest, so `--resume` cannot change it. Changing it means a new run folder, and that is Michael's call.
+- Non-Claude agents that follow the skill by reading its files and calling its scripts must say so in their review record as "followed the protocol", never "used the skill". They do not produce persona text or new citation work.
+
+## 9. Review record template
+
+Save as `process/<run>/review/<persona>-<reviewer>.md`.
+
+- Memo reviewed (path and commit), reviewer (model and version), date.
+- Links opened: count, count dead, count where the claim does not match the source. For each mismatch, quote the exact source text beside the memo's claim.
+- Numbers checked: each percentage or figure, its source, matches or not.
+- Flagged words from the receipt and a ruling on each: refuses to estimate, or estimates.
+- Prompt conformity: two branches per shock, skipped branch named, five parts, signpost with falsifier, stress question once.
+- Verdict: usable as is, usable after flagged edits (list them), or rerun.
+- Anything not checked, marked "unverified".
