@@ -1,0 +1,51 @@
+{
+  "persona": "displaced",
+  "attempt": 1,
+  "prompt_sha256": "df51c5da1be5fb7ece9b008d6864b2f2e41e1ae3b8c399665ec53f3db2e832a6",
+  "log": "logs/displaced-attempt-1.jsonl",
+  "log_sha256": "135ebb0d8b645e417d52077b68a44f699784fa3b8ddd2e5d6c9ff8ae14b62047",
+  "seconds": 2860.9,
+  "gate": {
+    "passed": false,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": false,
+        "detail": "resolvers answered without error: openalex (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": true,
+        "detail": "final result event: success"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_marked",
+        "ok": true,
+        "detail": "8 links; unmarked: none"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-displaced-attempt-1-ess3tcwe"
+}
