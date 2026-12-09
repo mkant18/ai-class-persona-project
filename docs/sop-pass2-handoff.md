@@ -1,6 +1,6 @@
 # Handoff SOP: pass 2 (self-revision), for any agent or model
 
-Status: v1, 9 Dec 2026. Read `docs/sop-three-shocks-multi-agent.md` first; it holds the standing rules (research step, Qwen-only persona text, no voting or likelihood, no gate loosening, nothing deleted, PC use needs Michael's go-ahead per task). This file only says how to start, run, check and hand off **pass 2**, so that a different agent or model can pick it up cold. Where the two files differ, the standing SOP wins and the difference gets flagged to Michael.
+Status: v1, 9 Dec 2026. Read `docs/sop-three-shocks-multi-agent.md` first; it holds the standing rules (research step, Qwen-only persona text, no voting or likelihood, no gate loosening, nothing deleted, PC use needs Michael's go-ahead per task). This file only says how to start, run, check and hand off **pass 2**, so that a different agent or model can pick it up cold. Route A (section 2) runs pass 2 through Claude Code and the plugin; Route B (section 2b) lets any agent or harness run it through the portable research route. Where the two files differ, the standing SOP wins and the difference gets flagged to Michael.
 
 ## 0. What pass 2 is
 
@@ -26,6 +26,24 @@ python -m scripts.chamber_shocks run \
 ```
 
 Add `--stop-on-fail` only if Michael wants the run to halt at the first failure. Add `--resume` to rerun only personas with no kept pass-2 memo. Run it detached so it survives a dropped session, a closed terminal or an agent swap. Record the process id and the log path in the handoff note. Edit no script, test or gate file while it runs.
+
+## 2b. Route B: pass 2 from any agent or harness, without Claude Code
+
+Use this when the agent picking up pass 2 is not Claude Code (Codex, Hermes, a script, a person) or Claude Code cannot run on the PC. The **operator** can be any agent or model. The **persona text** still comes only from Qwen 4 (standing SOP rule 2); using another model for persona text needs Michael's explicit yes for that run, recorded in the handoff note and the paper's disclosure. The research step uses the portable route of standing SOP rule 1 (`docs/ars-portable.md`).
+
+1. Freeze the exact pass-2 prompts, calling no model:
+   `python -m scripts.chamber_shocks run --pass 2 --pass1 process/setup-2026-12-08-shocks-exploratory/pass1 --packet process/setup-2026-12-08-shocks-exploratory/packet.json --output process/setup-2026-12-08-shocks-exploratory/pass2-portable --endpoint http://<wsl-ip>:11434/v1 --prompts-only`
+   This writes `pass2-portable/manifest.json` and one prompt per persona with a kept pass-1 memo. Never use the Route A `pass2` folder for Route B.
+2. Write the protocol bundle once: `python -m scripts.ars_portable protocol --out process/setup-2026-12-08-shocks-exploratory/pass2-portable/ars-protocol.txt` and keep the printed manifest (file hashes) beside it.
+3. For each persona, in a fresh conversation with no other persona's text, send Qwen 4 (`POST http://<wsl-ip>:11434/v1/chat/completions`, model `qwen4-35b-a3b-abliterated:iq4_xs`, `"reasoning_effort": "none"`):
+   - system message: the protocol bundle;
+   - user message: that persona's frozen prompt, plus: "Before writing, list every source you will cite as JSON: [{\"id\", \"title\", \"year\", \"doi\", \"url\"}]."
+4. Save Qwen's list as `pass2-portable/<persona>/refs.json` and run `python -m scripts.ars_portable verify --refs .../refs.json --out .../receipt.json`.
+5. In the same conversation, give Qwen the receipt and ask for the revised memo, with each citation's verified or unverified mark copied from the receipt and the receipt hash in Methods.
+6. Save the memo as `pass2-portable/<persona>/memo.md` and run `python -m scripts.ars_portable check-memo --memo .../memo.md --receipt .../receipt.json > .../gate.json`. Also confirm the memo has a "What changed" section. A failed check keeps the files but the memo is not used; rerun once at most, then tell Michael.
+7. Keep every request and response verbatim in `pass2-portable/<persona>/transcript.json` (model name as the server returned it, timestamps). Commit and push the persona folder to the shared branch after each persona.
+
+Route B evidence is weaker than Route A in one way: no session log proves the skill's steps ran in order, only that the lookups ran (receipt) and the memo matches them (gate). Say "followed the ARS deep-research protocol via ars_portable" in the paper, never "invoked the skill".
 
 ## 3. What to expect and watch
 
@@ -62,4 +80,4 @@ Append to `process/setup-2026-12-08-shocks-exploratory/README.md` under a dated 
 
 ## 8. Stop and ask Michael when
 
-The research skill will not load on Qwen, a gate check seems wrong, a persona fails twice, any non-Qwen model would be needed for persona text, or anything in this file conflicts with what you were told directly. Ask once, with your default plan attached.
+Neither research route works (plugin or portable), a gate check seems wrong, a persona fails twice, any non-Qwen model would be needed for persona text, or anything in this file conflicts with what you were told directly. Ask once, with your default plan attached.
