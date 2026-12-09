@@ -1,0 +1,67 @@
+{
+  "persona": "builders",
+  "attempt": 3,
+  "prompt_sha256": "5b066ac227a37525325b54b48c83c5e28b193f7ccfaf306374edad6bb443b5b5",
+  "log": "logs/builders-attempt-3.jsonl",
+  "log_sha256": "187d3b5dfa9239c6add787be0cc0cc58b45ea237fa0f4e14b4d12ebf93c826d3",
+  "seconds": 2232.7,
+  "gate": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": true,
+        "detail": "final result event: success"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_marked",
+        "ok": true,
+        "detail": "3 links; unmarked: none"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-builders-attempt-3-c2pa1npl",
+  "output_sha256": "230718d1a7c7c2f5323b7df24f21a87a43bf6d63bf621e8efdd013b6b11799b0",
+  "review_flags": {
+    "missing_headings": [],
+    "probability or likelihood word": [
+      "likelihood"
+    ],
+    "percentage": [
+      "100%",
+      "3.2%",
+      "80%"
+    ],
+    "ranking or vote": [
+      "ranked"
+    ],
+    "words": 1714
+  }
+}
