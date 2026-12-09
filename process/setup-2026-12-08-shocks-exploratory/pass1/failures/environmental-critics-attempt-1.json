@@ -1,0 +1,56 @@
+{
+  "persona": "environmental-critics",
+  "attempt": 1,
+  "prompt_sha256": "1d3c2d76ab1725033d4be108bd1918384f9f1f70fdd48c9f3a8565c4f3557702",
+  "log": "logs/environmental-critics-attempt-1.jsonl",
+  "log_sha256": "06060b5886acbfc858bf01682376e9e9bde728955c3a0d27fe18001d8d9dabba",
+  "seconds": 2671.9,
+  "gate": {
+    "passed": false,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: arxiv, crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": false,
+        "detail": "final result event: error_max_turns"
+      },
+      {
+        "name": "required_sections",
+        "ok": false,
+        "detail": "missing: Citations, Methods"
+      },
+      {
+        "name": "citations_marked",
+        "ok": false,
+        "detail": "memo has no links"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      },
+      {
+        "name": "exit_code",
+        "ok": false,
+        "detail": "claude exited 1: [claude-code:unrecognized_model] {\"model\":\"qwen4-35b-a3b-abliterated:iq4_xs\",\"query_source\":\"sdk\"}"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-environmental-critics-attempt-1-1bxalsot"
+}
