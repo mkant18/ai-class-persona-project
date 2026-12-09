@@ -4,7 +4,10 @@ Status: v1, 9 Dec 2026. Applies to every person, model and agent that contribute
 
 ## 1. Rules that never bend
 
-1. **The research skill is mandatory for every agent, every model.** All persona writing, and any new claim that needs an outside source, goes through the pinned academic-research-skills plugin (github.com/imbad0202/academic-research-skills, commit `140a4d60ec045f841b12718bf68f77cb14a1a4bc`, deep-research skill, quick mode). Claude, GPT, Qwen or anything else makes no difference. Pasting the skill's protocol into a prompt and calling that "using the skill" is not allowed; if the skill cannot load, stop and report.
+1. **The research skill is mandatory for every agent, every model.** All persona writing, and any new claim that needs an outside source, goes through the pinned academic-research-skills (ARS) deep-research skill, quick mode (github.com/imbad0202/academic-research-skills, commit `140a4d60ec045f841b12718bf68f77cb14a1a4bc`). Two routes count, and nothing else does (looser rule, Michael, 9 Dec 2026):
+   - **Plugin route** (Claude Code, any backing model): load the pinned checkout with `--plugin-dir` and invoke the skill. Methods says "invoked the ARS deep-research skill".
+   - **Portable route** (any model or provider: Codex, GPT, Gemini, Hermes, a local model, a person): `scripts/ars_portable.py`. Give the model the hashed protocol bundle (`protocol`), run every citation through the pinned skill's own resolver clients (`verify`), and pass the memo through the portable gate (`check-memo`). Methods says "followed the ARS deep-research protocol via ars_portable" and gives the receipt hash. See `docs/ars-portable.md`.
+   A source may be called verified only if a plugin-route log or a portable receipt says so. A protocol pasted into a prompt with no `verify` receipt, a different commit, an edited checkout, or a re-implementation of the resolvers does not count. If neither route works, stop and report.
 2. **Persona runs use the local Qwen model only** (`qwen4-35b-a3b-abliterated:iq4_xs` on the PC's Ollama). No persona memo may come from another model. Other models may review, edit or write the plumbing, never the persona text.
 3. **No voting, no tally, no ranking, no likelihood estimates, no "closest to my card".** Personas argue conditionally ("assume the shock happens") and do not say whether it will.
 4. **The gate is not loosened by an agent.** Only Michael can change a gate check, and every change is written up in the run's README (the "Gate change" notes) with the reason and what stayed the same.
@@ -36,6 +39,7 @@ Status: v1, 9 Dec 2026. Applies to every person, model and agent that contribute
 - Check every percentage and number against its source. A figure with no source is "not established" or is cut.
 - Look at each flagged word in the receipt (likelihood, probability, ranking, "likely", "closest to my card"). Is the memo refusing to estimate (allowed) or estimating (not allowed)?
 - Check the memo against the prompt: two branches per shock, the skipped branch named, five parts per branch, one signpost with a falsifier, the stress question once.
+- Check sources through rule 1 (plugin or portable route) and keep the log or `verify` receipt next to the review note. A reviewer on any model may use the portable route.
 - Mark anything unchecked as "unverified". Do not fill gaps from memory.
 - Never change a memo to make it pass. A bad memo is rerun, not repaired.
 
@@ -56,6 +60,6 @@ Status: v1, 9 Dec 2026. Applies to every person, model and agent that contribute
 ## 7. When something fails
 
 - **Gate failure:** read `failures/<persona>-attempt-N.json`. The failed check names say where. Common causes seen so far: the 60 tool call limit used up on citation hunting before the memo was written; the 1 hour or 90 minute cap; the gate missing a lookup shape. A detector gap is fixed only with Michael's approval, with tests built from the real output, and the change is logged.
-- **The skill will not load on the model:** stop, report, do not work around.
+- **The plugin will not load on the model:** use the portable route (rule 1, `docs/ars-portable.md`). If that fails too, stop and report; do not work around it.
 - **The PC goes offline:** the run may die partway. Everything already pushed is safe; restart with `--resume`.
 - **Unsure:** mark "unverified" and ask Michael once, with a default plan attached.
