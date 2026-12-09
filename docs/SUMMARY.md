@@ -4,6 +4,7 @@
 * [Where to read and find the research — no paid publishing dependency](reading-and-storage.md)
 * [Supervisor feedback — proposed scenario and stress-test workflow](supervisor-feedback-workflow-plan-v0.1.md)
 * [Coordinator guide (tool-agnostic entry)](coordinator-guide.md)
+* [SOP: three-shock persona work for any model or agent](sop-three-shocks-multi-agent.md)
 * [Worktree integration plan — steps 1–3 executed, 4–6 pending](worktree-merge-plan-v0.1.md)
 * [Current agent infrastructure and qualification](agent-infrastructure.md)
 * [Chamber artifact schemas](chamber-artifacts.md)
