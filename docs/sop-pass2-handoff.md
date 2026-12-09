@@ -6,10 +6,38 @@ Status: v1, 9 Dec 2026. Read `docs/sop-three-shocks-multi-agent.md` first; it ho
 
 Each persona gets its own kept pass-1 memo back and revises it once: re-check every source and figure against the research resolvers, correct or cut what the check does not support, mark gaps "not established", tighten each causal chain, and add the strongest objection to its own argument for each branch with an answer. It sees no other persona's output. It is **not** a debate, a vote or a ranking, and it produces no tally. The exact prompt is `REVISION_TEMPLATE` in `scripts/chamber_shocks.py` and is frozen into each run's `prompts/` folder.
 
+## 0b. Where pass 1 stands (9 Dec 2026): nine kept memos, in two folders
+
+Branch: `claude/project-thread-6xe0vv` (PR 7). Run root: `process/setup-2026-12-08-shocks-exploratory/`.
+
+- In `pass1/round1/`: builders, displaced, disruptors, environmental-critics, geopolitical-hawks, humanists, power-critics, safety-community (eight memos).
+- In `pass1-truth-defenders-100turns/round1/truth-defenders.md`: Truth Defenders (one memo). It failed twice in `pass1/` at the 60 tool call limit, then passed once in its own folder with a limit of 100 turns, Michael's choice, noted in the run README. Pass 2 for this persona must be a separate invocation with `--pass1 process/setup-2026-12-08-shocks-exploratory/pass1-truth-defenders-100turns --only truth-defenders` and its own pass 2 output folder, because the command reads one pass-1 folder.
+- Failed attempts are kept in `pass1/failures/` (seven files) and are part of the appendix. Receipts are in each folder's `receipts/`, logs in `logs/`.
+- Attempts that passed after a failure: builders (attempt 3), displaced (attempt 3), environmental-critics (attempt 2). The gate's lookup detection was widened twice during this run with Michael's approval; both changes are written up in the run README.
+- Reading flags to check by hand: a percentage in displaced (16%, 80%), geopolitical-hawks (16%), truth-defenders (80%); one "likely" in humanists; "likelihood", "probability" and "ranking" once each in disruptors.
+- Truth Defenders cites only 3 links, so it is thin on sources; the reviewer should say so, not fix it.
+
+## 0c. Pass 1.5: verify pass 1 was done properly (before any pass 2)
+
+Another agent or model does this, read-only. Write the result to `process/setup-2026-12-08-shocks-exploratory/review/pass1.5-<agent>.md` using the review record template in the standing SOP, with one line per item below. Do not edit a memo, a receipt or a gate file. Do not start pass 2 until Michael has seen the result and said go.
+
+1. **Right files.** Nine memos present exactly as listed in section 0b; every persona slug in `packet.json` has one kept memo and no duplicate.
+2. **Same packet.** `manifest.json` packet hash matches in `pass1/` and in `pass1-truth-defenders-100turns/`.
+3. **Pinned skill.** `python -m scripts.chamber_shocks check-install` passes (commit 140a4d60ec045f841b12718bf68f77cb14a1a4bc, clean tree); `python -m unittest tests.test_chamber_shocks tests.test_ars_portable` passes.
+4. **Gate replay.** Re-run the current `evaluate_gate` read-only over every kept memo's log. Each should show all checks passed, including `only_local_model`. Report any that do not, and do not alter the gate to fix them.
+5. **Qwen only.** Each kept log names only `qwen4-35b-a3b-abliterated:iq4_xs`.
+6. **Skill first.** In each log the deep-research skill is the first tool call, before any argument text.
+7. **Two databases.** For each memo, name the two or more databases that answered and spot-check one printed lookup line per memo.
+8. **Failures kept.** Seven failure files in `pass1/failures/`, none deleted or edited, each with its failed checks and log.
+9. **Links and numbers.** Open every link in every memo, compare each claim to the source's own words, and check each flagged percentage and word in section 0b. Quote exact text. Mark anything unchecked "unverified".
+10. **Prompt conformity.** Two branches per shock, skipped branch named, five parts per branch, signpost with a falsifier, stress question once, no ranking or likelihood estimates.
+11. **Disclosure list.** Confirm the run README records: both gate widenings, the 90 minute cap and no stop-on-fail setting, the 100-turn rerun of Truth Defenders, and the skill author's credit (CC BY-NC 4.0).
+12. **Verdict per memo:** usable as is, usable after flagged edits (list them), or rerun. Then give Michael a go/no-go for pass 2.
+
 ## 1. Start conditions (all must be true; if one is not, stop and report)
 
 1. Michael has said "go" for pass 2 in the current task. A held pass 2 stays held. Running on the PC needs his go-ahead for that task too.
-2. Pass 1 is finished enough: `process/setup-2026-12-08-shocks-exploratory/pass1/round1/` holds the kept memos you intend to revise. Pass 2 runs only for personas that have one. Missing personas are listed in the handoff note, not guessed.
+2. Pass 1.5 (section 0c) has been written up and Michael has said go. Pass 1 is finished enough: `process/setup-2026-12-08-shocks-exploratory/pass1/round1/` holds the kept memos you intend to revise. Pass 2 runs only for personas that have one. Missing personas are listed in the handoff note, not guessed.
 3. Same packet as pass 1. The script refuses a packet whose hash differs from `pass1/manifest.json`.
 4. The branch is current: fetch and merge `claude/project-thread-6xe0vv` (the shared checkpoint branch), run `python -m unittest tests.test_chamber_shocks`, and confirm `python -m scripts.chamber_shocks check-install` passes (pinned research skill, clean tree).
 5. Ollama is up with the Qwen model (`qwen4-35b-a3b-abliterated:iq4_xs`), context window at least 64k, and nothing else is using the GPU. See section 8 of the standing SOP for the WSL address.
