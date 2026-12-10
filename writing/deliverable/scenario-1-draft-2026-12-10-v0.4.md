@@ -1,0 +1,72 @@
+# Scenario 1 — Intelligence gets repriced (document draft v0.4, for Michael's spot-check)
+
+**Status:** draft of 10 Dec 2026, replacing v0.3 (kept; v0.1 and v0.2 also kept). v0.4 is a magazine-register rewrite, done section by section by Fable sub-agents under a single-narrator brief: jargon glossed, lens positions reported as lens positions (no quotations), nothing added. Citations, `[SUPP]`/`[COVERAGE SUPPLEMENT]` tags, verification marks, persona attributions and "not established" statuses are unchanged from v0.2 (token-counted). Analysis condensed from the nine unified-belief sheets (`writing/deliverable/unified-beliefs/`), which trace to the pass-1, pass-2, coverage-supplement and edited generations. Exploratory composite-lens material, not manuscript findings; agreement is not evidence. ~2,130 analysis words ≈ 7.8 pp double-spaced, over the earlier ~5 pp target.
+
+## Primer
+
+Getting a machine to draft legal work is the cheap part. The bill comes when somebody has to check that draft to a professional standard, and Shock 1 leans on exactly that cost, which the project's framework treats as axis 1. The shock has three branches. The exercise does not ask whether any of them is likely; each branch is assumed to happen, and the interest lies in what follows.
+
+In 1a, tokens get severely dearer: subsidised pricing ends, or compute and energy limits or export controls bite. In 1b, tiny specialist models become trusted, and narrow decision models such as Jev act as cheap confidence gates, small checkpoints that decide what passes. Treat that branch with some care, because E7 is verified as a link check only, and the size and accuracy figures are not in that source. In 1c, generation gets nearly free while checking stays costly, and both sides flood each other with machine-made work.
+
+The run put the same questions to each persona, and they are blunter than the scenarios. Which tasks stay worth doing at higher prices? Do large firms absorb the costs while small firms and individuals are priced out? What does "trusted" mean in practice: audited accuracy, insurer acceptance, court acceptance, or habit? That last option deserves its place on the list, since a tool can be relied on long before anyone has shown it deserves to be. Then come the awkward ones. Who answers when a gate passes a frontier-model error? Who funds checking against machine-made volume? What happens to junior hiring and training? Each persona was also asked to name one signpost to watch by 2030.
+
+Two things were known going in, and they are not on equal footing. Dahl et al. (E2) is verified: tested public models produced legal hallucinations on U.S. case-law questions, and how often depended on the task and the jurisdiction. ABA Formal Opinion 512 (E1) is unverified in every receipt, as are E3 through E6. So the one firm piece of ground under this shock is a study of machines getting the law wrong.
+
+A coverage note, because the record has holes. Builders, Disruptors, Humanists, Safety Community and Truth Defenders skipped 1a in the original run. Displaced, Environmental Critics and Geopolitical Hawks skipped 1b, and Power Critics skipped 1c. Those positions are coverage supplements, written after the run at the coordinator's request and tagged `[COVERAGE SUPPLEMENT]` where they appear.
+
+## Branch 1a — Tokens get severely dearer
+
+Raise the price of the best models and nine very different readers of the legal market send the bill to the same address. The chain is blunt. Frontier prices rise. Large firms negotiate volume terms or absorb the increase. Small firms and solos pay spot rates or drop out, and the priced-out move to cheaper local or open-weight models. How those models performed in 2026 is not in any source. E2, verified, shows the errors are real; who bears the risk of the cheap substitutes is not established. Whatever goes wrong, the loss stays with the parties, and it turns up as firm margin, malpractice cover or the client's bill. So argue Displaced, Builders [SUPP], Disruptors [SUPP], Geopolitical Hawks, Power Critics, Humanists [SUPP], Safety Community [SUPP], Truth Defenders [SUPP] and Environmental Critics.
+
+The quarrels begin where the shared chain ends, and they sort by what each lens's card pushes to the front. Take first the project's framework, which the document calls the map, and its axis for the cost of checking. Environmental Critics and Geopolitical Hawks argue that dearer tokens raise the cost of generating work and the cost of verifying it together. On that reading World A, the scenario that rests on cheap checking, loses its premise outright: it fails rather than degrades, and checking becomes relatively more valuable. Power Critics partly agrees. Safety Community [SUPP] adds a caution about something the map cannot see. Review budgets shrink while the need for verification stays, so rationing could be recorded as efficiency in the map's own signpost.
+
+Then there is the question of what the shock splits. Disruptors [SUPP] sees the entry floor rising again, this time on compute access. Environmental Critics, in the edited framing, sees a split by infrastructure: capable local models need capital, energy contracts and cooling, and the workloads that migrate land in communities with no vote in procurement. Humanists [SUPP] puts the gap differently. The map prices checking and allocates loss, yet it tracks neither exclusion nor residency. Geopolitical Hawks adds that capacity and residency concentrate together.
+
+Juniors divide the lenses along the same lines. In one telling, routine human work regains its value and the apprenticeship returns with it (Builders [SUPP], Safety Community [SUPP]). In the other, training concentrates in fewer places and review done through tools thins judgment (Power Critics, Geopolitical Hawks). No position establishes the net training effect.
+
+For the commentary, the thing to notice is what nobody contests: the price chain itself. The divergences have two other sources. One is card salience, meaning which concern a card puts first; access, control and formation cards are all reading a single price shock. The other is evidence posture, meaning how much weight a lens lets a source carry. Some treated E1 as grounding. Others downgraded it to a card assumption.
+
+## Branch 1b — Tiny specialist models become trusted
+
+Ask what it means for a small model to be "trusted" and the word comes apart in your hands. It might mean audited accuracy. It might mean that an insurer accepts the model, or that a court does. Or it might mean only that everyone has got used to it. The lenses in this exercise share one finding about that fracture: where nobody publishes a criterion, the last meaning wins, and acceptance defaults to habit. The Safety Community, Humanists and Truth Defenders lenses draw the four-way split in so many words. It runs through the supplement positions of Displaced, Environmental Critics and Geopolitical Hawks as well.
+
+Agreement hardens into something like a coalition on a second point, and it is a complaint about the project's own framework. That framework is a map with two axes, one of which is the cost of checking AI-assisted work. A gate, meaning a narrow model that scores work for confidence before anyone relies on it, makes checking cheaper. It also changes who decides, which the map has no way to show. Checking can be cheap while control of the gate sits in very few hands, and the Power Critics lens observes that the two axes leave nowhere to put metric power, the authority that goes with owning the score. The Disruptors lens calls the result re-concentration: small firms that rent their assurance from the vendors who sell the models rebuild the very power the bypass was meant to diffuse. Truth Defenders adds a caution about the score itself. A gate's confidence number is one signal, and whoever treats it as a verdict manufactures false confidence.
+
+The lenses part company over who answers when a gate waves through a frontier model's error. Here the Truth Defenders lens supplies the scene that deserves to come before any commentary. The vendor says it only scored. The lawyer says the gate was trusted. The insurer says an exclusion applies. With no independent test record, nobody can establish what happened. On this reading the evidence fails first and liability fails afterwards, because there is nothing to argue over. Humanists looks at the same event and sees loss snapping back to the parties, a hybrid outcome the map does not describe. Safety Community argues that the cost of checking has been displaced rather than removed: it is inherited from a gate whose error profile is unknown. Environmental Critics [SUPP] adds the material layer, and discloses that the point lies outside the frozen sheet. Every gate is inference running on concentrated infrastructure, to be counted in watts rather than assurances (L1, resolver-verified). The Builders lens reads the mechanism as a question of access. An unmeasured gate lulls firms into under-checking, and the error they miss comes back later as expensive rework.
+
+On what to watch, the lenses converge, which is unusual. The signpost is an insurer, a court or a bar body publishing audit or acceptance criteria for legal gates. It is falsified if trust settles on habit alone. They converge on junior lawyers too. Reading the exceptions and calibrating the gate take the place of primary judgment, and the apprenticeship narrows. By how much, no position establishes.
+
+## Branch 1c — Generation nearly free, checking costly
+
+When a filing costs almost nothing to write, the expensive act is reading it. On that first-order picture the lenses agree completely. Both sides turn out machine-made filings, demand letters and discovery. Checking becomes the scarce input, and the loss from an error stays with the parties. Every disagreement that follows is about mechanism: why checking stays costly, and where the cost comes to rest.
+
+The Builders lens starts with strategy. Checking cost, on this view, is set by the players themselves, because each party can inflate the other's burden. That breaks the cooperative verification World A assumes. The Disruptors lens looks at institutions. Court funding and firm staffing decide which world we end up in, and technology does not. For the Geopolitical Hawks lens, checking is a competitive weapon. Senior judgment cannot be cheaply run in parallel, so whoever industrializes verification sets the pace for everyone else.
+
+The Truth Defenders lens moves the constraint somewhere else altogether. The binding problem, it holds, is contestability. Denial is cheap too. Trust in the record decays even when nobody believes the fakes. And small clients who cannot pay for a counter-check absorb the loss quietly. The Safety Community lens describes firms rationing review by materiality, which leaves low-stakes documents unchecked and lets their errors travel unseen. Automated triage then becomes a control point nobody designed, and the way it handles its own mistakes hardens into procedure.
+
+Two lenses complain about what the map leaves out. The Environmental Critics lens insists on rebound: make legal action cheaper and there will be more of it. The map has no axis measured in physical units, and the net effect on throughput is not established. The Displaced lens names a missing variable. The map shows review soaking up the savings but says nothing of the people who become reviewers, so workers arrive as checkers without the experience that turns checking into judgment.
+
+The Humanists lens puts two challenges to the map at once. Institutional checkers become new third parties even where checking each item stays expensive, and that shift of loss is one the map does not predict. Firms with no review capacity, meanwhile, pass machine-made work downstream to the courts. The public pays for that transfer, and nobody has costed it.
+
+Who funds adversarial checking? The record is explicit that this is not established. Junior lawyers face a similar blank. The drafting apprenticeship is deleted, and a checking apprenticeship may produce reviewers who lack a drafter's judgment; which of these happens is not established (Displaced, Geopolitical Hawks).
+
+The signposts cluster on the courts: published triage rules that carry error-handling standards and a route of appeal. Verdicts handed down by a detector alone, with no path to challenge them, would falsify those signposts.
+
+## Cross-cutting themes and stress-question linkage
+
+The map puts a price on checking. Trust has no price on it at all, and nobody in the shock is paying for it. That is the first of two themes that run through all three branches, and it explains why each one ends in the same place. The work goes unmeasured by any payer, whether it passed through a gate, a triage classifier or a token budget, and so the loss lands on the parties.
+
+The second theme is about where to look. The observable events cluster in one spot: in every branch the signpost is an insurer, a court or a bar body publishing audit or acceptance standards. Publication of that kind is also what would move any branch off its default. The thing to watch for and the thing that changes the outcome turn out to be the same document.
+
+Then there is the stress question, which asks what happens if the duty did not stay with licensed lawyers. (Scenario 3 gives it the full nine-persona treatment.) The duty arguments made inside this shock already treat vendors and gate owners as disclaiming, and The gate vendor and the owner of the triage system would be the natural loss-bearers, and they are the ones already backing away. The accountability chains traced above show where such a transfer would break. In branch 1b, responsibility fragments before anyone ever reaches the question of liability. In branch 1c, checking is handed to control points nobody designed.
+
+---
+
+`[MICHAEL COMMENTARY — Scenario 1 — target ~3 pages]`
+
+Suggested prompt bullets (drawn from this scenario's actual divergences):
+
+- Your ruling on the 1b "trusted" split, and where responsibility should land when a gate passes a frontier-model error.
+- Whether 1a's axis-direction divergence (cheap checking fails rather than degrades) changes the thesis or confirms it.
+- Your judgment on who funds checking in 1c, given every persona leaves it not established.
+- Which junior-formation reading you find most compelling: restored apprenticeship, deleted rung, or checking-without-formation.
