@@ -1,0 +1,4 @@
+{
+  "exit_code": 0,
+  "output": "{\n  \"passed\": true,\n  \"checks\": [\n    {\n      \"name\": \"receipt_intact\",\n      \"ok\": true,\n      \"detail\": \"receipt hash matches its content\"\n    },\n    {\n      \"name\": \"pinned_skill\",\n      \"ok\": true,\n      \"detail\": \"ARS commit 140a4d60ec04\"\n    },\n    {\n      \"name\": \"resolver_calls\",\n      \"ok\": true,\n      \"detail\": \"resolvers answered: arxiv, crossref, openalex (need 2)\"\n    },\n    {\n      \"name\": \"required_sections\",\n      \"ok\": true,\n      \"detail\": \"Citations and Methods present\"\n    },\n    {\n      \"name\": \"citations_match_receipt\",\n      \"ok\": true,\n      \"detail\": \"3 links; problems: none\"\n    }\n  ]\n}"
+}
