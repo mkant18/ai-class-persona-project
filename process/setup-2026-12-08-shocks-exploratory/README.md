@@ -20,3 +20,7 @@ Displaced pass-1 attempt 1 (48 minutes, Qwen-only) failed only `resolver_calls`:
 ## Truth Defenders pass 1 with a 100-turn limit (9 Dec 2026, for the appendix log)
 
 Truth Defenders failed pass 1 twice at the default 60-turn limit (`error_max_turns`): attempt 1 on 9 Dec at about 4 AM ET (47 min) and attempt 2 at 12:07 PM ET (30 min). Both times the research checks passed (skill first, at least two resolvers answered, Qwen 4 only), but every turn went on citation checks before any memo was written. The turn limit is frozen in `pass1/manifest.json`, so `--resume` cannot change it. On 9 Dec Michael chose to retry this one persona in its own folder, `pass1-truth-defenders-100turns/`, with `--max-turns 100`. Everything else is unchanged: same packet, prompt, model (`qwen4-35b-a3b-abliterated:iq4_xs`), pinned skill, gate and 90-minute cap. Disclose this as a different setting for one persona. The two failed attempts stay in `pass1/failures/` and `pass1/logs/`.
+
+## Pass 1.5 review (10 Dec 2026)
+
+- Coordinator (`antigravity/gemini-4-hydrogen`), `antigravity/gemini-4-hydrogen` (`low`), and 3 parallel `pi/openrouter/qwen/qwen4-35b-a3b` (`low`) review sub-agents completed Pass 1.5 across all 9 kept memos; see `review/pass1.5-gemini-4-hydrogen-and-qwen4.md`. All 9 memos are usable for Pass 2; `builders` Shock 2 single-branch (`2b` only) gap, `displaced` mistyped TechCrunch `404` URL (`2025-06-17`), `humanists` `"likely"` in `2a`, and `truth-defenders` thin link verification are flagged for Pass 2. Unfinished: Pass 2 execution (requires Michael's go-ahead).
