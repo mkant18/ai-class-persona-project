@@ -1,0 +1,37 @@
+{
+  "command": "python3 -m scripts.ars_portable check-memo --memo process/setup-2026-12-10-scenario-3b-persona-input/disruptors/memo.md --receipt process/setup-2026-12-10-scenario-3b-persona-input/disruptors/receipt.json",
+  "exit_code": 0,
+  "passed": true,
+  "output": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "receipt_intact",
+        "ok": true,
+        "detail": "receipt hash matches its content"
+      },
+      {
+        "name": "pinned_skill",
+        "ok": true,
+        "detail": "ARS commit 140a4d60ec04"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered: arxiv, crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_match_receipt",
+        "ok": true,
+        "detail": "1 links; problems: none"
+      }
+    ]
+  },
+  "attempt": 1,
+  "fix_attempts_used": 0
+}
