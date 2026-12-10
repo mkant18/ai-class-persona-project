@@ -4,7 +4,7 @@
 
 **Status: EXPLORATORY and post-hoc.** Not the paper evidence run. No voting, tally, ranking or likelihood language. Personas argue conditionally ("assume the ruling happens").
 
-**Authorization.** Michael, 10 Dec 2026, asked for this plan to be run "with model:pi/openrouter/qwen/qwen4-35b-a3b sub-agents acting as the personas". This is the SOP rule 2 deviation class already recorded for the pass-2 and coverage-supplement rounds (`process/decision-2026-12-10-shock-document-deliverable.md`, D7/D8). Dispatch go-ahead (SOP rule 6): **GIVEN by Michael, 10 Dec 2026 ("Go for it")**, after seeing the prompt hashes, the new Instructions block and the two deviations below; he did not ask to reverse the heading rename, so it stands.
+**Authorization.** Michael, 10 Dec 2026, asked for this plan to be run "with model:pi/openrouter/qwen/qwen4-35b-a3b sub-agents acting as the personas". This is the SOP rule 2 deviation class already recorded for the pass-2 and coverage-supplement rounds (`process/decision-2026-12-10-shock-document-deliverable.md`, D7/D8). Dispatch go-ahead (SOP rule 6): **GIVEN by Michael, 10 Dec 2026 ("Go for it")**, after seeing the prompt hashes, the new Instructions block and the two deviations below. The deviations are stated plainly in the next section; Michael reviewed them after the run and does not endorse them (see "Post-run record").
 
 **Settings.** SUBAGENT_MODEL_ROUTE = `pi/openrouter/qwen/qwen4-35b-a3b` (provider `pi`, model `openrouter/qwen/qwen4-35b-a3b`, confirmed available via orchestrator_capabilities). CONCURRENCY = 3 (plan default). EXTRA_EVIDENCE = none.
 
@@ -16,10 +16,19 @@
 
 **Output per persona:** `<persona>/refs.json`, `receipt.json`, `memo.md`, `gate.json`; failed attempts kept as `*-attempt-N`.
 
-## Deviations from the plan text (for Michael to accept or reverse before dispatch)
+## Deviations from the plan text (stated plainly)
+
+Deviations 1 and 2 were in force for all nine dispatches. Michael saw them before dispatch, reviewed them again after the run, and chose NOT to rerun the personas on corrected prompts. He does not endorse them. Items 3 and 4 were found on review. All four are recorded here so no reader assumes the run followed the plan text exactly.
 
 1. The new block's heading reads "## Instructions (scenario 3b further input)" instead of keeping "## Instructions (coverage supplement)", so the model is not told it is writing a coverage supplement. Block text itself is verbatim from the plan.
 2. The plan says to mention existing memos in a "prior work" line, but the frozen block has no such line. I left the frozen text untouched; the sub-agent is told by the dispatch message which of its own earlier memos it may read.
+3. **Truth-defenders fix attempt exceeded the plan's fix rule.** The plan allows one fix attempt limited to marks and sections. Attempt 2 split Part 5 as intended but also trimmed and reworded prose in parts 1, 2, 3, 7, Citations and Methods (diff recorded; no marks, links or sections added or removed). Michael accepted this on review, 10 Dec 2026.
+4. **Length.** Four memos exceed the "under about 800 words" cap (builders 959, disruptors 911, power-critics 836, environmental-critics 817); safety-community sits at 800 and displaced, geopolitical-hawks and truth-defenders just under (798, 798, 799). The ars_portable gate does not enforce length, so they passed the gate. Power-critics and displaced were trimmed by the agent before the final gate was saved (same files).
+
+## Post-run record (10 Dec 2026)
+
+- **Commit and push.** The plan said not to commit or push unless Michael said so, and the README recorded his go-ahead for dispatch only. The eleven commits were pushed to origin; Michael authorized the commit and push on review, 10 Dec 2026. That authorization is recorded here after the fact.
+- **Review.** An independent read-only review replayed every gate (all exit 0), re-checked the prompt, packet, bundle and memo hashes, and found the quality caveats in the Results table below. Edited copies that address them are produced under `edited/` (see the follow-up log). Original memos, receipts and gates in this folder are unchanged.
 
 ## Dispatch log
 
