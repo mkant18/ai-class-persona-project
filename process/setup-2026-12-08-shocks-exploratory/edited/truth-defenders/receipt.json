@@ -1,0 +1,481 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T06:49:01Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex"
+  ],
+  "refs": [
+    {
+      "id": "E1",
+      "title": "ABA Formal Opinion 512: Generative Artificial Intelligence Tools (official ABA page; HTTP 403 bot challenge to this checker)",
+      "doi": null,
+      "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E2",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "year": 2024
+          }
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex"
+    },
+    {
+      "id": "E3",
+      "title": "Building safer lawyer agents (Crosby company blog post; company's own claim, no locator supplied in packet)",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E4",
+      "title": "NALP press release on 2025 law-student recruiting (26 January 2026; no locator supplied in packet)",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E7",
+      "title": "Jev decision models: what you need to know and why (Thoughtworks blog post)",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E8",
+      "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm (TechCrunch, 17 June 2025; link currently returns HTTP 404 to this checker; the frozen Pass 2 receipt of 2026-12-10 recorded HTTP 200)",
+      "doi": null,
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N1",
+      "title": "AI Conversations Are Becoming Discoverable Evidence: What a New Federal Court Ruling Means (JD Supra)",
+      "doi": null,
+      "url": "https://www.jdsupra.com/legalnews/ai-conversations-are-becoming-5582306/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "AI Conversations Are Becoming Discoverable Evidence: What a New Federal Court Ruling Means for Litigation and Preservation | Rumberger | Kirk - JDSupra"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N2",
+      "title": "Content And Context Matter When Your Clients Use AI (Above the Law)",
+      "doi": null,
+      "url": "https://abovethelaw.com/2026/10/content-and-context-matter-when-your-clients-use-ai/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Content And Context Matter When Your Clients Use AI - Above the Law"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N3",
+      "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models (Journal of Law and Global Policy)",
+      "doi": "10.56201/jlgp.vol.10.no3.2025.pg150.176",
+      "url": "https://doi.org/10.56201/jlgp.vol.10.no3.2025.pg150.176",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models",
+            "doi": "10.56201/jlgp.vol.10.no3.2025.pg150.176"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models",
+            "doi": "https://doi.org/10.56201/jlgp.vol.10.no3.2025.pg150.176",
+            "id": "https://openalex.org/W7220394883",
+            "year": 2026
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models – Abstract | JLGP | IIARD Journals"
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "N4",
+      "title": "The 10th Circuit's New AI Rules: Rules For Rules' Sake? (Above the Law)",
+      "doi": null,
+      "url": "https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "The 10th Circuit’s New AI Rules: Rules For Rules’ Sake? - Above the Law"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N5",
+      "title": "Texas Courts Strengthen Filing Verification Requirements: What the New Rules Mean (JD Supra)",
+      "doi": null,
+      "url": "https://www.jdsupra.com/legalnews/texas-courts-strengthen-filing-6721014/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Texas Courts Strengthen Filing Verification Requirements: What the New Rules Mean for Litigators and the Use of AI | Michael Best - JDSupra"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N6",
+      "title": "It's no hallucination: AI-generated errors persist in court filings (The Daily Record, Maryland)",
+      "doi": null,
+      "url": "https://thedailyrecord.com/2026-11-09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N7",
+      "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology but Need Not Become Experts (LawSites; secondary confirmation of ABA Formal Opinion 512)",
+      "doi": null,
+      "url": "https://www.lawsitesblog.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N8",
+      "title": "Testing of detection tools for AI-generated text (International Journal for Educational Integrity)",
+      "doi": "10.1007/s40979-023-00146-z",
+      "url": "https://doi.org/10.1007/s40979-023-00146-z",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Testing of detection tools for AI-generated text | International Journal for Educational Integrity | Springer Nature Link"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N9",
+      "title": "Between human and AI: assessing the reliability of AI text detection tools (Current Medical Research and Opinion, Taylor & Francis)",
+      "doi": "10.1080/03007995.2024.2310086",
+      "url": "https://doi.org/10.1080/03007995.2024.2310086",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Between human and AI: assessing the reliability of AI text detection tools",
+            "doi": "10.1080/03007995.2024.2310086"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Between human and AI: assessing the reliability of AI text detection tools",
+            "doi": "https://doi.org/10.1080/03007995.2024.2310086",
+            "id": "https://openalex.org/W4391169883",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    }
+  ],
+  "receipt_sha256": "9568637edc2fdb086d8705e7daad587369cc6adb088736c43e9186714cf8f71a"
+}

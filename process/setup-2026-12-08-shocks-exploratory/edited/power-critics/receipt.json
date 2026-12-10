@@ -1,0 +1,567 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T06:44:16Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "E1",
+      "title": "ABA Formal Opinion 512: Generative Artificial Intelligence Tools (official ABA page; HTTP 403 bot challenge to this checker)",
+      "doi": null,
+      "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E2",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "year": 2024
+          }
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex"
+    },
+    {
+      "id": "E3",
+      "title": "Building safer lawyer agents (Crosby company blog post; company's own claim, no locator supplied in packet)",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E4",
+      "title": "NALP press release on 2025 law-student recruiting (26 January 2026; no locator supplied in packet)",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E7",
+      "title": "Jev decision models: what you need to know and why (Thoughtworks blog post)",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E8",
+      "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm (TechCrunch, 17 June 2025; link currently returns HTTP 404 to this checker; the frozen Pass 2 receipt of 2026-12-10 recorded HTTP 200)",
+      "doi": null,
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N1",
+      "title": "Testudo provides AI agent insurance to AI-native law firm Crosby (Reinsurance News)",
+      "doi": null,
+      "url": "https://www.reinsurancene.ws/testudo-provides-ai-agent-insurance-to-ai-native-law-firm-crosby/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Testudo provides AI agent insurance to AI-native law firm Crosby - Reinsurance News"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N2",
+      "title": "Law firm gets Lloyd's-backed cover for AI agents that work independently (Insurance Business Magazine)",
+      "doi": null,
+      "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599951.aspx",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Law firm gets Lloyd&#x27;s-backed cover for AI agents that work independently | Insurance Business"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N3",
+      "title": "An AI law firm insured its agents. Underwriters may become AI's real regulators (Rich Tehrani, TMCnet)",
+      "doi": null,
+      "url": "https://blog.tmcnet.com/rich-tehrani/ai/an-ai-law-firm-insured-its-agents-underwriters-may-become-ais-real-regulators.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "TMCnet VoIP, CRM, Call Center and Technology Blogs"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N4",
+      "title": "Stepping Up to the Plate: Lawyer Duties in the Age of Generative AI (Cimplifi, via JD Supra; secondary account of ABA Formal Opinion 512)",
+      "doi": null,
+      "url": "https://www.jdsupra.com/legalnews/stepping-up-to-the-plate-lawyer-duties-1693734/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Stepping Up to the Plate: Lawyer Duties in the Age of Generative AI | Cimplifi - JDSupra"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N5",
+      "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology but Need Not Become Experts (LawSites; secondary confirmation of ABA Formal Opinion 512)",
+      "doi": null,
+      "url": "https://www.lawsitesblog.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N6",
+      "title": "Malpractice Insurance for AI Errors? (EDRM, via JD Supra)",
+      "doi": null,
+      "url": "https://www.jdsupra.com/legalnews/malpractice-insurance-for-ai-errors-3517803/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Malpractice Insurance for AI Errors? | EDRM - Electronic Discovery Reference Model - JDSupra"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N7",
+      "title": "The 10th Circuit's New AI Rules: Rules For Rules' Sake? (Above the Law)",
+      "doi": null,
+      "url": "https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "The 10th Circuit’s New AI Rules: Rules For Rules’ Sake? - Above the Law"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N8",
+      "title": "Content And Context Matter When Your Clients Use AI (Above the Law)",
+      "doi": null,
+      "url": "https://abovethelaw.com/2026/10/content-and-context-matter-when-your-clients-use-ai/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Content And Context Matter When Your Clients Use AI - Above the Law"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N9",
+      "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models (Journal of Law and Global Policy)",
+      "doi": "10.56201/jlgp.vol.10.no3.2025.pg150.176",
+      "url": "https://doi.org/10.56201/jlgp.vol.10.no3.2025.pg150.176",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models",
+            "doi": "10.56201/jlgp.vol.10.no3.2025.pg150.176"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models",
+            "doi": "https://doi.org/10.56201/jlgp.vol.10.no3.2025.pg150.176",
+            "id": "https://openalex.org/W7220394883",
+            "year": 2026
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "36d08b5640b83d1501172e4b92cd6443744c3ce7"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models – Abstract | JLGP | IIARD Journals"
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "N10",
+      "title": "NALP Reports More Summer Offers, but Counts Have Changed (JD Journal)",
+      "doi": null,
+      "url": "https://www.jdjournal.com/2026-12-05/nalp-summer-associate-offers-rise-41-percent/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "NALP Reports More Summer Offers, but Counts Have Changed"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N11",
+      "title": "Q3 2026 Legal Market Shows Strong Demand and Rising Costs (JD Journal; secondary account of the Thomson Reuters Institute Law Firm Financial Index)",
+      "doi": null,
+      "url": "https://www.jdjournal.com/2026-11-30/q3-2026-law-firm-demand-rising-expenses/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Q3 2026 Legal Market Shows Strong Demand and Rising Costs"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N12",
+      "title": "Harvey Closes $550M for Legal AI Model That Keeps Client Documents in Firm Control (TechTimes)",
+      "doi": null,
+      "url": "https://www.techtimes.com/articles/327111/20260909/harvey-closes-550m-legal-ai-model-that-keeps-client-documents-firm-control.htm",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "be75af58fa45e6c00a0a7cf6f7a4778f94d46f50004da3932f05eaa04f3d7c79"
+}
