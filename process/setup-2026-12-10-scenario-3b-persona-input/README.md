@@ -84,3 +84,74 @@ All v3 memos pass `check-memo` against `receipt-v1.json` (exit 0), are at or und
 - **Not done:** GitBook and Notion filing; no synthesis or comparison across personas.
 
 **Length cap (correction, 10 Dec 2026).** Michael said the 800-word cap does not make sense for these memos and that no cap should be given at this stage. The real cap belongs to the final merge run, which is still part of the proposal and is the next step. The "about 800 words" figure came from the original dispatch text, and steps B to D applied it as a hard limit on the whole file. So `memo-v2.md` and `memo-v3.md` carry cuts of persona argument that were made only to fit it (listed in each `trim-note.md`). `memo-v1.md` (sourced, structured by the persona, uncapped) still holds the full argument. Treat v2 and v3 lengths as an artefact of that cap, not as a decision about length.
+
+## v4 build (10 Dec 2026)
+
+This build implements Michael's decisions in `edited/DECISIONS-2026-12-10.md`. Each persona has a new `edited/<persona>/memo-v4.md`. It is built from `memo-v1.md` and has no length cap: everything v2 and v3 cut to fit the old 800-word limit is back. Originals, receipts, gates, packet, cards and all v1–v3 files are unchanged. This is still persona input: the later compile session sets the real cap and decides what to keep. No claim here has Michael's human disposition yet.
+
+**Steps and models**
+1. **Shared source dossiers.** Three Claude Sonnet agents read primary texts (`edited/_sources-v4/dossier-S1..S3.md`, plus `errata-E5.md`). Extracted texts went to the session scratchpad, and each file's sha256 is recorded in the dossiers. The frozen evidence sheet is not edited.
+2. **Per-persona sourcing.** One Sonnet agent per persona wrote a claim ledger and a fix list with exact old and new text. Outputs: `refs-v4.json`, `receipt-v4.json` from `ars_portable verify`, and `sourcing-v4-note.md`.
+3. **Build.** One Sonnet agent per persona wrote `memo-v4-base.md`: v1, plus the fix list, plus Michael's restorations, in the seven-part structure. There is no editor-pass sentence in Methods.
+4. **Polish.** Three candidates per persona (quiron at c0168b6, humanizer, unslop) were written by **Qwen4 35B A3B** (`openrouter/qwen/qwen4-35b-a3b`) through the Pi provider. They are in `polish-v4/`. A capability probe confirmed that Qwen could read and write files and run commands.
+5. **Merge.** One Claude Opus agent per persona wrote `memo-v4.md`, `gate-v4.txt` and `fidelity-note-v4.md`.
+6. **Coordinator verification.** Claude Opus ran these checks independently of every agent:
+   - gate exit 0 for all nine against `receipt-v4.json`;
+   - seven numbered headings, then Citations and Methods;
+   - zero "unverified" marks;
+   - the banned-word grep, judged hit by hit (the remaining hits are quoted rule text or the memo's own no-probability disclaimer);
+   - a checker run of base against v4 and of v1 against v4, where every v1 loss traces to a fix-list item;
+   - a mechanical check of every quotation in the body against the extracted primary texts and the persona's earlier memos.
+
+   The quotation check found all quotations. The only misses were Op. 512 sentences split by a page break with footnotes in between, which were checked by eye, and two definitional scare quotes in truth-defenders.
+7. **Word diffs.** Each persona has `memo-v4.worddiff.md`, a mechanical diff from the original `memo.md` to `memo-v4.md`.
+
+| persona | original | v1 | v3 | v4 | gate | links | unverified |
+|---|---|---|---|---|---|---|---|
+| builders | 959 | 1370 | 799 | 1460 | 0 | 5 | 0 |
+| displaced | 798 | 1595 | 795 | 1980 | 0 | 7 | 0 |
+| disruptors | 911 | 1628 | 800 | 1819 | 0 | 6 | 0 |
+| environmental-critics | 817 | 1383 | 799 | 1766 | 0 | 7 | 0 |
+| geopolitical-hawks | 798 | 1294 | 800 | 1486 | 0 | 6 | 0 |
+| humanists | 765 | 1097 | 799 | 1277 | 0 | 7 | 0 |
+| power-critics | 836 | 1138 | 789 | 1428 | 0 | 6 | 0 |
+| safety-community | 800 | 1692 | 799 | 1873 | 0 | 8 | 0 |
+| truth-defenders | 799 | 1780 | 800 | 2183 | 0 | 6 | 0 |
+
+Word counts are `wc -w` of the whole file. They are a record, not a target.
+
+**What the primary sources showed (summary)**
+- **ABA Formal Op. 512.** The Internet Archive copy of the ABA's own PDF is byte-identical to the LawNext copy that the memos link, so that link is now labelled a faithful mirror. Op. 512 does not discuss privilege waiver or work product.
+- ***United States v. Heppner*** (S.D.N.Y., ECF No. 27, memorandum of 17 Feb 2026 explaining a bench ruling of 10 Feb).
+  - No native text layer exists. Quotations were checked against Akin Gump's OCR copy and the page images.
+  - CourtListener storage ids 652137 and 652138 serve the same scan; the docket is 71872024.
+  - The ruling concerns a defendant's own use of a public AI platform. Waiver appears only as an "even if" alternative in footnote 3.
+- ***Warner v. Gilbarco*** (E.D. Mich., ECF No. 94, 10 Feb 2026) was verified from its primary text. It is a magistrate judge's work-product order for a pro se plaintiff. Displaced now cites the opinion itself, not the Proskauer alert. Other trial-level rulings (Morgan, Tate and others) are in dossier S2. They were added only where a memo's "none found" statement would otherwise be false.
+- **E5 (NALP).** "Mostly larger firms" is wrong. Firms of 250 or fewer lawyers grew most (about 44%) and firms of more than 1,000 grew least (10.6%). See `errata-E5.md`.
+- **Dahl et al.** The 58%–88% sentence quoted in several memos is from the arXiv v2 abstract, not the journal abstract the DOI points to. The memos now use the journal's own wording.
+
+**Coordinator edits (each recorded in an addendum in that persona's notes)**
+- **displaced:** exact Dahl title and the *Heppner* ECF 27 link in `refs-v4.json`. Verify was rerun and all 8 refs are verified; the agent's receipt is kept as `receipt-v4-agent.json`.
+- **displaced:** added a Gibson Dunn Citations row, because the body names that source.
+- **builders:** removed an optional, unverified docket row.
+- **disruptors and humanists:** moved quotation punctuation outside the marks.
+- **humanists:** Methods cites only `receipt_sha256` and names `gate-v4.txt`.
+- **power-critics:** replaced the builder's "appellate" signpost with the smaller "a further … decision … beyond Heppner".
+
+**Deviations and things to know**
+- **deslop was not run.** It is a code-diff tool and does not apply to prose.
+- **Polish by Qwen through OpenRouter.** The OpenRouter key stayed in the environment.
+- **Upstream failures.** Four Qwen runs failed upstream (Chutes: "Malformed Qwen4 tool call: text outside a parameter") and wrote nothing: disruptors quiron, environmental-critics unslop, truth-defenders humanizer, and safety-community unslop (twice). Each was retried once. Safety-community unslop failed both times, so that merge used two candidates. No other model was substituted.
+- **File naming.** One Qwen note was saved as `SKILL-note.md` and renamed to `humanizer-note.md`; its content is unchanged.
+- **Quiron path.** The polish brief gave the quiron path as `ext/quiron/repo`; the clone is at `ext/repo`. The agents found it there.
+- **Hash convention.** Methods cites each receipt's own `receipt_sha256` field, as the original memos do, not the file's sha256.
+- **Provenance phrases in the body.** Phrases such as "The editor read …", "editor-added" and "the editor checked these quotations against page images" are kept in builders, disruptors, geopolitical-hawks and humanists. They disclose material the persona did not supply, and OCR-only checks. They are not Methods editor-pass sentences. Michael may want them reworded.
+- **Cross-persona displays.** No agent reported reading another persona's output in this build.
+- **What stays unverifiable:**
+  - card tags (the cards are not editor inputs);
+  - *Heppner* native text (none exists);
+  - the ACM version of Luccioni et al. (403; arXiv was read);
+  - NALP's members-only full reports;
+  - Bloomberg Law beyond its readable portion;
+  - reporter citations for *Heppner* and *Warner*.
+- **Not done:** GitBook and Notion filing; any synthesis or comparison across personas; any Methods standardisation.

@@ -40,3 +40,6 @@ Write nothing else. Do not commit. No keys or personal details anywhere.
 
 ## Report (under 100 words)
 Number of changes, gate exit code, anything refused.
+
+## Coordinator note on the quiron path
+The quiron clone (commit c0168b6) is at `SCRATCH/ext/repo/`, not `SCRATCH/ext/quiron/repo/` as Step 1 says. The polish agents found it at `ext/repo/` and their notes cite its patterns. The path in this brief was wrong; the skill used was the pinned clone.
