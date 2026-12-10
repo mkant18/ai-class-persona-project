@@ -1,0 +1,18 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "scripts": [
+    {
+      "name": "Setup Worktree",
+      "command": "python3 --version",
+      "icon": "build",
+      "runOnWorktreeCreate": true
+    },
+    {
+      "name": "Dev",
+      "command": "python3 prototype/server.py --port 8766",
+      "icon": "play",
+      "previewUrl": "http://127.0.0.1:8766",
+      "stopOnSettle": true
+    }
+  ]
+}
