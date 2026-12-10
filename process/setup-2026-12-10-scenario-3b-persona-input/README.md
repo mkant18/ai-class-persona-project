@@ -82,3 +82,5 @@ All v3 memos pass `check-memo` against `receipt-v1.json` (exit 0), are at or und
 - **Opus kept the part (2) arrows** in every memo, over all three polish candidates, to preserve the stated order of the causal chain.
 - **Coordinator edit after merge:** power-critics lost one trailing sentence in part (7) that disclaimed wording the trim had already removed (see its `fidelity-note.md`).
 - **Not done:** GitBook and Notion filing; no synthesis or comparison across personas.
+
+**Length cap (correction, 10 Dec 2026).** Michael said the 800-word cap does not make sense for these memos and that no cap should be given at this stage. The real cap belongs to the final merge run, which is still part of the proposal and is the next step. The "about 800 words" figure came from the original dispatch text, and steps B to D applied it as a hard limit on the whole file. So `memo-v2.md` and `memo-v3.md` carry cuts of persona argument that were made only to fit it (listed in each `trim-note.md`). `memo-v1.md` (sourced, structured by the persona, uncapped) still holds the full argument. Treat v2 and v3 lengths as an artefact of that cap, not as a decision about length.
