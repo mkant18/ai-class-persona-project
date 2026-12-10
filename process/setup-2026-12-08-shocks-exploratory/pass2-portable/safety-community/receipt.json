@@ -1,0 +1,141 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T06:00:19Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "R1",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models (Journal of Legal Analysis 16(1))",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "R2",
+      "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm (TechCrunch)",
+      "doi": null,
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "R3",
+      "title": "Jev: decision models — what you need to know and why (Thoughtworks)",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "R4",
+      "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology but Need Not Become Experts (LawSites; secondary confirmation of ABA Formal Opinion 512)",
+      "doi": null,
+      "url": "https://www.lawsitesblog.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "c15659b6e741c0928f8224618bad41afcf9068df3e11efff8f475fe0c07ad420"
+}

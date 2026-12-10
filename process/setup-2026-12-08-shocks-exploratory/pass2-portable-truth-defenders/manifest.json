@@ -1,0 +1,55 @@
+{
+  "mode": "non-voting-shocks-ars-v1",
+  "plan": "writing/plan/outline-three-shocks-2026-12-08-v3.md",
+  "pass": 2,
+  "packet_id": "shocks-exploratory-pre-freeze-2026-12-08",
+  "packet_sha256": "58f8a8ef2a0f4b4991520910803df6564e610f07e4d67ac964e87ea681ea3968",
+  "shocks": [
+    "1",
+    "2",
+    "3"
+  ],
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "skill": {
+    "repo": "https://github.com/imbad0202/academic-research-skills",
+    "commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+    "plugin": "academic-research-skills",
+    "skill": "deep-research",
+    "min_resolvers": 2,
+    "allowed_tools": [
+      "Skill",
+      "Task",
+      "Agent",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "Bash(python3:*)",
+      "Bash(python:*)",
+      "Bash(py:*)",
+      "Bash(curl:*)"
+    ],
+    "max_turns": 60
+  },
+  "prompt_template_sha256": "ddd486c79c88739d1f50747a952218cff588f7e1644160b623a61e288a3b2ddc",
+  "system_mandate_sha256": "0c515706fbe60391ddd26c6ecfcbfdb6a8fa7f7d763c3d7c94efb7ad67aa62c8",
+  "personas": [
+    {
+      "slug": "truth-defenders",
+      "name": "Truth Defenders",
+      "card_sha256": "9ea1ca423f7ea1ba31593b9d2c0f6d9852865332c1e3b0240907230876321639",
+      "shock_order": "312",
+      "prompt_sha256": "fbe824fab1989f4a60de9f4f28febb08673b126c2c13715c61897b812edba3f1"
+    }
+  ],
+  "rules": "One blind round. Fresh Claude Code session, config folder and empty working folder per persona. The deep-research skill is mandatory and checked by a gate on the session log. A failed gate keeps no memo, records the checks, and never retries automatically. No ballots, tally, ranking or Round 2. Pass 2 is a self-revision: each persona sees only its own pass-1 memo.",
+  "pass1": {
+    "manifest_sha256": "1db97336b540301143b786d0278baf520826ce549c8a2bf9132c96393f14c189",
+    "memo_sha256": {
+      "truth-defenders": "f3262e11f5a98f81d8a2dabb9317efe30146ea7b52a29735d59dcdcd2660b0e2"
+    }
+  }
+}
