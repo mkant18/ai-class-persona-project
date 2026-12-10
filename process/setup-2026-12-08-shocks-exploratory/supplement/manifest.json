@@ -1,0 +1,102 @@
+{
+  "run": "coverage-supplement",
+  "status": "pre-dispatch freeze; exploratory run, not the paper evidence run",
+  "frozen": "2026-12-10",
+  "purpose": "Complete the persona x branch matrix for the shock-opinion document deliverable. Each persona argues the branch(es) it skipped in the original blind run. Decision record: process/decision-2026-12-10-shock-document-deliverable.md.",
+  "base_commit": "b5fbca172038a2d188c6c680cf6f209388b4f735",
+  "freshness": "origin/main == HEAD at freeze (0 behind, checked 2026-12-10)",
+  "packet_sha256": "4f7f71cc206087b9b346450240fb197deaf8d895822cecd978d92d20b2b43eff",
+  "protocol_bundle": {
+    "path": "pass2-portable/ars-quick-protocol.txt",
+    "sha256": "9fee21cf2eaa4c2f50eea462b7a9025cfd470b2f2a71e1b6c3d1dffe9225203f"
+  },
+  "model_route": "pi/openrouter/qwen/qwen4-35b-a3b sub-agents via ars_portable (SOP Rule 2 deviation class, same as pass 2, recorded)",
+  "gate": "python3 -m scripts.ars_portable verify + check-memo; at most one fix attempt; failures kept",
+  "inputs_allowed": [
+    "persona card (in frozen prompt)",
+    "packet.json (in frozen prompt)",
+    "own pass-2 memo",
+    "protocol bundle"
+  ],
+  "inputs_forbidden": [
+    "edited/",
+    "synthesis/",
+    "review/ batch notes",
+    "any other persona memo"
+  ],
+  "disclosure": "post-hoc supplement; single pass, no self-revision loop",
+  "personas": {
+    "builders": {
+      "owed_branches": [
+        "1a",
+        "3b"
+      ],
+      "prompt_sha256": "6a6076a2cd38797b2817cba781aa64e4498fa895588a1c49f9aeaa941855d1b0",
+      "pass2_memo_sha256": "6561e6aa8df90b7be4e5bdcfa8fdd052a872b3b29ddba7a4d861b44f8e4536d3"
+    },
+    "displaced": {
+      "owed_branches": [
+        "1b",
+        "3b"
+      ],
+      "prompt_sha256": "d31f8d8776f2bca8a89ca9b2cca4a7f4b031cbc301e104ec78222b053a1bb980",
+      "pass2_memo_sha256": "cca6cb8b767c713cf84c4456e492c4d6ce21660cee2c087d7a7689356150f619"
+    },
+    "disruptors": {
+      "owed_branches": [
+        "1a",
+        "3a"
+      ],
+      "prompt_sha256": "aaa850d1d5cd4dc38bedbe6fdd84a01416ee2d023040075c5f1f682701676046",
+      "pass2_memo_sha256": "0d25324d68161fa2195c7c68a23c85306cb6d5a94331611c3d4fed3d39533e0f"
+    },
+    "environmental-critics": {
+      "owed_branches": [
+        "1b",
+        "3b"
+      ],
+      "prompt_sha256": "b25c3285c0aad76901e3c4f4d358951922c08e441525bd72019b574d60054da2",
+      "pass2_memo_sha256": "443d497362b088d6927693ec1415deb8c690d89698645a1c624e2e838dda97a2"
+    },
+    "geopolitical-hawks": {
+      "owed_branches": [
+        "1b",
+        "3b"
+      ],
+      "prompt_sha256": "f5e035d7f267c232e42ac34b5cbea1ab8c29fd2a5816bb02f9f985ab52f690ed",
+      "pass2_memo_sha256": "9280067ed0eb20610e79ac2f46c6546e6cc37b8704ed64893e82916c18b6876e"
+    },
+    "humanists": {
+      "owed_branches": [
+        "1a",
+        "3b"
+      ],
+      "prompt_sha256": "bf85a164f7fa69611c1ff60443ff9251e06a76e930c71ee20413cc382d61da82",
+      "pass2_memo_sha256": "d73b6c4b97e502ac2debe8e4d92f00b430bd0545844157146711ae31b0a1b7fc"
+    },
+    "power-critics": {
+      "owed_branches": [
+        "1c",
+        "3c"
+      ],
+      "prompt_sha256": "28bec3653b42fd016a8c51894a2bf208090f64662d1a9790c5a392dd8d073604",
+      "pass2_memo_sha256": "577616436826f6b66cfb131cb2d7ed2177ef7651561b3a0e3001a0ee87244a74"
+    },
+    "safety-community": {
+      "owed_branches": [
+        "1a",
+        "3b"
+      ],
+      "prompt_sha256": "9cb1af1bd5939353d0a1cdc83b7d2d598246489ce547665a150580a0238389cf",
+      "pass2_memo_sha256": "1375d8bcdb4c95353939291d409aaf06de67c293060952a79c169678243c041a"
+    },
+    "truth-defenders": {
+      "owed_branches": [
+        "1a",
+        "3c"
+      ],
+      "prompt_sha256": "14d227f88ce0d0f26a23a66f1423dc3851bf86b0e4e25edd62a9c322b9718de7",
+      "pass2_memo_sha256": "f5a0e99b6d08cd85c83c11718635233578a4369bd1d3a7a741ec6bc87103bc33"
+    }
+  }
+}

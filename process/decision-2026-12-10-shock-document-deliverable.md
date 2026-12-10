@@ -1,0 +1,23 @@
+# Decision record: shock-document deliverable decisions (10 Dec 2026)
+
+- **Decider:** Michael (sole author), in thread, 10 Dec 2026.
+- **Subject:** the final deliverable — the Word shock-opinion document planned in `writing/plan/deliverable-plan-shock-document-2026-12-10-v0.{1,2,3}.md`.
+- **Status:** recorded by the coordinator from Michael's messages; verbatim intent preserved below. This record covers decisions made in one session and supersedes the open-question framing in plan v0.3 §0.
+
+## Decisions
+
+1. **Likelihoods excluded (D1).** No likelihood discussion anywhere in the document; the shocks are taken as given.
+2. **Branch-coverage supplement round: GO (D7).** Michael: "I DO want a supplement round, with the tagging safeguards." One round of nine runs; each persona writes its two skipped branches under the plan v0.3 §3 safeguards: inputs strictly the persona card + frozen `packet.json` + that persona's unedited `pass2-portable/` memo (never `edited/`, synthesis or batch notes); exact provenance frozen pre-dispatch; `pi/openrouter/qwen4-35b-a3b` via `ars_portable` (SOP Rule 2 deviation class, recorded); single-pass + `verify`/`check-memo` gate; no self-revision loop, disclosed; per-branch `[COVERAGE SUPPLEMENT — …]` tags carrying the verbatim pass-2 skip reason (or the reviewer-supplied caveat for Humanists 1a/3b and Truth Defenders 1a); outputs in `process/setup-2026-12-08-shocks-exploratory/supplement/` with receipts, gates and a process record.
+3. **Opinion fidelity: full-fidelity through unification (D8).** Michael: "the opinions should be full-fidelity, but doing so through essentially unifying the persona's beliefs through the two passes and the cross-persona passes." One unified belief statement per persona per branch, synthesized across pass 1, pass 2, the `edited/` generation and the supplement — not one generation quoted over another. Michael authorized consulting the personas for this process: "You can consult the personas for this process … using model:pi/openrouter/qwen/qwen4-35b-a3b sub-agents to do so. (record this decision please)". **Recorded:** unification consultations run on `pi/openrouter/qwen4-35b-a3b` sub-agents, each seeing only that persona's own materials (its pass-1/pass-2/supplement memos, its `edited/` memo, the packet and evidence sheet) — no cross-persona input, preserving the lens.
+4. **Hard page limit.** Michael: "I'm hard limited though to like 27 pages double-spaced including the placeholders that I must write." 12-pt Times New Roman, double-spaced, ~250 words/page → ~6,750 words total. His placeholders (3 × ~4 pp commentary + ~6 pp methodology) plus ~1 pp background consume ~19 pp, leaving ~8 pp for the shock × model analysis. **The resulting allocation trade-off is presented to Michael as plan v0.4 decision D9 and is open.**
+5. Earlier same-day decisions carried over: `synthesis-review-2026-12-10` merged and treated as reviewed (D2); disclosure wording lives in the methodology section (D3); cross-cutting themes and the stress question inside all three scenarios (D6); `python-docx` in `~/.venvs/docx-render` (D5).
+
+6. **Page allocation resolved (D9), 10 Dec.** Michael: trim the analysis slightly and trim the methodology too; "closer to B" overall, but the per-persona treatment "closer to A" — "mini-positions sounds too wrong and AI-sounding". Final allocation within the 27-pp cap: **background 1 pp; methodology placeholder 4 pp; commentary placeholders 3 pp × 3 = 9 pp; analysis 13 pp (~4.3 pp per scenario)**. The analysis uses A-style branch-level coalition/divergence prose: every persona is named inside each branch section with its unified position; there are no individual per-persona opinion blocks in the document. The full-fidelity unified belief sheets remain in the repo (`writing/deliverable/unified-beliefs/`) as the content source and record.
+7. **Supplement round launched, 10 Dec.** Michael: "go" on the supplement round. Prompts and manifest frozen in `process/setup-2026-12-08-shocks-exploratory/supplement/` (base commit `b5fbca1`, `origin/main` == HEAD at freeze); nine consultations dispatched to `pi/openrouter/qwen/qwen4-35b-a3b` sub-agents.
+
+## Consequences
+
+- Plan v0.4 (`writing/plan/deliverable-plan-shock-document-2026-12-10-v0.4.md`) is the active plan; v0.1–v0.3 are superseded drafts.
+- Phase 1 (supplement round) is authorized and may start; its prompt freeze and manifest still require the usual pre-dispatch freshness and input-freeze gate.
+- The exploratory pre-freeze status of `packet.json` is unaffected: the supplement and any unification do not convert exploratory arguments into post-freeze evidence.
+- Every retained claim in the document still requires Michael's human verification and disposition.
