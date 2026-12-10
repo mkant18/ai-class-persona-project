@@ -1,0 +1,19 @@
+# Independent Synthesis Note — Batch 1 (`builders`, `displaced`, `disruptors`)
+
+- **Date:** 2026-12-10
+- **Reviewer:** Batch 1 independent review, `pi/openrouter/qwen/qwen4-35b-a3b`
+- **Scope:** read-only assessment of `synthesis/cross-persona-synthesis-qwen4-35b-a3b.md` from Batch 1's three cards, plus the prose edits written to `edited/<persona>/memo.md` (Pass 2 baselines untouched).
+
+## How the synthesis looked from Batch 1's perspective
+
+The synthesis handled Batch 1's mechanisms with high fidelity. Builders' endogenous-checking-cost claim opened the "distinct insights" list, and its 2b two-tier market, loss-axis independence in 2a, certifier-as-regulator chain, 3c "duty, not ownership" map error, and the disciplined E6 caveat ("an unverified indicator, not evidence") were all carried accurately. Displaced's formation-variable gap, the indemnity-insolvency-under-correlation chain ("every firm calls the indemnity in the same week"), the warranty-giver role shift, and the review-only-formation "not established" hole were quoted faithfully, and the synthesis adopted Displaced's sharper 1c signpost (postings splitting into review-only vs drafting-and-review titles) as the model of a checkable observable. Disruptors' material — the missing data-residency axis, institutionally-set checking cost, "cheap checking does not distribute agency," capitalized losses as a novel loss vehicle — was given structural weight as the "missing third axis" case, and the synthesis fairly recorded that Disruptors alone skipped 3a and that its 3b arguments are a structural gap.
+
+Three weaknesses deserve attention. First, the synthesis's evidence statements are frozen at Pass 2 and now stale for these cards: it says E3 is unverified "everywhere" and mentions no N-references, while the edited receipts verify N1–N10 as links (the $5M claim itself remains the company's own), and it cannot see that semantic-scholar answered for displaced and disruptors (builders' receipt: arxiv, crossref, openalex only). Second, its privilege discussion predates the link-verified N9/N10 coverage of the Heppner/Warner rulings and ChatGPT discoverability; adjacent coverage does not establish a controlling third-party-AI ruling, but the evidentiary backdrop moved. Third, its branch-coverage table records Builders' 1a skip with a fit reason but Humanists'/Truth Defenders' skips without reasons (Batches 2–3 territory); all three Batch 1 skips carried stated reasons, preserved in the edited memos.
+
+## What this review fixed
+
+1. **Prose rewrite.** All three edited memos convert `(1)/(2)/→` notation into cohesive argumentative prose, keeping every required element: two argued branches per shock plus skipped-branch reasons, causal chains with named actors and incentives, map challenges, junior effects, 2030 signposts with falsifiers, per-branch objection/answer pairs, one stress question, Citations and Methods.
+2. **Missing-evidence fixes.** E1's duty anchor now has reporting-level support (N1, link-only); E3's insurance story carries link-verified N2–N4 with the claim still self-reported; E4/E5 recruiting gains N5/N6; E6's ~3.2% gains N7; Arizona/Utah "from memory" hedges point at N8; privilege skips cite N9/N10 without upgrading their status.
+3. **Data residency / infrastructure / access framing made explicit** in every branch where the cards' mechanisms run through gates, tooling ownership, in-house capacity, or stack residency.
+4. **Citation tables and Methods rebuilt** to mirror each `edited/<persona>/receipt.json` exactly, with the new `receipt_sha256` recorded in Methods (builders `98936842…`, displaced `b465219c…`, disruptors `19f77335…`).
+5. **Gates.** All three `check-memo` runs returned `passed: true` (five checks each; `gate.json` beside each memo). SOP Rule 3 held: no voting, ranking, or likelihood estimates.

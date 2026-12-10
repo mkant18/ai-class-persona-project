@@ -1,0 +1,497 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T06:50:27Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex"
+  ],
+  "refs": [
+    {
+      "id": "E1",
+      "title": "American Bar Association, Formal Opinion 512, Generative Artificial Intelligence Tools",
+      "doi": null,
+      "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics_community_resources/ethics-opinion-letter-editor/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E2",
+      "title": "Dahl, Magesh, Suzgun and Ho, 'Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models', Journal of Legal Analysis 16(1)",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "E3",
+      "title": "Crosby, 'AI Agent Insurance: Why Crosby Insured Its Legal Agents' (company's own claim of $5M AI-agent liability coverage from Testudo; packet listed it as 'Building safer lawyer agents')",
+      "doi": null,
+      "url": "https://www.crosbylegal.com/blog/ai-agent-insurance",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "AI Agent Insurance: Why Crosby Insured Its Legal Agents | Crosby | The AI-Powered Law Firm"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E4",
+      "title": "NALP press release on 2025 law-student recruiting",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E5",
+      "title": "NALP research on lateral hiring",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E6",
+      "title": "Thomson Reuters Institute, Law Firm Financial Index Q3 2026",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E7",
+      "title": "Thoughtworks blog post, 'Jev decision models: What you need to know and why'",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E8",
+      "title": "TechCrunch, 'Sequoia-backed Crosby launches a new kind of AI-powered law firm'",
+      "doi": null,
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N1",
+      "title": "Masanet and colleagues, 'Recalibrating global data center energy-use estimates', Science 367(6481)",
+      "doi": "10.1126/science.aba3758",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Recalibrating global data center energy-use estimates",
+            "doi": "10.1126/science.aba3758"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Recalibrating global data center energy-use estimates",
+            "doi": "https://doi.org/10.1126/science.aba3758",
+            "id": "https://openalex.org/W3007855629",
+            "year": 2020
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "N2",
+      "title": "Strubell, Ganesh and McCallum, 'Energy and Policy Considerations for Deep Learning in NLP', Proceedings of ACL 2019",
+      "doi": null,
+      "url": "https://aclanthology.org/P19-1355/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Energy and Policy Considerations for Deep Learning in NLP - ACL Anthology"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N3",
+      "title": "Li, Yang, Islam and Ren, 'Making AI Less \"Thirsty\": Uncovering and Addressing the Secret Water Footprint of AI Models', arXiv:2304.03271",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2304.03271",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "[2304.03271] Making AI Less &#34;Thirsty&#34;: Uncovering and Addressing the Secret Water Footprint of AI Models"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N4",
+      "title": "Amoore, 'Cloud geographies: Computing, data, sovereignty', Progress in Human Geography",
+      "doi": "10.1177/0309132516662147",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Cloud geographies: Computing, data, sovereignty",
+            "doi": "https://doi.org/10.1177/0309132516662147",
+            "id": "https://openalex.org/W2513125193",
+            "year": 2016
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by openalex"
+    },
+    {
+      "id": "N5",
+      "title": "LawNext (Bob Ambrogi), 'Arizona Is First State to Eliminate Ban on Non-Lawyer Ownership of Law Firms'",
+      "doi": null,
+      "url": "https://www.lawnext.com/2020/08/arizona-is-first-state-to-eliminate-ban-on-nonlawyer-ownership-of-law-firms.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Arizona Is First State To Eliminate Ban On Nonlawyer Ownership Of Law Firms | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N6",
+      "title": "LawNext, 'Five Years After Reform: Stanford Study Offers Comprehensive Look at Legal Innovation in Arizona and Utah'",
+      "doi": null,
+      "url": "https://www.lawnext.com/2025/06/five-years-after-reform-stanford-study-offers-comprehensive-look-at-legal-innovation-in-arizona-and-utah.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Five Years After Reform: Stanford Study Offers Comprehensive Look at Legal Innovation in Arizona and Utah | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N7",
+      "title": "LawNext (Bob Ambrogi), 'In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology but Need Not Become Experts' (reporting on ABA Formal Opinion 512)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "N8",
+      "title": "LawNext, 'Norm Ai Raises $50 Million From Blackstone, Launches AI-Native Law Firm'",
+      "doi": null,
+      "url": "https://www.lawnext.com/2025/11/norm-ai-raises-50-million-from-blackstone-launches-ai-native-law-firm.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Norm Ai Raises $50 Million from Blackstone, Launches AI-Native Law Firm | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "80f038a487dbcb9ddd4696e1ef26cc0ebdc0ec343fa65848dcdb03508921cf38"
+}
