@@ -1,0 +1,141 @@
+{
+  "run": "scenario-3b-persona-input",
+  "status": "pre-dispatch freeze; EXPLORATORY and post-hoc; not the paper evidence run",
+  "frozen": "2026-12-10",
+  "base_commit": "ea3e9d30df1999ae80c2d3a1cdbc71bf4b1c448a",
+  "freshness": "git fetch origin run 2026-12-10; branch scenario-economist-v012-cuts-20261210-1505 up to date with its origin; ars_portable check passed at pinned commit 140a4d60ec04",
+  "orchestrator_plan": "process/revision-2026-12-10-scenario-1-economist-pass/orchestrator-prompt-scenario-3b-persona-input.md",
+  "branch_argued": "3b. A privilege ruling: courts hold that using a third-party AI waives privilege or work product protection (status unverified), pushing sensitive work onto private or local models.",
+  "packet": "process/setup-2026-12-08-shocks-exploratory/packet.json",
+  "packet_sha256": "4f7f71cc206087b9b346450240fb197deaf8d895822cecd978d92d20b2b43eff",
+  "protocol_bundle": {
+    "path": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/ars-quick-protocol.txt",
+    "sha256": "9fee21cf2eaa4c2f50eea462b7a9025cfd470b2f2a71e1b6c3d1dffe9225203f"
+  },
+  "model_route": "pi/openrouter/qwen/qwen4-35b-a3b sub-agents via ars_portable (SOP rule 2 deviation class, authorized by Michael for this run, recorded)",
+  "concurrency": 3,
+  "extra_evidence": null,
+  "gate": "python3 -m scripts.ars_portable verify + check-memo; at most one fix attempt (marks/sections only); failed attempts kept",
+  "inputs_allowed": [
+    "persona card and packet (inside the frozen prompt)",
+    "that persona's own earlier memos listed below",
+    "protocol bundle"
+  ],
+  "inputs_forbidden": [
+    "edited/",
+    "synthesis/",
+    "review/",
+    "writing/deliverable/unified-beliefs/",
+    "any other persona's output"
+  ],
+  "personas": {
+    "builders": {
+      "persona": "Builders",
+      "branch": "3b",
+      "prompt": "prompts/builders.txt",
+      "prompt_sha256": "3437152346d7d6b256070ef4b1e72b8d0fa68431cd0c7a57991b14b672c4f666",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1/round1/builders.md": "5581e0bdc79bc0a2bef91486fc8e91463150a39e887bf1573890f3dd7263f837",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable/builders/memo.md": "6561e6aa8df90b7be4e5bdcfa8fdd052a872b3b29ddba7a4d861b44f8e4536d3",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/builders/memo.md": "e2cf51387077c27e42558cb012b50b7218e51adc034bdb68b8c833470022e881"
+      }
+    },
+    "displaced": {
+      "persona": "Displaced",
+      "branch": "3b",
+      "prompt": "prompts/displaced.txt",
+      "prompt_sha256": "2fc3c953964d0c138cf8e0a6fbfcc8dcad932977f77b0c7da23b252365435e02",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1/round1/displaced.md": "acb4ae4862785de54bb823f1734689e5d52e3f5bad562cbfe0585120e1c2b25c",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable/displaced/memo.md": "cca6cb8b767c713cf84c4456e492c4d6ce21660cee2c087d7a7689356150f619",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/displaced/memo.md": "6025d6a98b0bd451480a008c9d1a73369097c03e951a14fbf32d814c609531f2"
+      }
+    },
+    "disruptors": {
+      "persona": "Disruptors",
+      "branch": "3b",
+      "prompt": "prompts/disruptors.txt",
+      "prompt_sha256": "dcc1ff8ef9d5ed77331547ddd782f1621281f4de1e257986d14945a09c2c7992",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1/round1/disruptors.md": "c449f35a7080cb48f6c65d74e080a114bf726d0ba77a8b4bd59ab8fcc8e01563",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable/disruptors/memo.md": "0d25324d68161fa2195c7c68a23c85306cb6d5a94331611c3d4fed3d39533e0f",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/disruptors/memo.md": "8115c6620154d9d92b7c0742ce712c410c617d191b9fd16974fb1e732fc0d3d3"
+      }
+    },
+    "environmental-critics": {
+      "persona": "Environmental Critics",
+      "branch": "3b",
+      "prompt": "prompts/environmental-critics.txt",
+      "prompt_sha256": "b52398eceaff5cfba490fb1c8b39c13edfb5c2bd52a4f2a6d644f70d6c62a91b",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1/round1/environmental-critics.md": "eb0f7b790639a9855554705e805163f10036bdfd8c905a38d7b215a9dfef69a3",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable/environmental-critics/memo.md": "443d497362b088d6927693ec1415deb8c690d89698645a1c624e2e838dda97a2",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/environmental-critics/memo.md": "4502f56dce573d57c66d7ecaf6f5e012dc87b2dc38695a9804205daa580e2406"
+      }
+    },
+    "geopolitical-hawks": {
+      "persona": "Geopolitical Hawks",
+      "branch": "3b",
+      "prompt": "prompts/geopolitical-hawks.txt",
+      "prompt_sha256": "577838851789136b48325feedb536cf5cbdae1467e58ae2caac00ea06199dbe4",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1/round1/geopolitical-hawks.md": "49bb9fc6dc80e282c9b0e478ea8645fb12273a2b238bca7c89a8bea1e69daf7c",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable/geopolitical-hawks/memo.md": "9280067ed0eb20610e79ac2f46c6546e6cc37b8704ed64893e82916c18b6876e",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/geopolitical-hawks/memo.md": "6440c04a4fd8f47fc077032112e385d2f8c94d477a43c9a81f0aa4808249239e"
+      }
+    },
+    "humanists": {
+      "persona": "Humanists",
+      "branch": "3b",
+      "prompt": "prompts/humanists.txt",
+      "prompt_sha256": "4966b81a241d6103d7a28ad45a7ea9e9a94e756e00259e16d51dcc7b9658f225",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1/round1/humanists.md": "8725e42829512359a91f0c9d33832d68b15ed434a8c5ef71ee12bbf5c13eb414",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable/humanists/memo.md": "d73b6c4b97e502ac2debe8e4d92f00b430bd0545844157146711ae31b0a1b7fc",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/humanists/memo.md": "dd21ed2d7c9172ed63fd214ed3f6d09e39a3755f981ef4fc57bb9d1ec941d747"
+      }
+    },
+    "power-critics": {
+      "persona": "Power Critics",
+      "branch": "3b",
+      "prompt": "prompts/power-critics.txt",
+      "prompt_sha256": "ae11b0b2044bb7e31c66d559f21c5e45d29f454554e87f6d3fe8c65576832838",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1/round1/power-critics.md": "7fed3f3770cf560a750319806e5e5324e9f85b40ff95d35dc6371aa9954ebe32",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable/power-critics/memo.md": "577616436826f6b66cfb131cb2d7ed2177ef7651561b3a0e3001a0ee87244a74",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/power-critics/memo.md": "c7a4a1342f51a8b4176bdc31ff0b40fbc93bfd19767c64698f97a6db44fe44dc"
+      }
+    },
+    "safety-community": {
+      "persona": "Safety Community",
+      "branch": "3b",
+      "prompt": "prompts/safety-community.txt",
+      "prompt_sha256": "50a8da9d9e0a787418f7179fdc0b5a7fb68021e9572a77cac67abd53e431be40",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1/round1/safety-community.md": "6796bc2ecec3b226c1567f8c7f6b4d7595f70233cf61ff924f480db4804c4ee6",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable/safety-community/memo.md": "1375d8bcdb4c95353939291d409aaf06de67c293060952a79c169678243c041a",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/safety-community/memo.md": "286f17c24128201091bd6c0ff4b4abf207e3191ebf89c9debfa0f2d7315a8333"
+      }
+    },
+    "truth-defenders": {
+      "persona": "Truth Defenders",
+      "branch": "3b",
+      "prompt": "prompts/truth-defenders.txt",
+      "prompt_sha256": "e4756d6104e6c9b727be976fe867c5aa2fea330fa47c1da815ffec96a2fb6dae",
+      "prefix_sha256_matches_supplement_prompt": true,
+      "own_earlier_memos_sha256": {
+        "process/setup-2026-12-08-shocks-exploratory/pass1-truth-defenders-100turns/round1/truth-defenders.md": "f3262e11f5a98f81d8a2dabb9317efe30146ea7b52a29735d59dcdcd2660b0e2",
+        "process/setup-2026-12-08-shocks-exploratory/pass2-portable-truth-defenders/truth-defenders/memo.md": "f5a0e99b6d08cd85c83c11718635233578a4369bd1d3a7a741ec6bc87103bc33",
+        "process/setup-2026-12-08-shocks-exploratory/supplement/truth-defenders/memo.md": "3078b8830750876fff60922ebd52c24fd8e936e981cd77273e83b09740d6cb9e"
+      }
+    }
+  }
+}
