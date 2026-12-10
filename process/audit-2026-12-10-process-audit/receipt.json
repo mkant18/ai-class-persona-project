@@ -1,0 +1,152 @@
+{
+  "audit_id": "audit-2026-12-10-process-audit",
+  "audit_date": "2026-12-10",
+  "orchestrator": "Claude Haiku 4.5 (T3 Code)",
+  "audit_type": "MANDATORY DEEP PROCESS AUDIT",
+  "scope": "Full project history: 258–281 commits, ~191 process records, 5 harness session stores, 3 artifact categories",
+  "workers": {
+    "W1": {
+      "title": "Decisions Ledger",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_file": "02-decisions-ledger.md",
+      "rows": 55,
+      "status": "complete",
+      "findings": "55 dated decision rows + 5 status rows; 51 decisions verified; D1–D3 open; P04–P07 pending"
+    },
+    "W2": {
+      "title": "Changes Ledger",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_file": "03-changes-ledger.md",
+      "rows": 267,
+      "status": "complete",
+      "findings": "269 commits on main (266 at snapshot + 3 concurrent shocks); all types mapped; docs 147, maintenance 46, feature 40, merge 24, bug-fix 10"
+    },
+    "W3": {
+      "title": "Passes & Receipts Audit",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_file": "04-passes-receipts.md",
+      "status": "complete",
+      "findings": "~35 runs inventoried; 77 receipts all ≥1 pending destination; 1 malformed receipt flagged; shock supplement 9/9 gates green"
+    },
+    "W4": {
+      "title": "Transcripts — Claude Code",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_file": "05-transcripts-claude.md",
+      "status": "complete",
+      "findings": "5 JSONL files (all 2026-11-29 & 2026-12-10); no Michael research dialogue; gap 2026-10-15 → 2026-11-29 (1.5 months)"
+    },
+    "W5": {
+      "title": "Transcripts — Codex & Pi",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_file": "06-transcripts-codex-pi.md",
+      "status": "complete",
+      "findings": "Codex: 4 sessions 2026-11-29 (session_index stale); Pi: 63 sessions 2026-12-10 all Qwen; gap 2026-09-23 → 2026-12-09 (2.5 months)"
+    },
+    "W6": {
+      "title": "Transcripts — Cross-Harness Coverage",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_file": "07-transcripts-cross-harness.md",
+      "status": "complete",
+      "findings": "OpenCode: 0 sessions; Gemini/Antigravity: empty; T3: 82 threads in 2-hour window; 5 harnesses disabled (Cursor, Grok, fx, Kiro, Muse)"
+    },
+    "W7": {
+      "title": "Commit-History Trace",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_file": "09-commit-trace.md",
+      "status": "complete",
+      "findings": "269 commits attributed; 177 T3 checkpoints; 4 git-silent windows; 2 orphaned entries; W1 decision linkage marked unavailable at time of run"
+    },
+    "W8": {
+      "title": "Artifacts & Versions Audit",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_file": "10-artifacts-versions.md",
+      "status": "complete",
+      "findings": "9 personas v0.1 adopted 2026-10-15 (never revised); 2 generated outputs (PDF v0.1 superseded, DOCX v0.2); 3 lineage flags; frozen inventory verified"
+    },
+    "W9": {
+      "title": "Synthesis — Summary & Results",
+      "model": "openrouter/qwen/qwen4-35b-a3b",
+      "provider": "pi",
+      "output_files": ["00-process-summary.md", "01-audit-results.md", "08-gaps.md"],
+      "status": "complete",
+      "findings": "Full narrative (2,250 words), verdict + per-category findings, 22-row gaps register; 5 corrections to brief documented"
+    },
+    "W10": {
+      "title": "Verification Review",
+      "model": "claude-haiku-5-5",
+      "provider": "claudeAgent",
+      "output_file": "11-verification-report.md",
+      "status": "complete",
+      "findings": "57 entries sampled; 41 held up; 20 failures recorded; confidence LOW; repo drift during audit (281 commits vs 267–269 ledgers)"
+    }
+  },
+  "output_directory": "process/audit-2026-12-10-process-audit/",
+  "output_files": [
+    "00-process-summary.md",
+    "01-audit-results.md",
+    "02-decisions-ledger.md",
+    "03-changes-ledger.md",
+    "04-passes-receipts.md",
+    "05-transcripts-claude.md",
+    "06-transcripts-codex-pi.md",
+    "07-transcripts-cross-harness.md",
+    "08-gaps.md",
+    "09-commit-trace.md",
+    "10-artifacts-versions.md",
+    "11-verification-report.md",
+    "receipt.json"
+  ],
+  "audit_summary": {
+    "total_workers": 10,
+    "total_ledger_rows": 599,
+    "decisions_verified": 51,
+    "decisions_open": 8,
+    "changes_mapped": 269,
+    "passes_inventoried": 35,
+    "receipts_audited": 77,
+    "harness_coverage": "Oct-Nov core research missing from local transcripts; Dec 9–10 fully captured; Oct-Dec git history complete",
+    "transcript_gaps": ["2026-09-23 → 2026-12-09 (Codex/Pi)", "2026-10-15 → 2026-11-29 (Claude Code)"],
+    "verification_confidence": "LOW",
+    "verification_failures": 20,
+    "gaps_identified": 22,
+    "corrections_to_brief": 5
+  },
+  "custody": {
+    "read_only_sources": ["git history (258–281 commits)", "~191 process records", "agents/", "schemas/", "rounds/ (historical)", "docs/", "writing/"],
+    "files_modified": "NONE (audit outputs only)",
+    "audit_outputs_only": true,
+    "artifact_directory": "process/audit-2026-12-10-process-audit/",
+    "no_rollback_needed": true
+  },
+  "constraints_followed": {
+    "stdlib_only": true,
+    "no_third_party_deps": true,
+    "read_only_workers": true,
+    "workers_no_tools": true,
+    "no_secure_admission": true,
+    "provenance_tagged": true,
+    "no_fabrication": true,
+    "process_records_not_findings": true,
+    "michael_disposition_required": true
+  },
+  "next_steps": [
+    "Review 00-process-summary.md (project narrative)",
+    "Review 01-audit-results.md (audit findings and verdict)",
+    "Review 08-gaps.md (unknowns register for Michael disposition)",
+    "Review 11-verification-report.md (ledger verification failures; confidence LOW)",
+    "Address gap items G1–G22 (Notion sync verification, receipt destinations, Oct–Nov transcript recovery, etc.)",
+    "Human claim disposition for all pending items (chamber01 dispositions, shock deliverable, memo approvals)"
+  ],
+  "timestamp_start": "2026-12-10T00:00:00Z",
+  "timestamp_complete": "2026-12-10T07:50:00Z",
+  "audit_duration_minutes": 470,
+  "orchestration_note": "All workers read-only. No modifications to source code, schemas, or process records. Audit outputs are process records per AGENTS.md; Michael's human claim disposition still applies. Qwen4-35B audit unqualified for chamber research; this audit is project-history documentation only, not research findings."
+}
