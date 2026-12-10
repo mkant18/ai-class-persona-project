@@ -34,3 +34,23 @@
 - Nine consultations dispatched 10 Dec to `pi/openrouter/qwen/qwen4-35b-a3b` sub-agents (coordinator thread `ffc6c07f`), one per persona, each instructed to follow `prompts/<persona>.txt` + the pass-2 route-B protocol (refs → `ars_portable verify` → memo → `check-memo`), write only inside its own `supplement/<persona>/` folder, and not commit.
 - Outputs to be verified by the coordinator as they land (gates replayed read-only), then committed per persona.
 - Next after all nine gate: Phase 1b unification consultations (`writing/deliverable/unified-beliefs/`), then Phase 2 drafting per plan v0.5.
+
+## Results (10 Dec 2026)
+
+All nine consultations completed; every gate passed and was replayed read-only by the coordinator before commit. Banned-word spot-checks clean in all nine (the only grep hits are the memos' own compliance notes).
+
+| Persona | Owed | Gate | Attempt history | Notes |
+|---|---|---|---|---|
+| Geopolitical Hawks | 1b, 3b | passed | first attempt | E1 unverified (403); 3b argued as explicit hypothetical |
+| Displaced | 1b, 3b | passed | first attempt | S2 unavailable (429), noted in Methods |
+| Truth Defenders | 1a, 3c | passed | attempt 2 (citation-mark line split only; attempt 1 preserved) | — |
+| Humanists | 1a, 3b | passed | first attempt | thinnest citation base of the round (E2 only); persona's original skips had no stated reason |
+| Power Critics | 1c, 3c | passed | first attempt | — |
+| Disruptors | 1a, 3a | passed | first attempt | 927 wc words vs ~900 cap after one trim; 3a now has all nine perspectives |
+| Builders | 1a, 3b | passed | first attempt | ~955 prose words vs ~900 cap (Methods disclosure residual) |
+| Environmental Critics | 1b, 3b | passed | first attempt | adds resolver-verified outside-sheet source L1 (Power Hungry Processing, doi 10.1145/3630106.3658542); 1,048 wc words vs cap |
+| Safety Community | 1a, 3b | passed | first attempt | both refs verified; S2 = LawSites secondary link for ABA 512 |
+
+Defects/disclosure list for the deliverable: Humanists citation thinness; Builders and Disruptors length residuals; Environmental Critics' outside-sheet L1 (resolver-verified before use); E1/ABA unverified in every memo (403/no resolver match); E3/E4–E6 unverified or link-less throughout.
+
+**Matrix status: complete.** Every persona × branch cell now has persona text (blind run or tagged supplement). Next: Phase 1b unification consultations (`writing/deliverable/unified-beliefs/`).
