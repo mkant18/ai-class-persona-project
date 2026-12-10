@@ -1,0 +1,56 @@
+{
+  "persona": "displaced",
+  "attempt": 2,
+  "prompt_sha256": "df51c5da1be5fb7ece9b008d6864b2f2e41e1ae3b8c399665ec53f3db2e832a6",
+  "log": "logs/displaced-attempt-2.jsonl",
+  "log_sha256": "45b352c90bff8fc2350fcbc5b23aeda3abca89deebd81e060195b6afcce786a1",
+  "seconds": 3600.9,
+  "gate": {
+    "passed": false,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": false,
+        "detail": "final result event: missing"
+      },
+      {
+        "name": "required_sections",
+        "ok": false,
+        "detail": "missing: Citations, Methods"
+      },
+      {
+        "name": "citations_marked",
+        "ok": false,
+        "detail": "memo has no links"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      },
+      {
+        "name": "exit_code",
+        "ok": false,
+        "detail": "claude exited -1: timed out after 3600 seconds. [claude-code:unrecognized_model] {\"model\":\"qwen4-35b-a3b-abliterated:iq4_xs\",\"query_source\":\"sdk\"}"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-displaced-attempt-2-_n9bdsf9"
+}

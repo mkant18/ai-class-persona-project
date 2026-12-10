@@ -1,0 +1,56 @@
+{
+  "persona": "truth-defenders",
+  "attempt": 1,
+  "prompt_sha256": "8d1cf935f408ee3395e40f6f92e4c99bd775a478946489486f6dbe79d22ea53c",
+  "log": "logs/truth-defenders-attempt-1.jsonl",
+  "log_sha256": "843b022fed21a59ae8ac87ecc35165548201cd7d873de4f7af0eb930d9adea04",
+  "seconds": 2790.3,
+  "gate": {
+    "passed": false,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": false,
+        "detail": "final result event: error_max_turns"
+      },
+      {
+        "name": "required_sections",
+        "ok": false,
+        "detail": "missing: Citations, Methods"
+      },
+      {
+        "name": "citations_marked",
+        "ok": false,
+        "detail": "memo has no links"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      },
+      {
+        "name": "exit_code",
+        "ok": false,
+        "detail": "claude exited 1: [claude-code:unrecognized_model] {\"model\":\"qwen4-35b-a3b-abliterated:iq4_xs\",\"query_source\":\"sdk\"}"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-truth-defenders-attempt-1-b4tmsu5j"
+}

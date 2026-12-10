@@ -1,0 +1,56 @@
+{
+  "persona": "power-critics",
+  "attempt": 1,
+  "prompt_sha256": "b80c8428e38d94fe5352659f10cac442095a90b58b7682a0bd53b8e6c5bd5357",
+  "log": "logs/power-critics-attempt-1.jsonl",
+  "log_sha256": "5d69989a75ad42fa7526cb0e1a64c776470bedb994ad5490bd398ed628a3c50f",
+  "seconds": 1493.0,
+  "gate": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: arxiv, crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": true,
+        "detail": "final result event: success"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_marked",
+        "ok": true,
+        "detail": "4 links; unmarked: none"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-power-critics-attempt-1-0uphplmw",
+  "output_sha256": "1280a56fb3f7240f65f069ba65594069595d5606a0ae2d35ee6e261aec0bada6",
+  "review_flags": {
+    "missing_headings": [],
+    "words": 1806
+  }
+}

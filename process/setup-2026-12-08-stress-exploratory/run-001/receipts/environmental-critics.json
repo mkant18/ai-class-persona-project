@@ -1,0 +1,35 @@
+{
+  "route_id": "local-stress-v1",
+  "route_sha256": "0b067332a4f8b8d72aea5d5697ac9cdd52db6b23b15272c6bec99ab51c0bbb79",
+  "provider": "local",
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "auth_class": "none",
+  "termination": "stop",
+  "usage": {
+    "input_tokens": 2452,
+    "output_tokens": 2180,
+    "cost_microusd": 0
+  },
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "loopback": true,
+  "settings": {
+    "reasoning_effort": "none"
+  },
+  "raw_content_sha256": "0c360a4302034692b4d169b91ef836c1a1bf5c7cdbfec9831ec477188a2456e0",
+  "persona": "environmental-critics",
+  "world_order": "BCA",
+  "prompt_sha256": "0e821e8a866bb686ac4c7a8a2bc137a4e679bda41477e1feb804fbc362f1ca5b",
+  "output_sha256": "0c360a4302034692b4d169b91ef836c1a1bf5c7cdbfec9831ec477188a2456e0",
+  "seconds": 45.1,
+  "review_flags": {
+    "missing_headings": [],
+    "percentage": [
+      "16%",
+      "3.2%"
+    ],
+    "ranking or vote": [
+      "rank"
+    ],
+    "words": 1643
+  }
+}

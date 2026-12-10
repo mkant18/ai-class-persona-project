@@ -1,0 +1,59 @@
+{
+  "persona": "geopolitical-hawks",
+  "attempt": 1,
+  "prompt_sha256": "ec71633faaf63ecf3431ab396fa1a3df6d62336aaf40ae108802a6c291dcfb67",
+  "log": "logs/geopolitical-hawks-attempt-1.jsonl",
+  "log_sha256": "b0ede2dda42e1a055fe15f839e4b2ed373827782556f17affe3bc5e3799d335d",
+  "seconds": 1417.4,
+  "gate": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": true,
+        "detail": "final result event: success"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_marked",
+        "ok": true,
+        "detail": "3 links; unmarked: none"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-geopolitical-hawks-attempt-1-qphlizb1",
+  "output_sha256": "3345363dfd1fdbdeebe62814ea0e45f5eb366c414132ac7e51cb99cbdcb71cdf",
+  "review_flags": {
+    "missing_headings": [],
+    "percentage": [
+      "16%"
+    ],
+    "words": 1752
+  }
+}

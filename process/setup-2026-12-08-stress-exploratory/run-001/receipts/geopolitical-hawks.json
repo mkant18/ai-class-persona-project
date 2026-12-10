@@ -1,0 +1,37 @@
+{
+  "route_id": "local-stress-v1",
+  "route_sha256": "0b067332a4f8b8d72aea5d5697ac9cdd52db6b23b15272c6bec99ab51c0bbb79",
+  "provider": "local",
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "auth_class": "none",
+  "termination": "stop",
+  "usage": {
+    "input_tokens": 2436,
+    "output_tokens": 2478,
+    "cost_microusd": 0
+  },
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "loopback": true,
+  "settings": {
+    "reasoning_effort": "none"
+  },
+  "raw_content_sha256": "94c2378386ef9610ce0f45b1505a1828c852c487e7545b6bd5264495014408a4",
+  "persona": "geopolitical-hawks",
+  "world_order": "BCA",
+  "prompt_sha256": "e44159548946fecf8137f3f9ffe8f1f707272fc72c29bd800cb5bcdce63eb4e3",
+  "output_sha256": "94c2378386ef9610ce0f45b1505a1828c852c487e7545b6bd5264495014408a4",
+  "seconds": 50.9,
+  "review_flags": {
+    "missing_headings": [],
+    "probability or likelihood word": [
+      "probability"
+    ],
+    "percentage": [
+      "16%"
+    ],
+    "ranking or vote": [
+      "ranking"
+    ],
+    "words": 1957
+  }
+}

@@ -82,6 +82,121 @@ class GateTests(unittest.TestCase):
         events[4] = assistant(tool_use('t3', 'Bash', command='python3 scripts/semantic_scholar_client.py again'))
         self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
 
+    def script_run_events(self, script, output, command='python -I resolver_check.py'):
+        events = good_events()
+        del events[2:6]  # drop the two direct resolver calls
+        events[2:2] = [
+            assistant(tool_use('w1', 'Write', file_path='/tmp/work/resolver_check.py', content=script)),
+            tool_result('w1'),
+            assistant(tool_use('b1', 'Bash', command=command)), tool_result('b1', content=output)]
+        return events
+
+    CHECK_SCRIPT = ('from crossref_client import CrossrefClient\n'
+                    'from semantic_scholar_client import SemanticScholarClient\nITEMS = []\n')
+    ROUND2_SCRIPT = ('from openalex_client import OpenAlexClient\n'
+                     'from semantic_scholar_client import SemanticScholarClient\nprint("x")\n')
+    # Shapes taken from Builders attempt 2 (9 Dec 2026): real answers beside a dead link and a rate-limited index.
+    CHECK_OUTPUT = (
+        '[{"id": "E2", "checks": [{"index": "crossref-doi", "hit": false, "title": null, "DOI": null},\n'
+        ' {"index": "crossref-title", "hit": true, "title": ["Large Legal Fictions"], "DOI": "10.1093/jla/laae003"},\n'
+        ' {"index": "semantic-scholar", "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"},\n'
+        ' {"index": "url", "url": "https://crosby.com/x", "status": -1, '
+        '"snippet": "network error: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"}]}]')
+    ROUND2_OUTPUT = (
+        '{"openalex": [{"id": "E2", "hit": true, "id_field": "https://openalex.org/W4400047099", "year": 2024}],\n'
+        ' "s2": [{"id": "E2", "result": {"matched": true, "paperId": "3d3a55074000b375625c6233332f08648430d413"}}]}')
+
+    def run_scripts(self, *runs):
+        events = good_events()
+        del events[2:6]
+        extra = []
+        for number, (name, script, output) in enumerate(runs):
+            extra += [assistant(tool_use('w%d' % number, 'Write', file_path='/tmp/work/' + name, content=script)),
+                      tool_result('w%d' % number),
+                      assistant(tool_use('b%d' % number, 'Bash', command='cd /tmp/work && python -I ' + name + ' 2>&1 | tail -80')),
+                      tool_result('b%d' % number, content=output)]
+        events[2:2] = extra
+        return cs.evaluate_gate(events, GOOD_MEMO)
+
+    def test_attempt_two_shape_passes_on_crossref_and_openalex_despite_dead_link(self):
+        gate = self.run_scripts(('resolver_check.py', self.CHECK_SCRIPT, self.CHECK_OUTPUT),
+                                ('resolver_round2.py', self.ROUND2_SCRIPT, self.ROUND2_OUTPUT))
+        detail = next(c for c in gate['checks'] if c['name'] == 'resolver_calls')
+        self.assertTrue(detail['ok'], detail)
+        self.assertIn('crossref', detail['detail'])
+        self.assertIn('openalex', detail['detail'])
+
+    def test_rate_limited_resolver_alone_does_not_count(self):
+        gate = self.run_scripts(('resolver_check.py', self.CHECK_SCRIPT, self.CHECK_OUTPUT))
+        detail = next(c for c in gate['checks'] if c['name'] == 'resolver_calls')
+        self.assertFalse(detail['ok'], detail)  # only crossref answered; semantic-scholar returned an error
+
+    DISPLACED_SCRIPT = (
+        'from semantic_scholar_client import SemanticScholarClient\nfrom openalex_client import OpenAlexClient\n'
+        'from crossref_client import CrossrefClient\nfrom arxiv_client import ArxivClient\n'
+        'print("   ", label, "->", json.dumps(keys))\nshow("s2", s2.lookup({"title": title}))\n'
+        'oa.title_search(title="Generative AI at Work")\n')
+    DISPLACED_OUTPUT = (
+        '== Dahl et al Large Legal Fictions\n'
+        '    openalex -> {"title": "Large Legal Fictions: Profiling", "doi": "https://doi.org/10.1093/jla/laae003", '
+        '"id": "https://openalex.org/W4400047099"}\n'
+        '    crossref -> {"title": ["Large Legal Fictions: Profiling"], "container-title": ["Journal of Legal Analysis"]}\n'
+        '    arxiv -> {"title": "Large Legal Fictions: Profiling", "year": 2024}\n'
+        '    s2 ERROR SemanticScholarUnavailable S2 API HTTP 429 after 3 retries\n'
+        '== Hui Reshef Zhou\n    openalex -> None\n    crossref -> None\n    arxiv -> None\n')
+
+    def test_displaced_labelled_lines_pass_on_three_resolvers(self):
+        gate = self.run_scripts(('_verify.py', self.DISPLACED_SCRIPT, self.DISPLACED_OUTPUT))
+        detail = next(c for c in gate['checks'] if c['name'] == 'resolver_calls')
+        self.assertTrue(detail['ok'], detail)
+        for name in ('openalex', 'crossref', 'arxiv'):
+            self.assertIn(name, detail['detail'])
+
+    def test_none_err_and_not_matched_lines_never_count(self):
+        output = ('    openalex -> None\n    crossref -> None\n    arxiv -> None\n'
+                  '    s2 ERROR SemanticScholarUnavailable S2 API HTTP 429 after 3 retries\n'
+                  '    s2 -> {"matched": false, "paperId": null}\n    crossref ERR URLError boom\n')
+        gate = self.run_scripts(('_verify.py', self.DISPLACED_SCRIPT, output))
+        self.assertFalse(passed(gate, 'resolver_calls'))
+
+    def test_one_labelled_resolver_alone_is_not_enough(self):
+        output = ('    openalex -> {"title": "Generative AI at Work", "id": "https://openalex.org/W4407142724"}\n'
+                  '    crossref -> None\n    arxiv -> None\n')
+        gate = self.run_scripts(('_verify.py', self.DISPLACED_SCRIPT, output))
+        self.assertFalse(passed(gate, 'resolver_calls'))
+
+    def test_full_crossref_record_with_doi_counts(self):
+        output = ('    crossref -> {"indexed": {"version": "4.11.3"}, "publisher": "University of Chicago Press", '
+                  '"DOI": "10.1086/718327", "title": ["AI and Jobs"]}\n'
+                  '    openalex -> {"id": "https://openalex.org/W4224990248", "title": "AI and Jobs"}\n')
+        gate = self.run_scripts(('_verify2.py', self.DISPLACED_SCRIPT, output))
+        self.assertTrue(passed(gate, 'resolver_calls'))
+
+    def test_labelled_line_typed_into_script_does_not_count(self):
+        script = self.DISPLACED_SCRIPT + '# W4400047099 and "Journal of Legal Analysis" and 10.1093/jla/laae003\n'
+        output = ('    openalex -> {"title": "x" , "id": "https://openalex.org/W4400047099"}\n'
+                  '    crossref -> {"title": ["Large Legal Fictions: Profiling"], "container-title": ["Journal of Legal Analysis"]}\n')
+        gate = self.run_scripts(('_verify.py', script, output))
+        self.assertFalse(passed(gate, 'resolver_calls'))
+
+    def test_script_without_the_client_import_does_not_count(self):
+        gate = self.run_scripts(('resolver_check.py', 'print("hello")\n', self.CHECK_OUTPUT),
+                                ('resolver_round2.py', 'print("hello")\n', self.ROUND2_OUTPUT))
+        self.assertFalse(passed(gate, 'resolver_calls'))
+
+    def test_ids_typed_into_the_script_do_not_count(self):
+        script = self.ROUND2_SCRIPT + '# W4400047099 3d3a55074000b375625c6233332f08648430d413\n'
+        gate = self.run_scripts(('resolver_check.py', self.CHECK_SCRIPT, self.CHECK_OUTPUT),
+                                ('resolver_round2.py', script, self.ROUND2_OUTPUT))
+        self.assertFalse(passed(gate, 'resolver_calls'))  # openalex and s2 evidence was typed, not fetched; crossref alone
+
+    def test_unrun_or_unwritten_script_does_not_count(self):
+        events = good_events()
+        del events[2:6]
+        events[2:2] = [assistant(tool_use('b0', 'Bash', command='python -I never_written.py')),
+                       tool_result('b0', content=self.ROUND2_OUTPUT + self.CHECK_OUTPUT)]
+        self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'resolver_calls'))
+
     def test_long_argument_before_skill_fails(self):
         events = [assistant({'type': 'text', 'text': 'word ' * 400})] + good_events()
         self.assertFalse(passed(cs.evaluate_gate(events, GOOD_MEMO), 'skill_before_argument'))
@@ -251,12 +366,13 @@ class RunTests(unittest.TestCase):
         self.calls = []
         self.work = self.dir / 'scratch'
         self.work.mkdir()
+        self.model_in_log = cs.DEFAULT_LOCAL_MODEL
 
     def runner(self, bad=()):
         def fake(command, env, cwd, prompt, timeout):
             self.calls.append({'command': command, 'env': env, 'cwd': Path(cwd), 'prompt': prompt})
             slug = next(s for s in ('builders', 'displaced') if s.title() in prompt or s in prompt.lower())
-            events = good_events()
+            events = [{'type': 'system', 'subtype': 'init', 'model': self.model_in_log}] + good_events()
             if slug in bad:
                 events = [e for e in events if not any(b.get('name') == 'Skill' for b in cs._blocks(e))]
             return as_log(events), 0, ''
@@ -336,6 +452,89 @@ class RunTests(unittest.TestCase):
         self.assertEqual(code, -1)
         self.assertIn('{}', stdout)
         self.assertIn('timed out', stderr)
+
+    def test_cloud_model_in_log_fails_gate(self):
+        self.model_in_log = 'claude-sonnet-5-5'
+        outcome = self.go('q')
+        self.assertEqual(sorted(outcome['failed']), ['builders', 'displaced'])
+        failure = json.loads((self.dir / 'q' / 'failures' / 'builders-attempt-1.json').read_text(encoding='utf-8'))
+        check = next(c for c in failure['gate']['checks'] if c['name'] == 'only_local_model')
+        self.assertIn('claude-sonnet-5-5', check['detail'])
+
+    def test_only_model_check(self):
+        model = cs.DEFAULT_LOCAL_MODEL
+        self.assertTrue(cs.only_model_check([{'model': model}, {'message': {'model': model}}], model)['ok'])
+        self.assertFalse(cs.only_model_check([{'model': model}, {'modelUsage': {'claude-haiku-5-5': {}}}], model)['ok'])
+        self.assertFalse(cs.only_model_check([], model)['ok'])
+
+    def test_stop_on_fail_runs_no_later_persona(self):
+        outcome = self.go('k', runner=self.runner(bad=('builders',)), stop_on_fail=True)
+        self.assertEqual(outcome['failed'], ['builders'])
+        self.assertEqual(len(self.calls), 1)
+
+    def test_checkpoint_after_freeze_and_every_persona(self):
+        messages = []
+        self.go('l', runner=self.runner(bad=('displaced',)), checkpoint=messages.append)
+        self.assertEqual(len(messages), 3)
+        self.assertIn('prompts', messages[0])
+        self.assertIn('builders attempt 1: gate passed', messages[1])
+        self.assertIn('displaced attempt 1: gate failed', messages[2])
+
+    def test_pass_two_revises_only_own_memo(self):
+        self.go('m', runner=self.runner(bad=('displaced',)))
+        (self.dir / 'm' / 'round1' / 'builders.md').write_bytes(b'')  # keep the file, not reused below
+        (self.dir / 'm' / 'round1' / 'builders.md').write_text('BUILDERS FIRST PASS TEXT\n', encoding='utf-8')
+        self.calls.clear()
+        outcome = self.go('m2', pass_number=2, pass1_dir=self.dir / 'm')
+        self.assertEqual(outcome['failed'], [])
+        self.assertEqual(len(self.calls), 1)  # displaced kept no pass-1 memo, so it is not revised
+        prompt = self.calls[0]['prompt']
+        self.assertIn('BUILDERS FIRST PASS TEXT', prompt)
+        self.assertIn('not a debate', prompt)
+        self.assertIn('What changed', prompt)
+        out = self.dir / 'm2'
+        self.assertTrue((out / 'pass2' / 'builders.md').is_file())
+        manifest = json.loads((out / 'manifest.json').read_text(encoding='utf-8'))
+        self.assertEqual(manifest['pass'], 2)
+        self.assertEqual(list(manifest['pass1']['memo_sha256']), ['builders'])
+
+    def test_pass_two_needs_matching_pass_one(self):
+        with self.assertRaisesRegex(ValueError, 'needs --pass1'):
+            self.go('n', pass_number=2)
+        self.go('o')
+        changed = json.loads(self.packet.read_text(encoding='utf-8'))
+        changed['evidence_sheet'] = 'E2.'
+        self.packet.write_text(json.dumps(changed), encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'same packet'):
+            self.go('p', pass_number=2, pass1_dir=self.dir / 'o')
+
+    def test_git_checkpoint_commits_and_logs_push_failure(self):
+        import subprocess
+        repo = self.dir / 'repo'
+        repo.mkdir()
+        run = lambda *a: subprocess.run(['git', *a], cwd=repo, capture_output=True, text=True, check=True)
+        run('init', '-q')
+        run('config', 'user.email', 't@example.com')
+        run('config', 'user.name', 't')
+        out = repo / 'run'
+        out.mkdir()
+        (out / 'a.md').write_text('x', encoding='utf-8')
+        logs = []
+        cs.git_checkpoint(out, 'some-branch', log=logs.append)('checkpoint one')
+        self.assertIn('checkpoint one', run('log', '--oneline').stdout)
+        self.assertIn('push failed', logs[-1])  # no remote: logged, not raised
+
+    def test_timeout_kills_child_processes_too(self):
+        import sys, time
+        marker = self.dir / 'child-alive.txt'
+        child = ('import subprocess, sys, time\n'
+                 'subprocess.Popen([sys.executable, "-c", "import time, pathlib\\n'
+                 'time.sleep(6)\\npathlib.Path(" + repr(' + repr(str(marker)) + ') + ").write_text(\\"alive\\")"])\n'
+                 'print("{}", flush=True)\ntime.sleep(60)\n')
+        stdout, code, stderr = cs.subprocess_runner([sys.executable, '-c', child], None, self.dir, '', 2)
+        self.assertEqual(code, -1)
+        time.sleep(8)
+        self.assertFalse(marker.exists(), 'grandchild survived the timeout')
 
     def test_existing_output_dir_refused(self):
         self.go('g')

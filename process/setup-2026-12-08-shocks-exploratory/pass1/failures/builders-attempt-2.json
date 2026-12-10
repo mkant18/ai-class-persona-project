@@ -1,0 +1,51 @@
+{
+  "persona": "builders",
+  "attempt": 2,
+  "prompt_sha256": "5b066ac227a37525325b54b48c83c5e28b193f7ccfaf306374edad6bb443b5b5",
+  "log": "logs/builders-attempt-2.jsonl",
+  "log_sha256": "47392eeb6ead01a596ff7def960d813eac129146d35511915401546586792b1f",
+  "seconds": 3249.9,
+  "gate": {
+    "passed": false,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": false,
+        "detail": "resolvers answered without error: none (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": true,
+        "detail": "final result event: success"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_marked",
+        "ok": false,
+        "detail": "8 links; unmarked: https://techcrunch.com/2025-06-17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-builders-attempt-2-s1d55ryg"
+}

@@ -1,0 +1,59 @@
+# Builders Composite Position Memo — Corporate Legal Work Scenarios
+
+---
+
+## World A: Scaled work, loss stays with the parties
+
+**Best case from my lens.** This world most closely matches the Builders hypothesis that better tools lower the cost of expertise-intensive tasks and that affordable delivery converts capability into usable services [builders-C103]. When checking becomes cheap and in-house teams absorb work directly, the access gain reaches organizations and people who previously could not afford outside counsel. Fewer lawyer hours per matter means lower fees, which means more parties can resolve legal questions without absorbing prohibitive costs. If review and rework time genuinely falls alongside drafting time, the efficiency gain is real rather than displaced.
+
+**Harms and who bears them.** The card's strongest objection applies directly here: productivity can strengthen owners while degrading work and leaving underserved clients behind [builders-C105 objection]. In World A the loss stays with the parties, which means in-house teams and clients absorb failures themselves. Smaller organizations with less sophisticated in-house legal capacity may bear the most harm when AI-assisted work fails and no new vendor indemnity exists. The card concedes this distribution challenge and demands comparison against existing scarcity [builders-C105 concessions]. Against a baseline where underserved clients receive almost nothing, even imperfect AI-assisted service may improve access. But the comparison must be evaluated directly, not assumed.
+
+**Strongest causal objection.** Evidence E2 (Dahl et al.) shows tested public models produced legal hallucinations on U.S. case-law questions [E2]. The evidence sheet does not establish that 2026 legal products have reduced error rates enough to make checking genuinely cheap across all task types. If review costs have not actually fallen as much as World A assumes, the scenario rests on an unverified technical premise. The card's reversal condition is explicit: reduce deployment when independent evaluations show no access improvement or persistent uncorrectable disparities [builders-C105 reversal].
+
+**One signpost to watch by 2030, and what would change my view.** The stated signpost — firms and in-house teams reporting review and rework time per AI-assisted matter falling — is the right metric. What would strengthen my confidence: independent audits showing review costs per task declining by a measurable margin across multiple firms, not just vendor-reported figures. What would change my view: if firms report that review time has shifted rather than shrunk, or if malpractice insurers begin carving out AI-specific exclusions despite appearing to treat the work as ordinary risk.
+
+---
+
+## World B: Delegated work, loss shared with new third parties
+
+**Best case from my lens.** World B introduces new payers — AI vendors and AI-specific insurers — who absorb part of the loss when work fails. From the Builders lens, this expands the range of actors committed to reliability, which aligns with the card's demand that expansion be monitored and that gains reach people with scarce expertise [builders-C101, C102]. If vendors give warranties that actually pay, the market is self-correcting: vendors have incentive to improve tools because they bear consequences. The card's mechanism — that affordable delivery and complementary institutions convert capability into usable services [builders-C103] — is most visible here, because third-party insurance and indemnities are exactly the kind of complementary institution the card says must be designed and tested.
+
+**Harms and who bears them.** Evidence E3 (Crosby) is instructive but limited: it is the company's own claim of $5 million coverage from Testudo, with no independent confirmation of scope, exclusions, limits, or paid claims [E3]. The evidence sheet does not establish whether such arrangements are widely available or whether smaller vendors can offer them. If only large legal-tech firms can afford to underwrite their own output, the diffusion advantage narrows. The card prioritizes broad diffusion second and useful capability and access first [builders-C102]. If vendor-backed indemnities exist only for premium products, access gains may concentrate among well-funded buyers.
+
+**Strongest causal objection.** The evidence sheet establishes one data point about AI-specific insurance (E3) and nothing about whether multiple insurers offer such products or whether claims have been paid. The inertia rival — billable hours and partnership structures — has no source and is not established. If law-firm compensation models depend on volume and firms resist delegating to AI because it cannibalizes billable hours, World B may not materialize regardless of insurance availability. This force is not captured in the evidence sheet.
+
+**One signpost to watch by 2030, and what would change my view.** The stated signpost — AI-specific insurance policies offered by more than one insurer with published terms and paid claims — is the critical test. What would strengthen my confidence: at least two insurers publishing standardized terms for defined legal tasks, with at least one documented claim payment. What would change my view: if vendor contracts continue to carry broad disclaimers rather than meaningful indemnities, suggesting that vendors do not yet trust their own output enough to underwrite it, which would undercut the premise that the work is measurable enough for outsiders to price risk.
+
+---
+
+## World C: Expert review stays the bottleneck
+
+**Best case from my lens.** Even in World C, AI tools for first drafts and search still reduce some costs. The card's thesis favors deployment where comparative trials show useful capability [builders-C101]. If experienced lawyers use AI for research and drafting even with heavy review, the marginal productivity gain exists, even if smaller than Worlds A or B assume. The card's voice is practical: ask what can now be done, for whom, and at what cost. A world where AI saves 30 percent of drafting time but review absorbs half the gain may still be worth deploying.
+
+**Harms and who bears them.** The card warns against subsidizing incumbent margins [builders-C105 costs]. In World C, if review absorbs most savings, the efficiency gain may accrue to firms that charge unchanged fees while spending fewer hours, rather than flowing to clients as lower costs. The strongest objection from the card applies: productivity strengthens owners while leaving underserved clients behind. If experienced reviewers remain the bottleneck and remain in high demand, the cost of legal services may not fall significantly for smaller clients. Evidence E4 (NALP) shows that average 2L summer associate headcount edged down from nine to eight, though offers for summer 2026 were nearly unchanged [E4]. This does not establish an AI cause, but it does not contradict the possibility that AI reduces entry-level work.
+
+**Strongest causal objection.** The evidence sheet does not establish what fraction of AI-assisted drafting time is recovered through review savings versus consumed by review costs. The card's reversal condition is explicit: reduce deployment when independent evaluations show worse client outcomes or no access improvement [builders-C105 reversal]. If World C is the likely outcome, the card demands honest acknowledgment that the access hypothesis has not yet been proven for this sector, and public investment should show access gains for excluded users rather than subsidize incumbent margins [builders-C105 costs].
+
+**One signpost to watch by 2030, and what would change my view.** The stated signpost — firms report review time eats most of the drafting savings, and demand for experienced reviewers stays high — is the diagnostic. What would change my view in a positive direction: if task-specific checking tools emerge that allow non-expert reviewers to verify AI output at lower cost, the bottleneck could break without requiring the full World A transition. What would confirm the pessimistic reading: if AI-specific insurance remains narrow, limited, and full of exclusions (as World C posits), and if the evidence sheet's single data point (E3) remains the only example, suggesting the market has not yet solved the measurement problem.
+
+---
+
+## Missing actors and juniors
+
+The three worlds describe supervised lawyers and in-house teams but are silent on junior lawyers, law students, and the training pipeline. Evidence E4 shows summer associate headcount edging down and lateral hiring rising 16 percent [E4, E5]. Lateral hires move existing lawyers; they do not create new ones [E5]. If AI tools reduce the volume of routine work traditionally assigned to juniors — document review, first-draft research, boilerplate drafting — the entry-level training ground narrows. Fewer juniors doing foundational work means fewer lawyers developing the judgment that experienced reviewers need. World C depends on experienced reviewers being available; if the pipeline thins, even World C may not be sustainable.
+
+The card bears on this directly: public investment should show access gains for excluded users [builders-C105 costs], and the card's mechanism requires training and complementary institutions to convert capability into usable services [builders-C103]. If the legal profession does not invest in training the next generation of reviewers while automating the work that taught them, it is externalizing a long-term cost onto a future that has not yet been priced. The card's concession applies: accept the distribution challenge but demand comparisons against existing scarcity and evaluate access directly. If fewer juniors are hired, access to the profession itself narrows, which is a distinct harm from access to legal services.
+
+---
+
+## What these worlds leave out
+
+The evidence sheet identifies no source on the inertia rival — billable hours and partnership structures — and marks it not established. This is the most significant gap. If law-firm economics depend on billable volume and firms face collective-action problems in reducing hours without cutting prices, then the adoption of AI tools may be slower or shallower than any of the three worlds assume, regardless of technical capability. Partnership structures determine who captures efficiency gains and who has incentive to deploy new tools. A firm where partners profit per hour may resist the very changes that World A requires.
+
+No world captures the role of clients — especially large corporate clients — in forcing or blocking adoption. If in-house counsel demand fixed-fee arrangements or outcome-based pricing, firms must absorb efficiency gains rather than pass them through. If clients resist AI-assisted work on relationship or liability grounds, adoption stalls regardless of tool quality. Neither the professional duty condition nor the checking-cost condition captures client preference as a deciding force.
+
+Regulatory change is also absent. Evidence E1 (ABA Formal Opinion 512) shows ethics guidance tying AI use to existing duties [E1], but the evidence sheet does not establish whether states adopt, modify, or diverge from that guidance. State supreme courts and bar associations could impose requirements that make checking more expensive than World A assumes, or less expensive than World C assumes, independently of technological progress.
+
+---
+
+**Methods:** Sources used: card builders v0.1 (all commitments C101–C106); evidence sheet E1–E6; three-world descriptions. Assumptions: the three worlds are exhaustive within their stated conditions; no additional evidence beyond the sheet was consulted. I saw no other perspective's output. No tools, browsing, files, memories, delegation, or peer messages were used. Round ID, card version (builders v0.1), and packet version are as stated above.

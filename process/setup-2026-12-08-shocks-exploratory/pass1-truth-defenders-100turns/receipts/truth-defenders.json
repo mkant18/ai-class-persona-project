@@ -1,0 +1,59 @@
+{
+  "persona": "truth-defenders",
+  "attempt": 1,
+  "prompt_sha256": "8d1cf935f408ee3395e40f6f92e4c99bd775a478946489486f6dbe79d22ea53c",
+  "log": "logs/truth-defenders-attempt-1.jsonl",
+  "log_sha256": "4d78da4c954614e909af280c63b45c1318fe2b10a59c975533875c80158a5b2b",
+  "seconds": 312.9,
+  "gate": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: crossref, openalex, semantic-scholar (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": true,
+        "detail": "final result event: success"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_marked",
+        "ok": true,
+        "detail": "3 links; unmarked: none"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-truth-defenders-attempt-1-yw9ud76b",
+  "output_sha256": "b6e98cdc58e0028b69bc8d21bc80ef2cf272364357d23614495eb017da662270",
+  "review_flags": {
+    "missing_headings": [],
+    "percentage": [
+      "80%"
+    ],
+    "words": 1878
+  }
+}

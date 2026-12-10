@@ -1,0 +1,67 @@
+{
+  "persona": "environmental-critics",
+  "attempt": 2,
+  "prompt_sha256": "1d3c2d76ab1725033d4be108bd1918384f9f1f70fdd48c9f3a8565c4f3557702",
+  "log": "logs/environmental-critics-attempt-2.jsonl",
+  "log_sha256": "bfa82d34f0999ecb536c727df628c1ff3a3c8401b5a8593f4c25fa416e7bf644",
+  "seconds": 1217.5,
+  "gate": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "skill_invoked",
+        "ok": true,
+        "detail": "Skill tool call for deep-research answered without error"
+      },
+      {
+        "name": "skill_before_argument",
+        "ok": true,
+        "detail": "words written before the skill ran: 0"
+      },
+      {
+        "name": "resolver_calls",
+        "ok": true,
+        "detail": "resolvers answered without error: crossref, openalex (need 2)"
+      },
+      {
+        "name": "session_finished",
+        "ok": true,
+        "detail": "final result event: success"
+      },
+      {
+        "name": "required_sections",
+        "ok": true,
+        "detail": "Citations and Methods present"
+      },
+      {
+        "name": "citations_marked",
+        "ok": true,
+        "detail": "3 links; unmarked: none"
+      },
+      {
+        "name": "only_local_model",
+        "ok": true,
+        "detail": "models in log: qwen4-35b-a3b-abliterated:iq4_xs"
+      }
+    ]
+  },
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "work_folder": "C:\\Users\\micha\\AppData\\Local\\Temp\\shocks-environmental-critics-attempt-2-q15cnhb0",
+  "output_sha256": "dcfb5a65b175c108669ccfe6971b022409d9f76e530b3ee6a445f3f4d4cd61ed",
+  "review_flags": {
+    "missing_headings": [],
+    "probability or likelihood word": [
+      "probability"
+    ],
+    "percentage": [
+      "3.2%"
+    ],
+    "ranking or vote": [
+      "rank",
+      "ranking",
+      "vote"
+    ],
+    "words": 1918
+  }
+}
