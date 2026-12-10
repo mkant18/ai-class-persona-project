@@ -47,3 +47,38 @@ Deviations 1 and 2 were in force for all nine dispatches. Michael saw them befor
 | safety-community | passed (exit 0) | 1 | 800 / ~556 | 2 / 0 (R1 = E2 Dahl et al. verified; R2 = LawSites secondary confirmation of ABA Op. 512 verified) | 0d435f3d07b9…c57b | At the ~800 cap by `wc -w` (800), body over ~500; the ABA opinion itself (E1) is cited only through a secondary blog post (R2), so "verified" covers the LawSites link, not the opinion text; E3, E4–E6 and the privilege ruling listed as "not established"; E4–E6 not used as evidence; OpenAlex budget and Semantic Scholar 429 in receipt; banned-word grep hit only its own "stress question is not answered here" compliance note; part (7) says its supplement framed migration mainly as cost-and-segmentation with vendor gatekeeping (not checked against the memo); part (7) also says the ruling "may improve" control properties for firms that can fund private stacks, a conditional argument, not a forecast. |
 | power-critics | passed (exit 0) | 1 (agent trimmed from 946 words before saving the final gate; same files) | 836 / ~601 | 2 / 2 (E2, E8 verified; E1 and E4 unverified) | 83dcb36adb90…5aeb | Over the ~800 cap (836) and ~500 body; formatting slip: the "## (7)" heading is glued to the end of part (6) with no line break; the E1 URL in Citations is not on the evidence sheet (the sheet gives no E1 link; the agent supplied one, receipt marks it unverified); E4 has no link; part (4) says "2025 offers near flat" while the sheet says offers for summer 2026 were nearly unchanged (wording mismatch, human check); part (2) uses card items C105/C106 and a "state process" point for public-sector hosting that no cited source supports; Arizona/Utah, privilege rulings and AI causation marked "not established"; no banned-word hits; part (7) says earlier memos framed the split as "large firms build or buy; small firms rent or exit" (not checked against them). |
 | truth-defenders | passed (exit 0) on attempt 2; attempt 1 FAILED (exit 2, kept as `memo-attempt-1.md` and `gate-attempt-1.json`) | 2 (one fix attempt, the plan's maximum) | 799 / ~520 | 2 / 3 (E2, FRCP26 verified; E1, E4 unverified; MR16 in receipt unverified (403) but not cited in the memo) | 276ae463ec69…68bc | Attempt-1 failure: a Cornell URL shared a paragraph with the word "unverified" (E1), so the mark check saw conflicting marks and 845 words exceeded the cap. DEVIATION from the plan's "marks/sections only" fix rule: the fix split Part 5 into three paragraphs as intended, but the agent also trimmed and reworded prose in parts 1, 2, 3, 7, Citations and Methods (diff against attempt 1 recorded; no marks, links or sections were added or removed); body over ~500; E1 and E4 "none in sheet" links; FRCP 26 is outside the sheet and "verified" means only that the Cornell page answered 200, not that the memo's reading of Rule 26(b)(3) was checked; part (3) claims waiver would make the verification record discoverable and that private models "double as surveillance" with no cited source (human check); privilege rulings and the Model Rule 1.6 lookup marked "not established"; no banned-word hits; part (7) says earlier memos read the split as an "evidentiary caste system" (not checked against them). |
+
+## Editing follow-up (10 Dec 2026, after the run above)
+
+The run above and its nine original `memo.md` files are unchanged. Edited copies live in `edited/<persona>/`. Michael named Claude editors for this step and said to run quiron, humanizer, unslop and "deslop". All of it was on his instruction on 10 Dec 2026.
+
+**Steps (briefs in `edited/_briefs/`)**
+1. A, sourcing audit (Claude Sonnet, one per persona): `memo-v1.md`, `refs-v1.json`, `receipt-v1.json`, `gate-v1.txt`, `sourcing-note.md`. Rebuilt Citations and the receipt; corrected claims against sources.
+2. B, seven-part structure and trim to about 800 words (Claude Sonnet): `memo-v2.md`, `gate-v2.txt`, `trim-note.md`.
+3. C, polish (Claude Haiku, three independent candidates per memo, one each with quiron, humanizer and unslop): `edited/<persona>/polish/<skill>.md` and `<skill>-note.md`. Quiron is the illien-dev/quiron skill (commit c0168b6).
+4. D, merge and fidelity audit (Claude Opus): `memo-v3.md`, `gate-v3.txt`, `fidelity-note.md`.
+5. `memo-v3.worddiff.md` is a mechanical word diff from the original `memo.md` to `memo-v3.md`.
+
+All v3 memos pass `check-memo` against `receipt-v1.json` (exit 0), are at or under 800 words by `wc -w` and have no banned-word hits. The coordinator re-ran each gate and a token checker (URLs, quoted strings, numbers, ids, headings, Citations table against v2) independently of the editors.
+
+| Persona | Original words | v1 | v2 | v3 |
+| --- | --- | --- | --- | --- |
+| builders | 959 | 1370 | 795 | 799 |
+| displaced | 798 | 1595 | 799 | 795 |
+| disruptors | 911 | 1628 | 798 | 800 |
+| environmental-critics | 817 | 1383 | 798 | 799 |
+| geopolitical-hawks | 798 | 1294 | 794 | 800 |
+| humanists | 765 | 1097 | 799 | 799 |
+| power-critics | 836 | 1138 | 800 | 789 |
+| safety-community | 800 | 1692 | 788 | 799 |
+| truth-defenders | 799 | 1780 | 799 | 800 |
+
+**Deviations and things to know**
+- **deslop was not run.** The dabit3/deslop repository (commit a594d94) is an npm tool that finds AI "slop" in code diffs (obvious comments, needless try/catch, verbose names). It does not apply to prose memos. If Michael meant a prose tool, stop-slop or another writing skill could be run as a further pass.
+- **Persona text was edited by Claude models, not local Qwen.** The SOP says persona text normally comes from local Qwen; Michael named Claude editors for these passes. Persona argument was meant to stay unchanged, but the 800-word whole-file cap forced cuts (see each `trim-note.md`).
+- **Flagged-edit format.** The SOP (section 5) asks for `[[edit: who, date, reason]]` markers. These were not hand-made; the diff is mechanical and the reasons are in the per-persona notes.
+- **Cross-persona note display.** Two sourcing editors printed another persona's `sourcing-note.md` by accident (safety-community displayed builders'; truth-defenders displayed power-critics'). Both state they used nothing from it.
+- **Gate scope.** `check-memo` checks receipt integrity, resolvers and sections, and link marks. It does not check word count, banned words or whether a source says what the memo claims. "Verified" means a reachable link or resolver match.
+- **Opus kept the part (2) arrows** in every memo, over all three polish candidates, to preserve the stated order of the causal chain.
+- **Coordinator edit after merge:** power-critics lost one trailing sentence in part (7) that disclaimed wording the trim had already removed (see its `fidelity-note.md`).
+- **Not done:** GitBook and Notion filing; no synthesis or comparison across personas.
