@@ -1,0 +1,40 @@
+Word counts, v0.11 vs v0.12, same method for both. Footnote markers stripped; table pipes and rule tokens not counted. 250 words per page.
+(word-counts-v0.11.txt used a slightly different script: Primer 637, reader layer 2108.)
+
+--- v0.11
+## Primer                                                       637
+## The panel                                                    126
+## Branch 1a — Tokens get severely dearer                       432
+## Branch 1b — Tiny specialist models become trusted            376
+## Branch 1c — Generation nearly free, checking costly          383
+## Across the branches                                          154
+## Appendix: sources, method and draft history                    0
+### Notes                                                      2846
+### Citations                                                   662
+### Methods                                                    1250
+### About this draft                                            221
+(commentary placeholder)                                         86
+  numeric notes 1-30: 1644; sheet notes b1-b26: 1188
+READER LAYER (Primer..Across, incl. panel table, excl. commentary): 2143 words = 8.6 pages at 250 w/p
+ANALYSIS LAYER (appendix: Notes, Citations, Methods, About): 4996 words = 20.0 pages (tables render longer)
+TOTAL excl. commentary: 7139 words = 28.6 pages
+
+--- v0.12
+## Primer                                                       499
+## The panel                                                    126
+## Branch 1a — Tokens get severely dearer                       424
+## Branch 1b — Tiny specialist models become trusted            375
+## Branch 1c — Generation nearly free, checking costly          377
+## Across the branches                                          154
+## Appendix: sources and method                                   0
+### Notes                                                      1654
+### Citations                                                   662
+### Methods                                                    1809
+(commentary placeholder)                                         86
+  numeric notes 1-30: 1644; sheet notes b1-b26: 0
+  sheet-locator table in Methods: 1372
+READER LAYER (Primer..Across, incl. panel table, excl. commentary): 1990 words = 8.0 pages at 250 w/p
+ANALYSIS LAYER (appendix: Notes, Citations, Methods): 4136 words = 16.5 pages (tables render longer)
+TOTAL excl. commentary: 6126 words = 24.5 pages
+
+Primer: v0.11 637 -> v0.12 499 words (limit 650: OK)

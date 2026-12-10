@@ -1,0 +1,67 @@
+python3 tokcheck-v0.11.py writing/deliverable/scenario-1-draft-2026-12-10-v0.10.md writing/deliverable/scenario-1-draft-2026-12-10-v0.11.md
+
+commentary block identical: False (expected False: plan items 6 and 8)
+words reader layer old/new (panel table excluded): 2010 2014
+backticked strings identical: True
+headings identical: False | changed: ['## Cross-cutting themes and stress-question linkage'] -> ['## Across the branches']
+em dashes new: 3 (old 3 )
+FIXED    [SUPP]                       old= 12 new= 12
+FIXED    [COVERAGE SUPPLEMENT]        old=  1 new=  1
+FIXED    not established              old=  4 new=  4
+FIXED    resolver-verified            old=  0 new=  0
+FIXED    outside the frozen sheet     old=  0 new=  0
+FIXED    Dahl et al.                  old=  1 new=  0   <-- DIFF
+FIXED    Dahl and colleagues          old=  0 new=  1   <-- DIFF
+FIXED    ABA Formal Opinion 512       old=  2 new=  2
+FIXED    L1                           old=  0 new=  0
+FIXED    verified                     old=  2 new=  2
+FIXED    unverified                   old=  1 new=  1
+FIXED    E1                           old=  0 new=  0
+FIXED    E2                           old=  0 new=  0
+FIXED    E3                           old=  0 new=  0
+FIXED    E4                           old=  0 new=  0
+FIXED    E5                           old=  0 new=  0
+FIXED    E6                           old=  0 new=  0
+FIXED    E7                           old=  0 new=  0
+FIXED    World A                      old=  0 new=  0
+FIXED    signpost                     old=  6 new=  6
+FIXED    falsified                    old=  1 new=  1
+FIXED    Jev                          old=  3 new=  2   <-- DIFF
+FIXED    not in                       old=  1 new=  1
+FIXED    Scenario 3                   old=  1 new=  1
+FIXED    the map                      old= 12 new= 10   <-- DIFF
+FIXED    residency                    old=  2 new=  2
+FIXED    this document                old=  1 new=  0   <-- DIFF
+FIXED    all nine                     old=  1 new=  0   <-- DIFF
+FIXED    All nine                     old=  1 new=  0   <-- DIFF
+FIXED    every persona                old=  0 new=  0
+PERSONA  Builders                     old=  6 new=  5   <-- DIFF
+PERSONA  Disruptors                   old=  5 new=  5
+PERSONA  Displaced                    old=  5 new=  5
+PERSONA  Environmental Critics        old=  7 new=  7
+PERSONA  Geopolitical Hawks           old=  8 new=  8
+PERSONA  Humanists                    old=  6 new=  6
+PERSONA  Power Critics                old=  5 new=  5
+PERSONA  Safety Community             old=  7 new=  7
+PERSONA  Truth Defenders              old=  7 new=  6   <-- DIFF
+## Branch 1a persona names old/new: unchanged
+## Branch 1b persona names old/new: unchanged
+## Branch 1c persona names old/new: unchanged
+likelihood words in new reader layer: {}
+British spellings new: ['four', 'four', 'four']
+paragraphs: 29 longest words: 153
+numeric note definitions old/new: 30 30
+S-IDs cited in numeric notes old/new identical: True
+E/N/L refs in numeric notes old/new identical: True
+'Cited in' clauses in numeric notes old/new identical: True 21 21
+note: 'four' in the British-spelling line is a false positive of the -our pattern
+Expected differences (all intended; see changelog-v0.11.md):
+- commentary block: plan items 6 and 8 (two bullets reworded).
+- headings: "Cross-cutting themes and stress-question linkage" -> "Across the branches" (item 7); "## The panel" excluded from the reader-layer count by design (ruling 1).
+- Dahl et al. 1 -> 0, Dahl and colleagues 0 -> 1: item 18.
+- Jev 3 -> 2: item 11(a), Jev sentence shortened; note 1 unchanged.
+- the map 12 -> 10: ruling 4, the 1c paragraph keeps one "the map" plus "it" (the Primer's map sentence replaces the old one).
+- this document 1 -> 0: item 20.  all nine / All nine 1 -> 0 each: item 6.
+- Builders 6 -> 5 and Truth Defenders 7 -> 6: item 11(c), the Primer's example names ("a short name such as Builders or Truth Defenders") give way to the panel table, which names all nine. Per-branch persona counts are unchanged.
+- [SUPP] 12 -> 12, likelihood words 0, not established 4 -> 4: unchanged as required.
+- British spellings: "four" is a false positive of the -our pattern.

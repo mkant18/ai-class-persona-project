@@ -1,0 +1,60 @@
+# sha256, '2026-12-10T19:19:53.784Z'
+## new file
+604a9cf3679a4c5c8b29b01460541a46579824f58bb7fb487216753e6aad66df  writing/deliverable/scenario-1-draft-2026-12-10-v0.11.md
+## history (must equal the pre-edit values below)
+0fcc8217a451627b59be85fcc7824f52beba64edb92c7c7149cdbb57a24ca437  writing/deliverable/scenario-1-draft-2026-12-10-v0.1.md
+92173be9aea5149de85147b142bdfa1523e09ef79ba07e92fa39a370877c566f  writing/deliverable/scenario-1-draft-2026-12-10-v0.2.md
+f8e6953768b64533324f3b1324c52dda6f3a42765b18692c48b080327d86c30e  writing/deliverable/scenario-1-draft-2026-12-10-v0.3.md
+1e8b0e96bdef77acfa0d58875252a429272b66531838ede4f2f589eaf8f6f310  writing/deliverable/scenario-1-draft-2026-12-10-v0.4.md
+660a0a422f9482239625572ceefe665f975f18574d7af3b4db0752178750e90e  writing/deliverable/scenario-1-draft-2026-12-10-v0.5.md
+26c165d5774c4ae97922d7cdc59b486c97eba2ebc38f75dc69e254f42743a4e0  writing/deliverable/scenario-1-draft-2026-12-10-v0.6.md
+a6c7fa0e6eaabe1b698639b754a02bf5cb1d0727e5edbde4ac3bab6e15d91824  writing/deliverable/scenario-1-draft-2026-12-10-v0.7.md
+c6240cba21845150606d331b21b83b96f8223b281f12d30311624320c3d540c2  writing/deliverable/scenario-1-draft-2026-12-10-v0.8.md
+6af637cfc6d4b834d36c5ee026c3050cbb8c89c124f1321a78a37630103a9fb3  writing/deliverable/scenario-1-draft-2026-12-10-v0.9.md
+a78b1a5ea2cc77c71ab45609418e94d6ff629446d4021a9aae1e56de0192e5c9  writing/deliverable/scenario-1-draft-2026-12-10-v0.10.md
+## aggregate over every file in process/setup-2026-12-10-*
+a6ed1e0759beffc45fb06c44c3eb0da6a8034f1f967ad0ba487748ad0aff221e  -
+## inputs used
+c113713098121492995a3ed7e99eab50792c45be13aa2b9836643eace678eda1  process/setup-2026-12-10-scenario-1-sources-verification/receipt.json
+96fb6892afc069c3635e00610b602e849d9a817e46a38ff6ef1c9af0e39c5174  agents/persona-builders-v0.1.json
+01d7d35f76671ae1fa03192196725e6b1439905e872311c35ac6497631ba5d82  agents/persona-displaced-v0.1.json
+eed920fdadd6695ebf24f0e654bb8a113b21a495b95ad2d4a6f49b7040c33927  agents/persona-disruptors-v0.1.json
+ea188164790c03f2bb2850cad4ac11d765e73216e04ab725a5352cb7244428de  agents/persona-environmental-critics-v0.1.json
+5ae46ea10f3afe1bfa9ea418431933d8976d541258ffdf464c7644ed44d827b2  agents/persona-geopolitical-hawks-v0.1.json
+3b1ba705b4208c0f79d0dc7ca3e8da131b326a20e6d6953431923651f847e1ec  agents/persona-humanists-v0.1.json
+72d6b374e36e70cae85013228b1c79f5fb050bf71b30e63a88153e94529289ee  agents/persona-power-critics-v0.1.json
+e7c6a11681410b6da1a8ddcaf937c78b6e09c2289090f3047aeedc7631caf8f0  agents/persona-safety-community-v0.1.json
+224227a02b5fa36f853ea5e966a8ba3e0a042acddc54d3b3033a823b71b36a70  agents/persona-truth-defenders-v0.1.json
+dbdf030045f0f0b710f6dcecf16ff43d80ff1f10bfbf3c88ed8f5f7336dfca09  writing/deliverable/unified-beliefs/builders.md
+7ee32ecf32af1baf52405c1e5ace895667a0011c6a79dacd655ee8825baed370  writing/deliverable/unified-beliefs/displaced.md
+0cc32855241ecf087c7c80e5c904539b5f5b7545dfcc9889f70682ceccd7eff4  writing/deliverable/unified-beliefs/disruptors.md
+2dde350d70b6a0f1cf93305f48740f9f438d1b4dff9ab54981a11c75639dc361  writing/deliverable/unified-beliefs/environmental-critics.md
+e4e359ab9e256684f183db0b00893a1c1dd9f67a9ed749939c234ec929f21cd9  writing/deliverable/unified-beliefs/geopolitical-hawks.md
+e773c91b999d047f4e9f399420de7376e62cc3172ff1128660759657aeb202c4  writing/deliverable/unified-beliefs/humanists.md
+4ca141c7f0fba244295d99ca3d6b162f069ec6f994ae573eb5e4d04bc8ed38a2  writing/deliverable/unified-beliefs/power-critics.md
+b3d21f34ae8761e5a2e796711d398bcfd3efd9f72cbb3f354c0ea5006d32a4fe  writing/deliverable/unified-beliefs/safety-community.md
+d8ea066aa2dcfbb8cb85a22df82fa251342479cdc02e8aeb4e5cf174922dd25b  writing/deliverable/unified-beliefs/truth-defenders.md
+ba166b3f758426c7836ed123988630e7ef0eecfebb70c2c1ead5b1a94b5109bd  writing/plan/outline-three-shocks-2026-12-08-v3.md
+## check artifacts
+7f9731a5f56636b424a2406f4baab959a950bebb564a0df7ccef322ce1f9dafa  check-memo-v0.11.txt
+c8771984bb15dba726c7c40f4587dab1c6ef4acf2bb0b2a2e78207d368bf4929  footnote-order.txt
+70f97ed6e109d6525e2b9e5369a9a90e09ae4ba2c7e2133e0e6f0f0897b35143  url-audit-v0.11.txt
+46d3458226054188524cbc9f0a2ef7ed50291820291477d3bd17fae01ce7376f  tokcheck-v0.11.py
+51dd9e62167a575ea62137cc18215b24111066b10c1fe16e497db562b9e86de9  tokcheck-v0.11.txt
+004098f86e68e6b3ea54c72fc91f770167ed4e3987b555fcd99d75804ca2afae  word-counts-v0.11.txt
+2586a9005e562e621b317c84e6439b8c4f86c6e422b6d03bc0deab26558477de  v0.10-to-v0.11-text-diff.txt
+## pre-edit values (taken before v0.11 was written)
+0fcc8217a451627b59be85fcc7824f52beba64edb92c7c7149cdbb57a24ca437  writing/deliverable/scenario-1-draft-2026-12-10-v0.1.md
+a78b1a5ea2cc77c71ab45609418e94d6ff629446d4021a9aae1e56de0192e5c9  writing/deliverable/scenario-1-draft-2026-12-10-v0.10.md
+92173be9aea5149de85147b142bdfa1523e09ef79ba07e92fa39a370877c566f  writing/deliverable/scenario-1-draft-2026-12-10-v0.2.md
+f8e6953768b64533324f3b1324c52dda6f3a42765b18692c48b080327d86c30e  writing/deliverable/scenario-1-draft-2026-12-10-v0.3.md
+1e8b0e96bdef77acfa0d58875252a429272b66531838ede4f2f589eaf8f6f310  writing/deliverable/scenario-1-draft-2026-12-10-v0.4.md
+660a0a422f9482239625572ceefe665f975f18574d7af3b4db0752178750e90e  writing/deliverable/scenario-1-draft-2026-12-10-v0.5.md
+26c165d5774c4ae97922d7cdc59b486c97eba2ebc38f75dc69e254f42743a4e0  writing/deliverable/scenario-1-draft-2026-12-10-v0.6.md
+a6c7fa0e6eaabe1b698639b754a02bf5cb1d0727e5edbde4ac3bab6e15d91824  writing/deliverable/scenario-1-draft-2026-12-10-v0.7.md
+c6240cba21845150606d331b21b83b96f8223b281f12d30311624320c3d540c2  writing/deliverable/scenario-1-draft-2026-12-10-v0.8.md
+6af637cfc6d4b834d36c5ee026c3050cbb8c89c124f1321a78a37630103a9fb3  writing/deliverable/scenario-1-draft-2026-12-10-v0.9.md
+a6ed1e0759beffc45fb06c44c3eb0da6a8034f1f967ad0ba487748ad0aff221e  -
+
+History unchanged: true
+54fd4d7be364174e33bf1af01e263ec531c80ffda39e70f1a9c447c89c374c29  changelog-v0.11.md

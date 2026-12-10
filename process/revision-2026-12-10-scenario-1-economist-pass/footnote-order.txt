@@ -1,0 +1,20 @@
+Footnote order and integrity check, writing/deliverable/scenario-1-draft-2026-12-10-v0.11.md (reader layer = title to "## Appendix")
+
+numeric markers, first-use order: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+numeric order is 1..30 with no gaps: True
+sheet markers, first-use order: b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26
+sheet order is b1..b26 with no gaps: True
+markers outside the reader layer (appendix references): []
+definitions: 56; duplicates: []
+markers without definition: []
+definitions without marker: []
+reused markers in reader layer (same label twice): []
+short note 9 -> note 8: earlier=True, target has URL=True, same S-ID=True (['S06']), short has URL=False
+short note 11 -> note 2: earlier=True, target has URL=True, same S-ID=True (['S02']), short has URL=False
+short note 17 -> note 6: earlier=True, target has URL=True, same S-ID=True (['S04']), short has URL=False
+short note 18 -> note 7: earlier=True, target has URL=True, same S-ID=True (['S05']), short has URL=False
+short note 21 -> note 1: earlier=True, target has URL=True, same S-ID=True (['S07']), short has URL=False
+short note 22 -> note 2: earlier=True, target has URL=True, same S-ID=True (['S02']), short has URL=False
+short note 24 -> note 5: earlier=True, target has URL=True, same S-ID=True (['S03']), short has URL=False
+short note 25 -> note 3: earlier=True, target has URL=True, same S-ID=True (['S01']), short has URL=False
+short note 26 -> note 3: earlier=True, target has URL=True, same S-ID=True (['S01']), short has URL=False

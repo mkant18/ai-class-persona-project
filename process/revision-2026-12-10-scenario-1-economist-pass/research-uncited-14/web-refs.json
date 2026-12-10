@@ -1,0 +1,45 @@
+[
+ {
+  "id": "W1",
+  "title": "The Verification-Value Paradox: A Normative Critique of Gen AI in Legal Practice",
+  "year": 2025,
+  "doi": "10.48550/arXiv.2510.20109",
+  "url": "https://arxiv.org/abs/2510.20109"
+ },
+ {
+  "id": "W2",
+  "title": "Mata v. Avianca, Inc., Opinion and Order on Sanctions",
+  "year": 2023,
+  "url": "https://www.nhd.uscourts.gov/sites/default/files/pdf/Mata-v-Avianca-sanctions-order.PDF"
+ },
+ {
+  "id": "W3",
+  "title": "Understanding and counting tokens",
+  "year": 2026,
+  "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+ },
+ {
+  "id": "W4",
+  "title": "Frontier Model Forum: A new partnership to promote responsible AI",
+  "year": 2023,
+  "url": "https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/"
+ },
+ {
+  "id": "W5",
+  "title": "Jev and the rise of decision models: what you need to know and why they matter",
+  "year": 2026,
+  "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+ },
+ {
+  "id": "W6",
+  "title": "Insurance Coverage Issues for Lawyers in the Era of Generative AI",
+  "year": 2026,
+  "url": "https://www.utahbar.org/insurance-coverage-issues-for-lawyers-in-the-era-of-generative-ai/"
+ },
+ {
+  "id": "W7",
+  "title": "Legal Malpractice in the Age of AI",
+  "year": 2026,
+  "url": "https://msba.org/site/content/News-and-Publications/News/General-News/Legal%20Malpractice%20in%20the%20Age%20of%20AI.aspx"
+ }
+]

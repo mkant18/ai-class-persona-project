@@ -1,0 +1,60 @@
+$ python3 process/revision-2026-12-10-scenario-1-economist-pass/tokcheck-v0.12.py writing/deliverable/scenario-1-draft-2026-12-10-v0.11.md writing/deliverable/scenario-1-draft-2026-12-10-v0.12.md
+commentary block identical: True (expected True)
+b-note markers in reader layer old/new: 26 0 (expected 26 -> 0)
+numeric note markers in reader layer old/new: True 30 30
+appendix heading old/new: ['## Appendix: sources, method and draft history'] ['## Appendix: sources and method']
+words reader layer old/new (panel table excluded): 2014 1861
+backticked strings identical: True
+headings identical: True | changed: [] -> []
+em dashes new: 3 (old 3 )
+FIXED    [SUPP]                       old= 12 new= 12
+FIXED    [COVERAGE SUPPLEMENT]        old=  1 new=  1
+FIXED    not established              old=  4 new=  4
+FIXED    resolver-verified            old=  0 new=  0
+FIXED    outside the frozen sheet     old=  0 new=  0
+FIXED    Dahl et al.                  old=  0 new=  0
+FIXED    Dahl and colleagues          old=  1 new=  1
+FIXED    ABA Formal Opinion 512       old=  2 new=  2
+FIXED    L1                           old=  0 new=  0
+FIXED    verified                     old=  2 new=  2
+FIXED    unverified                   old=  1 new=  1
+FIXED    E1                           old=  0 new=  0
+FIXED    E2                           old=  0 new=  0
+FIXED    E3                           old=  0 new=  0
+FIXED    E4                           old=  0 new=  0
+FIXED    E5                           old=  0 new=  0
+FIXED    E6                           old=  0 new=  0
+FIXED    E7                           old=  0 new=  0
+FIXED    World A                      old=  0 new=  0
+FIXED    signpost                     old=  6 new=  5   <-- DIFF
+FIXED    falsified                    old=  1 new=  1
+FIXED    Jev                          old=  2 new=  2
+FIXED    not in                       old=  1 new=  1
+FIXED    Scenario 3                   old=  1 new=  1
+FIXED    the map                      old= 10 new= 10
+FIXED    residency                    old=  2 new=  2
+FIXED    this document                old=  0 new=  0
+FIXED    all nine                     old=  0 new=  0
+FIXED    All nine                     old=  0 new=  0
+FIXED    every persona                old=  0 new=  0
+PERSONA  Builders                     old=  5 new=  5
+PERSONA  Disruptors                   old=  5 new=  5
+PERSONA  Displaced                    old=  5 new=  5
+PERSONA  Environmental Critics        old=  7 new=  7
+PERSONA  Geopolitical Hawks           old=  8 new=  8
+PERSONA  Humanists                    old=  6 new=  6
+PERSONA  Power Critics                old=  5 new=  5
+PERSONA  Safety Community             old=  7 new=  7
+PERSONA  Truth Defenders              old=  6 new=  6
+## Branch 1a persona names old/new: unchanged
+## Branch 1b persona names old/new: unchanged
+## Branch 1c persona names old/new: unchanged
+likelihood words in new reader layer: {}
+British spellings new: ['four', 'four']
+paragraphs: 28 longest words: 153
+numeric note definitions old/new: 30 30
+S-IDs cited in numeric notes old/new identical: True
+E/N/L refs in numeric notes old/new identical: True
+'Cited in' clauses in numeric notes old/new identical: True 21 21
+note: 'four' in the British-spelling line is a false positive of the -our pattern
+Intended change: 'signpost' 6 -> 5 (cut 5 removed the six-questions paragraph, which defined the term). No persona-name count dropped in any branch.

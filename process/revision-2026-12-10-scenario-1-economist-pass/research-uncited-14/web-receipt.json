@@ -1,0 +1,237 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T19:27:24Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "W1",
+      "title": "The Verification-Value Paradox: A Normative Critique of Gen AI in Legal Practice",
+      "doi": "10.48550/arXiv.2510.20109",
+      "url": "https://arxiv.org/abs/2510.20109",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "The Verification-Value Paradox: A Normative Critique of Gen AI in Legal Practice",
+            "doi": "10.2139/ssrn.5621550"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "The Verification-Value Paradox: A Normative Critique of Gen AI in Legal Practice",
+            "doi": "https://doi.org/10.2139/ssrn.5621550",
+            "id": "https://openalex.org/W7212206038",
+            "year": 2025
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "1b3c9ea3fcd22cf310be0a6c6756c7491155600e"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "The Verification-Value Paradox: A Normative Critique of Gen AI in Legal Practice",
+            "year": 2025
+          }
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "[2510.20109] The Verification-Value Paradox: A Normative Critique of Gen AI in Legal Practice"
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "W2",
+      "title": "Mata v. Avianca, Inc., Opinion and Order on Sanctions",
+      "doi": null,
+      "url": "https://www.nhd.uscourts.gov/sites/default/files/pdf/Mata-v-Avianca-sanctions-order.PDF",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "W3",
+      "title": "Understanding and counting tokens",
+      "doi": null,
+      "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "W4",
+      "title": "Frontier Model Forum: A new partnership to promote responsible AI",
+      "doi": null,
+      "url": "https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Anthropic, Google, Microsoft and OpenAI launch Frontier Model Forum"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "W5",
+      "title": "Jev and the rise of decision models: what you need to know and why they matter",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "W6",
+      "title": "Insurance Coverage Issues for Lawyers in the Era of Generative AI",
+      "doi": null,
+      "url": "https://www.utahbar.org/insurance-coverage-issues-for-lawyers-in-the-era-of-generative-ai/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Insurance Coverage Issues for Lawyers in the Era of Generative AI &#8211; Utah State Bar"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "W7",
+      "title": "Legal Malpractice in the Age of AI",
+      "doi": null,
+      "url": "https://msba.org/site/content/News-and-Publications/News/General-News/Legal%20Malpractice%20in%20the%20Age%20of%20AI.aspx",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Legal Malpractice in the Age of AI | Maryland State Bar Association"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "b040f3534e97526273eeb3c7962df622159f10a01ed9a8675fb422e0a2493054"
+}
