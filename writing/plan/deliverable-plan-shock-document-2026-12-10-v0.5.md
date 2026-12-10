@@ -11,15 +11,17 @@ Draft of 10 Dec 2026. Resolves the last open question (D9) from v0.4 and records
 | Section | Pages | Words ≈ |
 |---|---|---|
 | Background | 1 | 250 |
-| Scenario 1 — analysis (branch-level coalition/divergence prose) + commentary placeholder | 3 + 3 | 750 + 750 |
-| Scenario 2 — same | 3 + 3 | 750 + 750 |
-| Scenario 3 — same | 3 + 3 | 750 + 750 |
+| Scenario 1 — analysis (branch-level coalition/divergence prose) + commentary placeholder | ~4.3 + 3 | ~1,080 + 750 |
+| Scenario 2 — same | ~4.3 + 3 | ~1,080 + 750 |
+| Scenario 3 — same | ~4.3 + 3 | ~1,080 + 750 |
 | Methodology and process placeholder (seeded scaffold) | 4 | 1,000 |
-| **Total** | **27** | **~6,750** |
+| **Total** | **~27** | **~6,750** |
 
-**Per-scenario analysis (~750 words, A-style):** branch-level coalition/divergence prose. Every persona is named inside each branch section carrying its unified position (from the `unified-beliefs/` sheets); divergences get cause labels (a1 card salience / a2 normative red line / b mechanism / c evidence & epistemic posture / d map-forced framing / e unresolved counterfactuals); coalitions by named membership, never counted. **No individual per-persona opinion blocks in the document** — the "mini-position" format is dropped as AI-sounding. Supplement branches keep their `[COVERAGE SUPPLEMENT — …]` tags inline.
+(Correction 10 Dec: an earlier version of this table showed 3 pp of analysis per scenario, which summed to 23 against a stated 27. Analysis is ~4.3 pp (~1,080 words) per scenario.)
 
-**Per-scenario structure (final):** primer and branches (~150 w) → branch sections with named-persona positions and divergences (~450 w) → cross-cutting themes + stress-question linkage for this shock (~150 w) → `[MICHAEL COMMENTARY — target 3 pp]` with prompt bullets from that scenario's divergences. The full nine-persona stress treatment appears once, compactly, in Scenario 3.
+**Per-scenario analysis (~1,080 words, A-style):** branch-level coalition/divergence prose. Every persona is named inside each branch section carrying its unified position (from the `unified-beliefs/` sheets); divergences get cause labels (a1 card salience / a2 normative red line / b mechanism / c evidence & epistemic posture / d map-forced framing / e unresolved counterfactuals); coalitions by named membership, never counted. **No individual per-persona opinion blocks in the document** — the "mini-position" format is dropped as AI-sounding. Supplement branches keep their `[COVERAGE SUPPLEMENT — …]` tags inline.
+
+**Per-scenario structure (final):** primer (~180 w, incl. coverage note naming any `[COVERAGE SUPPLEMENT]` branches) → branch sections with named-persona positions and divergences (~250 w each) → cross-cutting themes + stress-question linkage for this shock (~150 w) → `[MICHAEL COMMENTARY — target 3 pp]` with prompt bullets from that scenario's divergences. The full nine-persona stress treatment appears once, compactly, in Scenario 3.
 
 **Methodology placeholder:** 4 pp (trimmed from 6), seeded with the v0.4 §6 scaffold headings; Michael writes the body.
 
