@@ -1,0 +1,870 @@
+{
+ "S07": [
+  {
+   "persona": "builders",
+   "gen": "pass1",
+   "tok": "E7",
+   "text": "(1) Work: supervised lawyers hold the duty (E1); narrow models like Jev (E7) act as first-pass confidence gates; lawyers review what the gate flags."
+  },
+  {
+   "persona": "builders",
+   "gen": "pass1",
+   "tok": "E7",
+   "text": "E7 gives no size or accuracy figures, so trust must be earned by audit, not habit."
+  },
+  {
+   "persona": "builders",
+   "gen": "pass2",
+   "tok": "E7",
+   "text": "(1) Supervised lawyers hold the duty (E1); narrow decision models like Jev (E7) act as cheap confidence gates; lawyers review what a gate flags."
+  },
+  {
+   "persona": "builders",
+   "gen": "pass2",
+   "tok": "E7",
+   "text": "**Answer:** E7 gives no size or accuracy figures — not established — so trust must come from audited gates with public error standards; expansion stops when gains externalize harm."
+  },
+  {
+   "persona": "builders",
+   "gen": "edited",
+   "tok": "E7",
+   "text": "Supervised lawyers hold the duty, and narrow decision models — Jev is the packet's exemplar (E7, verified in the receipt as a link check only; its size and accuracy figures are not in that source) — act as cheap confidence gates that lawyers sample or review where a gate flags."
+  },
+  {
+   "persona": "builders",
+   "gen": "edited",
+   "tok": "E7",
+   "text": "E7 gives no size or accuracy figures — not established — so trust must come from audited gates with public error standards; expansion stops when gains externalize harm."
+  },
+  {
+   "persona": "displaced",
+   "gen": "supp",
+   "tok": "E7",
+   "text": "**Work/check/loss.** A narrow decision model — Jev, launched by TypesafeAI in September 2026 (E7, verified; size and accuracy figures are not in that source) — sits between AI output and the lawyer as a cheap confidence gate."
+  },
+  {
+   "persona": "disruptors",
+   "gen": "pass2",
+   "tok": "E7",
+   "text": "(1) Supervised lawyers delegate; a decision model (Jev, TypesafeAI, Sept 2026, E7) gates outputs; checking is gate plus sampled human review; loss stays with the parties — no vendor warranty on the sheet (not established)."
+  },
+  {
+   "persona": "disruptors",
+   "gen": "edited",
+   "tok": "E7",
+   "text": "Supervised lawyers delegate; a decision model — Jev is the packet's exemplar (E7, verified as a link check only; the size and accuracy figures are not in that source) — gates outputs; checking is the gate plus sampled human review; and loss stays with the parties, because no vendor warranty is on the sheet (not established)."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "E7",
+   "text": "I skip **1b** (trusted tiny specialist models): it fits my card's sufficiency commitment, but 1a and 1c bear harder on where physical burdens land, and the sheet gives me nothing on which to judge a model's trustworthiness — Jev's size and accuracy figures are not in E7, so \"trusted\" would be argument without evidence."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "supp",
+   "tok": "E7",
+   "text": "Narrow decision models — E7 announces the category, but its size and accuracy figures are not in the source — become cheap confidence gates around frontier output. \"Trusted\" arrives by procurement and habit, not audit."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "supp",
+   "tok": "E7",
+   "text": "**(2) Chain.** Vendors ship small decision models as gates because gates cut checking cost per matter (E7) → firms buy them: cheaper review protects margin → courts, insurers and bars have published no acceptance criterion, so acceptance defaults to habit → E2 shows legal errors are task- and jurisdiction-dependent, so a narrow gate's \"pass\" says little outside its training task → an error clears the gate and reaches a filing;"
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "pass1",
+   "tok": "E7",
+   "text": "Skipped: 1b.** 1b fits the card — cheap confidence gates are what verifiable coordination looks like — but Jev's size and accuracy figures are not in the source (E7), so \"trusted\" would be argument without evidence."
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "pass2",
+   "tok": "E7",
+   "text": "Skipped: 1b.** 1b fits the card, but Jev's size and accuracy figures are not in E7, so \"trusted\" would be argument without evidence."
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "edited",
+   "tok": "E7",
+   "text": "I skip **1b**: it fits the card, but Jev's size and accuracy figures are not in E7 (verified as a link only), so \"trusted\" would be argument without evidence — and a hawks memo that predicts dependency while resting on an unverified vendor claim is exactly the unverified claim the card rejects."
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "supp",
+   "tok": "E7",
+   "text": "(1) **Work/check/loss.** Narrow decision models act as cheap confidence gates on top of larger systems (E7;"
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "supp",
+   "tok": "E7",
+   "text": "(2) **Chain.** Vendors ship narrow decision models as confidence gates (E7) → firms adopt them because they are cheap and fast → \"trusted\" gets defined by whoever keeps using the gate: habit, insurer acceptance, or court acceptance — which of these prevails is not established → a gated error inherits the frontier model's error profile (E2 documents legal hallucinations; 2026 performance not in source) → when the error surfaces, responsibility is disputed among gate vendor, frontier vendor and supervising lawyer — the sheet establishes no allocation rule → the loss lands on the parties anyway."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass1",
+   "tok": "E7",
+   "text": "(1) Work: lawyers delegate bounded judgments to narrow decision models (E7; size/accuracy figures not in source); checking becomes a model-to-model gate; loss stays with the parties unless a vendor warranty actually pays — the only coverage evidence is Crosby's own claim of $5M from Testudo (E3), scope unverified."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass1",
+   "tok": "E7",
+   "text": "TypesafeAI ships Jev (E7) → vendors market narrow models as audited confidence gates → insurers and firms buy them to cut checking cost → lawyers defer to gates on tasks they once reasoned through → the cognitive practice the card values (retained judgment) erodes silently, because deferral looks like efficiency. \"Trusted\" is undefined in source: audited accuracy, insurer acceptance, court acceptance, and habit are different things."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass2",
+   "tok": "E7",
+   "text": "(1) Work: lawyers delegate bounded judgments to narrow decision models (E7; size/accuracy figures not in source); checking becomes a model-to-model gate; loss stays with the parties unless a vendor warranty actually pays — the only coverage evidence is Crosby's own claim of $5M from Testudo (E3), scope unverified."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass2",
+   "tok": "E7",
+   "text": "TypesafeAI ships Jev (E7) → vendors market narrow models as audited confidence gates → insurers and firms buy them to cut checking cost → lawyers defer to gates on tasks they once reasoned through → the cognitive practice the card values (retained judgment) erodes silently, because deferral looks like efficiency. \"Trusted\" is undefined in source: audited accuracy, insurer acceptance, court acceptance, and habit are different things."
+  },
+  {
+   "persona": "humanists",
+   "gen": "edited",
+   "tok": "E7",
+   "text": "E7 verifies that Thoughtworks published on Jev decision models, but the size and accuracy figures are not in source, so nothing here should be read as evidence that any gate is accurate."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "pass1",
+   "tok": "E7",
+   "text": "Jev (E7; not read in depth for this sheet; size and accuracy figures not in source) is the exemplar."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "pass2",
+   "tok": "E7",
+   "text": "Jev (E7, verified in the receipt; size and accuracy figures not in source) is the exemplar."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "edited",
+   "tok": "E7",
+   "text": "Jev (E7, verified in the receipt as a link check; size and accuracy figures are not in that source) is the exemplar."
+  },
+  {
+   "persona": "safety-community",
+   "gen": "edited",
+   "tok": "R3",
+   "text": "Supervised lawyers delegate bounded judgment tasks to narrow decision models — Jev, per R3 (verified as a link check; size and accuracy figures are not in that source)."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "pass1",
+   "tok": "E7",
+   "text": "**1b — tiny specialist models become trusted.** (1) Work: narrow decision models (Jev, TypesafeAI, September 2026 per E7) act as confidence gates; lawyers supervise and sign; loss stays with the lawyer/firm unless a vendor warrants — Crosby reports $5M coverage from Testudo (E3), but scope, exclusions, limits and paid claims are not established; it is the company's own claim."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "pass2",
+   "tok": "E7",
+   "text": "E7, verified) act as confidence gates; lawyers supervise and sign; loss stays with lawyer/firm unless a vendor warrants — Crosby reports $5M coverage from Testudo (E3; unverified — the company's own claim; scope, exclusions, limits and paid claims not established)."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "edited",
+   "tok": "E7",
+   "text": "E7, verified as a link check, with size and accuracy figures not in that source) — act as confidence gates; lawyers supervise and sign; loss stays with lawyer and firm unless a vendor warrants, and Crosby reports $5M coverage from Testudo (E3, unverified — the company's own claim, with scope, exclusions, limits and paid claims not established)."
+  }
+ ],
+ "S01": [
+  {
+   "persona": "builders",
+   "gen": "pass1",
+   "tok": "E1",
+   "text": "(1) Work: supervised lawyers hold the duty (E1); narrow models like Jev (E7) act as first-pass confidence gates; lawyers review what the gate flags."
+  },
+  {
+   "persona": "builders",
+   "gen": "pass2",
+   "tok": "E1",
+   "text": "(1) Supervised lawyers hold the duty (E1); narrow decision models like Jev (E7) act as cheap confidence gates; lawyers review what a gate flags."
+  },
+  {
+   "persona": "builders",
+   "gen": "supp",
+   "tok": "E1",
+   "text": "(1) Supervised lawyers and in-house teams keep the duty; checking stays lawyer-led because E1 ties AI use to competence and independent review regardless of price."
+  },
+  {
+   "persona": "displaced",
+   "gen": "supp",
+   "tok": "E1",
+   "text": "**Chain.** Vendors sell gates as review-throughput savings → firms measure gates by matters cleared per reviewer-hour, not judgment exercised → passing gates compress the exception-reading work that trained reviewer judgment → firms cut reviewer headcount while keeping gate thresholds → \"trusted\" hardens into habit: the work passes, so it is treated as checked → errors surface in court or claims → the lawyer answers, since E1 ties AI use to competence and independent review (E1, unverified); the gate is not a duty-bearer."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "supp",
+   "tok": "E1",
+   "text": "E1 still requires competence and independent review, but review of a gate is now delegated to the gate → vendor disclaims, firm absorbs, client bears."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "pass1",
+   "tok": "E1",
+   "text": "(2) Vendor sells a gate as cheap assurance → firms adopt to cut checking cost → insurers price against the gate's record → the gate's owner defines what counts as \"verified\" → lawyers' independent review (E1's duty) is subordinated to a vendor metric → E3's pattern (an AI firm claiming $5M Testudo coverage and removed oversight on some tasks — company's own claim; scope, exclusions, limits, paid claims not in source) becomes the template."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "supp",
+   "tok": "E1",
+   "text": "The E1 duty of independent review is packet evidence marked unverified;"
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "pass1",
+   "tok": "E1",
+   "text": "**1c — generation nearly free, checking costly.** (1) Work: both sides machine-generate filings, demand letters and discovery; checking stays the scarce human task; loss stays with the parties because ABA Formal Opinion 512 (E1) ties AI use to existing competence and independent-review duties — the supervising lawyer owns it."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "pass2",
+   "tok": "E1",
+   "text": "(1) Work: both sides machine-generate filings, demand letters and discovery; checking stays the scarce human task; loss stays with the parties — the supervising lawyer owns it (E1, ABA Formal Opinion 512; unverified)."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "edited",
+   "tok": "E1",
+   "text": "Both sides machine-generate filings, demand letters and discovery; checking stays the scarce human task; loss stays with the parties, owned by the supervising lawyer (the duty anchor is E1, ABA Formal Opinion 512, unverified in the receipt)."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "supp",
+   "tok": "E1",
+   "text": "Well-funded firms keep AI-assisted drafting and pay for tooling; smaller actors substitute cheaper local models, and their supervising lawyers still owe the E1 duty of independent review (unverified)."
+  }
+ ],
+ "S04": [
+  {
+   "persona": "builders",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "E4 shows offers already ~80% employer-sponsored;"
+  },
+  {
+   "persona": "builders",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "E4 shows flat-to-lateral hiring;"
+  },
+  {
+   "persona": "builders",
+   "gen": "supp",
+   "tok": "E4",
+   "text": "(4) Juniors: high-volume human work returning restores the traditional apprenticeship in human-intensive firms, while E4 (eight 2L summer associates in 2025 versus nine in 2024) and E5 (laterals up about 16%, concentrated in larger firms) show neither proves any AI cause."
+  },
+  {
+   "persona": "displaced",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "E4: about 80% of offers came through employer-sponsored recruiting;"
+  },
+  {
+   "persona": "displaced",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "E4's 2L counts (eight in 2025 vs nine in 2024) show flat offers, not an AI cause — not established."
+  },
+  {
+   "persona": "displaced",
+   "gen": "pass2",
+   "tok": "E4",
+   "text": "Answer: employers still control the entry route (E4, unverified), so tool access flows through firms."
+  },
+  {
+   "persona": "displaced",
+   "gen": "pass2",
+   "tok": "E4",
+   "text": "E4's 2L counts show flat offers, not an AI cause — not established."
+  },
+  {
+   "persona": "displaced",
+   "gen": "edited",
+   "tok": "E4",
+   "text": "Answer: employers still control the entry route, so tool access flows through firms — E4's recruiting counts (unverified in the receipt; secondary coverage in N5, link check only) give the shape of the market, not an AI cause, which is not established."
+  },
+  {
+   "persona": "displaced",
+   "gen": "edited",
+   "tok": "E4",
+   "text": "E4's 2L counts (unverified) show flat offers, not an AI cause — not established."
+  },
+  {
+   "persona": "displaced",
+   "gen": "supp",
+   "tok": "E4",
+   "text": "E4's flat offer counts involve no AI cause (E4, unverified)."
+  },
+  {
+   "persona": "disruptors",
+   "gen": "supp",
+   "tok": "E4",
+   "text": "(4) Juniors: the recruiting baseline was roughly stable offers, mostly employer-sponsored (E4, unverified); expense pressure is already visible in firm finances (E6, unverified)."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "**(4) Juniors.** If expensive AI concentrates in high-margin work, routine junior tasks regain value; but E4 shows 2L offices already shrinking (eight in 2025 vs nine in 2024) and E5 laterals move existing lawyers, not new ones."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "E4/E5 give hiring shape but no AI-caused training effect: not established."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass2",
+   "tok": "E4",
+   "text": "E4 shows 2L offices already shrinking and E5 laterals move existing lawyers, not new ones."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass2",
+   "tok": "E4",
+   "text": "E4/E5 give hiring shape but no AI-caused training effect: not established."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "E4",
+   "text": "E4 shows 2L offices already shrinking and E5 shows laterals moving existing lawyers rather than creating new ones (both unverified; no AI cause established)."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "E4",
+   "text": "E4 and E5 give hiring shape but no AI-caused training effect: not established."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "supp",
+   "tok": "E4",
+   "text": "E4 and E5 describe hiring shapes, no AI-caused training effect: not established."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "E4 shows 2L office sizes flat-to-down and offers unchanged in total (no AI cause shown);"
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass2",
+   "tok": "E4",
+   "text": "E4 shows 2L office sizes flat-to-down and offers unchanged in total (no AI cause shown);"
+  },
+  {
+   "persona": "humanists",
+   "gen": "supp",
+   "tok": "E4",
+   "text": "E4 shows 2025 offers nearly unchanged in total and average 2L office size flat-to-down, with no AI cause shown;"
+  },
+  {
+   "persona": "power-critics",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "E4 shows offers roughly flat with average 2L summer associates down from nine to eight;"
+  },
+  {
+   "persona": "power-critics",
+   "gen": "pass2",
+   "tok": "E4",
+   "text": "E4 (packet evidence; marked unverified in the receipt) shows offers roughly flat with average 2L summer associates down from nine to eight;"
+  },
+  {
+   "persona": "power-critics",
+   "gen": "edited",
+   "tok": "E4",
+   "text": "On juniors, E4 (packet evidence; marked unverified in the receipt) shows offers roughly flat with average 2L summer associates down from nine to eight, and AI causation is not established; if fewer firms can afford frontier tooling, junior review work concentrates in fewer places and tool-mediated review may thin judgment training."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "supp",
+   "tok": "E4",
+   "text": "E4 (unverified; packet evidence) shows 2025 offers near flat with average 2L summer associates down from nine to eight;"
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "pass1",
+   "tok": "E4",
+   "text": "(4) Juniors: first-pass research automates; juniors learn checking rather than producing, thinning fact-finding apprenticeship; the recruiting data (E4: ~80% of offers via employer-sponsored recruiting; nearly unchanged 2026 totals) shows no AI cause — not established."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "pass2",
+   "tok": "E4",
+   "text": "Recruiting data (E4, unverified; ~80% of offers via employer-sponsored recruiting; 2026 totals nearly unchanged) shows no AI cause — not established."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "edited",
+   "tok": "E4",
+   "text": "Recruiting data (E4, unverified; about four in five offers via employer-sponsored recruiting, with 2026 totals nearly unchanged) shows no AI cause — not established."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "supp",
+   "tok": "E4",
+   "text": "**(4) Juniors.** E4 reports 2026 offer totals nearly unchanged with no AI cause shown (unverified); any AI-driven hiring effect is not established."
+  }
+ ],
+ "S05": [
+  {
+   "persona": "builders",
+   "gen": "pass1",
+   "tok": "E5",
+   "text": "E5 shows laterals move lawyers, they do not create them."
+  },
+  {
+   "persona": "builders",
+   "gen": "supp",
+   "tok": "E5",
+   "text": "(4) Juniors: high-volume human work returning restores the traditional apprenticeship in human-intensive firms, while E4 (eight 2L summer associates in 2025 versus nine in 2024) and E5 (laterals up about 16%, concentrated in larger firms) show neither proves any AI cause."
+  },
+  {
+   "persona": "displaced",
+   "gen": "pass1",
+   "tok": "E5",
+   "text": "E5: lateral hiring rose about 16% but moves existing lawyers, creates none (no links in sheet; beyond-sheet detail not established)."
+  },
+  {
+   "persona": "displaced",
+   "gen": "pass2",
+   "tok": "E5",
+   "text": "E5: lateral hiring creates no new lawyers (unverified)."
+  },
+  {
+   "persona": "displaced",
+   "gen": "edited",
+   "tok": "E5",
+   "text": "E5 (unverified; secondary coverage in N6, link check only) indicates lateral hiring creates no new lawyers, so an reopened drafting route is not a new-lawyer route."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass1",
+   "tok": "E5",
+   "text": "**(4) Juniors.** If expensive AI concentrates in high-margin work, routine junior tasks regain value; but E4 shows 2L offices already shrinking (eight in 2025 vs nine in 2024) and E5 laterals move existing lawyers, not new ones."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass1",
+   "tok": "E5",
+   "text": "E4/E5 give hiring shape but no AI-caused training effect: not established."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass2",
+   "tok": "E5",
+   "text": "E4 shows 2L offices already shrinking and E5 laterals move existing lawyers, not new ones."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass2",
+   "tok": "E5",
+   "text": "E4/E5 give hiring shape but no AI-caused training effect: not established."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "E5",
+   "text": "E4 shows 2L offices already shrinking and E5 shows laterals moving existing lawyers rather than creating new ones (both unverified; no AI cause established)."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "E5",
+   "text": "E4 and E5 give hiring shape but no AI-caused training effect: not established."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "supp",
+   "tok": "E5",
+   "text": "E4 and E5 describe hiring shapes, no AI-caused training effect: not established."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass1",
+   "tok": "E5",
+   "text": "E5 laterals move existing lawyers, not new ones."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass2",
+   "tok": "E5",
+   "text": "E5 laterals move existing lawyers, not new ones."
+  },
+  {
+   "persona": "humanists",
+   "gen": "supp",
+   "tok": "E5",
+   "text": "E5 laterals move existing lawyers, not new ones."
+  }
+ ],
+ "S02": [
+  {
+   "persona": "builders",
+   "gen": "pass1",
+   "tok": "E2",
+   "text": "(5) Signpost by 2030: a published audit of gate accuracy on a legal task with a known error base rate (an E2-type test)."
+  },
+  {
+   "persona": "builders",
+   "gen": "pass2",
+   "tok": "E2",
+   "text": "(5) Signpost by 2030: a published audit of gate accuracy on a legal task with a known error base rate (an E2-type test)."
+  },
+  {
+   "persona": "builders",
+   "gen": "edited",
+   "tok": "E2",
+   "text": "Signpost by 2030: a published audit of gate accuracy on a legal task with a known error base rate — an E2-type test (E2, verified)."
+  },
+  {
+   "persona": "builders",
+   "gen": "supp",
+   "tok": "E2",
+   "text": "E2 shows tested models produced legal hallucinations on U.S. case-law questions, and 2026 local-model performance is not in source → checking does not get cheaper with tokens because it is bound to the lawyer's duty, so the map's \"cheap checking\" signpost fails not because checking got harder but because it got dearer relative to what the work earns."
+  },
+  {
+   "persona": "displaced",
+   "gen": "pass2",
+   "tok": "E2",
+   "text": "Dahl et al. found legal hallucinations on U.S. case-law questions (E2, verified)."
+  },
+  {
+   "persona": "displaced",
+   "gen": "edited",
+   "tok": "E2",
+   "text": "Dahl et al. found legal hallucinations on U.S. case-law questions (E2, verified), which is why reviewer attention — not generation — is the binding input."
+  },
+  {
+   "persona": "displaced",
+   "gen": "supp",
+   "tok": "E2",
+   "text": "**What \"trusted\" must mean.** Dahl et al. found legal hallucinations on U.S. case-law questions, so verification needs depend on task and jurisdiction (E2, verified); a gate's pass cannot be task-blind."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass1",
+   "tok": "E2",
+   "text": "**(2) Causal chain.** Near-free generation → E2-type hallucinations persist and multiply in volume → courts and agencies face adversarial machine output → review, escalation and rework absorb the drafting savings → whoever funds checking (court, agency, losing party) sets quality incentives."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass2",
+   "tok": "E2",
+   "text": "**(2) Causal chain.** Near-free generation → E2-type hallucinations multiply in volume → courts and agencies face adversarial machine output → review, escalation and rework absorb the drafting savings → whoever funds checking (court, agency, losing party) sets quality incentives."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "E2",
+   "text": "Dahl and colleagues' verified finding (E2) is the premise this branch cannot do without: legal hallucinations are real and task-dependent, so E2-type errors multiply with volume rather than disappearing into it."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "supp",
+   "tok": "E2",
+   "text": "**(2) Chain.** Vendors ship small decision models as gates because gates cut checking cost per matter (E7) → firms buy them: cheaper review protects margin → courts, insurers and bars have published no acceptance criterion, so acceptance defaults to habit → E2 shows legal errors are task- and jurisdiction-dependent, so a narrow gate's \"pass\" says little outside its training task → an error clears the gate and reaches a filing;"
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "pass1",
+   "tok": "E2",
+   "text": "(2) Chain: export controls and energy limits raise frontier prices → big firms renegotiate volume deals and absorb rises → small firms, priced per-seat, move to cheaper local or open-weight models → those models are unverified against frontier benchmarks (E2 showed hallucinations in tested public models; 2026 performance not in source) → errors surface in court; loss stays with the firm's insurer."
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "pass2",
+   "tok": "E2",
+   "text": "(2) **Chain:** export controls and energy limits raise frontier prices → big firms renegotiate volume deals and absorb rises → small firms, priced per-seat, move to cheaper local or open-weight models → those models are unverified against frontier benchmarks (E2 shows legal hallucinations; 2026 performance not in source) → errors surface in court; loss stays with the firm's insurer."
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "edited",
+   "tok": "E2",
+   "text": "E2 (verified) establishes that legal hallucinations are real and task-dependent; it says nothing about 2026 performance, which is not in source."
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "supp",
+   "tok": "E2",
+   "text": "(2) **Chain.** Vendors ship narrow decision models as confidence gates (E7) → firms adopt them because they are cheap and fast → \"trusted\" gets defined by whoever keeps using the gate: habit, insurer acceptance, or court acceptance — which of these prevails is not established → a gated error inherits the frontier model's error profile (E2 documents legal hallucinations; 2026 performance not in source) → when the error surfaces, responsibility is disputed among gate vendor, frontier vendor and supervising lawyer — the sheet establishes no allocation rule → the loss lands on the parties anyway."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "supp",
+   "tok": "E2",
+   "text": "E2 (verified) shows tested public models produced legal hallucinations on U.S. case-law questions, so verification needs depend on task and jurisdiction; checking cannot be assumed cheap anywhere."
+  },
+  {
+   "persona": "safety-community",
+   "gen": "supp",
+   "tok": "S1",
+   "text": "Checking cost tracks verification need, not token price: tested public models produced legal hallucinations on U.S. case-law questions, so verification needs depend on task and jurisdiction (S1)."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "supp",
+   "tok": "E2",
+   "text": "Verification demand does not fall with token prices: tested models produced legal hallucinations on U.S. case-law questions, so the need to verify depends on task and jurisdiction regardless of price (E2, verified, https://doi.org/10.1093/jla/laae003)."
+  }
+ ],
+ "S06": [
+  {
+   "persona": "builders",
+   "gen": "pass1",
+   "tok": "E6",
+   "text": "E6 shows demand up ~3.2% with rising expenses, from a publisher that sells legal technology."
+  },
+  {
+   "persona": "builders",
+   "gen": "pass2",
+   "tok": "E6",
+   "text": "The sheet's E6 reports demand up about 3.2% in Q3 2026, but E6 is unverified per the receipt, its publisher sells legal technology, and it shows no causal AI effect — an unverified indicator, not evidence."
+  },
+  {
+   "persona": "builders",
+   "gen": "edited",
+   "tok": "E6",
+   "text": "The sheet's E6 reports demand up about 3.2% in Q3 2026;"
+  },
+  {
+   "persona": "builders",
+   "gen": "edited",
+   "tok": "E6",
+   "text": "E6 is unverified per the receipt, its publisher sells legal technology, and it shows no causal AI effect — an unverified indicator, not evidence."
+  },
+  {
+   "persona": "builders",
+   "gen": "supp",
+   "tok": "E6",
+   "text": "E6 reports rising expenses with demand up about 3.2% in Q3 2026, but it is unverified, its publisher sells legal technology, and it shows no causal AI effect."
+  },
+  {
+   "persona": "disruptors",
+   "gen": "supp",
+   "tok": "E6",
+   "text": "(4) Juniors: the recruiting baseline was roughly stable offers, mostly employer-sponsored (E4, unverified); expense pressure is already visible in firm finances (E6, unverified)."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass1",
+   "tok": "E6",
+   "text": "E6 already shows expenses rising while demand growth (3.2%) weakens — price pressure lands on the expense line first."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "pass2",
+   "tok": "E6",
+   "text": "E6 shows expenses rising while demand growth weakens — price pressure lands on the expense line first."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "E6",
+   "text": "Thomson Reuters' financial index (E6, unverified) shows expenses rising while demand growth weakens, which means price pressure lands on the expense line first — but that source is unverified and carries no AI-causation signal."
+  }
+ ],
+ "S08": [
+  {
+   "persona": "builders",
+   "gen": "edited",
+   "tok": "N7",
+   "text": "The edited receipt adds N7, a link-verified Thomson Reuters press-release row for the same index (link check only; content beyond the recorded title was not read)."
+  }
+ ],
+ "S09": [
+  {
+   "persona": "displaced",
+   "gen": "edited",
+   "tok": "N5",
+   "text": "Answer: employers still control the entry route, so tool access flows through firms — E4's recruiting counts (unverified in the receipt; secondary coverage in N5, link check only) give the shape of the market, not an AI cause, which is not established."
+  }
+ ],
+ "S10": [
+  {
+   "persona": "displaced",
+   "gen": "edited",
+   "tok": "N6",
+   "text": "E5 (unverified; secondary coverage in N6, link check only) indicates lateral hiring creates no new lawyers, so an reopened drafting route is not a new-lawyer route."
+  }
+ ],
+ "S03": [
+  {
+   "persona": "displaced",
+   "gen": "supp",
+   "tok": "E3",
+   "text": "Audited accuracy, insurer acceptance, court acceptance and habit are four different things; the only insurer-acceptance evidence on the sheet is a company's own claim of $5m coverage (E3, unverified)."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass1",
+   "tok": "E3",
+   "text": "(1) Work: lawyers delegate bounded judgments to narrow decision models (E7; size/accuracy figures not in source); checking becomes a model-to-model gate; loss stays with the parties unless a vendor warranty actually pays — the only coverage evidence is Crosby's own claim of $5M from Testudo (E3), scope unverified."
+  },
+  {
+   "persona": "humanists",
+   "gen": "pass2",
+   "tok": "E3",
+   "text": "(1) Work: lawyers delegate bounded judgments to narrow decision models (E7; size/accuracy figures not in source); checking becomes a model-to-model gate; loss stays with the parties unless a vendor warranty actually pays — the only coverage evidence is Crosby's own claim of $5M from Testudo (E3), scope unverified."
+  },
+  {
+   "persona": "humanists",
+   "gen": "edited",
+   "tok": "E3",
+   "text": "The only coverage evidence is Crosby's own claim of $5M from Testudo (E3) — and its status changed in this revision: the blog link now resolves (verified, link answered 200), while the claim itself remains the company's own; scope, exclusions, limits, and paid claims are not established."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "pass1",
+   "tok": "E3",
+   "text": "(2) Vendor sells a gate as cheap assurance → firms adopt to cut checking cost → insurers price against the gate's record → the gate's owner defines what counts as \"verified\" → lawyers' independent review (E1's duty) is subordinated to a vendor metric → E3's pattern (an AI firm claiming $5M Testudo coverage and removed oversight on some tasks — company's own claim; scope, exclusions, limits, paid claims not in source) becomes the template."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "pass2",
+   "tok": "E3",
+   "text": "(2) Chain: a vendor sells a gate as cheap assurance → firms adopt to cut checking cost → insurers price against the gate's record → the gate's owner defines what counts as \"verified\" → independent lawyer review is subordinated to a vendor metric → E3's pattern (Crosby claiming $5M Testudo coverage and removed oversight on some tasks — the company's own claim; scope, exclusions, limits and paid claims not in source; marked unverified) becomes the template."
+  },
+  {
+   "persona": "power-critics",
+   "gen": "edited",
+   "tok": "E3",
+   "text": "The chain: a vendor sells a gate as cheap assurance; firms adopt to cut checking cost; insurers price against the gate's record; the gate's owner then defines what counts as \"verified\"; independent lawyer review is subordinated to a vendor metric; and E3's pattern — Crosby claiming $5M Testudo coverage and removed oversight on some tasks, the company's own claim, unverified, with scope, exclusions, limits and paid claims not in source — becomes the template."
+  },
+  {
+   "persona": "safety-community",
+   "gen": "edited",
+   "tok": "R6",
+   "text": "The chain runs from vendors shipping narrow models, to firms needing an operational meaning of \"trusted\", to the candidates diverging — audited accuracy, insurer acceptance, court acceptance, or habit — to the point where, absent an audit standard, the gate becomes a rubber stamp, an error passes a gate never tested for that failure mode, the signing lawyer retains the duty, and vendor warranty coverage is not established (R6, the Crosby blog behind the $5M Testudo coverage claim, is unverified in the receipt; scope, exclusions, limits and paid claims are not established)."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "pass1",
+   "tok": "E3",
+   "text": "**1b — tiny specialist models become trusted.** (1) Work: narrow decision models (Jev, TypesafeAI, September 2026 per E7) act as confidence gates; lawyers supervise and sign; loss stays with the lawyer/firm unless a vendor warrants — Crosby reports $5M coverage from Testudo (E3), but scope, exclusions, limits and paid claims are not established; it is the company's own claim."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "pass2",
+   "tok": "E3",
+   "text": "E7, verified) act as confidence gates; lawyers supervise and sign; loss stays with lawyer/firm unless a vendor warrants — Crosby reports $5M coverage from Testudo (E3; unverified — the company's own claim; scope, exclusions, limits and paid claims not established)."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "edited",
+   "tok": "E3",
+   "text": "E7, verified as a link check, with size and accuracy figures not in that source) — act as confidence gates; lawyers supervise and sign; loss stays with lawyer and firm unless a vendor warrants, and Crosby reports $5M coverage from Testudo (E3, unverified — the company's own claim, with scope, exclusions, limits and paid claims not established)."
+  }
+ ],
+ "S11": [
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "N1",
+   "text": "Masanet and colleagues recalibrated global data-center energy estimates (N1, verified), Strubell and colleagues examined the energy and policy costs of deep learning (N2, verified), and Li and colleagues documented AI's water footprint (N3, verified); each is cited for its existence and title, not for figures I have not read."
+  },
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "edited",
+   "tok": "N2",
+   "text": "Masanet's recalibration of global data-center energy estimates (N2, verified) establishes that compute's physical scale is a measured policy object, and LawNext's coverage of Thomson Reuters launching its own proprietary LLM trained on Westlaw and Practical Law content (N7, verified link) establishes that a major legal-information vendor now builds its own model layer — vendor infrastructure consolidating around a few holders of corpus and compute."
+  }
+ ],
+ "S12": [
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "N2",
+   "text": "Masanet and colleagues recalibrated global data-center energy estimates (N1, verified), Strubell and colleagues examined the energy and policy costs of deep learning (N2, verified), and Li and colleagues documented AI's water footprint (N3, verified); each is cited for its existence and title, not for figures I have not read."
+  }
+ ],
+ "S13": [
+  {
+   "persona": "environmental-critics",
+   "gen": "edited",
+   "tok": "N3",
+   "text": "Masanet and colleagues recalibrated global data-center energy estimates (N1, verified), Strubell and colleagues examined the energy and policy costs of deep learning (N2, verified), and Li and colleagues documented AI's water footprint (N3, verified); each is cited for its existence and title, not for figures I have not read."
+  }
+ ],
+ "S14": [
+  {
+   "persona": "environmental-critics",
+   "gen": "supp",
+   "tok": "L1",
+   "text": "L1 shows deployment costs are counted in watts, not assurances."
+  },
+  {
+   "persona": "environmental-critics",
+   "gen": "supp",
+   "tok": "L1",
+   "text": "And the map has no physical-units axis: a \"tiny\" model is treated as immaterial, when L1's point is that every deployment has a watt bill and a siting decision made away from the user."
+  }
+ ],
+ "S15": [
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "edited",
+   "tok": "N1",
+   "text": "Amoore's argument that cloud computing reorders sovereignty is the right frame (N1) — but note its status honestly: in this memo's receipt that reference is **unverified** (no resolver match, no live link), so I cite it as a designed influence, not as checked evidence."
+  }
+ ],
+ "S16": [
+  {
+   "persona": "geopolitical-hawks",
+   "gen": "edited",
+   "tok": "N7",
+   "text": "Masanet's recalibration of global data-center energy estimates (N2, verified) establishes that compute's physical scale is a measured policy object, and LawNext's coverage of Thomson Reuters launching its own proprietary LLM trained on Westlaw and Practical Law content (N7, verified link) establishes that a major legal-information vendor now builds its own model layer — vendor infrastructure consolidating around a few holders of corpus and compute."
+  }
+ ],
+ "S17": [
+  {
+   "persona": "humanists",
+   "gen": "edited",
+   "tok": "N7",
+   "text": "LawNext's verified coverage of a study estimating that 2% of federal court opinions are written with AI assistance (N7, verified link) establishes that AI-assisted judicial work is already a measured, reported phenomenon — coverage of a finding, not the finding itself read here."
+  }
+ ],
+ "S18": [
+  {
+   "persona": "safety-community",
+   "gen": "edited",
+   "tok": "N6",
+   "text": "Press coverage of AI errors persisting in court filings (N6) is verified as a link only and is cited here as evidence that the failure mode is discussed, not as a finding."
+  },
+  {
+   "persona": "truth-defenders",
+   "gen": "edited",
+   "tok": "N6",
+   "text": "Coverage of AI errors persisting in court filings (N6) and peer-reviewed testing of detection tools (N8, N9) are verified as links only; they are cited as evidence that the failure modes are publicly discussed, not as findings — their content was not read."
+  }
+ ],
+ "S19": [
+  {
+   "persona": "truth-defenders",
+   "gen": "edited",
+   "tok": "N8",
+   "text": "Coverage of AI errors persisting in court filings (N6) and peer-reviewed testing of detection tools (N8, N9) are verified as links only; they are cited as evidence that the failure modes are publicly discussed, not as findings — their content was not read."
+  }
+ ],
+ "S20": [
+  {
+   "persona": "truth-defenders",
+   "gen": "edited",
+   "tok": "N9",
+   "text": "Coverage of AI errors persisting in court filings (N6) and peer-reviewed testing of detection tools (N8, N9) are verified as links only; they are cited as evidence that the failure modes are publicly discussed, not as findings — their content was not read."
+  }
+ ]
+}

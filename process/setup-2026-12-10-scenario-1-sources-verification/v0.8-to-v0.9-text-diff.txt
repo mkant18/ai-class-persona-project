@@ -1,0 +1,13 @@
+Sentence-level diff of analysis text (Primer through Cross-cutting), footnote markers stripped.
+Removed from v0.8:
+- E7 is verified as a link check only, and Jev's size and accuracy figures are not in that source.
+- ABA Formal Opinion 512 (E1) is unverified in every receipt, as are E3 through E6.
+- Environmental Critics [SUPP] add the material layer, disclosed as outside the frozen sheet: every gate is inference on concentrated infrastructure, its cost counted in watts rather than assurances (L1, resolver-verified).
+
+Added in v0.9:
++ The source behind E7 was read in the 10 December check: it presents Jev as a confidence gate in a coding-agent setting and gives no size or accuracy figures, so its application to legal gates is an extrapolation.
++ In the persona-run receipts ABA Formal Opinion 512 (E1) was unverified, as were E3 through E6.
++ The 10 December recheck located documents for E3 through E6 and a readable copy of E1; the Citations table gives each status.
++ Environmental Critics [SUPP] add the material layer, disclosed as outside the frozen sheet: every gate is inference on concentrated infrastructure, its cost counted in energy and carbon rather than assurances (L1).
+
+All other analysis sentences are identical to v0.8. Michael commentary block unchanged.

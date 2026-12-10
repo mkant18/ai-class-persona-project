@@ -1,0 +1,102 @@
+[
+ {
+  "id": "S01",
+  "packet_id": "E1",
+  "first_cited_in": "evidence sheet (packet.json)"
+ },
+ {
+  "id": "S02",
+  "packet_id": "E2",
+  "first_cited_in": "evidence sheet (packet.json)"
+ },
+ {
+  "id": "S03",
+  "packet_id": "E3",
+  "first_cited_in": "evidence sheet (packet.json)"
+ },
+ {
+  "id": "S04",
+  "packet_id": "E4",
+  "first_cited_in": "evidence sheet (packet.json)"
+ },
+ {
+  "id": "S05",
+  "packet_id": "E5",
+  "first_cited_in": "evidence sheet (packet.json)"
+ },
+ {
+  "id": "S06",
+  "packet_id": "E6",
+  "first_cited_in": "evidence sheet (packet.json)"
+ },
+ {
+  "id": "S07",
+  "packet_id": "E7",
+  "first_cited_in": "evidence sheet (packet.json)"
+ },
+ {
+  "id": "S08",
+  "packet_id": null,
+  "first_cited_in": "builders edited N7"
+ },
+ {
+  "id": "S09",
+  "packet_id": null,
+  "first_cited_in": "displaced edited N5"
+ },
+ {
+  "id": "S10",
+  "packet_id": null,
+  "first_cited_in": "displaced edited N6"
+ },
+ {
+  "id": "S11",
+  "packet_id": null,
+  "first_cited_in": "environmental-critics edited N1; geopolitical-hawks edited N2"
+ },
+ {
+  "id": "S12",
+  "packet_id": null,
+  "first_cited_in": "environmental-critics edited N2"
+ },
+ {
+  "id": "S13",
+  "packet_id": null,
+  "first_cited_in": "environmental-critics edited N3"
+ },
+ {
+  "id": "S14",
+  "packet_id": null,
+  "first_cited_in": "environmental-critics supp L1"
+ },
+ {
+  "id": "S15",
+  "packet_id": null,
+  "first_cited_in": "geopolitical-hawks edited N1"
+ },
+ {
+  "id": "S16",
+  "packet_id": null,
+  "first_cited_in": "geopolitical-hawks edited N7"
+ },
+ {
+  "id": "S17",
+  "packet_id": null,
+  "first_cited_in": "humanists edited N7"
+ },
+ {
+  "id": "S18",
+  "packet_id": null,
+  "first_cited_in": "safety-community edited N6; truth-defenders edited N6"
+ },
+ {
+  "id": "S19",
+  "packet_id": null,
+  "first_cited_in": "truth-defenders edited N8"
+ },
+ {
+  "id": "S20",
+  "packet_id": null,
+  "first_cited_in": "truth-defenders edited N9"
+ }
+]
