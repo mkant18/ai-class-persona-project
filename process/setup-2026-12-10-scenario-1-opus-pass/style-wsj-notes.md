@@ -28,7 +28,7 @@ Gaps: no legitimately readable Heard on the Street column, and no WSJ piece on c
 
 ## What NOT to import into an academic scenario document
 - Named-person anecdotes and color. Mark any illustration as hypothetical.
-- "People familiar with the matter" or anonymous sourcing of any kind. 
+- "People familiar with the matter" or anonymous sourcing of any kind.
 - Invented or paraphrased-as-quote statements from stakeholders. Do not add new quotations.
 - News-peg framing ("earlier this year") and present-tense certainty; scenarios stay conditional.
 - Superlative ledes ("biggest in history") unless a cited source supports them exactly.
