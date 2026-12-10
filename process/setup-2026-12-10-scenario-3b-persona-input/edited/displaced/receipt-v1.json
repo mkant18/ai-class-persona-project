@@ -1,0 +1,234 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T20:47:58Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "aba-fop-512-copy",
+      "title": "Formal Opinion 512: Generative Artificial Intelligence Tools (ABA Standing Committee on Ethics and Professional Responsibility, 29 July 2024; copy hosted by LawSites)",
+      "doi": null,
+      "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "dahl-large-legal-fictions",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+      "doi": "10.1093/jla/laae003",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "3d3a55074000b375625c6233332f08648430d413"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "year": 2024
+          }
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "techcrunch-crosby",
+      "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm",
+      "doi": null,
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "model-rule-1-6",
+      "title": "ABA Model Rule 1.6: Confidentiality of Information (reproduction)",
+      "doi": null,
+      "url": "https://federalstatelaw.com/library/aba-model-rules/1.6",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "ABA Model Rule 1.6: Confidentiality of Information | Federal &amp; State Law"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "hlr-heppner",
+      "title": "United States v. Heppner (Harvard Law Review blog, 23 March 2026)",
+      "doi": null,
+      "url": "https://harvardlawreview.org/blog/2026/03/united-states-v-heppner/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "United States v. Heppner Harvard Law Review"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "gibsondunn-heppner",
+      "title": "AI Privilege Waivers: SDNY Rules Against Privilege Protection for Consumer AI Outputs (Gibson Dunn, 20 February 2026)",
+      "doi": null,
+      "url": "https://www.gibsondunn.com/ai-privilege-waivers-sdny-rules-against-privilege-protection-for-consumer-ai-outputs/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "proskauer-warner",
+      "title": "Michigan Federal Court Protects AI-Assisted Litigation Work Product (Proskauer, 2 March 2026)",
+      "doi": null,
+      "url": "https://www.proskauer.com/alert/michigan-federal-court-protects-ai-assisted-litigation-work-product",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Michigan Federal Court Protects AI-Assisted Litigation Work Product - Insights - Proskauer Rose LLP"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "eb94cab915f6f04f64562667c028079cf318ecbe0899d81d830e842309d1a23a"
+}
