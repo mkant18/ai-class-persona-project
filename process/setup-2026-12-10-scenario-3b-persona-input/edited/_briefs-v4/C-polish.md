@@ -35,7 +35,7 @@ Never add facts, examples, sources, statistics, opinions, maxims or slogans. No 
 
 ## Outputs
 - E/polish-v4/SKILL.md (create the folder): the full candidate memo, file named exactly quiron.md, humanizer.md or unslop.md.
-- E/polish-v4/SKILL-note.md: (a) `wc -w` before and after (record only), (b) each change as "before" -> "after" with the pattern name, (c) changes you wanted but refused because protected, (d) gate exit code from: `cd /home/micha/dev/ai_ap_outcomes && python3 -m scripts.ars_portable check-memo --memo process/setup-2026-12-10-scenario-3b-persona-input/edited/PERSONA/polish-v4/SKILL.md --receipt process/setup-2026-12-10-scenario-3b-persona-input/edited/PERSONA/receipt-v4.json; echo "exit $?"`. If it is not 0, undo the change that broke it.
+- E/polish-v4/SKILL-note.md (replace SKILL with the skill name: quiron-note.md, humanizer-note.md or unslop-note.md; never the literal name SKILL-note.md): (a) `wc -w` before and after (record only), (b) each change as "before" -> "after" with the pattern name, (c) changes you wanted but refused because protected, (d) gate exit code from: `cd /home/micha/dev/ai_ap_outcomes && python3 -m scripts.ars_portable check-memo --memo process/setup-2026-12-10-scenario-3b-persona-input/edited/PERSONA/polish-v4/SKILL.md --receipt process/setup-2026-12-10-scenario-3b-persona-input/edited/PERSONA/receipt-v4.json; echo "exit $?"`. If it is not 0, undo the change that broke it.
 Write nothing else. Do not commit. No keys or personal details anywhere.
 
 ## Report (under 100 words)

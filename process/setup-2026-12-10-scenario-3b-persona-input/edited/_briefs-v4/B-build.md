@@ -30,3 +30,10 @@ Forbidden: any other persona's folder or output, synthesis/, review/, edited/ fo
 
 ## Report (under 150 words)
 `wc -w` of v4-base (for the record only), gate exit, fixes applied/not applied, restorations count, anything Michael must decide.
+
+## Coordinator notes (added after the first builds)
+- Methods cites only the receipt's own `receipt_sha256` field, as the original memos do. Do not cite the file's sha256 and do not mention attempt files.
+- Leave out any optional link that the receipt marks unverified when another verified row already identifies the source (for example a CourtListener docket page next to the ECF No. 27 PDF). Record that you left it out.
+- Every source the body names must have a Citations row.
+- Punctuation inside quotation marks must match the source.
+- Where the sourcing note leaves a choice to Michael, keep v1's scope with the fix list applied and record the open choice. Do not take a new position: no new thresholds, rulings or arguments.

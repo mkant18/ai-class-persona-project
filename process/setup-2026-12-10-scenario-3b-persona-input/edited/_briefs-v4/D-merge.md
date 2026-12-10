@@ -20,7 +20,7 @@ Forbidden: any other persona's folder or output, synthesis/, review/, edited/ fo
 5. Checker, twice: `python3 -I SCRATCH/tokcheck.py E/memo-v4-base.md E/memo-v4.md` must print HARD CHECKS PASS; and `python3 -I SCRATCH/tokcheck.py E/memo-v1.md E/memo-v4.md`, where every LOST item must be covered by a fix-list item in the sourcing note or a build-note entry (say which).
 6. Gate: `python3 -m scripts.ars_portable check-memo --memo E/memo-v4.md --receipt E/receipt-v4.json > E/gate-v4.txt; echo "exit $?" >> E/gate-v4.txt` (exit 0 required).
 7. Banned-word check: grep -niE 'probab|likel|odds|\bvot|\brank|percent chance' and judge each hit.
-8. Quotation spot-check: pick at least three quotations in the memo and confirm each against the extracted source text under SCRATCH/src/ (grep) or the earlier memo it quotes; record the result.
+8. (Coordinator note, added after the first merges: punctuation inside quotation marks must match the source; if a comma or period sits inside the marks where the source has none, move it outside and record it.) Quotation spot-check: pick at least three quotations in the memo and confirm each against the extracted source text under SCRATCH/src/ (grep) or the earlier memo it quotes; record the result.
 
 ## PROTECTED (identical to the base unless the note records a reason)
 URLs, link text, Citations rows and marks; numbers, dates, case names, rule numbers, card ids; all quoted text; "not established", "our inference", "designed commitment", "not read or checked" and their scope; headings and order; all of Methods; the assume-the-ruling frame; "The professional duty stays with licensed lawyers."; the persona's claims and positions; Michael's persona-specific decisions recorded in build-v4-note.md.

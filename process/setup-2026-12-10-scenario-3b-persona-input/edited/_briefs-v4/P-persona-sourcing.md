@@ -42,7 +42,8 @@ Any OTHER persona's folder or output (including other folders under $D/edited/ a
    - "L1" or any other "our inference" label: confirm it is attached to the inference it covers and not to a sourced fact.
    - Every "unverified" mark in v1: either get the source verified (new receipt) and supported, or keep it unverified and say exactly why.
    - Part (7): every statement about the persona's earlier memos. Open the earlier memos and check each quotation by grep; quote the earlier text with file path and line. Give corrected text if a claim misstates them.
-4. Write E/refs-v4.json: [{"id","title","year","doi","url"}] for every link the v4 memo should cite (original links kept unless corrected; mirrors labelled in the title). Then:
+4. (Coordinator note, added after the first runs: in refs-v4.json each `title` must be the source's exact title, not a paraphrase or "Author et al.", or Crossref/OpenAlex cannot match it; for Heppner use the ECF No. 27 PDF https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf, not the docket page, which returns 403 to the resolver. Do not add optional links that only add an unverified mark.)
+   Write E/refs-v4.json: [{"id","title","year","doi","url"}] for every link the v4 memo should cite (original links kept unless corrected; mirrors labelled in the title). Then:
    `cd /home/micha/dev/ai_ap_outcomes && python3 -m scripts.ars_portable verify --refs E/refs-v4.json --out E/receipt-v4.json` (with E written out as the repo-relative path). If a resolver rate-limits (Semantic Scholar 429, OpenAlex budget), wait about 60 seconds and retry once; keep the first attempt as receipt-v4-attempt-1.json. The receipt records errors honestly; never edit it.
 5. Write E/sourcing-v4-note.md:
    (a) header: persona, date, inputs used, receipt-v4 sha256 (`sha256sum`), resolver results.
