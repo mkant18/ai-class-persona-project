@@ -1,0 +1,30 @@
+[
+  {
+    "id": "R1",
+    "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models (Journal of Legal Analysis 16(1))",
+    "year": 2024,
+    "doi": "10.1093/jla/laae003",
+    "url": "https://doi.org/10.1093/jla/laae003"
+  },
+  {
+    "id": "R2",
+    "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm (TechCrunch)",
+    "year": 2025,
+    "doi": null,
+    "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm/"
+  },
+  {
+    "id": "R3",
+    "title": "Jev: decision models — what you need to know and why (Thoughtworks)",
+    "year": 2026,
+    "doi": null,
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+  },
+  {
+    "id": "R4",
+    "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology but Need Not Become Experts (LawSites; secondary confirmation of ABA Formal Opinion 512)",
+    "year": 2024,
+    "doi": null,
+    "url": "https://www.lawsitesblog.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html"
+  }
+]

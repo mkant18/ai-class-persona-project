@@ -1,0 +1,66 @@
+[
+  {
+    "id": "E1",
+    "title": "American Bar Association, Formal Opinion 512, Generative Artificial Intelligence Tools",
+    "year": 2024,
+    "doi": null,
+    "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics_community_resources/ethics-opinion-letter-editor/",
+    "note": "No resolver-confirmable identifier (Pass 1 check: 403 wall, OpenAlex count 0). Must be cited as unverified. Carries the Pass 1.5 causal bridge: independent-review duty as the profession's answer to sign-off-only rubber-stamping."
+  },
+  {
+    "id": "E2",
+    "title": "Dahl, Magesh, Suzgun & Ho, 'Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models', Journal of Legal Analysis 16(1)",
+    "year": 2024,
+    "doi": "10.1093/jla/laae003",
+    "url": "https://doi.org/10.1093/jla/laae003",
+    "note": "Verified in Pass 1 via Crossref + OpenAlex (W4400047099). Reused for 1c and 3a chains."
+  },
+  {
+    "id": "E3",
+    "title": "Crosby company blog post, 'Building safer lawyer agents'",
+    "year": 2026,
+    "doi": null,
+    "url": null,
+    "note": "No URL on evidence sheet; company's own claim ($5m Testudo coverage; scope, limits, paid claims unconfirmed). Cite as unverified."
+  },
+  {
+    "id": "E4",
+    "title": "NALP press release on 2025 law-student recruiting",
+    "year": 2026,
+    "doi": null,
+    "url": null,
+    "note": "No URL on evidence sheet. Used in 2b junior-effects and rubber-stamping bridge (in-house growth, fewer firm slots). Cite as unverified."
+  },
+  {
+    "id": "E5",
+    "title": "NALP research on lateral hiring",
+    "year": 2026,
+    "doi": null,
+    "url": null,
+    "note": "No URL on evidence sheet. Lateral hires move existing lawyers; used with E4 for junior-training effects. Cite as unverified."
+  },
+  {
+    "id": "E6",
+    "title": "Thomson Reuters Institute, Law Firm Financial Index Q3 2026",
+    "year": 2026,
+    "doi": null,
+    "url": null,
+    "note": "No URL on evidence sheet; publisher sells legal technology. Context only; cite as unverified if used."
+  },
+  {
+    "id": "E7",
+    "title": "Thoughtworks blog post on Jev decision models",
+    "year": 2026,
+    "doi": null,
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+    "note": "HTTP 200 link check in Pass 1. Size/accuracy figures not in source; supports the named skip of 1b."
+  },
+  {
+    "id": "E8",
+    "title": "TechCrunch, 'Sequoia-backed Crosby launches a new kind of AI-powered law firm'",
+    "year": 2025,
+    "doi": null,
+    "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm",
+    "note": "Verified in Pass 1 via HTTP 200 link check. Used in 3c chain."
+  }
+]

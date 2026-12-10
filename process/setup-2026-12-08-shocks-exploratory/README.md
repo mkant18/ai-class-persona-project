@@ -24,3 +24,16 @@ Truth Defenders failed pass 1 twice at the default 60-turn limit (`error_max_tur
 ## Pass 1.5 review (10 Dec 2026)
 
 - Coordinator (`antigravity/gemini-4-hydrogen`), `antigravity/gemini-4-hydrogen` (`low`), and 3 parallel `pi/openrouter/qwen/qwen4-35b-a3b` (`low`) review sub-agents completed Pass 1.5 across all 9 kept memos; see `review/pass1.5-gemini-4-hydrogen-and-qwen4.md`. All 9 memos are usable for Pass 2; `builders` Shock 2 single-branch (`2b` only) gap, `displaced` mistyped TechCrunch `404` URL (`2025-06-17`), `humanists` `"likely"` in `2a`, and `truth-defenders` thin link verification are flagged for Pass 2. Unfinished: Pass 2 execution (requires Michael's go-ahead).
+
+## Pass 2 log (10 Dec 2026)
+
+- **Coordinator & model:** Gemini 4 Hydrogen (`antigravity/gemini-4-hydrogen`) orchestrating isolated `pi/openrouter/qwen/qwen4-35b-a3b` (`thinking: high`) sub-agents via Route B (`scripts/ars_portable.py`, pinned `academic-research-skills` commit `140a4d60ec04` at `~/.ars/academic-research-skills`), explicitly approved by Michael on 2026-12-10.
+- **Deviation disclosure (for paper appendix):** Pass 2 persona self-revisions were generated on `pi/openrouter/qwen/qwen4-35b-a3b` via `ars_portable` (Route B) rather than local Ollama (`qwen4-35b-a3b-abliterated:iq4_xs`) + Claude Code plugin (Route A). `truth-defenders` Pass 2 points to `pass1-truth-defenders-100turns` in its own run folder `pass2-portable-truth-defenders/`.
+- **Commands used:**
+  - `python3 -m scripts.ars_portable check` (`140a4d60ec04`) and `python3 -m unittest tests.test_chamber_shocks tests.test_ars_portable -v` (70 tests, OK).
+  - Frozen prompts & protocol bundle already generated in `pass2-portable/` and `pass2-portable-truth-defenders/`.
+  - Host verification per persona: `python3 -m scripts.ars_portable verify --refs <dir>/refs.json --out <dir>/receipt.json`.
+  - Gate check per persona: `python3 -m scripts.ars_portable check-memo --memo <dir>/memo.md --receipt <dir>/receipt.json > <dir>/gate.json`.
+- **Per-persona status:** All 9 personas (`builders`, `displaced`, `disruptors`, `environmental-critics`, `geopolitical-hawks`, `humanists`, `power-critics`, `safety-community`, `truth-defenders`) completed Step A (`refs.json`), Step B (`receipt.json`), Step C (`memo.md`), and Step D (`gate.json`: `passed: true`, all 5 checks `ok: true`). `geopolitical-hawks` failed attempt 1 (`citations_match_receipt`: `2025-06-17` vs `2025/06/17`; preserved as `memo.attempt1.md` / `gate.attempt1.json`) and passed on attempt 2. `power-critics` had a 1-character `receipt_sha256` truncation in `Methods` fixed and re-gated (`exit=0`).
+- **Pass 2.5 review:** Completed by 3 parallel `pi/openrouter/qwen/qwen4-35b-a3b` (`thinking: high`) review sub-agents; see `review/pass2.5-qwen4-35b-a3b.md`. All 9 memos are usable without reruns (6 `usable as is`; 3 `usable after flagged edits` for non-substantive wording notes in `"What changed"` / `"Methods"` only). External source content beyond the `ars_portable` receipts and Pass 1.5 HTTP checks remains unverified by the Pass 2.5 reviewers.
+- **Next:** Michael to review `review/pass2.5-qwen4-35b-a3b.md` and decide whether to proceed to cross-persona synthesis or request any minor wording edits in `"What changed"` / `"Methods"`.

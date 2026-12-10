@@ -1,0 +1,111 @@
+{
+  "mode": "non-voting-shocks-ars-v1",
+  "plan": "writing/plan/outline-three-shocks-2026-12-08-v3.md",
+  "pass": 2,
+  "packet_id": "shocks-exploratory-pre-freeze-2026-12-08",
+  "packet_sha256": "58f8a8ef2a0f4b4991520910803df6564e610f07e4d67ac964e87ea681ea3968",
+  "shocks": [
+    "1",
+    "2",
+    "3"
+  ],
+  "model": "qwen4-35b-a3b-abliterated:iq4_xs",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "skill": {
+    "repo": "https://github.com/imbad0202/academic-research-skills",
+    "commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+    "plugin": "academic-research-skills",
+    "skill": "deep-research",
+    "min_resolvers": 2,
+    "allowed_tools": [
+      "Skill",
+      "Task",
+      "Agent",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "Bash(python3:*)",
+      "Bash(python:*)",
+      "Bash(py:*)",
+      "Bash(curl:*)"
+    ],
+    "max_turns": 60
+  },
+  "prompt_template_sha256": "ddd486c79c88739d1f50747a952218cff588f7e1644160b623a61e288a3b2ddc",
+  "system_mandate_sha256": "0c515706fbe60391ddd26c6ecfcbfdb6a8fa7f7d763c3d7c94efb7ad67aa62c8",
+  "personas": [
+    {
+      "slug": "builders",
+      "name": "Builders",
+      "card_sha256": "87b028f4084b7490a4eeec2ed2d3a34196072648212e3d68a0ff2d6f3d87272f",
+      "shock_order": "123",
+      "prompt_sha256": "1fbbba7b2b6e74d2b62388cc7c0bf82f763442deb4dd3a3ff499822a17fb2292"
+    },
+    {
+      "slug": "displaced",
+      "name": "Displaced",
+      "card_sha256": "385609ab534f69fbb2e14e3de363e32418be8bf5be591f8579a0ab1f888ae788",
+      "shock_order": "123",
+      "prompt_sha256": "884056d5efae3935ec17d7d74174c9f56b3f60a179e6c539de7ca5bbdacccff9"
+    },
+    {
+      "slug": "disruptors",
+      "name": "Disruptors",
+      "card_sha256": "4c89f4a1dbae008b968493da52dace622caaf5fa5c037f77cc64ba6350e0af99",
+      "shock_order": "123",
+      "prompt_sha256": "6facd85926c973ebe6dd0b4535c54115f84b4ab19e6f39c67b4fdf0d10dc52cc"
+    },
+    {
+      "slug": "environmental-critics",
+      "name": "Environmental Critics",
+      "card_sha256": "0875c6203fa205ae3d2103f7397e128ab0d93a26f8a113a9ef931a3ffedaf47b",
+      "shock_order": "231",
+      "prompt_sha256": "f25161ba8c921132bc97d3c6b049835129f39b78c65088375fbe65f208288079"
+    },
+    {
+      "slug": "geopolitical-hawks",
+      "name": "Geopolitical Hawks",
+      "card_sha256": "11e91ba4f88368ca83e81d59c31223f1260bcc6f6f519f919033a08d9e4f34f5",
+      "shock_order": "231",
+      "prompt_sha256": "2006dfdf8cfb1663d12f62b7601fc5a6cec2d1f1d5ab26db0f897810ac03fe2f"
+    },
+    {
+      "slug": "humanists",
+      "name": "Humanists",
+      "card_sha256": "e610a1b6790b1c29298b0382030d532657294ddb46f435be44be999d793a20cf",
+      "shock_order": "231",
+      "prompt_sha256": "a66672793926ffeadabe3c40d7656eb9853a6eecb43f6b0f6fa2b6b331e71de3"
+    },
+    {
+      "slug": "power-critics",
+      "name": "Power Critics",
+      "card_sha256": "c8c8b102e829edb2d750e3f93b9d36166072c43e6ad9f96de1301ece81c7494e",
+      "shock_order": "312",
+      "prompt_sha256": "30573b1f8c2759f2db0a1d9f5172a6152ca8a0ad5fd5fd564717c7c1907b065d"
+    },
+    {
+      "slug": "safety-community",
+      "name": "Safety Community",
+      "card_sha256": "49497b5600b0122149e0e8655e6f3c8ddb5e40363b9a38818fe20f23c6bbd977",
+      "shock_order": "312",
+      "prompt_sha256": "2f2ee60205a155f87d4382aa15993a86b3cee92125148b0c8b77868dd9ae00e6"
+    }
+  ],
+  "rules": "One blind round. Fresh Claude Code session, config folder and empty working folder per persona. The deep-research skill is mandatory and checked by a gate on the session log. A failed gate keeps no memo, records the checks, and never retries automatically. No ballots, tally, ranking or Round 2. Pass 2 is a self-revision: each persona sees only its own pass-1 memo.",
+  "pass1": {
+    "manifest_sha256": "6b5b78f17537cfbfa89b36393098546525212c8093f5cfe530919341ef61832c",
+    "memo_sha256": {
+      "builders": "5581e0bdc79bc0a2bef91486fc8e91463150a39e887bf1573890f3dd7263f837",
+      "displaced": "acb4ae4862785de54bb823f1734689e5d52e3f5bad562cbfe0585120e1c2b25c",
+      "disruptors": "c449f35a7080cb48f6c65d74e080a114bf726d0ba77a8b4bd59ab8fcc8e01563",
+      "environmental-critics": "eb0f7b790639a9855554705e805163f10036bdfd8c905a38d7b215a9dfef69a3",
+      "geopolitical-hawks": "49bb9fc6dc80e282c9b0e478ea8645fb12273a2b238bca7c89a8bea1e69daf7c",
+      "humanists": "8725e42829512359a91f0c9d33832d68b15ed434a8c5ef71ee12bbf5c13eb414",
+      "power-critics": "7fed3f3770cf560a750319806e5e5324e9f85b40ff95d35dc6371aa9954ebe32",
+      "safety-community": "6796bc2ecec3b226c1567f8c7f6b4d7595f70233cf61ff924f480db4804c4ee6"
+    }
+  }
+}
