@@ -1,0 +1,4 @@
+{
+  "exit_code": 2,
+  "output": "{\n  \"passed\": false,\n  \"checks\": [\n    {\n      \"name\": \"receipt_intact\",\n      \"ok\": true,\n      \"detail\": \"receipt hash matches its content\"\n    },\n    {\n      \"name\": \"pinned_skill\",\n      \"ok\": true,\n      \"detail\": \"ARS commit 140a4d60ec04\"\n    },\n    {\n      \"name\": \"resolver_calls\",\n      \"ok\": true,\n      \"detail\": \"resolvers answered: arxiv, crossref, openalex, semantic-scholar (need 2)\"\n    },\n    {\n      \"name\": \"required_sections\",\n      \"ok\": true,\n      \"detail\": \"Citations and Methods present\"\n    },\n    {\n      \"name\": \"citations_match_receipt\",\n      \"ok\": false,\n      \"detail\": \"2 links; problems: https://www.law.cornell.edu/rules/frcp/rule_26 marked unverified/verified, receipt says verified\"\n    }\n  ]\n}\n"
+}
