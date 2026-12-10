@@ -1,0 +1,179 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T07:36:44Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "E1",
+      "title": "Formal Opinion 512: Generative Artificial Intelligence Tools",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E2",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+      "doi": "10.1093/jla/laae003",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "3d3a55074000b375625c6233332f08648430d413"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "year": 2024
+          }
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "E7",
+      "title": "Jev and the rise of decision models: what you need to know and why they matter",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E8",
+      "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm",
+      "doi": null,
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "L1",
+      "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+      "doi": "10.1145/3630106.3658542",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "10.1145/3630106.3658542"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "https://doi.org/10.1145/3630106.3658542",
+            "id": "https://openalex.org/W4399450035",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "year": 2023
+          }
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex"
+    }
+  ],
+  "receipt_sha256": "8e80b7f297db22f464b2d5ec27d6b0a92104f3a1da215cf0a215165f84d85b03"
+}

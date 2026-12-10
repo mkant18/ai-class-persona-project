@@ -1,0 +1,37 @@
+[
+  {
+    "id": "E1",
+    "title": "Formal Opinion 512: Generative Artificial Intelligence Tools",
+    "year": 2024,
+    "doi": null,
+    "url": null
+  },
+  {
+    "id": "E2",
+    "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+    "year": 2024,
+    "doi": "10.1093/jla/laae003",
+    "url": null
+  },
+  {
+    "id": "E7",
+    "title": "Jev and the rise of decision models: what you need to know and why they matter",
+    "year": 2026,
+    "doi": null,
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+  },
+  {
+    "id": "E8",
+    "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm",
+    "year": 2025,
+    "doi": null,
+    "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm"
+  },
+  {
+    "id": "L1",
+    "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+    "year": 2023,
+    "doi": "10.1145/3630106.3658542",
+    "url": null
+  }
+]
