@@ -1,0 +1,252 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T23:44:25Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "S08",
+      "title": "Law Firms Thrive as Demand and Worked Rates Increase",
+      "doi": null,
+      "url": "https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Law Firms Thrive as Demand and Worked Rates Increase | Thomson Reuters"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S09",
+      "title": "NALP report: Law student recruiting moves earlier as employer-sponsored hiring dominates",
+      "doi": null,
+      "url": "https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S10",
+      "title": "Entry-level associate hires exceed lateral hires at large law firms in 2024, says NALP Foundation",
+      "doi": null,
+      "url": "https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S11",
+      "title": "Recalibrating global data center energy-use estimates",
+      "doi": "10.1126/science.aba3758",
+      "url": "https://doi.org/10.1126/science.aba3758",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Recalibrating global data center energy-use estimates",
+            "doi": "10.1126/science.aba3758"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Recalibrating global data center energy-use estimates",
+            "doi": "https://doi.org/10.1126/science.aba3758",
+            "id": "https://openalex.org/W3007855629",
+            "year": 2020
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "S12",
+      "title": "Energy and Policy Considerations for Deep Learning in NLP",
+      "doi": null,
+      "url": "https://aclanthology.org/P19-1355/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Energy and Policy Considerations for Deep Learning in NLP",
+            "doi": "10.18653/v1/p19-1355"
+          }
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Energy and Policy Considerations for Deep Learning in NLP",
+            "year": 2019
+          }
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Energy and Policy Considerations for Deep Learning in NLP - ACL Anthology"
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref"
+    },
+    {
+      "id": "S13",
+      "title": "Making AI Less Thirsty: Uncovering and Addressing the Secret Water Footprint of AI Models",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2304.03271",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Making AI Less \"Thirsty\": Uncovering and Addressing the Secret Water Footprint of AI Models",
+            "year": 2023
+          }
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "[2304.03271] Making AI Less &#34;Thirsty&#34;: Uncovering and Addressing the Secret Water Footprint of AI Models"
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv"
+    },
+    {
+      "id": "S14",
+      "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+      "doi": "10.1145/3630106.3658542",
+      "url": "https://doi.org/10.1145/3630106.3658542",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "10.1145/3630106.3658542"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "https://doi.org/10.1145/3630106.3658542",
+            "id": "https://openalex.org/W4399450035",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "9eb476cd15becf02163d6f3dab75d207eed52214"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "year": 2023
+          }
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    }
+  ],
+  "receipt_sha256": "c5cc1b3ec9bf8becf0ae1533ec6c71bafab01a0ca492609ef56811e3f50feef8"
+}

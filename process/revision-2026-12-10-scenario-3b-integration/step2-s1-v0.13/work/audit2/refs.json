@@ -1,0 +1,46 @@
+[
+ {
+  "id": "S08",
+  "title": "Law Firms Thrive as Demand and Worked Rates Increase",
+  "year": 2025,
+  "url": "https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase"
+ },
+ {
+  "id": "S09",
+  "title": "NALP report: Law student recruiting moves earlier as employer-sponsored hiring dominates",
+  "year": 2025,
+  "url": "https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/"
+ },
+ {
+  "id": "S10",
+  "title": "Entry-level associate hires exceed lateral hires at large law firms in 2024, says NALP Foundation",
+  "year": 2025,
+  "url": "https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/"
+ },
+ {
+  "id": "S11",
+  "title": "Recalibrating global data center energy-use estimates",
+  "year": 2020,
+  "doi": "10.1126/science.aba3758",
+  "url": "https://doi.org/10.1126/science.aba3758"
+ },
+ {
+  "id": "S12",
+  "title": "Energy and Policy Considerations for Deep Learning in NLP",
+  "year": 2019,
+  "url": "https://aclanthology.org/P19-1355/"
+ },
+ {
+  "id": "S13",
+  "title": "Making AI Less Thirsty: Uncovering and Addressing the Secret Water Footprint of AI Models",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2304.03271"
+ },
+ {
+  "id": "S14",
+  "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+  "year": 2024,
+  "doi": "10.1145/3630106.3658542",
+  "url": "https://doi.org/10.1145/3630106.3658542"
+ }
+]

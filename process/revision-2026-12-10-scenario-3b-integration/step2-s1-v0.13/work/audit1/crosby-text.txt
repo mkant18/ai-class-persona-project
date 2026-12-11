@@ -1,0 +1,235 @@
+
+AI Agent Insurance: Why Crosby Insured Its Legal Agents | Crosby | The AI-Powered Law Firm
+Facebook
+File
+Instagram
+LinkedIn
+skip to content
+Crosby
+Download PNG
+Download SVG
+Navigation
+Back
+Journal
+Clients
+Research
+Explore
+Crosby Intelligence
+Speaker series
+Fellowship
+About the fellowship
+Meet the 2026 Fellows
+Featured research
+GPT-5.5
+50.5%
+Claude Fable 5
+47.3%
+Gemini 3.5 Flash
+45.1%
+Claude Opus 4.8
+44.4%
+RedlineBench
+How do frontier models perform in a multi-turn contract negotiation?
+Surgeon
+Training a reasoning model to verify precise edits to a contract.
+Lawyers
+About
+Explore
+Resources
+LinkedIn
+X
+Company
+News & Press
+Careers
+Get Started
+← Journal
+Building safer lawyer agents
+Ryan Daniels
+·
+November 9, 2026
+Share
+About nine months ago, we noticed that our agents could outperform our lawyers on certain tasks. Agents are faster, cheaper and sometimes smarter. For these cases, we have an obligation to our clients to remove lawyer review, and let the agents work for them directly
+1
+.
+The only trustworthy way to do this is to guarantee quality. This is why our clients opt to work with us, as an insured, registered law firm, over using a software tool.
+To that end, Crosby has secured a $5 million insurance policy covering the work of our agents. We believe this is the first time a law firm has obtained liability coverage for its agents, and it is an important step in building the agentic law firm.
+Attorneys have malpractice insurance. If they make a mistake, their clients are covered. We needed an equivalent backstop for AI.
+When the policy took effect at the start of November, we removed lawyer oversight from any task that doesn’t legally require their involvement — what we call “paralegal tasks.” This is about 20% of the work our lawyers used to do. Now they have more time to be great lawyers: to think, advise clients, and make hard judgment calls.
+We worked with Testudo, which is backed by Lloyd’s of London, to obtain the coverage. Testudo conducted a technical analysis of our systems, models, governance controls and logs of human review steps. It also reviewed internal company contracts and policies. We needed to show insurers that agents are safer than humans for certain tasks.
+On any given day, we have an equal number of agents and attorneys reviewing contracts. By the end of this year, we expect that ratio to be 15-to-1.
+Crosby is early to this. But a year from now, we believe that every serious law firm will carry insurance for its attorneys 
+and
+ its agents. Regulations will change so that agents can handle more substantive legal work without lawyer oversight. We welcome that future.
+Notes
+Indeed, under ABA Model Rule 1.1, lawyers have an ethical obligation to incorporate technology into their practices that benefit their clients.
+↩
+More from the Journal
+Introducing the Crosby Intelligence Fellows
+News, Research
+Oct 13, 2026
+Series B and planting our flag
+News
+Mar 31, 2026
+Series A and Smarter Agreements, Faster
+News
+Oct 8, 2025
+Clients
+Lawyers
+Careers
+Security
+Journal
+Intelligence
+Resources
+News & Press
+LinkedIn
+X
+Instagram
+Ask your agent
+Attorney Advertising:
+ This website is intended for general informational purposes only. It does not constitute legal advice and should not be used as a substitute for consulting a licensed attorney. You should not act on any information found on this website without seeking the advice of an attorney. Your use of this website, and any communication sent through it, does not create an attorney-client relationship, and any information transmitted before an attorney-client relationship is established may not be treated as confidential or privileged. Any prior results described do not guarantee a similar outcome. The use of the name "Crosby" does not imply that all lawyers or legal entities are part of a single partnership. Any specific attorney-client engagement, the scope of any such attorney-client relationship, and the legal responsibility for any such engagement will be set forth in the retainer agreement entered into between the client and the relevant Crosby attorney(s). All legal services are conducted by licensed professionals.
+Crosby
+© 2026 Crosby Legal, Inc. All rights reserved.
+Terms of service
+Privacy policy
+Cookies
+Do Not Sell or Share My Personal Information
+Leave your details and our team will be in touch.
+First Name 
+*
+Last Name 
+*
+Business Email Address 
+*
+Contact me
+Please enable JavaScript to use this form. No information has been sent.
+×
+Thank you for reaching out
+We’ve received your request. Our team will reach out shortly.
+Thank you
+How did you hear about Crosby?
+Select an option
+Referral
+Word of mouth
+Social media
+Google
+LLM
+Billboard
+Podcast
+News article
+Other
+Activation
+Submit
+Skip
+Send the contract.
+We’ll handle it.
+NDAs
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+h 
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+m
+MSAs
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+h 
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+m
+Median review time over the past 7 days
+ 

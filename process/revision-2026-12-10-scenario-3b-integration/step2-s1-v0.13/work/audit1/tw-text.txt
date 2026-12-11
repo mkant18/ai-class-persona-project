@@ -1,0 +1,236 @@
+
+ Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks 
+ Menu 
+ Close 
+ Worldwide | English 
+ Australia 
+ English 
+ Brazil 
+ English 
+ | 
+ Português 
+ Canada 
+ English 
+ Chile 
+ English 
+ | 
+ Español 
+ China 
+ English 
+ | 
+ Chinese 
+ Ecuador 
+ English 
+ | 
+ Español 
+ Germany 
+ English 
+ | 
+ Deutsch 
+ India 
+ English 
+ Singapore 
+ English 
+ Spain 
+ English 
+ | 
+ Español 
+ Thailand 
+ English 
+ United Kingdom 
+ English 
+ United States 
+ English 
+ Worldwide 
+ English 
+ Search 
+ Close 
+ Ask Tai
+ Worldwide | English 
+ Australia 
+ English 
+ Brazil 
+ English 
+ | 
+ Português 
+ Canada 
+ English 
+ Chile 
+ English 
+ | 
+ Español 
+ China 
+ English 
+ | 
+ Chinese 
+ Ecuador 
+ English 
+ | 
+ Español 
+ Germany 
+ English 
+ | 
+ Deutsch 
+ India 
+ English 
+ Singapore 
+ English 
+ Spain 
+ English 
+ | 
+ Español 
+ Thailand 
+ English 
+ United Kingdom 
+ English 
+ United States 
+ English 
+ Worldwide 
+ English 
+ What we do
+ Go to overview 
+ How we work
+ Go to overview 
+ Who we work with
+ Go to overview 
+ Industries
+ Automotive
+ Public Sector
+ Energy 
+ Media and Publishing
+ Retail and E-commerce
+ Financial Services
+ Not-for-profit
+ Travel and Transport
+ Utilities
+ Manufacturing and Engineering
+ Life Sciences and Medtech
+ Insights
+ Go to overview 
+ Publications and Tools
+ Technology Radar
+ An opinionated guide to today's technology landscape
+ Perspectives
+ A no-nonsense publication for digital leaders
+ Decoder
+ The business execs' A-Z guide to technology
+ Looking Glass
+ Bringing the tech-led business changes into focus
+ All Insights
+ Articles
+ In-depth insights to help your business grow
+ Blogs
+ Expert advice on design, engineering, AI and careers 
+ Books
+ Explore our extensive library to keep learning
+ Podcasts
+ Conversations on the latest in business and tech
+ Engineering
+ Careers
+ Go to overview 
+ Application Process
+ What to expect as you interview with us
+ Graduates and Career Changers
+ Thoughtworks University: Preparing future leaders
+ Search Jobs
+ Find open positions in your region
+ Stay Connected
+ Sign up for our monthly newsletter
+ Learning and Development
+ Explore how we support career growth
+ Benefits
+ See how we take care of our people
+ About
+ Go to overview 
+ Contact
+ Search 
+ Close 
+ Ask Tai 
+ Jev and the rise of decision models
+ What you need to know and why they matter 
+ Engineering Stack 
+ Back 
+ Close 
+ Generative AI
+ Testing
+ Blog
+ By 
+ Ken Mugrage 
+ Published: October 12, 2026 
+ Jev was launched in the middle of September 2026 and has been met with considerable attention and acclaim. It’s an AI model, but not an LLM: an LLM generates text, with novelty and unpredictability a feature, while Jev delivers only structured, probabilistic decisions. It represents a step towards a different kind of AI model; one that might be termed ‘decision models’ or ‘system one’ models. 
+ These are not only smaller and more lightweight but more importantly geared towards an entirely different set of problems and use cases. In turn, they’re helping to push a conversation about when and where different models are appropriate, challenging the dominance of frontier AI.
+ How does Jev work?
+ To understand how Jev actually works, it’s helpful to think about it through the lens of determinism and nondeterminism. One of the features (and challenges) of LLMs is that they’re nondeterministic. Jev, though, isn’t nondeterministic: it’s probabilistic .
+ My colleague Ben O’Mahony , Principal AI Engineer at Thoughtworks and the author of O’Reilly’s forthcoming Building AI Agent Platforms , has been an early adopter of Jev. Comparing Jev to LLMs, he explains that while models the industry has been familiar with over the last couple of years have a mechanism to enable randomness “to nudge them into more novel and interesting responses,” Jev “doesn’t have that injection of randomness.” Instead of text, he continues, the model responds with the probability distribution of the set of choices it has been given by the user. 
+ “It has three modes of operation,” O’Mahony says. “The most simple is a ‘noul’, which is basically a true or false. You provide it with the context — what true would be and what false would be — and then it makes a judgment and gives you what it thinks and it's confidence.
+ “The other two are ratings and choices. A choice is which of these options should you choose? and a rating is almost the same, but with numbers. So, you define what those numbers are and you then end up with a numerical rating.”
+ Why Jev matters now
+ This matters now for a number of different reasons. First is the issue of managing costs: using frontier models has become more and more expensive , and so there has been increasing effort and innovation into new kinds of models and new ways of using them. There has, for instance, been growing interest in open-weight and local models as businesses and engineers seek alternatives to established models. 
+ However, growth in those areas has largely been driven by improved capabilities; the gap between frontier AI and open-weight models is closing. But Jev is a different kind of story altogether. Yes, its lightweight nature improves cost effectiveness, but in terms of capabilities it is, in fact, far more constrained. 
+ However, as Ben demonstrated to me, this is what makes it so attractive. It’s well-suited to tasks that require rapid evaluation and analysis and where a rank or a decision is more helpful than strings of prose. One particular use case that Ben demonstrates to me is a simple refactoring task: Jev crawls through a codebase, using a parsing tool, to find candidates to refactor (based on a list of refactoring code smells).
+ I ask Ben how this process would have compared to a world before Jev and what’s different now. “What I like about this is how fast it is. I could go now and use Claude, but it takes a while to even get started.” He shows me how Claude performs the same task, noting how many tokens it consumes compared to Jev. While Claude delivers far more options and more extensive and detailed feedback, this isn’t really necessary for this particular use case. “There’s benefits here” Ben notes, “but actually, which of these am I going to have more confidence in not breaking my code base? Because there's 10,000 things that [Claude] could do.”
+ Using Jev and coding agents like Claude together
+ It’s important to emphasize that we’re not talking about an either/or here. In fact, Jev’s highly constrained, probabilistic and evaluative capabilities could play well with a tool like Claude . Ben mentions Jev could be used in the harness around a coding agent, acting as a kind of evaluative guardrail for the code that the agent produces. 
+ Over the last couple of years, the response to AI-generated content, including code included, has been a technique called LLM as a judge , where an LLM is trained adversarially to evaluate the output of another, larger LLM. Such an approach is not only expensive, its inherent non-determinism makes it unreliable as a judge. In comparison, something like Jev gets around these issues by evaluating data in a more probabilistic manner; indeed, it can even supply users with confidence scores. In other words, Jev makes it easier to think about and integrate the human-in-the-loop : it’s an effective ‘confidence gate’.
+ Why now?
+ Given Jev is a more constrained and smaller model than what we’re seeing playing out in the world of frontier AI, it’s reasonable to ask why now? Surely this should have arrived earlier? 
+ Following the release of Jev, Nandakishor Mukkunnoth, the creator of Laya , a similar model, published an article bemoaning that a frontier lab was presenting something he had developed and published on more than a year earlier as a breakthrough. However, while the architecture long precedes Jev’s release, Laya was only released as a packaged open-weight model product a couple of days after Jev’s launch.
+ “There’s no major innovation here,” Ben notes. However, the combination of an OpenAI alumnus (Diogo Almeida spent four years at the company) and exceptional branding and positioning have allowed it to cut through and make an impact. “I think they've done really strong comparisons of how you'd actually use this thing, and how the latency of it actually makes it really useful for a lot of use cases that people really want to use large language models for, but latency gets in the way.”
+ 'System one' models: a new category
+ He also highlights that TypesafeAI, Jev’s creators, have introduced a new concept called a ‘ system one model ’. Based on the framework developed by Daniel Kahnemann in his book Thinking Fast and Slow (system one thinking being fast and intuitive, while system two is analytical and slower) the term is intended to flag what makes this distinctive from established and familiar AI models.
+ While it’s easy to dismiss the use of terms like this as little more than marketing or branding, they nevertheless play an important role in making technological developments easier to understand and, in turn, easier to find actual valuable applications for. And although Mukkunoth’s chagrin is understandable, it’s likely that interest in Laya exploded following Jev’s launch.
+ The idea of an 'agentic organization': how much value does it have to generate for it to be worthwhile to have people burning a thousand dollars of tokens a day? Now, with Jev, we're burning a dollar a day — that's a single Claude Code subscription. 
+ Ben O'Mahony 
+ Principal AI Engineer, Thoughtworks
+ The idea of an 'agentic organization': how much value does it have to generate for it to be worthwhile to have people burning a thousand dollars of tokens a day? Now, with Jev, we're burning a dollar a day — that's a single Claude Code subscription. 
+ Ben O'Mahony 
+ Principal AI Engineer, Thoughtworks
+ A new era of AI models
+ Good marketing, particularly in the technology industry, is largely about timing: saying the right thing and introducing ideas at the right time. That’s what the team behind Jev have done; they’re responding to and then driving a particular moment where organizations and individuals are becoming frustrated with the AI model status quo, whether that’s because of costs, performance or control. 
+ What Jev and the category it’s pushed into the market has done is to create even more space for the engineers and others to rethink the way they use models. We’ve seen this already over the last six months with the rise of open-weight and local models and growing interest in model routing techniques and platforms, but Jev may have caught the imagination of the industry because it tells a particularly succinct story and has clear and neat use cases, the value of which can be seen almost immediately.
+ “I think for me, the idea of an 'agentic organization' — how much value does it have to generate for it to be worthwhile to have people burning a thousand dollars of tokens a day?” Ben says. “But now, [with Jev] if we're burning a dollar a day — $30 at the end of the month — that's a Claude Code subscription, no problem.”
+ Related content
+ Generative AI 
+ How Jev can help improve the efficiency of RAG pipelines
+ Learn more 
+ Generative AI 
+ LLM benchmarks, evals and tests: A mental model
+ Learn more 
+ Generative AI 
+ Min-p sampling for LLMs 
+ Learn more 
+ Explore a snapshot of today's tech landscape
+ Read Tech Radar 
+ Company
+ About us 
+ What we do 
+ Partnerships 
+ Who we work with 
+ AI/works™ 
+ Agent/works™ 
+ AI Labs 
+ News 
+ Diversity, Equity and Inclusion 
+ Careers 
+ Contact us 
+ Insights
+ Preference center 
+ Articles 
+ Blogs 
+ Books 
+ Podcasts 
+ Site info
+ Privacy policy and cookie settings 
+ Accessibility statement 
+ Modern slavery statement 
+ Code of conduct 
+ Integrity helpline 
+ Sustainable procurement policy 
+ Speak up policy 
+ Anti-bribery and anti-corruption policy 
+ Fraud advisory note 
+ Security and trust 
+ Connect with us
+ © 2026 Thoughtworks, Inc.
+ × 
+ WeChat 

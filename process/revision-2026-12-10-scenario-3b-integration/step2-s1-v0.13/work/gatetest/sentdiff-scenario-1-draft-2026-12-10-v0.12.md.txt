@@ -1,0 +1,283 @@
+REMOVED OR CHANGED (old)
+- An error that gets through is paid for by the firm, its insurer or the client, or by outsiders such as the courts and the public.
+- They also worked from a simple frame, "the map", which sets out two axes, how costly checking is and whether the loss stays with the parties or moves to new third parties, and marks three worlds on them: scaled work, delegated work and an expert bottleneck.[^b1]
+- The personas were given the same questions.
+- Which tasks stay worth doing at higher prices?
+- Do large firms absorb the costs while small firms and individuals are priced out?
+- Does "trusted" mean audited accuracy, insurer acceptance, court acceptance, or habit?
+- Who answers when a gate passes a frontier-model error?
+- Who funds checking against machine-made volume?
+- What happens to junior hiring and training?
+- Each was also asked to name one signpost, an observable event to watch for by 2030.
+- When the personas wrote, ABA Formal Opinion 512, an American Bar Association ethics opinion on generative AI tools, was unverified, as were a company's account of insuring its legal agents, two hiring reports and a law-firm finance index.[^b2] The December 10 recheck located documents for those four and a readable copy of the opinion; the Citations table gives each status.
+- "Verified" means only that a work was found or its link answers.
+- Their positions on those branches were written afterward, at the project's request, and are tagged `[COVERAGE SUPPLEMENT]` ([SUPP] below).[^b3]
+- The loss stays with the parties, as firm margin, malpractice cover or the client's bill.[^b4]
+- How the cheaper models performed in 2026 is not in any source, and who bears the risk of the cheap substitutes is not established.[^b5]
+- Beyond the chain the personas divide, first over what dearer tokens do to the cost of checking.
+- Safety Community [SUPP] adds a caution the map cannot register: review budgets shrink while the need for verification does not, so the measure one would watch, review time per matter falling, could record rationing as efficiency.[^b6]
+- Environmental Critics, in a later rewrite of their argument, see a divide by infrastructure: capable local models need capital, energy contracts and cooling, and migrated workloads run in communities with no vote in procurement.
+- Geopolitical Hawks stress that capacity and residency concentrate together.[^b7]
+- No position establishes the net training effect.[^b8]
+- The other is evidence posture: some positions took ABA Formal Opinion 512 as grounding, others downgraded it to an assumption of their own card.[^b9]
+- Safety Community, Humanists and Truth Defenders separate the four explicitly, as do the supplement positions of Displaced, Environmental Critics and Geopolitical Hawks.[^b10]
+- Checking can be cheap while control of the gate is concentrated, and Power Critics observe that the map's two questions have no place for metric power, the authority that comes with owning the score.[^b11]
+- Truth Defenders hold that a gate's confidence score is one signal, and that treating it as a verdict manufactures false confidence.[^b12]
+- Truth Defenders sketch the scene.
+- The vendor says it only scored.
+- The lawyer says the gate was trusted.
+- The insurer says an exclusion applies.
+- On this reading, the evidence infrastructure fails before liability does.[^b13]
+- An unmeasured gate leaves firms falsely comfortable, so they check too little, and the missed error returns later as expensive rework.[^b14]
+- Environmental Critics [SUPP] add the material layer, disclosed as outside the shared evidence sheet: every gate is inference on concentrated infrastructure, its cost counted in energy and carbon rather than assurances.[^b15]
+- Reading exceptions and calibrating the gate replace primary judgment, and the apprenticeship narrows; no position establishes by how much.[^b16]
+- The disagreements are all about mechanism.[^b17]
+- Builders hold that the parties set it themselves: each can inflate the other's burden, which breaks the cooperative verification that cheap checking assumes.
+- Since senior judgment cannot be cheaply run in parallel, whoever industrializes verification sets the pace.[^b18]
+- Automated triage becomes a control point nobody designed, and its error handling turns into standing procedure.[^b19]
+- And firms without review capacity pass machine-made work on to the courts, an uncosted transfer to the public.[^b20]
+- Displaced adds that it lets review absorb the savings but ignores the people who become reviewers, who arrive as checkers without the experience that turns checking into judgment.[^b21]
+- On junior lawyers, Displaced holds that the drafting apprenticeship disappears, and Geopolitical Hawks that a checking apprenticeship could rebuild the ladder or produce reviewers who lack a drafter's judgment; which happens is not established.[^b22]
+- Detector-only verdicts with no path to challenge them would falsify those signposts.[^b23]
+- In every branch the loss ends with the parties, because no payer measured the work, whether through a gate, a triage classifier or a token budget.[^b24]
+- In 1b, responsibility fragments before liability is reached; in 1c, checking passes to control points nobody designed.[^b25]
+- In every branch the signpost is an insurer, a court or a bar body publishing audit or acceptance standards, and such publication is what would move any branch off its default.[^b26]
+- ## Appendix: sources, method and draft history
+- Notes b1–b26 cite the unified-beliefs sheets for persona attributions; they were added in v0.11.
+- [^b1]: Unified-beliefs sheets (writing/deliverable/unified-beliefs/; the author's working syntheses of each persona's runs, not verbatim quotes), cited here and in notes b2–b26 by file and line.
+- Composite cards, not real people: displaced.md:3; played by an AI model: builders.md:7; wrote without seeing other personas' text: builders.md:5; material for the author, not findings: builders.md:9.
+- The map's two axes and three worlds: safety-community.md:15.
+- [^b2]: Sheets: Opinion 512 (E1) unverified at builders.md:19, power-critics.md:15 and truth-defenders.md:43; the hiring reports (E4, E5) at displaced.md:25; the finance index (E6) at builders.md:31.
+- Not on every sheet: the edited generation marks the insurance account (E3) link-verified (humanists.md:31; environmental-critics.md:123) and adds link-verified secondary sources for E4–E6 (displaced.md:25; builders.md:31).
+- [^b3]: Sheets, coverage-supplement sections: 1a at builders.md:15–21, disruptors.md:12–26, humanists.md:11–25, safety-community.md:19–33 and truth-defenders.md:21–29; 1b at displaced.md:31–47, environmental-critics.md:29–41 and geopolitical-hawks.md:29–41; 1c at power-critics.md:47–57.
+- The sheets say "at the coordinator's request."
+- [^b4]: Sheets, 1a.
+- First round: displaced.md:15–17, 27; geopolitical-hawks.md:17, 27; power-critics.md:25–27, 33; environmental-critics.md:19–21, 27.
+- Supplement: builders.md:19; disruptors.md:16–18; humanists.md:15–17; safety-community.md:23–25; truth-defenders.md:23.
+- Not on every sheet: Displaced has no move to local or open-weight models (displaced.md:15–17); Environmental Critics split the market by infrastructure rather than firm size (environmental-critics.md:21); Power Critics hold that the loss stays with the parties only nominally and mention local or open models only in their signpost (power-critics.md:25, 29); "spot rates" is Power Critics' term alone.
+- [^b5]: Sheets, 1a: 2026 performance "not in source" at builders.md:19 and geopolitical-hawks.md:17; the risk of cheap substitutes "not established" at environmental-critics.md:21 and humanists.md:15; the Dahl study (E2) as verified at humanists.md:23, geopolitical-hawks.md:17, safety-community.md:23 and truth-defenders.md:23.
+- [^b6]: Sheets, 1a: Environmental Critics, environmental-critics.md:19, 21 ("fails rather than degrades" is their wording, applied to cheap checking; they keep the loss with the parties at :19); Geopolitical Hawks, geopolitical-hawks.md:17 (checking becomes "more valuable relative to expensive generation"; the sheet does not say verification costs rise); Power Critics, power-critics.md:25; Safety Community, safety-community.md:25, 27 (supplement).
+- Displaced, Disruptors and Builders also say checking gets dearer (displaced.md:15; disruptors.md:16; builders.md:19).
+- [^b7]: Sheets, 1a: Disruptors, disruptors.md:18 (supplement); Environmental Critics, environmental-critics.md:21, 27 (edited); Humanists, humanists.md:17 (supplement; the map "does not track exclusion"; residency is not in their 1a section and appears in their 2b section, humanists.md:75, 81); Geopolitical Hawks, geopolitical-hawks.md:17, 19, 27 (edited).
+- The data-residency gloss rests on geopolitical-hawks.md:17, 65, humanists.md:75 and environmental-critics.md:111.
+- [^b8]: Sheets, 1a: Builders, builders.md:19, 21 (supplement; limited to human-intensive firms); Safety Community, safety-community.md:29, 33 (supplement); Power Critics, power-critics.md:31; Geopolitical Hawks, geopolitical-hawks.md:23 (training volume shrinks and juniors may be hired as verifiers; concentration and weaker judgment are not on this sheet).
+- Environmental Critics also hold that routine junior tasks regain value (environmental-critics.md:25).
+- No net effect established: environmental-critics.md:25; displaced.md:25; humanists.md:19; truth-defenders.md:27.
+- That the split follows "the same lines" as the earlier disputes is the author's reading.
+- [^b9]: Cards (agents/persona-*-v0.1.json, "Priorities" line): Builders put useful capability and access first; Safety Community, controllability; Power Critics, contestation; Humanists, human agency; Displaced, worker voice and dignity, with skill formation second.
+- Opinion 512: power-critics.md:33 records Power Critics leaning on it in the first round and treating it as a card or map assumption later; builders.md:19 and truth-defenders.md:23 cite it as unverified.
+- That these are the two reasons for the split is the author's reading, not a sheet's.
+- [^b10]: Sheets, 1b: safety-community.md:39; humanists.md:33; truth-defenders.md:33; supplement: displaced.md:39, geopolitical-hawks.md:33, environmental-critics.md:33, 35.
+- Default to habit: environmental-critics.md:35 (supplement); disruptors.md:32.
+- Environmental Critics name audit, habit and the missing court, insurer or bar criterion but do not list the four meanings as such.
+- [^b11]: Sheets, 1b: power-critics.md:15, 37 (metric power); disruptors.md:32, 34 (the gate owner decides; cheap checking can coexist with concentrated gate power); geopolitical-hawks.md:33 (supplement); builders.md:25.
+- The 1b sections of Displaced, Environmental Critics, Humanists, Safety Community and Truth Defenders carry no equivalent complaint; "close to a coalition" is the author's reading.
+- [^b12]: Sheets, 1b: disruptors.md:8, 32, 42 (the gate-rental point made explicit in the edited generation); truth-defenders.md:15, 33.
+- Note 21 cites the Jev source, which does not bear on the Truth Defenders claim.
+- [^b13]: Sheets, 1b: truth-defenders.md:33.
+- On who answers, each 1b section puts the loss on the parties, the lawyer or the firm (builders.md:25; disruptors.md:30; displaced.md:35, 37; environmental-critics.md:33, 35; geopolitical-hawks.md:33, 35; humanists.md:31, 33; power-critics.md:41; safety-community.md:39; truth-defenders.md:33); they differ on mechanism, and "sharpest disagreement" is the author's framing.
+- [^b14]: Sheets, 1b: humanists.md:33; safety-community.md:41 (the sheet says the cheapness, not the cost, is inherited from the gate); builders.md:25, 27.
+- [^b15]: Sheets, 1b: environmental-critics.md:35, 41 (supplement; the sheet says "watts, not assurances"; "energy and carbon" follows the source, note 23).
+- [^b16]: Sheets, 1b signposts.
+- Published criteria: displaced.md:43 and environmental-critics.md:37 (supplement); power-critics.md:41; safety-community.md:47; truth-defenders.md:35.
+- "Bar body" is on environmental-critics.md:37 only.
+- Habit as falsifier: builders.md:25; power-critics.md:41; safety-community.md:47; truth-defenders.md:35; the other sheets give other falsifiers.
+- Juniors: disruptors.md:38; truth-defenders.md:37; humanists.md:35; power-critics.md:43; geopolitical-hawks.md:39 and environmental-critics.md:39 (supplement); not on displaced.md:45 (the gate deletes exception-reading), and mixed on builders.md:25 and safety-community.md:45.
+- Notes 24 and 25 do not show any such criteria published.
+- [^b17]: Sheets, 1c: builders.md:31; disruptors.md:46, 48; displaced.md:53, 55; environmental-critics.md:45; geopolitical-hawks.md:45; humanists.md:45; power-critics.md:49 (supplement); safety-community.md:53; truth-defenders.md:43.
+- Environmental Critics also name insurers, and Displaced the people who would have trained as lawyers, among those who bear the loss (environmental-critics.md:45; displaced.md:55).
+- Note 26 cites Opinion 512 for the duty only.
+- [^b18]: Sheets, 1c: builders.md:31; disruptors.md:48, 50, 58; geopolitical-hawks.md:45, 47.
+- [^b19]: Sheets, 1c: truth-defenders.md:43; safety-community.md:55 (the sheet has courts and agencies adopting the triage, and low-stakes documents "sampled or unchecked").
+- [^b20]: Sheets, 1c: humanists.md:47, 53 (the first point is conditional on courts adopting automated triage; the second was added in the edited generation and is not framed there as a challenge to the map).
+- Note 28 concerns judges' use of AI, not firms passing work to courts.
+- [^b21]: Sheets, 1c: environmental-critics.md:47, 129; displaced.md:55, 57.
+- [^b22]: Sheets, 1c: funding "not established" at humanists.md:45, 135; "open" at disruptors.md:46; the other sheets place the cost (builders.md:31; displaced.md:55; environmental-critics.md:47; geopolitical-hawks.md:47; power-critics.md:51; safety-community.md:57; truth-defenders.md:43).
+- Juniors: displaced.md:55, 59, 63; geopolitical-hawks.md:51; the reviewer wording is also at humanists.md:49.
+- [^b23]: Sheets, 1c signposts: court or agency triage rules at builders.md:31, disruptors.md:56, environmental-critics.md:49, humanists.md:51, safety-community.md:63 and truth-defenders.md:45; an appeal route at power-critics.md:53 (supplement); not court-centered at displaced.md:61 (job postings) and geopolitical-hawks.md:49 (or firm review-time metrics).
+- The detector-only falsifier is Truth Defenders' (truth-defenders.md:45), close to builders.md:31; the other sheets give other falsifiers.
+- Notes 29 and 30 show only that detector reliability is contested.
+- [^b24]: Sheets: "the map prices checking, not trust" at environmental-critics.md:35 (1b, supplement); related at power-critics.md:39 and displaced.md:41 (supplement).
+- Loss with the parties: all nine 1a sections (note b4); in 1b, Power Critics and Safety Community leave it open (power-critics.md:37; safety-community.md:37); in 1c, Humanists add a transfer to courts and the public (humanists.md:47).
+- The "because no payer measured" reason is close only to environmental-critics.md:33 (supplement).
+- [^b25]: Sheets, stress question: builders.md:11; disruptors.md:142; displaced.md:161; environmental-critics.md:123; geopolitical-hawks.md:143; humanists.md:7; power-critics.md:135; safety-community.md:149; truth-defenders.md:17.
+- Disclaiming: truth-defenders.md:33; environmental-critics.md:35 and geopolitical-hawks.md:35 (supplement), all 1b.
+- The 1b clause: truth-defenders.md:33; the 1c clause: safety-community.md:55.
+- No sheet names the gate vendor or triage owner as natural loss-bearers; the stress answers name contracts, insurers, capital or certifiers.
+- [^b26]: Sheets: the 1b signposts fit (note b16); the 1a signposts are mostly vendor pricing or firm behavior (builders.md:19; disruptors.md:24; displaced.md:23; environmental-critics.md:23; geopolitical-hawks.md:21; humanists.md:21; power-critics.md:29), with bar guidance at safety-community.md:31 and truth-defenders.md:25; the 1c signposts are court or agency triage rules (note b23).
+- That publication would move a branch off its default is the author's reading.
+- Where each source is cited is listed under Methods.
+- **Corrections to v0.8 wording.** The E7 sentence now says the source was read and that its legal-gate use is an extrapolation; the E1/E3–E6 sentence reflects the recheck; the Environmental Critics sentence says "energy and carbon" instead of "watts" (S14 measures kWh and carbon per 1,000 inferences); footnotes flag the S02, S01, S11, S15, S16 and S17 over-readings instead of repeating them.
+- Footnotes carry the source-bearing sentences only; persona positions that rest on no source (most of the analysis) are unchanged.
+- **Corrections to v0.9 wording (v0.10, December 10, 2026).** The Primer is rewritten in plain English for a reader new to the project: it explains the two questions, the persona panel, the map (named only, set out in the Process section), the three branches, the shared evidence sheet and the coverage supplements, and it no longer uses "Shock 1", "axis", "World A", E-numbers or "persona-run receipts"; its source-bearing sentences and footnotes 1–8 are kept in the same order.
+- In the body, nine sentences swap in-house short forms for plain words, with no change of position: "E2" becomes "the Dahl study" (1a); "the checking axis" becomes "what dearer tokens do to the cost of checking" (1a); "the premise of World A, the map's world of cheap checking and loss that stays with the parties" becomes "the premise that checking is cheap and the loss stays with the parties" (1a); "the map's own signpost" becomes "the measure one would watch, review time per matter falling" (1a; wording from the Safety Community sheet); "in the edited framing" becomes "in a later rewrite of their argument" (1a); "took E1 as grounding, others downgraded it to a card assumption" becomes "took ABA Formal Opinion 512 as grounding, others downgraded it to an assumption of their own card" (1a); "the map's two axes" becomes "the map's two questions" (1b); "outside the frozen sheet ...
+- (L1)" becomes "outside the shared evidence sheet ..." with L1 left to footnote 23 (1b); "the cooperative verification World A assumes" becomes "the cooperative verification that cheap checking assumes" (1c).
+- The Status line says "Scenario 1" for "Shock 1".
+- Footnote 4 loses a stray trailing word ("undefined"), a generation error.
+- No source, fact, footnote number or Citations entry changed; `check-memo` was rerun on this file (`check-memo-v0.10.txt`).
+- After a cold read by an outside editor, the Primer also gained a one-sentence framing of the study (three scenarios, U.S. legal work through 2035), a plain statement that each persona was played by an AI model working from its card, "one test case in the third scenario" in place of "stress question", a short note on who Jev is, and two small wording changes in 1a (the price-chain sentence and "The Dahl study shows").
+- No source, claim or persona position changed.
+- **Changes in v0.11 (December 10, 2026).** A copy-desk pass for a general reader; no URL, mark, source or footnote number changed, and no persona position changed except that the 1c juniors sentence now gives Geopolitical Hawks' two alternatives as their sheet states them.
+- Changes are listed one by one, each with its plan item, in `process/revision-2026-12-10-scenario-1-economist-pass/changelog-v0.11.md`.
+- In outline: the reader layer (Primer, a new table "The panel", the three branches and "Across the branches") now comes before this appendix, and the v0.10 Status note moves, unchanged apart from date style, to "About this draft" below.
+- "The panel" quotes each persona's card subtitle and currency line from `agents/persona-*-v0.1.json`.
+- The Primer gains one sentence defining the map, worded from outline v3 (`writing/plan/outline-three-shocks-2026-12-08-v3.md`, lines 9 and 12), and gives the Jev detail in shorter form, with note 1 unchanged.
+- In the body, "residency" is glossed as data residency at first use; panel-counting phrases ("All nine positions", "agreement is total", "all nine personas") are reworded; "belief cards" becomes "cards"; "Dahl et al." becomes "a 2024 study by Dahl and colleagues"; the 1c paragraph on what the map leaves out uses "the map" once; the 1c juniors sentence names Displaced and Geopolitical Hawks for their separate points (geopolitical-hawks.md:51 adds "could rebuild the ladder"); and the last section is retitled "Across the branches".
+- Nine repeated notes (9, 11, 17, 18, 21, 22, 24, 25 and 26) take a short form that keeps the source ID, the packet or persona reference, the "Cited in" clause and any note-specific sentence, and points to the full note; the Citations table still lists all 21 links with their marks.
+- New notes b1–b26 cite the unified-beliefs sheets by file and line for the persona attributions in each paragraph and say where a sheet does not carry part of a sentence.
+- The "Cited in" column of the Citations table moves to the table below.
+- Dates are in American style.
+- `check-memo` was rerun on this file against the same receipt; result in `process/revision-2026-12-10-scenario-1-economist-pass/check-memo-v0.11.txt`.
+- **Where each source is cited.** The table gives, for each source in the Citations table, the branches and personas that cite it.
+- | ID | Cited in (branch: personas) |
+- |---|---|
+- | S01 | 1a: Builders, Truth Defenders; 1b: Builders, Displaced, Environmental Critics, Power Critics; 1c: Power Critics, Truth Defenders |
+- | S02 | 1a: Builders, Geopolitical Hawks, Safety Community, Truth Defenders; 1b: Builders, Displaced, Environmental Critics, Geopolitical Hawks; 1c: Displaced, Environmental Critics, Power Critics |
+- | S03 | 1b: Displaced, Humanists, Power Critics, Safety Community, Truth Defenders; 1c: Truth Defenders |
+- | S04 | 1a: Builders, Displaced, Disruptors, Environmental Critics, Humanists, Power Critics, Truth Defenders; 1b: Builders, Displaced, Environmental Critics; 1c: Builders, Displaced, Environmental Critics, Humanists, Power Critics, Truth Defenders |
+- | S05 | 1a: Builders, Displaced, Environmental Critics, Humanists; 1b: Builders, Environmental Critics; 1c: Environmental Critics, Humanists |
+- | S06 | 1a: Builders, Disruptors, Environmental Critics; 1c: Builders |
+- | S07 | 1b: Builders, Displaced, Disruptors, Environmental Critics, Geopolitical Hawks, Humanists, Power Critics, Safety Community, Truth Defenders; 1c: Truth Defenders |
+- | S08 | 1c: Builders |
+- | S09 | 1a: Displaced |
+- | S10 | 1a: Displaced |
+- | S11 | 1a: Environmental Critics, Geopolitical Hawks |
+- | S12 | 1a: Environmental Critics |
+- | S13 | 1a: Environmental Critics |
+- | S14 | 1b: Environmental Critics |
+- | S15 | 1a: Geopolitical Hawks |
+- | S16 | 1a: Geopolitical Hawks |
+- | S17 | 1c: Humanists |
+- | S18 | 1c: Safety Community, Truth Defenders |
+- | S19 | 1c: Truth Defenders |
+- | S20 | 1c: Truth Defenders |
+- | S21 | (read for S01 check) |
+- ### About this draft
+- v0.11 is a copy-desk pass over v0.10 (see Methods).
+- The status note below is carried over from v0.10, with dates in American style.
+- **Status:** draft of December 10, 2026. v0.10 rewrites the Primer in plain English for readers new to the project and replaces in-house short forms in nine body sentences and one footnote (listed under Methods); everything else is v0.9. v0.9 restores the sources that the v0.1–v0.8 merge dropped.
+- The analysis text is v0.8's, with footnotes linking each source-bearing sentence to its source, a Citations table and a Methods section, and three wording corrections that the December 10 source audit required (listed under Methods).
+- The 20 sources are the ones the nine personas cited for Scenario 1 across pass 1, pass 2, the edited generation and the coverage supplement, de-duplicated and cross-checked; none was added except a hosted copy of the ABA opinion (S21) and three locators the persona runs lacked (S04–S06).
+- Every link was re-checked on December 10 through the pinned academic-research-skills resolvers, and four independent auditors then read the sources against the claims.
+- "Verified" in this document means only that the work was found or its link answers; the content check is a separate, stated column.
+- Exploratory composite-lens material, not manuscript findings; agreement is not evidence.
+- Every retained claim still needs Michael's verification and disposition. v0.1–v0.9 are kept.
+
+ADDED OR CHANGED (new)
++ They also worked from a simple frame, "the map", which sets out two axes, how costly checking is and whether the loss stays with the parties or moves to new third parties, and marks three worlds on them: scaled work, delegated work and an expert bottleneck.
++ When the personas wrote, ABA Formal Opinion 512, an American Bar Association ethics opinion on generative AI tools, was unverified, as were a company's account of insuring its legal agents, two hiring reports and a law-firm finance index.
++ Their positions on those branches were written afterward, at the project's request, and are tagged `[COVERAGE SUPPLEMENT]` ([SUPP] below).
++ The loss stays with the parties, as firm margin, malpractice cover or the client's bill.
++ How the cheaper models performed in 2026 is not in any source, and who bears the risk of the cheap substitutes is not established.
++ Beyond the chain the personas divide, first over the cost of checking.
++ Safety Community [SUPP] adds a caution the map cannot register: review budgets shrink while the need for verification does not, so the measure one would watch, review time per matter falling, could record rationing as efficiency.
++ Environmental Critics, in a later rewrite, see a divide by infrastructure: capable local models need capital, energy contracts and cooling, and migrated workloads run in communities with no vote in procurement.
++ Geopolitical Hawks stress that capacity and residency concentrate together.
++ No position establishes the net training effect.
++ The other is evidence posture: some positions took ABA Formal Opinion 512 as grounding, others downgraded it to an assumption of their own card.
++ Safety Community, Humanists and Truth Defenders separate the four explicitly, as do the supplement positions of Displaced, Environmental Critics and Geopolitical Hawks.
++ Checking can be cheap while control of the gate is concentrated, and Power Critics observe that the map's two questions have no place for metric power, the authority that comes with owning the score.
++ Truth Defenders hold that a gate's confidence score is one signal, and that treating it as a verdict manufactures false confidence.
++ Truth Defenders have the vendor say it only scored, the lawyer that the gate was trusted and the insurer that an exclusion applies.
++ On this reading, the evidence infrastructure fails before liability does.
++ An unmeasured gate leaves firms falsely comfortable, so they check too little, and the missed error returns later as expensive rework.
++ Environmental Critics [SUPP] add the material layer, disclosed as outside the shared evidence sheet: every gate is inference on concentrated infrastructure, its cost counted in energy and carbon rather than assurances.
++ Reading exceptions and calibrating the gate replace primary judgment, and the apprenticeship narrows; no position establishes by how much.
++ The disagreements are all about mechanism.
++ Builders hold that the parties set it: each can inflate the other's burden, breaking the cooperative verification that cheap checking assumes.
++ Since senior judgment cannot be cheaply run in parallel, whoever industrializes verification sets the pace.
++ Automated triage becomes a control point nobody designed, and its error handling turns into standing procedure.
++ And firms without review capacity pass machine-made work on to the courts, an uncosted transfer to the public.
++ Displaced adds that it lets review absorb the savings but ignores the new reviewers, who arrive without the experience that turns checking into judgment.
++ On junior lawyers, Displaced holds that the drafting apprenticeship disappears, and Geopolitical Hawks that a checking apprenticeship could rebuild the ladder or produce reviewers who lack a drafter's judgment; which happens is not established.
++ Detector-only verdicts with no path to challenge them would falsify those signposts.
++ In every branch the loss ends with the parties, because no payer measured the work, whether through a gate, a triage classifier or a token budget.
++ In 1b, responsibility fragments before liability is reached; in 1c, checking passes to control points nobody designed.
++ In every branch the signpost is an insurer, a court or a bar body publishing audit or acceptance standards, and such publication is what would move any branch off its default.
++ ## Appendix: sources and method
++ Persona attributions are located in the sheet-locator table under Methods.
++ Where each source is cited is listed in `process/revision-2026-12-10-scenario-1-economist-pass/moved-from-v0.12-about-and-cited-in.md`.
++ **Changes in v0.12 (December 10, 2026).** Cuts 1, 2 and 4–7 of the ranked cut list Michael approved; cut 3 waits on research.
++ (1) The appendix note "About this draft", the earlier correction and change paragraphs in this section (v0.8, v0.10 and v0.11) and the table "Where each source is cited" leave the document; the appendix heading drops "draft history".
++ (2) Notes b1–b26 become the sheet-locator table below, and their markers leave the text.
++ (4) The Primer loses the sentence on who pays for an error that gets through, the recheck sentence and the "Verified" clause; notes 3–8 now sit on the sentence that names those sources.
++ (5) The Primer loses the paragraph listing the questions put to the personas.
++ (6) The 1b Truth Defenders scene is one sentence.
++ (7) Four redundant phrases in 1a and 1c are shortened.
++ No URL, mark, source, numeric note or persona position changed; `check-memo` was rerun on this file against the same receipt (`process/revision-2026-12-10-scenario-1-economist-pass/check-memo-v0.12.txt`).
++ Cut and moved text is kept verbatim, flagged as cut from this draft, in `process/revision-2026-12-10-scenario-1-economist-pass/cuts-from-v0.12.md` and `process/revision-2026-12-10-scenario-1-economist-pass/moved-from-v0.12-about-and-cited-in.md`.
++ **Sheet locators for persona attributions.** The table gives, for each paragraph of the text above, where the unified-beliefs sheets carry its persona attributions and where a sheet does not carry part of the paragraph.
++ The sheets are in `writing/deliverable/unified-beliefs/`; they are the author's working syntheses of each persona's runs, not verbatim quotes. v0.11 gave this material as notes b1–b26; the bracketed label in each row names the note it replaces.
++ | Paragraph | Sheet locators (file:line) | What the sheets do and do not support |
++ | Primer, panel and map (b1) | Composite cards, not real people: displaced.md:3.
++ Played by an AI model: builders.md:7.
++ Wrote without seeing other personas' text: builders.md:5.
++ Material for the author, not findings: builders.md:9.
++ The map's two axes and three worlds: safety-community.md:15. | None stated. |
++ | Primer, evidence sheet (b2) | Opinion 512 (E1) unverified: builders.md:19, power-critics.md:15, truth-defenders.md:43.
++ The hiring reports (E4, E5): displaced.md:25.
++ The finance index (E6): builders.md:31. | Not on every sheet: the edited generation marks the insurance account (E3) link-verified (humanists.md:31; environmental-critics.md:123) and adds link-verified secondary sources for E4–E6 (displaced.md:25; builders.md:31). |
++ | Primer, record gaps (b3) | Coverage-supplement sections. 1a: builders.md:15–21, disruptors.md:12–26, humanists.md:11–25, safety-community.md:19–33, truth-defenders.md:21–29. 1b: displaced.md:31–47, environmental-critics.md:29–41, geopolitical-hawks.md:29–41. 1c: power-critics.md:47–57. | The sheets say "at the coordinator's request." |
++ | 1a, price chain (b4) | First round: displaced.md:15–17, 27; geopolitical-hawks.md:17, 27; power-critics.md:25–27, 33; environmental-critics.md:19–21, 27.
++ Supplement: builders.md:19; disruptors.md:16–18; humanists.md:15–17; safety-community.md:23–25; truth-defenders.md:23. | Not on every sheet: Displaced has no move to local or open-weight models (displaced.md:15–17); Environmental Critics split the market by infrastructure rather than firm size (environmental-critics.md:21); Power Critics hold that the loss stays with the parties only nominally and mention local or open models only in their signpost (power-critics.md:25, 29); "spot rates" is Power Critics' term alone. |
++ | 1a, what has support (b5) | 2026 performance "not in source": builders.md:19, geopolitical-hawks.md:17.
++ The risk of cheap substitutes "not established": environmental-critics.md:21, humanists.md:15.
++ The Dahl study (E2) as verified: humanists.md:23, geopolitical-hawks.md:17, safety-community.md:23, truth-defenders.md:23. | None stated. |
++ | 1a, cost of checking (b6) | Environmental Critics: environmental-critics.md:19, 21.
++ Geopolitical Hawks: geopolitical-hawks.md:17.
++ Power Critics: power-critics.md:25.
++ Safety Community (supplement): safety-community.md:25, 27.
++ Displaced, Disruptors and Builders also say checking gets dearer: displaced.md:15; disruptors.md:16; builders.md:19. | "Fails rather than degrades" is Environmental Critics' wording, applied to cheap checking; they keep the loss with the parties (environmental-critics.md:19).
++ Geopolitical Hawks: checking becomes "more valuable relative to expensive generation"; the sheet does not say verification costs rise. |
++ | 1a, what the shock divides (b7) | Disruptors (supplement): disruptors.md:18.
++ Environmental Critics (edited): environmental-critics.md:21, 27.
++ Humanists (supplement): humanists.md:17.
++ Geopolitical Hawks (edited): geopolitical-hawks.md:17, 19, 27.
++ The data-residency gloss: geopolitical-hawks.md:17, 65; humanists.md:75; environmental-critics.md:111. | Humanists' sheet says the map "does not track exclusion"; residency is not in their 1a section and appears in their 2b section (humanists.md:75, 81). |
++ | 1a, junior lawyers (b8) | Builders (supplement): builders.md:19, 21.
++ Safety Community (supplement): safety-community.md:29, 33.
++ Power Critics: power-critics.md:31.
++ Geopolitical Hawks: geopolitical-hawks.md:23.
++ Environmental Critics also hold that routine junior tasks regain value: environmental-critics.md:25.
++ No net effect established: environmental-critics.md:25; displaced.md:25; humanists.md:19; truth-defenders.md:27. | Builders' point is limited to human-intensive firms.
++ Geopolitical Hawks: training volume shrinks and juniors may be hired as verifiers; concentration and weaker judgment are not on this sheet.
++ That the split follows "the same lines" as the earlier disputes is the author's reading. |
++ | 1a, two reasons for the split (b9) | Cards (`agents/persona-*-v0.1.json`, "Priorities" line): Builders put useful capability and access first; Safety Community, controllability; Power Critics, contestation; Humanists, human agency; Displaced, worker voice and dignity, with skill formation second.
++ Opinion 512: power-critics.md:33 records Power Critics leaning on it in the first round and treating it as a card or map assumption later; builders.md:19 and truth-defenders.md:23 cite it as unverified. | That these are the two reasons for the split is the author's reading, not a sheet's. |
++ | 1b, meanings of "trusted" (b10) | safety-community.md:39; humanists.md:33; truth-defenders.md:33.
++ Supplement: displaced.md:39, geopolitical-hawks.md:33, environmental-critics.md:33, 35.
++ Default to habit: environmental-critics.md:35 (supplement); disruptors.md:32. | Environmental Critics name audit, habit and the missing court, insurer or bar criterion but do not list the four meanings as such. |
++ | 1b, who decides (b11) | power-critics.md:15, 37 (metric power); disruptors.md:32, 34 (the gate owner decides; cheap checking can coexist with concentrated gate power); geopolitical-hawks.md:33 (supplement); builders.md:25. | The 1b sections of Displaced, Environmental Critics, Humanists, Safety Community and Truth Defenders carry no equivalent complaint; "close to a coalition" is the author's reading. |
++ | 1b, re-concentration and false confidence (b12) | disruptors.md:8, 32, 42 (the gate-rental point made explicit in the edited generation); truth-defenders.md:15, 33. | Note 21 cites the Jev source, which does not bear on the Truth Defenders claim. |
++ | 1b, who answers (b13) | The scene: truth-defenders.md:33.
++ Loss on the parties, the lawyer or the firm: builders.md:25; disruptors.md:30; displaced.md:35, 37; environmental-critics.md:33, 35; geopolitical-hawks.md:33, 35; humanists.md:31, 33; power-critics.md:41; safety-community.md:39; truth-defenders.md:33. | On who answers, each 1b section puts the loss on the parties, the lawyer or the firm; they differ on mechanism, and "sharpest disagreement" is the author's framing. |
++ | 1b, other readings (b14) | humanists.md:33; safety-community.md:41; builders.md:25, 27. | Safety Community: the sheet says the cheapness, not the cost, is inherited from the gate. |
++ | 1b, material layer (b15) | environmental-critics.md:35, 41 (supplement). | The sheet says "watts, not assurances"; "energy and carbon" follows the source, note 23. |
++ | 1b, signposts and juniors (b16) | Published criteria: displaced.md:43 and environmental-critics.md:37 (supplement); power-critics.md:41; safety-community.md:47; truth-defenders.md:35.
++ Habit as falsifier: builders.md:25; power-critics.md:41; safety-community.md:47; truth-defenders.md:35.
++ Juniors: disruptors.md:38; truth-defenders.md:37; humanists.md:35; power-critics.md:43; geopolitical-hawks.md:39 and environmental-critics.md:39 (supplement). | "Bar body" is on environmental-critics.md:37 only.
++ The other sheets give other falsifiers.
++ Juniors: not on displaced.md:45 (the gate deletes exception-reading), and mixed on builders.md:25 and safety-community.md:45.
++ Notes 24 and 25 do not show any such criteria published. |
++ | 1c, common ground (b17) | builders.md:31; disruptors.md:46, 48; displaced.md:53, 55; environmental-critics.md:45; geopolitical-hawks.md:45; humanists.md:45; power-critics.md:49 (supplement); safety-community.md:53; truth-defenders.md:43. | Environmental Critics also name insurers, and Displaced the people who would have trained as lawyers, among those who bear the loss (environmental-critics.md:45; displaced.md:55).
++ Note 26 cites Opinion 512 for the duty only. |
++ | 1c, who sets the cost (b18) | builders.md:31; disruptors.md:48, 50, 58; geopolitical-hawks.md:45, 47. | None stated. |
++ | 1c, where the loss lands (b19) | truth-defenders.md:43; safety-community.md:55. | Safety Community: the sheet has courts and agencies adopting the triage, and low-stakes documents "sampled or unchecked." |
++ | 1c, Humanists' two challenges (b20) | humanists.md:47, 53. | The first point is conditional on courts adopting automated triage; the second was added in the edited generation and is not framed there as a challenge to the map.
++ Note 28 concerns judges' use of AI, not firms passing work to courts. |
++ | 1c, what the map leaves out (b21) | environmental-critics.md:47, 129; displaced.md:55, 57. | None stated. |
++ | 1c, funding and juniors (b22) | Funding "not established": humanists.md:45, 135; "open": disruptors.md:46; the other sheets place the cost (builders.md:31; displaced.md:55; environmental-critics.md:47; geopolitical-hawks.md:47; power-critics.md:51; safety-community.md:57; truth-defenders.md:43).
++ Juniors: displaced.md:55, 59, 63; geopolitical-hawks.md:51; the reviewer wording is also at humanists.md:49. | Humanists call funding "not established" and Disruptors "open"; the other sheets place the cost. |
++ | 1c, signposts (b23) | Court or agency triage rules: builders.md:31, disruptors.md:56, environmental-critics.md:49, humanists.md:51, safety-community.md:63, truth-defenders.md:45.
++ An appeal route: power-critics.md:53 (supplement).
++ Not court-centered: displaced.md:61 (job postings); geopolitical-hawks.md:49 (or firm review-time metrics). | The detector-only falsifier is Truth Defenders' (truth-defenders.md:45), close to builders.md:31; the other sheets give other falsifiers.
++ Notes 29 and 30 show only that detector reliability is contested. |
++ | Across the branches, first theme (b24) | "The map prices checking, not trust": environmental-critics.md:35 (1b, supplement); related at power-critics.md:39 and displaced.md:41 (supplement).
++ Loss with the parties: all nine 1a sections (row "1a, price chain"); in 1c, humanists.md:47. | In 1b, Power Critics and Safety Community leave the loss open (power-critics.md:37; safety-community.md:37); in 1c, Humanists add a transfer to courts and the public (humanists.md:47).
++ The "because no payer measured" reason is close only to environmental-critics.md:33 (supplement). |
++ | Across the branches, the Scenario 3 test case (b25) | Stress question: builders.md:11; disruptors.md:142; displaced.md:161; environmental-critics.md:123; geopolitical-hawks.md:143; humanists.md:7; power-critics.md:135; safety-community.md:149; truth-defenders.md:17.
++ Disclaiming (all 1b): truth-defenders.md:33; environmental-critics.md:35 and geopolitical-hawks.md:35 (supplement).
++ The 1b clause: truth-defenders.md:33.
++ The 1c clause: safety-community.md:55. | No sheet names the gate vendor or triage owner as natural loss-bearers; the stress answers name contracts, insurers, capital or certifiers. |
++ | Across the branches, where to look (b26) | 1b signposts: row "1b, signposts and juniors". 1a signposts: builders.md:19; disruptors.md:24; displaced.md:23; environmental-critics.md:23; geopolitical-hawks.md:21; humanists.md:21; power-critics.md:29; bar guidance at safety-community.md:31 and truth-defenders.md:25. 1c signposts: row "1c, signposts". | The 1b signposts fit; the 1a signposts are mostly vendor pricing or firm behavior; the 1c signposts are court or agency triage rules.
++ That publication would move a branch off its default is the author's reading. |

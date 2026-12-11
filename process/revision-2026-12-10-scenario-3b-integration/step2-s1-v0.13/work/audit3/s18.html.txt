@@ -1,0 +1,161 @@
+
+Home
+>
+Ethical Issues & Risks
+>
+It’s no hallucination: AI-generated errors persist in court filings
+DepositPhotos.com
+DepositPhotos.com
+				 -->
+It’s no hallucination: AI-generated errors persist in court filings 
+Legal Tech Correspondent
+//
+November 9, 2026
+//
+ Listen to this article
+IN BRIEF
+Oregon attorneys fined $110,000 for hallucinated citations
+Nebraska Supreme Court
+ suspends attorney for faulty divorce brief
+Sullivan & Cromwell admits filing with fabricated case citations
+Hallucinations
+, those figments of the digital imagination that artificial intelligence can conjure up for users, are not real.
+But the consequences to the lawyers who must take responsibility for AI fakes if they become part of their work are very real. And those consequences seem to be becoming more significant as hallucinations persist in 
+court filings
+.
+So far in 2026 alone:
+Two Oregon attorneys were assessed $110,000 in fines and court fees for submitting “notorious” federal court filings that were replete with hallucinated citations and failing to show contrition for their actions.
+Sullivan & Cromwell, a 900-lawyer global firm founded in 1879, acknowledged that a filing its lawyers submitted in a potentially billion-dollar case in bankruptcy court in Manhattan contained nonexistence case citations and misquoted legal authority.
+The Nebraska Supreme Court suspended an attorney indefinitely for filing a brief in his own divorce case that was flagged for containing 57 faulty or nonexistent citations out of the 63 he detailed.
+State and federal court judges throughout the country have consistently sanctioned attorneys for allowing hallucinations and other AI-created errors into their filings. Bar associations and other oversight groups frequently warn lawyers about the risks of using any AI materials without checking their veracity thoroughly. Filings containing more egregious hallucinations often receive wide media coverage.
+Hallucination-laced TRO raises alarm bells on AI use by courts
+So why do the errors keep happening?
+Most efforts to explain the persistence of the problem come back to how hassled and overworked lawyers are and how it contributes to an atmosphere of corner-cutting and carelessness with automated tools.
+“We are now faster paced. Everyone is working at a quicker pace,” said Jeffrey S. Sunshine, coordinating judge in the New York state court system for matrimonial matters, “The human mind has not caught up to the technology. How many times have people been told, ‘Don’t push the limit?’ But they still push the limit.”
+Pressurized atmosphere
+A survey of 37,000 licensed American lawyers released in September affirms that attorneys are under heavy job pressure, and that is contributing to significant signs of burnout (47%), depression (22%), anxiety (20%) and stress (19%). The 
+study
+, compiled by University of Minnesota psychology experts Patrick R. Krill and Justin J. Anker and sponsored by the 
+American Bar Association
+, also placed the percentage of attorneys whose acknowledged drinking of alcohol was at “risky” levels at 42%.
+Krill said in a statement that the study indicated that all the stressors among American attorneys were all up markedly since a similar survey a decade ago. He cited the presence of AI in the legal industry as one of the newer factors contributing to high pressure in the profession.
+Although Danielle Huntley Webb, a principal at Huntley, believes that lawyers in her specialty of immigration law are under even more pressure given the hostility of the current administration to immigration, she noted that “lawyers as a whole are very stressed-out people.”
+“A lot of it is not taking the time to read it [AI-generated material] with a fresh eye and saying, ‘Hey, that is 50 percent right and not 100 percent right, like it should be,’” she said.
+Michael A. Contant of Contant Law said the answer is simple: “It’s because people are being lazy.”
+Keeping up with the competition
+James A. Doppke Jr., partner at Robinson, Stewart & Doppke who focuses on 
+professional responsibility
+ and 
+lawyer discipline
+ matters, said attorneys are sometimes under pressure from their firms and their clients to use AI. Even the prospect of their competitors using it can force them to employ AI when they may not be technologically savvy enough to appreciate the pitfalls, he said.
+“None of that is a good excuse for using the tools poorly or recklessly, or for not understanding or heeding the risks,” Doppke said. “But the pressure is real and can lead to bad outcomes, especially if the lawyer is overwhelmed with other aspects of the job.”
+Terry E. Johnson, chair of the professional liability section at von Briesen & Roper, said there is a streak of contrariness in lawyers that makes some of them more apt to flout the rules of the profession.
+“I think it’s a combination of two things. First is the time pressure we are all under. It’s overwhelming for some people,” he said. “The second is that regardless of what the circumstances, a percentage of lawyers – and I think it is a very small percentage – are simply just not good [at] following the rules. If they have not gotten burned, they will simply continue to do it.”
+‘AI roulette’
+What are the odds of AI hallucinating? 
+Studies
+ of platforms designed for legal use say the best performers still had about 17 percent of their outputs contain inaccurate case names or quotes. The chances were significantly higher for ChatGPT and other general AI tools not geared toward the legal industry.
+Gerry W. Beyer, a professor and dean’s scholar in estate planning at Texas Tech University School of Law, said AI can produce such polished-looking work that it lulls users into accepting the product without careful checking. The result can be embarrassment and punishment for practitioners, he said.
+“AI people will say that the generative AI we see right now is the worst AI we will ever see and that it will get better all the time,” Beyer said. “Let’s assume that AI becomes 99 percent accurate. So, let’s say you have a bowl of M&Ms and are told 99 of them are fine and one is laced with cyanide. Would you take one of the M&Ms if you do not know which one has cyanide? It is AI roulette. The chances are getting better all the time that AI is accurate. But one mistake could destroy your career.”
+Damien Charlotin, a French lawyer, law professor, and legal researcher, maintains a 
+database
+ he updates weekly of instances of verified AI hallucinations. The list had grown to 2,184 court cases worldwide – 1,492 in the United States – as of Oct. 10, 2026. Charlotin said in a YouTube 
+interview
+ that American lawyers seem to be far more open to incorporating AI into their work routines than their counterparts in the European Union, who are more skeptical and wary of digital legal tools.
+An AI misfire could even subject attorneys to a public mea culpa, like the one that attorneys Fred W. DeVore III and Rob Wilder provided earlier this year in North Carolina.
+A filing the attorneys made in a federal case was found to contain numerous hallucinated citations and invented quotes. U.S. District Court Judge Martin K. Reidinger agreed to the attorneys’ suggestion that they write an article for the state bar journal detailing how the mistakes occurred.
+De Vore, a 50-year bar veteran, said he and Wilder entered the case late and accepted research done by two consultants who were experts in the area of the law the case concerned without properly checking the research’s citations.
+“The fault does not lie with the consulting attorneys because my duty to verify the authorities is non-delegable,” De Vore wrote in “Guarding Against AI Errors: Ethical Risks for NC Attorneys” in the summer
+ issue
+ of the North Carolina State Bar Journal. “My penance was to resubmit a corrected brief and to warn the Bar of the consequences of non-approved sources. The moral is unavoidable: delegation does not eliminate responsibility.”
+Reidinger found that the article by De Vore and Wilder minimized the damage done by their actions and, citing their willingness to publicly repent, did not sanction them further.
+Tags:  
+hallucinations
+, 
+lawyer discipline
+, 
+court filings
+, 
+professional responsibility
+, 
+Nebraska Supreme Court
+, 
+american bar association
+Related Articles
+Trump administration revokes American Bar Association’s role accrediting law schools in escalating feud
+Share this!
+Related Content
+AI hallucinations may add risk to serving as local counsel
+Massachusetts District Court sanctioned pro hac vice counsel for AI-generated errors in filings but declined t […]
+November 23, 2026
+Lawyers need AI education, not AI legislation
+California's new law SB 574 reiterates existing ethics rules on AI use by lawyers, emphasizing education over  […]
+November 9, 2026
+Citator and anti-hallucination tools added to LOIS
+Filevine enhances LOIS Legal Research with citator and anti-hallucination tools to verify case law validity an […]
+October 26, 2026
+AI hasn’t triggered flood of legal malpractice claims, but insurers watching
+Legal malpractice insurers have not seen a surge in claims from AI use but emphasize governance and lawyer res […]
+October 12, 2026
+Hallucination-laced TRO raises alarm bells on AI use by courts
+The 5th U.S. Circuit Court of Appeals reviews a temporary restraining order by Judge Henry T. Wingate in Missi […]
+October 5, 2026
+5 ways malpractice insurers say law firms can reduce AI risk
+Malpractice insurers and legal tech experts recommend law firms adopt formal AI policies and verify AI-generat […]
+September 21, 2026
+Maryland Daily Newsletters
+Sign up for your daily digest of Maryland news.
+By signing up you agree to our
+Privacy Policy
+Editors Picks
+                                        MD House leader’s former treasurer pleads guilty to felony theft                                    
+10/12/2026
+                                        Baltimore City, County councilors pledge to reject BGE donations                                    
+10/12/2026
+                                        MD elder care panelists emphasize planning, education to avoid issues                                    
+10/12/2026
+                                        4th Circuit tosses duplicative nursing home Medicare fraud case                                    
+10/12/2026
+                                        DOJ lawyers chided by MD federal judge over fake citation                                    
+9/12/2026
+Commentary
+ DC’s favorite holiday tradition: Kicking the budget can down the road 
+ Commentary: Congress is facing a budget deadline leaving government employees wondering what sort of[...]                            
+ MD urged to abolish or reduce vehicle emissions testing fees 
+ Commentary: Maryland's vehicle emissions testing program faces calls for abolition or fee reduction [...]                            
+ MD’s drug pricing debate must put patients first 
+ Commentary: Maryland's drug pricing debate highlights the need for patient affordability, transparen[...]                            
+ Does the Second Amendment protect lethality? 
+ Commentary: How could the lethality of AR rifles impact how the Supreme Court views arguments agains[...]                            
+ The ‘Economy of Influence’ and its impact on our democracy 
+ Commentary: The 'Economy of Influence' shapes U.S. democracy as Citizens United ruling enables unlim[...]                            
+ MD updates corporate laws with new filing and governance rules 
+ Commentary: Maryland amended corporate laws including charter filing rejections, board consents for [...]                            
+ Can private equity own a law firm? 
+ Commentary: How do Maryland rules regulate private equity involvement in law firms and what attorney[...]                            
+More News
+                                        Trump administration revokes American Bar Association’s role accrediting l[...]                                    
+10/12/2026
+                                        Trump administration retreats from sweeping NDA proposal for federal workers                                    
+10/12/2026
+                                        Baltimore native Pelosi bids farewell to Congress after nearly 40 years in the H[...]                                    
+10/12/2026
+                                        Supreme Court skeptical toward challenge to Trump’s ‘third country&#[...]                                    
+9/12/2026
+                                        Supreme Court rules man can sue website for disclosing video-watching history                                    
+9/12/2026
+Legal Tech Directory
+Maryland Daily Record connects 640K legal professionals with leading technology and service providers nationwide.
+FTO Checker
+Mon Jun 22, 2026
+Disclosure Assistant
+Tue Jun 16, 2026
+Descrybe
+Wed Jun 3, 2026
+Nimbusnext Inc
+Fri Jun 26, 2026
+Text Timeline
+Mon Jul 13, 2026
+Networking Calendar
+Submit an entry
+ for the business calendar

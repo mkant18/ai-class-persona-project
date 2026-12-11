@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S01",
+  "title": "Formal Opinion 512: Generative Artificial Intelligence Tools",
+  "year": 2024,
+  "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/"
+ },
+ {
+  "id": "S01-pdf",
+  "title": "Formal Opinion 512: Generative Artificial Intelligence Tools (ABA-hosted PDF, Wayback capture 2024-08-01)",
+  "year": 2024,
+  "url": "https://web.archive.org/web/20240801055924id_/https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"
+ },
+ {
+  "id": "S02",
+  "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+  "year": 2024,
+  "doi": "10.1093/jla/laae003",
+  "url": "https://doi.org/10.1093/jla/laae003"
+ },
+ {
+  "id": "S02-arxiv",
+  "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2401.01301"
+ },
+ {
+  "id": "S03",
+  "title": "AI Agent Insurance: Why Crosby Insured Its Legal Agents",
+  "year": 2026,
+  "url": "https://www.crosbylegal.com/blog/ai-agent-insurance"
+ },
+ {
+  "id": "S04",
+  "title": "Law Student Recruiting Moves Earlier as Employer-Sponsored Hiring Expands, New Report Finds",
+  "year": 2026,
+  "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf"
+ },
+ {
+  "id": "S05",
+  "title": "U.S. Law Firm Lateral Hiring Shows Broad Growth in 2025",
+  "year": 2026,
+  "url": "https://www.nalp.org/0526research"
+ },
+ {
+  "id": "S06",
+  "title": "Law Firm Financial Index Q3 2026: Expense pressure dampens law firms' hottest summer",
+  "year": 2026,
+  "url": "https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure"
+ },
+ {
+  "id": "S07",
+  "title": "Jev and the rise of decision models: what you need to know and why they matter",
+  "year": 2026,
+  "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+ },
+ {
+  "id": "S21",
+  "title": "Formal Opinion 512: Generative Artificial Intelligence Tools (ACC-hosted PDF copy)",
+  "year": 2024,
+  "url": "https://www.acc.com/sites/default/files/2024-08/2024.07.29-ABA-formal-opinion-512.pdf"
+ },
+ {
+  "id": "S21-lawnext",
+  "title": "Formal Opinion 512: Generative Artificial Intelligence Tools (LawSites-hosted PDF copy)",
+  "year": 2024,
+  "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf"
+ }
+]

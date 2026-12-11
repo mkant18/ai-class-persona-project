@@ -1,0 +1,58 @@
+
+Some 2% of the opinions issued by federal courts in the first nine months of this year show signs of AI-assisted writing, and the percentage is higher in state supreme courts, according to a study published Dec. 3 by Princeton University researchers.
+The study estimates that AI-assisted opinions make up 1.95% of federal appellate opinions, 2.02% of federal district court opinions, 3.22% of state supreme court opinions and 1.22% of state appellate court opinions. It found none at the U.S. Supreme Court.
+The study relied on Pangram, a commercial AI-writing detector, and the authors say Pangram’s results do not definitively prove that a judge used AI in opinion-writing.
+On Saturday, Pangram’s CEO said on X that the product can make errors and has the most room to improve on text that mixes human and AI writing.
+Harvard Law School professor Lawrence Lessig also weighed in on the study, writing Friday that the problem is not that judges use AI, but that they do not use it enough.
+What the Study Did
+The study is titled, “
+The Invisible Clerk: Are AI Tools Quietly Shaping Court Opinions?
+” It was written by Patty Liu, Michel Liao, Magnus Saebo and Peter Henderson. Liu, Liao and Henderson are with Princeton’s 
+Polaris Lab
+. Liao, Saebo and Henderson are affiliated with 
+MATS Research
+, an AI safety non-profit, and Saebo also with Columbia University. The lab published the study as a blog post and the authors say a paper is forthcoming.
+The researchers collected 159,963 opinions from 
+CourtListener
+, filed between Jan. 1 and Sept. 30, 2026. They then selected a sample from that set and ran it through Pangram, ultimately scanning more than 4,700 opinions.
+They counted an opinion as flagged if Pangram marked more than 10% of its text as AI-assisted or AI-generated. In flagged opinions, the AI-assisted share ranged from 10% to 99%. 
+Liu wrote on X
+ that the average was 37%.
+What the Study Found
+Of the passages Pangram flagged, a third involved application of the law to the facts of the case. Passages that described the law, the facts or the procedural history together made up 30.7%.
+The study describes several flagged opinions without naming the cases. Pangram scored a federal district court opinion dismissing a woman’s claims against local police over the investigation of a relative’s death as 88% AI-written. It scored a state supreme court opinion in a death-row prisoner’s challenge to his execution as 31% AI-written.
+The researchers also tracked 68 judges who had at least one flagged opinion. For 20 of them, half or more of their sampled opinions since July were flagged. Eight had no flagged opinions since July. “Judges who use, reuse,” Liu wrote in her thread on X.
+For the five judges with the most flagged opinions, the researchers scanned everything each wrote in 2025 and 2026. All five showed rising use. Pangram flagged every opinion one judge wrote from July through November, 95 in all.
+In addition, the researchers compared each judge’s flagged opinions with the same judge’s unflagged ones. They found that the flagged opinions quoted sources less often, cited a larger share of cases more than 10 years old, and cited a larger share of cases from higher courts.
+What the Study Does Not Show
+The authors acknowledge limits to the findings. “Pangram results do not definitively prove that a judge used AI in opinion-writing,” they wrote. The results also do not show how AI might have been used – whether to draft the reasoning or polish the prose, or whether it was a judge or a clerk who used it.
+The authors did not release the flagged opinions or the names of the judges. Even anonymized opinions could identify the judges, they said, and the flags could be wrong.
+To test the detector, the researchers ran 451 pre-2023 opinions by judges with flagged opinions through Pangram. It classified all of them as fully human. From that result, the researchers calculated that the detector’s false positive rate on these opinions could be as high as 0.66%.
+Pangram financially supported the study with a research grant, the authors disclosed.
+In an earlier analysis last August, attorney Josh Morrow reported that the tool flagged more than 50 of about 2,250 federal appellate opinions published from January through early August.
+Pangram’s CEO on the Tool’s Limits
+On Saturday, Pangram CEO Max Spero 
+posted on X
+ about the detector’s accuracy. His post did not mention the judicial study. It is not clear to me whether the timing of his post was a coincidence or intended as a response, although it appeared he was responding to something unrelated.
+Spero said that Pangram wrongly flags human text as AI about once in 10,000 cases. In one company evaluation, he said, it misses fully AI-generated text less than 2% of the time.
+But mixed text – where a human and AI both contributed – is harder, he said. In one test that alternated human and AI sentences, Pangram correctly labeled 75% of the text, he said. He added that Pangram can overstate the share of AI in a document.
+He asked users to “not pretend that Pangram is infallible: errors can happen.” Mixed text is now the company’s main focus, he said.
+Lessig: Judges Should Use AI More
+On Friday, Havard’s Lawrence Lessig responded to the study 
+on his Substack
+. He described the research as important, but he took issue with its concern.
+“The most common outrage will be from those who think judges should not be using AI at all,” he wrote. “My outrage is that judges are not using AI more.”
+Ghostwriting is already the norm among judges, Lessig wrote. Most judges delegate drafting to law clerks. Lessig clerked for Judge Richard Posner of the 7th U.S. Circuit Court of Appeals and for Justice Antonin Scalia. Posner wrote every word of his own opinions, Lessig said. Scalia reworked his clerks’ drafts line by line. Other judges change little of what their clerks write.
+The question, Lessig wrote, is whether AI drafts better than a clerk. “My experience testing the technology is that it plainly is. And if that’s true – if AI is a better ghostwriter than a law clerk – then why shouldn’t AI be incorporated into the process?”
+To be clear, Lessig is not suggesting that AI should decide cases, but rather that it can draft the opinion to support the decision. And he cautioned that judges should check any AI draft line by line and verify every citation.
+The study, published a day before Lessig’s post, disputes the comparison of AI to a law clerk. The U.S. has thousands of law clerks who bring varied perspectives, the authors wrote, while a handful of companies build most AI models. And while judges hire and supervise clerks, AI developers are “not bound by administrative procedures in the courts.”
+Lessig answered both points. Bias shows up more clearly in humans than in AI, he wrote. And a clerk who uses AI works under the same supervision and chambers rules as any other clerk.
+The Report’s Recommendations
+“We must now confront head-on whether ongoing use of AI for writing judicial decisions is acceptable,” the authors wrote. “We suggest that the answer should lean toward no, or at least not without extreme caution, particularly at the appellate or supreme court levels.”
+They recommend that every court publish an AI policy and a list of approved tools. They recommend that courts disclose AI use in individual opinions, at least where the court requires the same of litigants. They recommend that state courts publish opinions to a central database.
+The study cites 
+my recent 50-state survey of court AI policies
+, which found that 14 states have no statewide policy I could identify. The authors said they found no public AI policy for the U.S. Supreme Court or any federal appellate court.
+Lessig argued that if judges must disclose their AI use, they should also disclose their clerks’ role in writing opinions. Neither requirement would be productive, he said. He would rather judge opinions by their quality than by how they were composed.
+He closed by congratulating the unnamed judges who have brought AI into their chambers. Their practice will soon be the norm, he predicted, and judicial writing could improve as a result.
+Or at least, he wrote, “a guy can hope.”
