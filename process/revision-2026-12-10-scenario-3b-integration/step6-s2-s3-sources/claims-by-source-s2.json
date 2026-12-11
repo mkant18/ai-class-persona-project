@@ -1,0 +1,1343 @@
+{
+ "scenario": "Scenario 2",
+ "derived_from": "memo-claims-raw.json (nine unified-belief sheets, four memo generations, nine position cards; read-only extraction)",
+ "sources": {
+  "S01": {
+   "id": "S01",
+   "title": "ABA Formal Opinion 512, Generative AI Tools (official ABA page)",
+   "claim_count": 35,
+   "claim_sentences": [
+    {
+     "persona": "displaced",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/displaced.md",
+     "line": 89,
+     "token": "E1",
+     "text": "ABA Formal Opinion 512 ties sign-off to competence and independent review (E1, unverified; edited adds N1 — LawSites reporting — link check only, not read for content, so the duty is argued as a card assumption with reporting-level support, not a verified external finding)."
+    },
+    {
+     "persona": "displaced",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/displaced.md",
+     "line": 101,
+     "token": "E1",
+     "text": "Movement: E1's surround — P1 records the ABA link unverified after a 403; edited adds link-verified N1 while keeping the duty a card assumption."
+    },
+    {
+     "persona": "displaced",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/displaced.md",
+     "line": 101,
+     "token": "E1",
+     "text": "E1's own mark stays unverified throughout."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/environmental-critics.md",
+     "line": 59,
+     "token": "E1",
+     "text": "The map's errors: World B assumes vendor warranties \"actually pay\" on one company claim; and an insurer standard is set by priceable risk, not by E1's (unverified) duties — an insurer prices only the loss it pays, so a standard omitting lifecycle and local burdens is narrower, not stronger."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/environmental-critics.md",
+     "line": 71,
+     "token": "E1",
+     "text": "E1 (unverified; secondarily reported by N7) still requires independent review of AI output, so sign-off is lawful only if the checker keeps real distance; rubber-stamping is a compliance failure, not an inevitability."
+    },
+    {
+     "persona": "builders",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/builders/memo.md",
+     "line": 31,
+     "token": "E1",
+     "text": "Pass 2 leaned on packet E1 for the professional-duty anchor; the receipt marks E1 unverified, so the duty is treated here as a card/map assumption, not a verified external finding; N1 (LawSites' reporting on the opinion) is verified as a link only, and its content beyond the recorded title was not read."
+    },
+    {
+     "persona": "builders",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/builders/memo.md",
+     "line": 31,
+     "token": "E1",
+     "text": "Answer: compare against what bar rules actually deliver — E1 shows guidance exists, but compliance frequency is not established — and a priced insurer standard at least tracks real losses, with shared infrastructure keeping verification cheap for everyone."
+    },
+    {
+     "persona": "builders",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/builders/memo.md",
+     "line": 29,
+     "token": "E1",
+     "text": "**Objection:** an insurer-as-regulator lacks legitimacy and favors firms large enough to insure. **Answer:** compare against what bar rules deliver: E1 shows guidance exists, but compliance frequency is not established."
+    },
+    {
+     "persona": "displaced",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/displaced.md",
+     "line": 72,
+     "token": "E1",
+     "text": "E1 | ABA Formal Opinion 512 (29 July 2024) | Sheet: unverified [S:89, S:101]. R4 (v4 round, LawNext copy): verified, basis \"link answered 200\" [R4]. | D-S1 section 1.4 confirms it ties AI use to existing duties, including competence and independent review. The text of the opinion does not address privilege, waiver or work product (D-S1 section 1.5, item 1); do not cite it for any privilege point. \"Sign-off\" is the persona's gloss, not the opinion's term."
+    },
+    {
+     "persona": "displaced",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/displaced/memo.md",
+     "line": 36,
+     "token": "E1",
+     "text": "ABA Formal Opinion 512 ties sign-off to competence and independent review (E1, unverified in the receipt; N1, LawSites' reporting on the opinion, is verified as a link only and not read for content, so the duty is argued here as a card assumption with reporting-level support, not a verified external finding)."
+    },
+    {
+     "persona": "displaced",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/displaced/memo.md",
+     "line": 57,
+     "token": "E1",
+     "text": "ABA Formal Opinion 512 ties sign-off to competence and independent review (E1, unverified)."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/environmental-critics.md",
+     "line": 34,
+     "token": "E1",
+     "text": "E1, ABA Formal Opinion 512. Sheet: unverified, no link (S:59, S:129). R4: verified (LawNext copy answered, byte-identical to the ABA PDF per D-S1). D-S1 confirms the competence, supervision and independent-review content. The persona uses it only for those duties here. No contradiction."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/environmental-critics.md",
+     "line": 62,
+     "token": "E1",
+     "text": "E1, ABA Opinion 512, read through N7 (S:71). Marks and dossier check as under 2a."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/environmental-critics/memo.md",
+     "line": 45,
+     "token": "E1",
+     "text": "The duty anchor I invoke — E1's competence and independent-review requirements — is unverified in my receipt, and LawNext's LawSites coverage of ABA Formal Opinion 512 (N7, verified link) verifies the reporting of the ruling, not the opinion's text; I treat it as secondary coverage, used with that limit."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/environmental-critics/memo.md",
+     "line": 57,
+     "token": "E1",
+     "text": "E1 — unverified in my receipt, secondarily reported by N7 — still requires independent review of AI output, so sign-off is lawful only if the checker keeps real distance; on that reading, rubber-stamping is a compliance failure, not an inevitability."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/environmental-critics.md",
+     "line": 47,
+     "token": "E1",
+     "text": "If insurers become the real regulator, their standard is set by priceable risk, not by E1's competence-and-independent-review duties; an insurer standard can be worse than a bar rule because it prices verification but not lifecycle or local burdens."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/environmental-critics.md",
+     "line": 57,
+     "token": "E1",
+     "text": "E1 still requires independent review of AI output, so sign-off is only lawful if the checker keeps real distance; rubber-stamping is a compliance failure, not an inevitability."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/environmental-critics/memo.md",
+     "line": 47,
+     "token": "E1",
+     "text": "If insurers become the real regulator, their standard is set by priceable risk, not by E1's competence-and-independent-review duties; an insurer standard can price verification but not lifecycle or local burdens."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/environmental-critics/memo.md",
+     "line": 53,
+     "token": "E1",
+     "text": "An insurer prices only loss it pays; E1's duties include competence and independent judgment, which do not price."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/environmental-critics/memo.md",
+     "line": 59,
+     "token": "E1",
+     "text": "E1 still requires independent review of AI output, so sign-off is lawful only if the checker keeps real distance; rubber-stamping is a compliance failure, not an inevitability."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/geopolitical-hawks/memo.md",
+     "line": 55,
+     "token": "E1",
+     "text": "The duty anchor is E1 (ABA guidance on independent review), which remains **unverified** in my receipt; LawNext's LawSites coverage of the ABA's first ethics ruling (N6, verified link) verifies reporting of the ruling — reasonable understanding required, expertise not — not the opinion's text, and I use it only as secondary coverage."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/geopolitical-hawks.md",
+     "line": 30,
+     "token": "E1",
+     "text": "Whether sign-off is real supervision or rubber-stamping is not established; E1 (ABA guidance on independent review) suggests the profession will try to define it, but compliance data is not in source."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/geopolitical-hawks/memo.md",
+     "line": 33,
+     "token": "E1",
+     "text": "(2) **Chain:** large clients refuse hourly billing for AI work → in-house teams adopt tools directly → outside counsel's value shifts to judgment and signature → sign-off volume rises while the fixed fee pays per signature, not per hour of review → each signature carries supervision cost the fee does not cover, so the marginal economic response is shallower review → unless a duty rule forces review (E1, ABA guidance on independent review), the incentive gradient runs toward rubber-stamping → on error the client has internalized the loss; the firm faces reputational and malpractice consequences for the signature alone."
+    },
+    {
+     "persona": "humanists",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/humanists/memo.md",
+     "line": 43,
+     "token": "E1",
+     "text": "E1 (ABA Formal Opinion 512, tying AI use to competence and independent review) is **unverified** in my receipt — its link returns no resolver match."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/humanists.md",
+     "line": 27,
+     "token": "E1",
+     "text": "Its standard is likely narrower than a bar rule — not in source, but structurally: insurers price measurable tasks, while the card's core concern, retained competence and independent review (E1 ties AI use to competence and independent review), is hard to price."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/humanists.md",
+     "line": 31,
+     "token": "E1",
+     "text": "(2) Chain: corporate legal departments refuse hourly billing for AI work → they buy sign-off as a product → outside firms compete on certification throughput → the lawyer's independent review (E1) collapses toward rubber-stamping (sub-question 3) unless the firm funds real checking → sign-off becomes a signature without exercised judgment, which is the card's substitution case: the relational and cognitive work moves inside the client, and the outside lawyer keeps only the liability."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/humanists/memo.md",
+     "line": 31,
+     "token": "E1",
+     "text": "Its standard is not in source, but structurally: insurers price measurable tasks, while the card's core concern, retained competence and independent review (E1 ties AI use to competence and independent review), is hard to price."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/humanists/memo.md",
+     "line": 35,
+     "token": "E1",
+     "text": "The answer is not to reject insurer standards but to keep the professional duty (E1) so that what cannot be priced still has a duty-bearer."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/humanists/memo.md",
+     "line": 39,
+     "token": "E1",
+     "text": "(2) Chain: corporate legal departments refuse hourly billing for AI work → they buy sign-off as a product → outside firms compete on certification throughput → the lawyer's independent review (E1) collapses toward rubber-stamping (sub-question 3) unless the firm funds real checking → sign-off becomes a signature without exercised judgment, which is the card's substitution case: the relational and cognitive work moves inside the client, and the outside lawyer keeps only the liability."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/power-critics/memo.md",
+     "line": 34,
+     "token": "E1",
+     "text": "Pass 1 leaned on packet E1 for the independent-review duty; the receipt marks E1 unverified, so the duty is treated here as a card/map assumption, not a verified external finding — secondary accounts of the same opinion (N4, N5) are verified as links only, and their content was not read."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/power-critics.md",
+     "line": 45,
+     "token": "E1",
+     "text": "(2) A silent update or shared flaw produces the same error across many matters at once → claims aggregate → malpractice insurers respond with AI exclusions or verification standards set by pricing (E1's independent-review duty already exists; insurers operationalize it) → vendors trade disclaimers for indemnities or the reverse → the insurer, not the bar, sets the verification standard → few firms audit the insurer, and its own concentration (reinsurance) is less contestable than a rule amendment."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/power-critics/memo.md",
+     "line": 45,
+     "token": "E1",
+     "text": "(Pass 1 leaned on packet E1 for the independent-review duty; the receipt marks E1 unverified, so the duty is treated here as a card/map assumption, not a verified external finding.)"
+    },
+    {
+     "persona": "truth-defenders",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/truth-defenders/memo.md",
+     "line": 36,
+     "token": "E1",
+     "text": "Corporate departments run AI-assisted work in-house and buy only a lawyer's sign-off; loss lands on the client, and on the lawyer wherever the E1 duty of independent review (unverified) is engaged."
+    },
+    {
+     "persona": "truth-defenders",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1-truth-defenders-100turns/round1/truth-defenders.md",
+     "line": 19,
+     "token": "E1",
+     "text": "**2b — clients bypass the billable hour.** (1) Work: corporate departments run AI-assisted work in-house and buy only a lawyer's sign-off; loss lands on the client, and on the lawyer wherever the E1 duty of independent review is engaged."
+    },
+    {
+     "persona": "truth-defenders",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable-truth-defenders/truth-defenders/memo.md",
+     "line": 34,
+     "token": "E1",
+     "text": "(1) Work: corporate departments run AI-assisted work in-house and buy only a lawyer's sign-off; loss lands on the client, and on the lawyer wherever the E1 (unverified) duty of independent review is engaged."
+    }
+   ]
+  },
+  "S03": {
+   "id": "S03",
+   "title": "Crosby company blog, Building safer lawyer agents (displayed title; page title: AI Agent Insurance: Why Crosby Insured Its Legal Agents)",
+   "claim_count": 24,
+   "claim_sentences": [
+    {
+     "persona": "displaced",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/displaced.md",
+     "line": 73,
+     "token": "E3",
+     "text": "**Chain.** Many firms buy the same few models → a silent update or shared flaw produces the same error across matters at once → vendor contracts carry disclaimers; E3's claimed $5M of AI-agent coverage from Testudo is the company's own claim, unverified, scope, exclusions, limits and paid claims not established (edited adds link-verified rows in the same coverage story — N2 Crosby's own blog, N3 the Business Wire release, N4 the Artificial Lawyer interview — link checks only, establishing none of those facts) → malpractice insurers add AI exclusions or set verification standards by pricing → firms cut the cheapest-to-cut layer: junior capacity and training time → workers absorb the volatility vendors priced away."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/environmental-critics.md",
+     "line": 59,
+     "token": "E3",
+     "text": "E3: the Crosby link now resolves (verified, 200, per the EDITED receipt), but the $5M Testudo coverage remains **the company's own claim** — scope, exclusions, limits and paid claims not established; no paid claim appears anywhere on the sheet."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/environmental-critics.md",
+     "line": 65,
+     "token": "E3",
+     "text": "P2 sharpened the insurer answer (strictness is not the criterion); EDITED added the infrastructure split, the E3 link-status update, and N7 (LawNext coverage of ABA Formal Opinion 512, verified link) as secondary coverage of the ruling's reporting, not its text."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/geopolitical-hawks.md",
+     "line": 65,
+     "token": "E3",
+     "text": "E3 status stated precisely: the Crosby blog link resolves (**verified**, edited receipt) but the $5M Testudo coverage is the company's own claim; scope, exclusions, limits, paid claims **not established**."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/geopolitical-hawks.md",
+     "line": 75,
+     "token": "E3",
+     "text": "P1 originates the sovereignty correction; P2 adds objection/answer; edited corrects E3's link status (unresolved/no URL in P1–P2 receipts → verified link in the expanded receipt, claim still unconfirmed)."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 59,
+     "token": "E3",
+     "text": "Vendors or insurers absorb a share only if indemnities and policies actually pay — E3 is one company's claim; market-wide evidence is **not established**."
+    },
+    {
+     "persona": "displaced",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/displaced.md",
+     "line": 37,
+     "token": "E3",
+     "text": "E3 | Crosby/Testudo $5M cover (company's own claim) | Sheet: unverified [S:73]. Not in R4 (the v4 round did not use it, M4:55). | D-S3 Source 4: confirms the post reports $5 million. The post says Crosby \"worked with Testudo, which is backed by Lloyd's of London\"; it does not name Testudo as the insurer. Scope, exclusions, limits, paid claims not shown; trade press repeats Testudo's own release. Consistent with the persona's marks."
+    },
+    {
+     "persona": "displaced",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/displaced.md",
+     "line": 38,
+     "token": "N2",
+     "text": "N2 | Crosby's own blog | Sheet: link check only [S:73] | Not separately covered by a dossier entry; content not confirmed."
+    },
+    {
+     "persona": "displaced",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/displaced/memo.md",
+     "line": 31,
+     "token": "E3",
+     "text": "The chain: many firms buy the same few models; a silent update or shared flaw produces the same error across matters at once; vendor contracts carry disclaimers — E3's claimed $5M of AI-agent coverage from Testudo is the company's own claim and unverified, and the edited receipt adds link-verified rows in the same coverage story (Crosby's own blog post on insuring its agents, N2; the Business Wire release via Yahoo Finance, N3; an Artificial Lawyer interview, N4) without establishing scope, exclusions, limits or any paid claim; malpractice insurers add AI exclusions or set verification standards by pricing; firms cut the cheapest-to-cut layer — junior capacity and training time; and workers absorb the volatility vendors priced away."
+    },
+    {
+     "persona": "displaced",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/displaced.md",
+     "line": 41,
+     "token": "E3",
+     "text": "**Chain.** Many firms buy the same few models → a silent update or shared flaw produces the same error across matters at once → vendor contracts carry disclaimers; E3's claim of $5m of AI-agent coverage from Testudo is the company's own, scope, limits and paid claims not established → malpractice insurers add AI exclusions or set verification standards by pricing → firms manage uncovered exposure by cutting the cheapest-to-cut layer: junior capacity and training time → workers absorb volatility the vendors priced away."
+    },
+    {
+     "persona": "displaced",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/displaced/memo.md",
+     "line": 45,
+     "token": "E3",
+     "text": "**Chain.** Many firms buy the same few models → a silent update or shared flaw produces the same error across matters at once → vendor contracts carry disclaimers; E3's claimed $5m of AI-agent coverage from Testudo is the company's own claim, not established (unverified) → malpractice insurers add AI exclusions or set verification standards by pricing → firms cut the cheapest-to-cut layer: junior capacity and training time → workers absorb the volatility vendors priced away."
+    },
+    {
+     "persona": "displaced",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/displaced/memo.md",
+     "line": 49,
+     "token": "E3",
+     "text": "Answer: warranties pay only if limits and exclusions survive the same correlated call, and nothing on the sheet establishes paid claims (E3, unverified)."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/environmental-critics.md",
+     "line": 33,
+     "token": "E3",
+     "text": "E3, Crosby company blog (9 Nov 2026), $5M coverage. Sheet: link resolves, verified; the $5M coverage is \"the company's own claim\" (S:59). D-S3 confirms the $5M figure and that the post gives no scope, exclusions, limits or claims. Caution: the post does not itself call Testudo the insurer (\"We worked with Testudo, which is backed by Lloyd's of London, to obtain the coverage\"). The sheet's \"company's own claim\" framing is consistent with the dossier."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/environmental-critics/memo.md",
+     "line": 43,
+     "token": "E3",
+     "text": "E3 matters here, and its status changed in this revision: the Crosby blog link now resolves (verified, link answered 200), but the $5M Testudo coverage it reports remains the company's own claim — scope, exclusions, limits, and paid claims are not established, and no memo or receipt shows a paid claim anywhere on the sheet."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/environmental-critics.md",
+     "line": 45,
+     "token": "E3",
+     "text": "E3 is relevant here — Crosby reports $5M of coverage from Testudo — but it is the company's own claim; scope, exclusions, paid claims: not established."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/environmental-critics/memo.md",
+     "line": 45,
+     "token": "E3",
+     "text": "E3 is relevant — Crosby reports $5M of coverage from Testudo — but it is the company's own claim; scope, exclusions, paid claims: not established."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/geopolitical-hawks.md",
+     "line": 37,
+     "token": "E3",
+     "text": "E3, Crosby blog on agent insurance. Sheet mark: link resolves, \"verified\" in the edited receipt; claim unconfirmed (S:65, S:75). No entry in R4. Dossier D-S3 (Source 4) confirms the post says $5 million, Testudo \"backed by Lloyd's of London\", and none of scope, exclusions, limits, premium or paid claims. It does not call Testudo \"the insurer\"; trade press does, repeating Testudo's own release. Consistent with the sheet's \"company's own claim.\" No contradiction."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/geopolitical-hawks/memo.md",
+     "line": 43,
+     "token": "E3",
+     "text": "E3 belongs here with its status stated precisely: the Crosby blog link now resolves (verified, 200), but the $5M Testudo coverage is the company's own claim; scope, limits, exclusions, and paid claims are not established."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/geopolitical-hawks.md",
+     "line": 26,
+     "token": "E3",
+     "text": "(2) Chain: many firms run the same few models → a silent update or shared flaw produces correlated errors across many matters at once → ordinary malpractice cover is unprepared for correlated, not idiosyncratic, loss → insurers exclude AI losses or price verification standards (E3: one AI vendor reports $5m of Testudo coverage; scope, limits, paid claims unconfirmed) → vendors, not lawyers, become the scrutiny target → firms demand dual-sourcing or local fallback models to avoid a single point of failure."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/geopolitical-hawks/memo.md",
+     "line": 27,
+     "token": "E3",
+     "text": "(2) **Chain:** many firms run the same few models → a silent update or shared flaw produces correlated errors across many matters at once → ordinary malpractice cover is unprepared for correlated loss → insurers exclude AI losses or price verification standards (E3: one vendor reports $5m of Testudo coverage — company's own claim; scope, limits, paid claims unconfirmed) → scrutiny shifts from lawyers to vendors → firms demand dual-sourcing or local fallback models — dependency logic applied to the model supply chain."
+    },
+    {
+     "persona": "humanists",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/humanists.md",
+     "line": 33,
+     "token": "E3",
+     "text": "E3 | Crosby blog, 9 Nov 2026 (one company's claim) | Sheet: link-verified in edited, self-reported (sheet:31) | Confirmed: $5 million cover obtained \"with Testudo, which is backed by Lloyd's of London.\" The post does not name Testudo as the insurer; no scope, exclusions, limits or paid claims (dossier-S3 Source 4, section 4)."
+    },
+    {
+     "persona": "humanists",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/humanists/memo.md",
+     "line": 41,
+     "token": "E3",
+     "text": "Many firms run the same few vendor models under supervision; a correlated failure first lands on the parties, and vendors or insurers absorb a share only if indemnities and policies actually pay — E3 is one company's link-verified claim, and market-wide evidence is not established."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/humanists.md",
+     "line": 27,
+     "token": "E3",
+     "text": "(1) Work: many firms run the same few vendor models under supervision; a correlated failure first lands on the parties; vendors or insurers absorb share only if indemnities and policies actually pay (E3 is one company's claim; market-wide evidence not established)."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/humanists/memo.md",
+     "line": 31,
+     "token": "E3",
+     "text": "(1) Work: many firms run the same few vendor models under supervision; a correlated failure first lands on the parties; vendors or insurers absorb share only if indemnities and policies actually pay (E3 is one company's claim; market-wide evidence not established)."
+    }
+   ]
+  },
+  "S04": {
+   "id": "S04",
+   "title": "NALP press release, Perspectives on 2025 Law Student Recruiting (26 January 2026)",
+   "claim_count": 16,
+   "claim_sentences": [
+    {
+     "persona": "environmental-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/environmental-critics.md",
+     "line": 77,
+     "token": "E4",
+     "text": "**Juniors.** Fixed-fee panels compress the training ground; E4's (unverified) flat offer totals give no AI-caused signal."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/geopolitical-hawks.md",
+     "line": 85,
+     "token": "E4",
+     "text": "E4 (2L summer associates 8 vs 9) and E5 (laterals +16%, moving existing lawyers, not new ones) both **unverified**, no AI-caused signal; in-house grows."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 77,
+     "token": "E4",
+     "text": "E4's flat offers and E5's laterals give no AI-caused signal either way (both **unverified**)."
+    },
+    {
+     "persona": "builders",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/builders.md",
+     "line": 27,
+     "token": "E4",
+     "text": "E4: offers ~80% employer-sponsored."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/environmental-critics.md",
+     "line": 63,
+     "token": "E4",
+     "text": "E4, NALP press release (26 Jan 2026), offers. Sheet: unverified (S:77, S:129). R4: verified (link answered). D-S3 confirms 80% employer-sponsored, offer volume \"essentially flat, increasing by just 0.4%\", and that AI terms are not found in the press release; the full report is members-only and was not read. Consistent with the persona's \"no AI-caused signal\"."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/environmental-critics/memo.md",
+     "line": 61,
+     "token": "E4",
+     "text": "For juniors: fixed-fee panels compress the training ground, and E4's flat offer totals give no AI-caused signal."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/environmental-critics.md",
+     "line": 61,
+     "token": "E4",
+     "text": "**(4) Juniors.** Fixed-fee panels compress the training ground; E4's flat offer totals give no AI-caused signal."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/environmental-critics/memo.md",
+     "line": 63,
+     "token": "E4",
+     "text": "**(4) Juniors.** Fixed-fee panels compress the training ground; E4's flat offer totals give no AI-caused signal."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/geopolitical-hawks.md",
+     "line": 66,
+     "token": "E4",
+     "text": "E4, NALP recruiting release (8 vs 9 summer associates per office). Sheet mark: unverified (S:85). R4: verified, link 200. D-S3 (Source 1) confirms the figures and \"NOT FOUND\" for any AI text; the data are blended office/firm data and 2022-23 averaged ten."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/geopolitical-hawks/memo.md",
+     "line": 61,
+     "token": "E4",
+     "text": "E4 (average 2L summer associates, 8 vs 9) and E5 (laterals +16%, moving existing lawyers, not new ones) are both unverified and carry no AI-caused signal; in-house grows."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/geopolitical-hawks.md",
+     "line": 30,
+     "token": "E4",
+     "text": "(4) Juniors: fewer firm slots (E4: average 2L summer associates 8 vs 9; E5: lates +16% move existing lawyers, not new ones); in-house grows."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/geopolitical-hawks/memo.md",
+     "line": 33,
+     "token": "E4",
+     "text": "(4) **Juniors:** fewer firm slots (E4: average 2L summer associates 8 vs 9; E5: lates +16% move existing lawyers, not new ones); in-house grows."
+    },
+    {
+     "persona": "humanists",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/humanists.md",
+     "line": 64,
+     "token": "E4",
+     "text": "E4 | NALP recruiting release, 26 Jan 2026 | Sheet: unverified (sheet:77); v4: verified, link 200 | Confirmed: offers \"essentially flat, increasing by just 0.4%\"; average 2L summer associates per office eight in 2025, down from nine in 2024; no AI mention (dossier-S3 Source 1)."
+    },
+    {
+     "persona": "humanists",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/humanists/memo.md",
+     "line": 59,
+     "token": "E4",
+     "text": "For juniors: sign-off-only engagements narrow judgment formation, and fewer supervised drafting paths remain; E4's flat offers and E5's laterals give no AI-caused signal either way (both unverified)."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/humanists.md",
+     "line": 31,
+     "token": "E4",
+     "text": "(4) Juniors: sign-off-only engagements narrow judgment formation; fewer supervised drafting paths; E4's flat offers and E5's laterals give no AI-caused signal either way."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/humanists/memo.md",
+     "line": 39,
+     "token": "E4",
+     "text": "(4) Juniors: sign-off-only engagements narrow judgment formation; fewer supervised drafting paths; E4's flat offers and E5's laterals give no AI-caused signal either way."
+    }
+   ]
+  },
+  "S05": {
+   "id": "S05",
+   "title": "NALP research on lateral hiring, NALP Bulletin+ May 2026",
+   "claim_count": 11,
+   "claim_sentences": [
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/geopolitical-hawks.md",
+     "line": 85,
+     "token": "E5",
+     "text": "E4 (2L summer associates 8 vs 9) and E5 (laterals +16%, moving existing lawyers, not new ones) both **unverified**, no AI-caused signal; in-house grows."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 77,
+     "token": "E5",
+     "text": "E4's flat offers and E5's laterals give no AI-caused signal either way (both **unverified**)."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/environmental-critics.md",
+     "line": 64,
+     "token": "E5",
+     "text": "E5 appears only as a name in the sheet's unverified list (S:129); the persona does not use it for 2b. D-S3 and errata-E5 show the evidence-sheet line \"mostly larger firms\" is wrong on growth rates; the persona's memo-v4 figures use the corrected numbers (M:19)."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/geopolitical-hawks.md",
+     "line": 67,
+     "token": "E5",
+     "text": "E5, NALP lateral hiring (+16%). Sheet mark: unverified (S:85). R4: verified, link 200. D-S3 and E5err confirm 16.4% across 305 offices/firms. CONTRADICTION FLAG: the frozen evidence sheet's E5 text says growth was \"mostly larger firms\"; NALP says the smallest firms grew most. The persona's sheet does not repeat that phrase (S:85); do not carry it into the scenario."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/geopolitical-hawks/memo.md",
+     "line": 61,
+     "token": "E5",
+     "text": "E4 (average 2L summer associates, 8 vs 9) and E5 (laterals +16%, moving existing lawyers, not new ones) are both unverified and carry no AI-caused signal; in-house grows."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/geopolitical-hawks.md",
+     "line": 30,
+     "token": "E5",
+     "text": "(4) Juniors: fewer firm slots (E4: average 2L summer associates 8 vs 9; E5: lates +16% move existing lawyers, not new ones); in-house grows."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/geopolitical-hawks/memo.md",
+     "line": 33,
+     "token": "E5",
+     "text": "(4) **Juniors:** fewer firm slots (E4: average 2L summer associates 8 vs 9; E5: lates +16% move existing lawyers, not new ones); in-house grows."
+    },
+    {
+     "persona": "humanists",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/humanists.md",
+     "line": 65,
+     "token": "E5",
+     "text": "E5 | NALP lateral hiring, May 2026 | Sheet: unverified (sheet:77); v4: verified, link 200 | Confirmed: hiring up 16.4% in 305 offices and firms; no AI mention. NALP does not define \"lateral\", so \"laterals move existing lawyers\" is the persona's inference (sourcing-v4-note C15)."
+    },
+    {
+     "persona": "humanists",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/humanists/memo.md",
+     "line": 59,
+     "token": "E5",
+     "text": "For juniors: sign-off-only engagements narrow judgment formation, and fewer supervised drafting paths remain; E4's flat offers and E5's laterals give no AI-caused signal either way (both unverified)."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass1",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass1/round1/humanists.md",
+     "line": 31,
+     "token": "E5",
+     "text": "(4) Juniors: sign-off-only engagements narrow judgment formation; fewer supervised drafting paths; E4's flat offers and E5's laterals give no AI-caused signal either way."
+    },
+    {
+     "persona": "humanists",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/humanists/memo.md",
+     "line": 39,
+     "token": "E5",
+     "text": "(4) Juniors: sign-off-only engagements narrow judgment formation; fewer supervised drafting paths; E4's flat offers and E5's laterals give no AI-caused signal either way."
+    }
+   ]
+  },
+  "S07": {
+   "id": "S07",
+   "title": "Thoughtworks, Jev and the rise of decision models: what you need to know and why they matter (Ken Mugrage, 12 October 2026)",
+   "claim_count": 2,
+   "claim_sentences": [
+    {
+     "persona": "builders",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/builders/memo.md",
+     "line": 31,
+     "token": "E7",
+     "text": "Supervised lawyers use widely deployed vendor models (the E7 ecosystem), and checking stays lawyer-led."
+    },
+    {
+     "persona": "builders",
+     "gen": "pass2",
+     "file": "process/setup-2026-12-08-shocks-exploratory/pass2-portable/builders/memo.md",
+     "line": 27,
+     "token": "E7",
+     "text": "(1) Supervised lawyers use widely deployed vendor models (E7's ecosystem); checking stays lawyer-led."
+    }
+   ]
+  },
+  "S15": {
+   "id": "S15",
+   "title": "Amoore, Cloud geographies: Computing, data, sovereignty (Progress in Human Geography)",
+   "claim_count": 3,
+   "claim_sentences": [
+    {
+     "persona": "environmental-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/environmental-critics.md",
+     "line": 59,
+     "token": "N4",
+     "text": "EDITED adds the infrastructure split: retreat to local models is a capability large firms can fund and small firms cannot, so correlated failure widens that gap; shared infrastructure means shared failure — costs, water and siting concentrate away from users who never see the bill (EDITED cites Amoore, N4, verified via index, existence only)."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/environmental-critics.md",
+     "line": 35,
+     "token": "N4",
+     "text": "N4, Amoore (shared infrastructure). Sheet: verified via index, existence only (S:59, S:127). Not covered by the shared dossiers; content not checked."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/environmental-critics/memo.md",
+     "line": 47,
+     "token": "N4",
+     "text": "And shared infrastructure means shared failure: costs, water, and siting concentrate away from the users who never see the bill (the sovereignty-and-cloud argument in Amoore's work, N4, verified via OpenAlex index, is cited for its existence, not read here)."
+    }
+   ]
+  },
+  "S22": {
+   "id": "S22",
+   "title": "ABA Formal Opinion 512 (LawNext-hosted PDF copy of S01, used for the Scenario 2 and 3 content check)",
+   "claim_count": 15,
+   "claim_sentences": [
+    {
+     "persona": "builders",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/builders.md",
+     "line": 39,
+     "token": "E1",
+     "text": "Objection/answer: insurer-as-regulator lacks legitimacy, favors insurable firms — answer: compare against what bar rules actually deliver; E1 shows guidance exists but compliance frequency is **not established**; a priced insurer standard at least tracks real losses, and shared infrastructure keeps verification cheap for everyone."
+    },
+    {
+     "persona": "builders",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/builders.md",
+     "line": 39,
+     "token": "E1",
+     "text": "Evidence correction carried through P2/edited: E1's duty anchor is a card/map assumption, not a verified external finding (E1 **unverified**; N1 LawSites coverage **verified** as a link only)."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/geopolitical-hawks.md",
+     "line": 79,
+     "token": "E1",
+     "text": "E1 (ABA independent-review guidance) anchors the duty pull and remains **unverified**; LawNext coverage of the ABA's first ethics ruling (N6, **verified link**) verifies reporting of the ruling only."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/geopolitical-hawks.md",
+     "line": 81,
+     "token": "E1",
+     "text": "**Chain (Pass 1.5 bridge, intact from P2).** Large clients refuse hourly billing for AI work → in-house teams adopt tools directly → outside counsel's value shifts to judgment and signature → sign-off volume rises while the fixed fee pays per signature, not per hour of review → each signature carries uncovered supervision cost, so the marginal economic response is shallower review unless a duty rule forces it (E1) → on error the client has internalized the loss; the firm faces reputational and malpractice consequences for the signature alone."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 61,
+     "token": "E1",
+     "text": "**Chain.** A silent update produces the same error across many matters → clients claim against firms → firms look to vendor contracts → insurers exclude AI losses or price verification standards → the insurer becomes the real regulator. **Corrected in P2:** P1 wrote the insurer's standard as \"likely narrower than a bar rule\"; P2 removed that probability word per the Pass 1.5 flag, replacing it with \"not in source, but structurally.\" The structural claim held in all generations: insurers price measurable tasks; retained competence and independent review (E1 ties AI use to competence and independent review) are hard to price."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 61,
+     "token": "E1",
+     "text": "E1 is **unverified** in every receipt; edited adds verified secondary coverage (LawNext on the ABA gen-AI ruling, N1, and the gen-AI ethics compendium, N2) used only at the reporting level."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 75,
+     "token": "E1",
+     "text": "**Chain.** Corporate legal departments refuse hourly billing for AI work → they buy sign-off as a product → outside firms compete on certification throughput → the lawyer's independent review (E1) collapses toward rubber-stamping unless the firm funds real checking → sign-off becomes a signature without exercised judgment: the card's substitution case, with relational and cognitive work moved inside the client and the outside lawyer keeping only the liability."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/power-critics.md",
+     "line": 75,
+     "token": "E1",
+     "text": "**Provenance:** [P1/P2/edited] — carried unchanged. **Movement:** P1 leaned on packet E1 for the independent-review duty; P2 and edited keep the **unverified** mark and treat the duty as a card/map assumption."
+    },
+    {
+     "persona": "truth-defenders",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/truth-defenders.md",
+     "line": 63,
+     "token": "E1",
+     "text": "**Unified position.** Corporate departments run AI-assisted work in-house and buy only a lawyer's sign-off; loss lands on the client, and on the lawyer wherever the E1 (**unverified**) duty of independent review is engaged."
+    },
+    {
+     "persona": "builders",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/builders.md",
+     "line": 40,
+     "token": "E1",
+     "text": "E1 | ABA Formal Opinion 512, Generative AI Tools (29 July 2024) | Sheet: unverified [sheet:39]. receipt-v4: verified (link answered 200; no resolver match) | S1 1.4 confirms: ties AI use to existing duties incl. competence and independent verification; not binding state law; Model Rules through August 2023. Status differs by receipt; content not contradicted"
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/geopolitical-hawks.md",
+     "line": 64,
+     "token": "E1",
+     "text": "E1, ABA Formal Opinion 512. Sheet mark: unverified (S:79, S:147). R4: verified, basis \"link answered 200\" (reachable only). D-S1 confirms the competence and independent-verification language and the informed-consent passage; the opinion has no privilege-waiver or work-product discussion. Sheet use (duty pull) is consistent. Note the sheet's \"unverified\" is superseded by R4 on reachability."
+    },
+    {
+     "persona": "humanists",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/humanists.md",
+     "line": 32,
+     "token": "E1",
+     "text": "E1 | ABA Formal Opinion 512 (29 Jul 2024) | Sheet: unverified in every receipt (sheet:61); v4 receipt: verified on live link only (HTTP 200) | Confirmed for competence and independent review (dossier-S1 1.4; Rule 1.1 quote). No privilege, waiver or work-product content. Guidance, not binding law."
+    },
+    {
+     "persona": "humanists",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/humanists.md",
+     "line": 63,
+     "token": "E1",
+     "text": "E1 | ABA Formal Opinion 512 | Sheet: unverified; v4: link-only verified | Confirmed for independent review."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/power-critics.md",
+     "line": 32,
+     "token": "E1",
+     "text": "E1, ABA Formal Opinion 512, Generative Artificial Intelligence Tools. Sheet: unverified (S:75, S:144). R4: verified (link only). Dossier confirms the text on competence and \"independent verification or review\" (D-S1 1.3, 1.4). It does not discuss privilege or work product (D-S1 1.3 search, 1.5). Persona uses it only as the review-duty assumption, so no contradiction."
+    },
+    {
+     "persona": "truth-defenders",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/truth-defenders.md",
+     "line": 35,
+     "token": "E1",
+     "text": "E1, ABA Formal Opinion 512, Generative AI Tools (29 Jul 2024). Sheet mark: unverified (sheet:63, 43). receipt-v4.json: verified (live link answered 200; memo-v4.md:57). Dossier confirms the content used (ties AI use to competence and independent review; dossier-S1.md:158-170). No contradiction."
+    }
+   ]
+  },
+  "S24": {
+   "id": "S24",
+   "title": "Robert Ambrogi (LawSites/LawNext), In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts (30 July 2024)",
+   "claim_count": 24,
+   "claim_sentences": [
+    {
+     "persona": "builders",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/builders.md",
+     "line": 39,
+     "token": "N1",
+     "text": "Evidence correction carried through P2/edited: E1's duty anchor is a card/map assumption, not a verified external finding (E1 **unverified**; N1 LawSites coverage **verified** as a link only)."
+    },
+    {
+     "persona": "builders",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/builders.md",
+     "line": 41,
+     "token": "N1",
+     "text": "Moved from skip (P1) to full argument (P2); N1 anchor substitution in edited."
+    },
+    {
+     "persona": "displaced",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/displaced.md",
+     "line": 89,
+     "token": "N1",
+     "text": "ABA Formal Opinion 512 ties sign-off to competence and independent review (E1, unverified; edited adds N1 — LawSites reporting — link check only, not read for content, so the duty is argued as a card assumption with reporting-level support, not a verified external finding)."
+    },
+    {
+     "persona": "displaced",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/displaced.md",
+     "line": 101,
+     "token": "N1",
+     "text": "Movement: E1's surround — P1 records the ABA link unverified after a 403; edited adds link-verified N1 while keeping the duty a card assumption."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/environmental-critics.md",
+     "line": 65,
+     "token": "N7",
+     "text": "P2 sharpened the insurer answer (strictness is not the criterion); EDITED added the infrastructure split, the E3 link-status update, and N7 (LawNext coverage of ABA Formal Opinion 512, verified link) as secondary coverage of the ruling's reporting, not its text."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/environmental-critics.md",
+     "line": 71,
+     "token": "N7",
+     "text": "E1 (unverified; secondarily reported by N7) still requires independent review of AI output, so sign-off is lawful only if the checker keeps real distance; rubber-stamping is a compliance failure, not an inevitability."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/geopolitical-hawks.md",
+     "line": 79,
+     "token": "N6",
+     "text": "E1 (ABA independent-review guidance) anchors the duty pull and remains **unverified**; LawNext coverage of the ABA's first ethics ruling (N6, **verified link**) verifies reporting of the ruling only."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 61,
+     "token": "N1",
+     "text": "E1 is **unverified** in every receipt; edited adds verified secondary coverage (LawNext on the ABA gen-AI ruling, N1, and the gen-AI ethics compendium, N2) used only at the reporting level."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 67,
+     "token": "N1",
+     "text": "**Provenance:** [P1/P2/edited], consistent core. **Movement:** the \"likely\" correction above is the run's clearest cross-generation change; objection/answer added in P2; N1/N2 coverage and the access consequence added in edited."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/power-critics.md",
+     "line": 75,
+     "token": "N5",
+     "text": "Edited adds that secondary accounts N4/N5 are **verified** as links only, content not read."
+    },
+    {
+     "persona": "builders",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/builders.md",
+     "line": 41,
+     "token": "N1",
+     "text": "N1 | LawSites coverage | Sheet: verified as a link only [sheet:39] | Not covered by S1-S3; unchecked beyond the link"
+    },
+    {
+     "persona": "builders",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/builders/memo.md",
+     "line": 31,
+     "token": "N1",
+     "text": "Pass 2 leaned on packet E1 for the professional-duty anchor; the receipt marks E1 unverified, so the duty is treated here as a card/map assumption, not a verified external finding; N1 (LawSites' reporting on the opinion) is verified as a link only, and its content beyond the recorded title was not read."
+    },
+    {
+     "persona": "displaced",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/displaced.md",
+     "line": 73,
+     "token": "N1",
+     "text": "N1 | LawSites reporting on the opinion | Sheet: link check only, not read for content [S:89] | Not covered by a dossier."
+    },
+    {
+     "persona": "displaced",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/displaced/memo.md",
+     "line": 36,
+     "token": "N1",
+     "text": "ABA Formal Opinion 512 ties sign-off to competence and independent review (E1, unverified in the receipt; N1, LawSites' reporting on the opinion, is verified as a link only and not read for content, so the duty is argued here as a card assumption with reporting-level support, not a verified external finding)."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/environmental-critics.md",
+     "line": 36,
+     "token": "N7",
+     "text": "N7, LawNext coverage of Opinion 512. Sheet: verified link; coverage of the ruling's reporting, not its text (S:65). Not covered by the dossiers."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/environmental-critics.md",
+     "line": 62,
+     "token": "N7",
+     "text": "E1, ABA Opinion 512, read through N7 (S:71). Marks and dossier check as under 2a."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/environmental-critics/memo.md",
+     "line": 45,
+     "token": "N7",
+     "text": "The duty anchor I invoke — E1's competence and independent-review requirements — is unverified in my receipt, and LawNext's LawSites coverage of ABA Formal Opinion 512 (N7, verified link) verifies the reporting of the ruling, not the opinion's text; I treat it as secondary coverage, used with that limit."
+    },
+    {
+     "persona": "environmental-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/environmental-critics/memo.md",
+     "line": 57,
+     "token": "N7",
+     "text": "E1 — unverified in my receipt, secondarily reported by N7 — still requires independent review of AI output, so sign-off is lawful only if the checker keeps real distance; on that reading, rubber-stamping is a compliance failure, not an inevitability."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/geopolitical-hawks.md",
+     "line": 65,
+     "token": "N6",
+     "text": "N6, LawNext coverage of the ABA's first ethics ruling. Sheet mark: verified link, verifies reporting only (S:79). Not in R4; no dossier covers it. Cannot confirm content here."
+    },
+    {
+     "persona": "geopolitical-hawks",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/geopolitical-hawks/memo.md",
+     "line": 55,
+     "token": "N6",
+     "text": "The duty anchor is E1 (ABA guidance on independent review), which remains **unverified** in my receipt; LawNext's LawSites coverage of the ABA's first ethics ruling (N6, verified link) verifies reporting of the ruling — reasonable understanding required, expertise not — not the opinion's text, and I use it only as secondary coverage."
+    },
+    {
+     "persona": "humanists",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/humanists.md",
+     "line": 34,
+     "token": "N1",
+     "text": "N1, N2 | LawNext on ABA gen-AI ruling; gen-AI ethics compendium | Sheet: verified, used at reporting level only (sheet:61) | Not in the shared dossiers; content unread."
+    },
+    {
+     "persona": "humanists",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/humanists/memo.md",
+     "line": 43,
+     "token": "N1",
+     "text": "What the expanded receipt adds is verified secondary coverage: LawNext's reporting that the ABA issued its first ethics ruling on gen AI, requiring a reasonable understanding of the technology though not expertise (N1, verified link), and LawNext's compendium of legal ethics opinions on gen AI (N2, verified link)."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/power-critics.md",
+     "line": 33,
+     "token": "N5",
+     "text": "N4, N5: sheet says verified as links only, content not read (S:75). Not in R4; the edited-round receipt is not among the allowed inputs, so I could not check these entries. Treat as unconfirmed content."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/power-critics/memo.md",
+     "line": 34,
+     "token": "N5",
+     "text": "Pass 1 leaned on packet E1 for the independent-review duty; the receipt marks E1 unverified, so the duty is treated here as a card/map assumption, not a verified external finding — secondary accounts of the same opinion (N4, N5) are verified as links only, and their content was not read."
+    }
+   ]
+  },
+  "S25": {
+   "id": "S25",
+   "title": "Business Wire (via Yahoo Finance), Testudo Provides AI Agent Insurance to Crosby as Legal AI Adoption Accelerates (25 November 2026)",
+   "claim_count": 3,
+   "claim_sentences": [
+    {
+     "persona": "displaced",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/displaced.md",
+     "line": 73,
+     "token": "N3",
+     "text": "**Chain.** Many firms buy the same few models → a silent update or shared flaw produces the same error across matters at once → vendor contracts carry disclaimers; E3's claimed $5M of AI-agent coverage from Testudo is the company's own claim, unverified, scope, exclusions, limits and paid claims not established (edited adds link-verified rows in the same coverage story — N2 Crosby's own blog, N3 the Business Wire release, N4 the Artificial Lawyer interview — link checks only, establishing none of those facts) → malpractice insurers add AI exclusions or set verification standards by pricing → firms cut the cheapest-to-cut layer: junior capacity and training time → workers absorb the volatility vendors priced away."
+    },
+    {
+     "persona": "displaced",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/displaced.md",
+     "line": 39,
+     "token": "N3",
+     "text": "N3 | Business Wire release | Sheet: link check only [S:73] | Not covered by any dossier; content not confirmed."
+    },
+    {
+     "persona": "displaced",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/displaced/memo.md",
+     "line": 31,
+     "token": "N3",
+     "text": "The chain: many firms buy the same few models; a silent update or shared flaw produces the same error across matters at once; vendor contracts carry disclaimers — E3's claimed $5M of AI-agent coverage from Testudo is the company's own claim and unverified, and the edited receipt adds link-verified rows in the same coverage story (Crosby's own blog post on insuring its agents, N2; the Business Wire release via Yahoo Finance, N3; an Artificial Lawyer interview, N4) without establishing scope, exclusions, limits or any paid claim; malpractice insurers add AI exclusions or set verification standards by pricing; firms cut the cheapest-to-cut layer — junior capacity and training time; and workers absorb the volatility vendors priced away."
+    }
+   ]
+  },
+  "S26": {
+   "id": "S26",
+   "title": "Artificial Lawyer, Crosby Insures Paralegal Agents - Interview (10 November 2026)",
+   "claim_count": 3,
+   "claim_sentences": [
+    {
+     "persona": "displaced",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/displaced.md",
+     "line": 73,
+     "token": "N4",
+     "text": "**Chain.** Many firms buy the same few models → a silent update or shared flaw produces the same error across matters at once → vendor contracts carry disclaimers; E3's claimed $5M of AI-agent coverage from Testudo is the company's own claim, unverified, scope, exclusions, limits and paid claims not established (edited adds link-verified rows in the same coverage story — N2 Crosby's own blog, N3 the Business Wire release, N4 the Artificial Lawyer interview — link checks only, establishing none of those facts) → malpractice insurers add AI exclusions or set verification standards by pricing → firms cut the cheapest-to-cut layer: junior capacity and training time → workers absorb the volatility vendors priced away."
+    },
+    {
+     "persona": "displaced",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/displaced.md",
+     "line": 40,
+     "token": "N4",
+     "text": "N4 | Artificial Lawyer interview | Sheet: link check only [S:73] | Not covered by any dossier; content not confirmed."
+    },
+    {
+     "persona": "displaced",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/displaced/memo.md",
+     "line": 31,
+     "token": "N4",
+     "text": "The chain: many firms buy the same few models; a silent update or shared flaw produces the same error across matters at once; vendor contracts carry disclaimers — E3's claimed $5M of AI-agent coverage from Testudo is the company's own claim and unverified, and the edited receipt adds link-verified rows in the same coverage story (Crosby's own blog post on insuring its agents, N2; the Business Wire release via Yahoo Finance, N3; an Artificial Lawyer interview, N4) without establishing scope, exclusions, limits or any paid claim; malpractice insurers add AI exclusions or set verification standards by pricing; firms cut the cheapest-to-cut layer — junior capacity and training time; and workers absorb the volatility vendors priced away."
+    }
+   ]
+  },
+  "S29": {
+   "id": "S29",
+   "title": "TMCnet blog (Rich Tehrani), An AI law firm insured its agents. Underwriters may become AI's real regulators",
+   "claim_count": 4,
+   "claim_sentences": [
+    {
+     "persona": "safety-community",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/safety-community.md",
+     "line": 75,
+     "token": "N3",
+     "text": "EDITED cites trade commentary on insurer audit/access/cyber exposure (N5) and underwriters becoming AI's regulators (N3), link-check only — direction of discussion, not findings."
+    },
+    {
+     "persona": "safety-community",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/safety-community.md",
+     "line": 81,
+     "token": "N3",
+     "text": "Stable since P1; P2 added the objection pair; EDITED added N3/N5 (link-only).*"
+    },
+    {
+     "persona": "safety-community",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/safety-community.md",
+     "line": 32,
+     "token": "N3",
+     "text": "N3 | trade commentary on underwriters becoming AI's regulators (sheet gives no fuller title) | link-check only (SB:75, SB:81) | not covered; content not checked"
+    },
+    {
+     "persona": "safety-community",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/safety-community/memo.md",
+     "line": 31,
+     "token": "N3",
+     "text": "Commentary on insurers' own audit, access and cyber exposure (N5) and on underwriters becoming AI's regulators (N3) is verified as a link only; both are cited as the direction of trade discussion, not as findings."
+    }
+   ]
+  },
+  "S30": {
+   "id": "S30",
+   "title": "Cimplifi (via JD Supra), Stepping Up to the Plate: Lawyer Duties in the Age of Generative AI",
+   "claim_count": 3,
+   "claim_sentences": [
+    {
+     "persona": "power-critics",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/power-critics.md",
+     "line": 75,
+     "token": "N4",
+     "text": "Edited adds that secondary accounts N4/N5 are **verified** as links only, content not read."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/power-critics.md",
+     "line": 33,
+     "token": "N4",
+     "text": "N4, N5: sheet says verified as links only, content not read (S:75). Not in R4; the edited-round receipt is not among the allowed inputs, so I could not check these entries. Treat as unconfirmed content."
+    },
+    {
+     "persona": "power-critics",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/power-critics/memo.md",
+     "line": 34,
+     "token": "N4",
+     "text": "Pass 1 leaned on packet E1 for the independent-review duty; the receipt marks E1 unverified, so the duty is treated here as a card/map assumption, not a verified external finding — secondary accounts of the same opinion (N4, N5) are verified as links only, and their content was not read."
+    }
+   ]
+  },
+  "S35": {
+   "id": "S35",
+   "title": "Digital Insurance (DIG-IN), Insurers using AI agents face audit, access, cyber concerns (Michael Shashoua, 2 December 2026)",
+   "claim_count": 4,
+   "claim_sentences": [
+    {
+     "persona": "safety-community",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/safety-community.md",
+     "line": 75,
+     "token": "N5",
+     "text": "EDITED cites trade commentary on insurer audit/access/cyber exposure (N5) and underwriters becoming AI's regulators (N3), link-check only — direction of discussion, not findings."
+    },
+    {
+     "persona": "safety-community",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/safety-community.md",
+     "line": 81,
+     "token": "N5",
+     "text": "Stable since P1; P2 added the objection pair; EDITED added N3/N5 (link-only).*"
+    },
+    {
+     "persona": "safety-community",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/safety-community.md",
+     "line": 33,
+     "token": "N5",
+     "text": "N5 | trade commentary on insurer audit/access/cyber exposure (sheet gives no fuller title) | link-check only (SB:75, SB:81) | not covered; content not checked"
+    },
+    {
+     "persona": "safety-community",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/safety-community/memo.md",
+     "line": 31,
+     "token": "N5",
+     "text": "Commentary on insurers' own audit, access and cyber exposure (N5) and on underwriters becoming AI's regulators (N3) is verified as a link only; both are cited as the direction of trade discussion, not as findings."
+    }
+   ]
+  },
+  "S39": {
+   "id": "S39",
+   "title": "Robert Ambrogi (LawSites/LawNext), A Compendium of Legal Ethics Opinions on Gen AI, as Compiled by - You Guessed It - Gen AI (February 2025)",
+   "claim_count": 4,
+   "claim_sentences": [
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 61,
+     "token": "N2",
+     "text": "E1 is **unverified** in every receipt; edited adds verified secondary coverage (LawNext on the ABA gen-AI ruling, N1, and the gen-AI ethics compendium, N2) used only at the reporting level."
+    },
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 67,
+     "token": "N2",
+     "text": "**Provenance:** [P1/P2/edited], consistent core. **Movement:** the \"likely\" correction above is the run's clearest cross-generation change; objection/answer added in P2; N1/N2 coverage and the access consequence added in edited."
+    },
+    {
+     "persona": "humanists",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/humanists.md",
+     "line": 34,
+     "token": "N2",
+     "text": "N1, N2 | LawNext on ABA gen-AI ruling; gen-AI ethics compendium | Sheet: verified, used at reporting level only (sheet:61) | Not in the shared dossiers; content unread."
+    },
+    {
+     "persona": "humanists",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/humanists/memo.md",
+     "line": 43,
+     "token": "N2",
+     "text": "What the expanded receipt adds is verified secondary coverage: LawNext's reporting that the ABA issued its first ethics ruling on gen AI, requiring a reasonable understanding of the technology though not expertise (N1, verified link), and LawNext's compendium of legal ethics opinions on gen AI (N2, verified link)."
+    }
+   ]
+  },
+  "S45": {
+   "id": "S45",
+   "title": "Robert Ambrogi (LawSites/LawNext), Report From Thomson Reuters and Georgetown Law Says 2024 Was the Beginning of the End for the Traditional Law Firm Business Model (January 2025)",
+   "claim_count": 3,
+   "claim_sentences": [
+    {
+     "persona": "humanists",
+     "gen": "sheet",
+     "file": "writing/deliverable/unified-beliefs/humanists.md",
+     "line": 75,
+     "token": "N8",
+     "text": "Edited adds: the signing lawyer checks work they did not produce, using provenance the client controls, so the infrastructure holding the verification record (a data-residency problem) determines whether the signature is checkable at all; and the business-model pressure is reported, not proven, by verified LawNext coverage (N8) of the Thomson Reuters/Georgetown report framing 2024 as the beginning of the end for the traditional law-firm business model — coverage of a forecast, not a forecast verified."
+    },
+    {
+     "persona": "humanists",
+     "gen": "card",
+     "file": "process/revision-2026-12-10-scenario-3b-integration/step4-s2-s3-cards/humanists.md",
+     "line": 66,
+     "token": "N8",
+     "text": "N8 | LawNext on Thomson Reuters/Georgetown report | Sheet: verified, coverage of a forecast (sheet:75) | Not in the shared dossiers; content unread."
+    },
+    {
+     "persona": "humanists",
+     "gen": "edited",
+     "file": "process/setup-2026-12-08-shocks-exploratory/edited/humanists/memo.md",
+     "line": 57,
+     "token": "N8",
+     "text": "The business-model pressure behind this is reported, not proven, by the verified LawNext coverage of the Thomson Reuters/Georgetown Law report framing 2024 as the beginning of the end for the traditional law-firm business model (N8, verified link) — coverage of a forecast, not a forecast verified."
+    }
+   ]
+  }
+ }
+}

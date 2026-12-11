@@ -1,0 +1,246 @@
+-->
+ AI Conversations Are Becoming Discoverable Evidence: What a New Federal Court Ruling Means for Litigation and Preservation | Rumberger | Kirk - JDSupra 
+ Menu
+ News & Insights 
+ Popular
+ Labor & Employment 
+ Finance & Banking 
+ Intellectual Property 
+ Health & Healthcare 
+ Environmental Issues 
+ more… 
+ Business
+ Insurance 
+ Commercial Real Estate 
+ Corporate Taxes 
+ Immigration 
+ Securities 
+ more… 
+ Personal
+ Residential Real Estate 
+ Estate Planning 
+ Civil Rights 
+ Personal Taxes 
+ Bankruptcy 
+ more… 
+ Jump to: Latest Updates » 
+ Trending [ 7 ] 
+ [Survey] What Do Firms, Clients, and Attorneys Think About Lateral Moves? 
+ [Latest On:] Artificial Intelligence 
+ [Hot Topic] Employer Liability Issues 
+ [Hot Topic] Data Centers 
+ Stay Informed: Popular Reads on JD Supra 
+ Meet JD Supra's Top Authors! 
+ Build a Morning News Digest: Easy, Custom Content, Free! 
+ Browse All Law News Topics » 
+ Find Author 
+ By Business Matters
+ Labor & Employment 
+ Finance & Banking 
+ Intellectual Property 
+ Insurance 
+ Taxes 
+ See All Subjects » 
+-->
+ By Personal Issues
+ Civil Rights 
+ Family Matters 
+ Personal Injury 
+ Wills, Trusts, & Estate Planning 
+ Worker’s Compensation 
+ See All Subjects » 
+-->
+ By Location
+ California 
+ New York 
+ Texas 
+ Canada 
+ United Kingdom 
+ See All Locations » 
+-->
+ Subscribe 
+ Custom Email Digests 
+ Build a custom email digest by following topics, people, and firms published on JD Supra.
+ X (formerly Twitter) 
+ RSS 
+ Feeds for Publishers 
+ For Reporters 
+ My Account 
+ Log In 
+ November 18, 2026 
+ AI Conversations Are Becoming Discoverable Evidence: What a New Federal Court Ruling Means for Litigation and Preservation
+ Leonard Dietzen, III 
+ Rumberger | Kirk 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Contact 
+ LinkedIn
+ Facebook
+ X
+ Send 
+ Embed 
+ To embed, copy and paste the code into your website or blog:
+ Analysis: 
+ Artificial intelligence is changing how individuals and businesses communicate and prepare information. A recent federal court ruling from the Southern District of Florida highlights a related development: conversations with AI platforms may be discoverable evidence, including evidence relevant to a party’s intent and potential liability for punitive damages.
+ In Fontainebleau Florida Hotel, LLC v. Botach , Case No. 25-CV-20251, an October 21, 2026 order permitted targeted discovery of the defendant’s AI interactions in a defamation case proceeding on damages. The decision illustrates how established discovery principles apply to AI prompts, responses, deleted conversations, and related records. It also raises practical questions for litigants about preservation notices, third-party providers, and work-product protection.
+ The Court’s Decision: AI Prompts May Reveal Intent 
+ After the court reopened discovery on damages, the hotel sought AI communications potentially relevant to whether the defendant intended to harm the hotel and its representatives. That question mattered because Florida law provides an exception to certain punitive-damages limitations when the requisite specific intent to harm is established.
+ The court permitted requests concerning the hotel, its counsel, and relevant individuals, reasoning that prompts could reveal why the challenged statements were created, what instructions the defendant gave AI tools, and what effects he sought to achieve. The court rejected broader requests involving litigation generally, court orders, and judicial officers as insufficiently tailored.
+ The order did not find that AI prompts established intent, determine their admissibility at trial, or award uncapped punitive damages. Its significance is narrower: when intent is at issue, properly targeted AI communications may be relevant and proportional to the needs of the case.
+ AI Records Can Reveal More Than the Final Communication 
+ An email, social media post, or public statement shows what was ultimately published. A prompt history may reveal the instructions used to generate or revise that communication. Depending on the provider and account configuration, relevant records may include user prompts, AI responses, uploaded files, conversation timestamps, revisions, and other metadata.
+ Not every AI conversation is discoverable. The requested content must relate to the claims and defenses, and discovery requests must account for proportionality, privilege, and the circumstances of the case.
+ Preservation Notices May Need to Address AI Chats 
+ The most immediate lesson concerns litigation holds. Traditional preservation notices focus on email, text messages, documents, and other electronically stored information (ESI). Relevant AI accounts may fall outside standard preservation processes, particularly when employees use personal services or platforms with deletion features and account-specific retention controls.
+ When litigation is reasonably anticipated, counsel should assess whether preservation instructions should specifically identify potentially relevant AI prompts, responses, uploaded documents, conversation histories, and associated metadata. The appropriate scope depends on the dispute; broad, indiscriminate collection is not necessarily required.
+ Preservation planning should also identify who controls each account, which export methods are available, and how long the provider may retain the records. Because retention varies by platform and account type, attorneys should not assume that deleted chats will remain recoverable.
+ Work-Product Protection Is Not Automatic 
+ The defendant asserted that certain AI communications were protected work product. The court recognized that a party’s own materials may qualify for protection when prepared primarily in anticipation of litigation, but rejected categorical protection for all AI interactions relating to the dispute.
+ The court required a particularized showing, including appropriate identification of withheld records. AI conversations used to prepare public statements or pursue objectives unrelated to litigation preparation are not protected merely because litigation is pending. Conversely, AI use alone does not defeat an otherwise valid work-product claim.
+ Separating legal preparation from public communications and other activities may help establish the purpose of specific materials. A separate account or project does not, however, guarantee protection; counsel must still assess confidentiality, purpose, third-party access, and applicable law.
+ Provider Subpoenas Present Additional Challenges 
+ The hotel also sought records from AI service providers. Although the court allowed appropriately narrowed subpoenas, it declined to require the defendant to sign broad authorizations consenting to the release of those records. The court left procedures for production and review for the parties to address and did not resolve every issue a provider might raise.
+ Obtaining AI records may raise questions concerning control, provider retention, privacy restrictions, technical collection, and potential work-product review. The Stored Communications Act may present additional obstacles depending on the requested material and provider; the order did not finally resolve those questions.
+ Practical Considerations for Litigation Teams 
+ The decision highlights several practical considerations for attorneys, clients, and litigation-support professionals:
+ Review Preservation Templates. Consider expressly identifying relevant AI prompts, outputs, uploads, conversation histories, and metadata in litigation holds where the circumstances warrant.
+ Identify AI Use Early. Ask clients and custodians which AI tools and accounts they used in connection with the events or communications at issue.
+ Understand Retention and Control. Determine who administers each account, which records the provider retains, and whether conversations can be exported or deleted.
+ Tailor Discovery Requests. Tie requests to an issue or element in dispute and limit them by relevant subjects, custodians, and time periods.
+ Assess Protection Individually. Evaluate privilege and work-product assertions record by record, and document the basis for withholding responsive materials.
+ Coordinate with IT and E-Discovery. Plan preservation, collection, provider requests, and review procedures before relevant information becomes unavailable.
+ Educate Clients and Employees. Explain that AI conversations may create records relevant to litigation, even when the final product is a conventional document or post.
+ Litigation Readiness in an AI-Enabled Workplace 
+ Fontainebleau does not create a general requirement to produce every AI conversation. It shows that courts can apply familiar relevance, proportionality, preservation, and work-product principles to a newer category of ESI.
+ For businesses and legal teams, the central question is whether existing information-governance and litigation-hold practices account for potentially relevant AI records. Early identification, appropriately tailored preservation, and coordinated discovery planning will become increasingly important as AI becomes more integrated into everyday work.
+ Case reference: Fontainebleau Florida Hotel, LLC v. Botach , No. 25-CV-20251 (S.D. Fla. Oct. 21, 2026). Court order: https://www.govinfo.gov/content/pkg/USCOURTS-flsd-1_25-cv-20251/pdf/USCOURTS-flsd-1_25-cv-20251-3.pdf 
+ [ View source .]
+ Send 
+ Print 
+ Report 
+ Related Posts
+ Navigating the New AI Rule: Practical Challenges and Implementation Guidance for Florida School Board Employees 
+ AI is Reshaping Insurance: What Claims Pros and Lawyers Must Know Now 
+ Sounding Right, Being Wrong: The Growing Threat of AI-Generated Court Pleadings 
+ Latest Posts
+ AI Conversations Are Becoming Discoverable Evidence: What a New Federal Court Ruling Means for Litigation and Preservation 
+ EEOC Rescinds 2012 Criminal History Guidance: What Changes for Employers and What Legal Risks Remain 
+ See more » 
+ DISCLAIMER: Because of the generality of this update, the information provided herein may not be applicable in all situations and should not be acted upon without specific legal advice based on particular situations.
+ Attorney Advertising.
+ © 
+ Rumberger | Kirk 
+ Refine your interests » 
+ Written by:
+ Rumberger | Kirk 
+ Contact 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Leonard Dietzen, III 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ more 
+ less 
+ HELP SHAPE OUR RESEARCH
+ Are you...
+ a law firm C-suite leader?
+ general counsel/inhouse legal? or
+ a recent lateral attorney hire?
+ Share your lateral move experience in our confidential 8-minute survey.
+ Take the Survey ⟶ 
+-->
+ Published In:
+ Artificial Intelligence 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Data Preservation 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Discovery 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ e-Discovery 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Electronically Stored Information 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Evidence 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Litigation Hold 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Punitive Damages 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Third-Party Service Provider 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Work-Product Doctrine 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Civil Procedure 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Electronic Discovery 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Science, Computers & Technology 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ more 
+ less 
+ Rumberger | Kirk on:
+ "My best business intelligence, in one easy email…"
+ Your first step to building a free, personalized, morning email brief covering pertinent authors and topics on JD Supra:
+ Sign Up 
+ Log in 
+ * By using the service, you signify your acceptance of JD Supra's Privacy Policy. 
+ - hide
+ - hide
+ Back to Top 
+ Home 
+ What Is JD Supra? 
+ Subscribe 
+ Leverage Your Thought Leadership 
+ Privacy Policy 
+ Terms & Conditions 
+ Contact 
+ Team 
+ Explore 2026 Readers' Choice Awards 
+ Do Not Sell or Share My Personal Information 
+ Cookie Preferences 
+ Copyright © JD Supra, LLC

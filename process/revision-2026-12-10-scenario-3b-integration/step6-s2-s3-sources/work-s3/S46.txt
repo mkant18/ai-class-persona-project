@@ -1,0 +1,185 @@
+The 10th Circuit’s New AI Rules: Rules For Rules’ Sake? - Above the Law 
+ X 
+ Facebook 
+ YouTube 
+ LinkedIn 
+ Subscribe 
+ Newsletters 
+ Send Tips 
+ Menu 
+ Biglaw 
+ Midsize 
+ Small Firms 
+ In-House Counsel 
+ Bonuses 
+ AI Legal Beat 
+ Legal Technology 
+ Podcasts 
+ The Jabot 
+ Newsletters 
+ Search for: 
+ Search 
+ Newsletters 
+ Send Tips 
+ Open navigation 
+ Above the Law 
+ Toggle Search 
+ Subscribe 
+ Send Tips 
+ Close navigation 
+ Biglaw 
+ Midsize 
+ Small Firms 
+ Law Schools 
+ In-House 
+ Bonuses 
+ Legal Tech 
+ ATL Tech Center 2026 
+ Practice Management 
+ Document Management 
+ Contract Lifecycle Management (CLM) 
+ Legal Operations 
+ Customer Relationship Management (CRM) 
+ Time Billing & Payments 
+ Artificial Intelligence Tools 
+ Legal Tech Directory 
+ AI 
+ Careers 
+ Job Board 
+ Law School Rankings 
+ Resource Library 
+ Money 
+ Appellate Court Blog 
+ Newsletters 
+ Send Tips 
+ X 
+ Facebook 
+ YouTube 
+ LinkedIn 
+ Subscribe 
+ Search for: 
+ Search 
+ Featured:
+ LMA on ATL 
+ ILTA on ATL 
+ Sponsorships With Guaranteed ROI 
+ Courts 
+ The 10th Circuit’s New AI Rules: Rules For Rules’ Sake? 
+ Most rules directed toward AI are designed to help the courts more than the litigants. 
+ By Stephen Embry on December 04, 2026 5:34 pm 
+ Share 
+ Share Options 
+ Share a link to this article
+ Copy Link 
+ Copy Link 
+ Email 
+ Facebook 
+ LinkedIn 
+ X 
+ Every time a court promulgates rules relating to AI and its use, I get uneasy. First, because there’s really little need for such additional rules: existing rules can deal with AI use quite well. And anytime you add more rules, you only increase complexity and raise questions. Complexity and questions that do little more than increase the cost of litigation that’s already too expensive.
+ That was the case with a recent California law. That law requires the lawyer responsible for the filing of any pleading to verify all citations personally. That creates a burden that may take away the very economic incentive to use AI in the first place.
+ Sponsored Content 
+ Why Experience Still Matters In An AI-Driven Legal Industry 
+ A conversation with Trustpoint.One CEO Christopher Gallagher. 
+ By Above the Law 
+ Second, most rules directed toward AI are designed to help the courts more than the litigants. Rules imposing verification requirements on pro se litigants, for example, seem designed to do little more than chill pro se filings.
+ Finally, any requirement that forces lawyers to state publicly they used AI creates attorney-client privilege issues and definitional questions about what AI is or isn’t. It raises a potential red credibility flag about the lawyer and the pleading before judges and decision-makers.
+ The New 10th Circuit Rules 
+ Most recently, the U.S. Court of Appeals for the 10th Circuit entered the fray and amended its rules to add requirements for the use of AI. The changes had been released for comment back in September and were posted in final form on November 27. They go into effect January 1, 2027, and apply to all appeals in that circuit, which includes Colorado, Kansas, New Mexico, Oklahoma, Utah, and Wyoming.
+ Sponsored Content 
+ Legal Operating Systems Are Here: 4 Questions To Ask Vendors 
+ Integration is now central to legal tech evaluations. Here’s how it works across three layers, and the questions in-house teams should ask vendors at each. 
+ By LawVu 
+ What the 10th Circuit did matters because it is the first federal court of appeals to adopt rules specifically directed at AI. The Fifth Circuit had earlier thought about it but concluded that its existing rules were good enough.
+ Human Verification 
+ So here’s what the 10th Circuit has done. Rather than requiring lawyers to notify the court of their use of AI, it directed its energy toward verification. Which, if you’re going to do something, is probably more fruitful.
+ Under the new rule, by signing or presenting any brief, motion, or other paper, attorneys and pro se litigants are certifying that a human reviewed the filing and independently verified:
+ • That all citations are to authorities that actually exist.
+• That all quotations and citations are accurate.
+• That each cited authority supports the proposition for which it is cited.
+• That the filing complies with all relevant rules and ethical obligations.
+ In the final version of the new rule, the verification requirements are not tied specifically to the use of AI in the preparation of the paper. They are independent obligations of any signing lawyer or pro se litigant, regardless of whether they used AI.
+ Importantly, the introductory paragraph to the new AI rules states that the certification is only “to the best of the person’s knowledge, information, and belief, formed after an inquiry reasonable under the circumstances.”
+ Don’t Mess with Us. We Mean It 
+ As if to make sure everyone gets the message, the new rules provide a sanctions paragraph, which gets interesting. If a pleading is signed in violation of the rule, the court may impose sanctions not only on the person who signed it, but also on the represented party. That’s a bit unusual. And note that the ability to sanction a signing party includes not only a lawyer but also a pro se litigant. Both of these raise fairness problems, which I’ll come back to.
+ The sanctions cover those that are typically used:
+ • Waiver of the affected issue.
+• Striking of the document.
+• Dismissal or affirmance of the appeal.
+• Monetary sanctions.
+• Initiation of disciplinary proceedings.
+• An order to pay the costs incurred by the other side.
+ Pretty standard. And all within the court’s inherent power already.
+ But It’s Not That Simple 
+ It’s easy to look at efforts like this and basically conclude that they are a good thing. After all, they merely require what all lawyers ought to be doing anyway. But, as always, there are ambiguities that cause questions. Ambiguities that can disadvantage certain litigants, and create a slippery slope, which judges can use to chill certain litigation.
+ The introductory paragraph to the AI rules seems to provide the court with discretion since the certification is only to the person’s best knowledge, information, and belief, based on reasonable inquiry. The problem, of course, is that it basically allows courts broad discretion to determine what is reasonable under the circumstances. That’s a blessing and a curse. A blessing, because it lets judges consider the circumstances. A curse, because it once again injects ambiguity.
+ As for the rules themselves, you immediately run into a definitional issue and a lack of awareness of available technology. What does it mean to “independently verify” the citations? Does that mean, as under the California law, personal verification by the signer in all cases? Can a paralegal do the verification? And what if the citation merely has a wrong page number? Sanctionable? It also ignores verification tools such as those offered by Clearbrief and others. These tools can perform the verification themselves.
+ And then there’s the requirement that the lawyer or pro se litigant must verify that each cited authority supports the proposition for which it is cited. Sounds good, right? But the problem is that good advocacy requires advancing the most favorable proposition from an authority to make your case. And that sometimes leads into gray interpretations. That’s always been the case. But now lawyers have to fear that citing cases too favorably might trigger an inquiry into whether they violated the rule. That, in turn, could chill advocacy.
+ But you say, “Won’t that keep lawyers more honest?” Maybe so. But wouldn’t it be better to let the other side ferret out instances where a lawyer may have gone too far, without usully imposing sanctions? Do we need to inject another level of complexity, argument, and demands for sanctions into our litigation process? Do we want to allow the quest for sanctions to become a new weapon some lawyers use to gain advantage?
+ And then there is the application of the rule to pro se litigants. Most pro se litigants don’t have the requisite access to “independently verify” citations. Sanctioning someone for not doing something they can’t do is unfair.
+ I know pro se litigants are flooding courts with claims, many of which come from their use of AI. I know how many judges feel about pro se claims: they’re a pain and ought to be discouraged. But when so many people’s legal needs are going unmet, do we really want to penalize those who can now assert claims when, before, because of cost, they could not? We should be encouraging more access to courts, not less.
+ And one more wrinkle: the new rules allow courts to sanction not only those who sign pleadings but also the party the lawyer represents. That punishes the client for the lawyer’s misdeeds. How can a client control whether the lawyer does their job and verifies everything? The answer is they can’t, and penalizing them for their lawyer’s misdeeds seems unfair. Even Rule 11 doesn’t permit a court to fine a represented party for its lawyer’s bad legal contentions.
+ Rules For The Sake Of Rules 
+ If all of this smacks of the creation of rules for rules’ sake, it’s because it is. Just look at the provision that states that signing the pleading verifies “the document’s compliance with all relevant rules and ethical obligations.”
+ Wait, what? Hasn’t that always been the case when you sign a pleading? Why do we need a new statement of something that already exists? For that matter, why do we need verification rules when existing rules pretty well cover the subject?
+ Do we see such a need to say something about AI that we can now create redundant and ambiguous criteria where they’re not necessary? Criteria that impose onerous requirements on pro se litigants, and even on represented parties, just to restate what’s already required? Do we need to spotlight AI for increased scrutiny, chilling its use by those who could most benefit from its efficiencies?
+ That’s the fundamental problem with creating rules for rules’ sake. They only add complexity and cost to a process that’s already too lengthy, too complex, and too expensive. Just to say we’ve done it. Thankfully, so far, the other circuits have not felt compelled to add to existing rules. Let’s hope they keep it that way.
+ Stephen Embry is a lawyer, speaker, blogger, and writer. He publishes TechLaw Crossroads , a blog devoted to the examination of the tension between technology, the law, and the practice of law . 
+ Topics:
+ 10th Circuit 
+ Artificial Intelligence (AI) 
+ California 
+ Courts 
+ Pro Se Litigants 
+ Stephen Embry 
+ Technology 
+ More from Above the Law 
+ Bar Exam Scandal To End Up Costing Lawyers Their Licenses — See Also 
+ The First Pearl Harbor Investigator Came Straight From The Supreme Court 
+ What Chaos Theory Can Teach General Counsel 
+ The Most Dangerous Lawyer Isn’t Always The Worst Lawyer 
+ From the Above the Law Network 
+ Meet Eve — The AI Used By 800+ Top Plaintiff Firms 
+ Sarah Malone - Eve Legal 
+ Product Spotlight: Lexis® Create+ For Litigators 
+ LexisNexis 
+ Labor and Employment Federal Litigation Trends 2026 
+ LexisNexis 
+ Sponsored Content, 
+ Technology 
+ AI Does Wonders. But Keep Humans In The Loop 
+ While trust in AI will grow, the challenges will scale with the stakes. 
+ By Above the Law 
+ Recommended 
+ Courts 
+ The First Pearl Harbor Investigator Came Straight From The Supreme Court 
+ Technology 
+ The AI Summit: Different Strokes For (Us Legal) Folks 
+ Courts 
+ Stat(s) Of The Week: In The Line Of Fire 
+ Sponsored Content 
+ Is ‘ROT’ Data Thwarting Your Firm’s AI Adoption? 
+ If you're like most lawyers, redundant, obsolete, and trivial data is probably playing an unwelcome role in your AI outputs. Here's why. 
+ By Above the Law 
+ Recent Jobs
+ Counsel, Health Law 
+ Location: New York 
+ posted by Kinney Recruiting LLC 
+ Associate 
+ Location: Dallas 
+ posted by Kinney Recruiting LLC 
+ Mid-Level Commercial and Securities Litigation Associate 
+ Location: New York 
+ posted by Kinney Recruiting LLC 
+ View All 
+ Sponsored Content, 
+ Legal Technology 
+ Modernizing Legal Workflows: A More Connected Lexis+® With Protégé™ Experience 
+ Legal work rarely happens one task at a time. Research leads to drafting. Drafting surfaces new research questions. Reviewing a document can send a legal professional back to the underlying authority. 
+ By LexisNexis 
+ About 
+ Advertising & Marketing Solutions 
+ Newsletters 
+ Our Sites 
+ © 2026 Breaking Media, Inc. All rights reserved. Registration or use of this site constitutes acceptance of our Terms of Service and Privacy Policy . 
+ ×

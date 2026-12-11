@@ -1,0 +1,92 @@
+[
+ {
+  "id": "S01",
+  "title": "ABA Formal Opinion 512, Generative AI Tools (official ABA page)",
+  "year": 2024,
+  "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/"
+ },
+ {
+  "id": "S03",
+  "title": "Crosby company blog, Building safer lawyer agents (displayed title; page title: AI Agent Insurance: Why Crosby Insured Its Legal Agents)",
+  "year": 2026,
+  "url": "https://crosby.ai/blog/ai-agent-insurance"
+ },
+ {
+  "id": "S04",
+  "title": "NALP press release, Perspectives on 2025 Law Student Recruiting (26 January 2026)",
+  "year": 2026,
+  "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf"
+ },
+ {
+  "id": "S05",
+  "title": "NALP research on lateral hiring, NALP Bulletin+ May 2026",
+  "year": 2026,
+  "url": "https://www.nalp.org/0526research"
+ },
+ {
+  "id": "S07",
+  "title": "Thoughtworks, Jev and the rise of decision models: what you need to know and why they matter (Ken Mugrage, 12 October 2026)",
+  "year": 2026,
+  "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+ },
+ {
+  "id": "S15",
+  "title": "Amoore, Cloud geographies: Computing, data, sovereignty (Progress in Human Geography)",
+  "year": 2016,
+  "doi": "10.1177/0309132516662147"
+ },
+ {
+  "id": "S22",
+  "title": "ABA Formal Opinion 512 (LawNext-hosted PDF copy of S01, used for the Scenario 2 and 3 content check)",
+  "year": 2024,
+  "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf"
+ },
+ {
+  "id": "S24",
+  "title": "Robert Ambrogi (LawSites/LawNext), In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts (30 July 2024)",
+  "year": 2024,
+  "url": "https://www.lawnext.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html"
+ },
+ {
+  "id": "S25",
+  "title": "Business Wire (via Yahoo Finance), Testudo Provides AI Agent Insurance to Crosby as Legal AI Adoption Accelerates (25 November 2026)",
+  "year": 2026,
+  "url": "https://finance.yahoo.com/technology/ai/articles/testudo-provides-ai-agent-insurance-140000363.html"
+ },
+ {
+  "id": "S26",
+  "title": "Artificial Lawyer, Crosby Insures Paralegal Agents - Interview (10 November 2026)",
+  "year": 2026,
+  "url": "https://www.artificiallawyer.com/2026/11/10/crosby-insures-paralegal-agents-interview/"
+ },
+ {
+  "id": "S29",
+  "title": "TMCnet blog (Rich Tehrani), An AI law firm insured its agents. Underwriters may become AI's real regulators",
+  "year": 2026,
+  "url": "https://blog.tmcnet.com/rich-tehrani/ai/an-ai-law-firm-insured-its-agents-underwriters-may-become-ais-real-regulators.html"
+ },
+ {
+  "id": "S30",
+  "title": "Cimplifi (via JD Supra), Stepping Up to the Plate: Lawyer Duties in the Age of Generative AI",
+  "year": 2026,
+  "url": "https://www.jdsupra.com/legalnews/stepping-up-to-the-plate-lawyer-duties-1693734/"
+ },
+ {
+  "id": "S35",
+  "title": "Digital Insurance (DIG-IN), Insurers using AI agents face audit, access, cyber concerns (Michael Shashoua, 2 December 2026)",
+  "year": 2026,
+  "url": "https://www.dig-in.com/news/insurers-using-ai-agents-face-audit-access-cyber-concerns"
+ },
+ {
+  "id": "S39",
+  "title": "Robert Ambrogi (LawSites/LawNext), A Compendium of Legal Ethics Opinions on Gen AI, as Compiled by - You Guessed It - Gen AI (February 2025)",
+  "year": 2025,
+  "url": "https://www.lawnext.com/2025/02/a-compendium-of-legal-ethics-opinions-on-gen-ai-as-compiled-by-you-guessed-it-gen-ai.html"
+ },
+ {
+  "id": "S45",
+  "title": "Robert Ambrogi (LawSites/LawNext), Report From Thomson Reuters and Georgetown Law Says 2024 Was the Beginning of the End for the Traditional Law Firm Business Model (January 2025)",
+  "year": 2025,
+  "url": "https://www.lawnext.com/2025/01/report-from-thomson-reuters-and-georgetown-law-says-2024-was-the-beginning-of-the-end-for-the-traditional-law-firm-business-model.html"
+ }
+]

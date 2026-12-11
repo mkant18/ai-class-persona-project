@@ -1,0 +1,1857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <script data-termly-config>
+        window.TERMLY_CUSTOM_BLOCKING_MAP = {
+            "securepubads.g.doubleclick.net": "essential",
+            "googlesyndication.com": "essential"
+        };
+    </script>
+    
+    <script>
+        window.googletag = window.googletag || { cmd: [] };
+        (function () {
+            // Limited-ads build is required for setPrivacySettings({ limitedAds }) to take effect
+            var GPT_URL = 'https://pagead2.googlesyndication.com/tag/js/gpt.js';
+            var applied = null;
+
+            function limitedAds() {
+                try { return window.Termly.getConsentState().advertising !== true; }
+                catch (e) { return true; }
+            }
+
+            function sync() {
+                var ltd = limitedAds();
+                if (applied === null) {
+                    applied = ltd;
+                    var setMode = function () { googletag.pubads().setPrivacySettings({ limitedAds: ltd }); };
+                    // Must run before the page's defineSlot / enableServices / display commands
+                    if (Array.isArray(googletag.cmd)) { googletag.cmd.unshift(setMode); } else { googletag.cmd.push(setMode); }
+                    var s = document.createElement('script');
+                    s.async = true;
+                    s.src = GPT_URL;
+                    document.head.appendChild(s);
+                } else if (ltd !== applied) {
+                    applied = ltd;
+                    googletag.cmd.push(function () {
+                        googletag.pubads().setPrivacySettings({ limitedAds: ltd });
+                        if (!ltd) { googletag.pubads().refresh(); }
+                    });
+                }
+            }
+
+            window.onTermlyLoaded = function () {
+                window.Termly.on('initialized', sync);
+                window.Termly.on('consent', sync);
+            };
+
+            // Fallback when Termly never initializes
+            setTimeout(function () { if (applied === null) { sync(); } }, 3000);
+        })();
+    </script>
+
+    <script type="text/javascript"
+            src="https://app.termly.io/resource-blocker/571d5703-8dbd-4f95-bcdb-8b3b77265f3f?autoBlock=on"
+            onload="window.onTermlyLoaded && window.onTermlyLoaded()"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <title>Law firm gets Lloyd&#x27;s-backed cover for AI agents that work independently | Insurance Business</title>
+    <meta name="description" content="A New York law firm now insures work that its software does without a lawyer checking it. The model has precedents in other markets, and some clear limits">
+
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Barlow+Condensed:400,500|Cormorant+Garamond:600|Libre+Franklin:300,400,500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css" integrity="sha384-vp86vTRFVJgpjF9jiIGPEEqYqlDwgyBgEF109VFjmqGmIY/Y4HV4d3Gp2irVfcrp" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Barlow+Condensed:400,500|Cormorant+Garamond:600|Libre+Franklin:300,400,500&display=swap">
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css" integrity="sha384-vp86vTRFVJgpjF9jiIGPEEqYqlDwgyBgEF109VFjmqGmIY/Y4HV4d3Gp2irVfcrp" crossorigin="anonymous">
+    </noscript>
+    <link href="/css/site.min.css?v=Nix7nG7AtprMvL6XUCilrf-GN-816zy-AmF_KXn9170" rel="stylesheet" />
+    <link rel="preconnect" href="https://js.pelcro.com">
+    <script>
+        var Pelcro = window.Pelcro || (window.Pelcro = {});
+        Pelcro.siteid = 5399;
+        Pelcro.environment = {};
+        Pelcro.environment.stripe = "pk_live_Wdef2LjEQXsgFWult6IVFobB"
+        Pelcro.environment.domain = "https://www.pelcro.com";
+        Pelcro.environment.ui = "https://js.pelcro.com/ui/plugin/membership/v1/main.min.js"
+        Pelcro.uiSettings = {skipPaymentForFreePlans: true}
+    </script>
+    <script defer src="https://js.pelcro.com/sdk/main.min.js" type="text/javascript"></script>
+
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Insurance Business" />
+
+        
+        <link rel="preload" as="image"
+              imagesrcset="https://cdn-res.keymedia.com/cdn-cgi/image/w=600,h=360,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png 600w,
+                           https://cdn-res.keymedia.com/cdn-cgi/image/w=800,h=480,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png 800w,
+                           https://cdn-res.keymedia.com/cdn-cgi/image/w=1000,h=600,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png 1000w"
+              imagesizes="(max-width: 767px) calc(100vw - 20px),
+                          (max-width: 1047px) calc(100vw - 48px), 1000px"
+              href="https://cdn-res.keymedia.com/cdn-cgi/image/w=1000,h=600,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png" />
+                <link href="https://www.insurancebusinessmag.com/ca/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599949.aspx" hreflang="en-ca" rel="alternate">
+                <link href="https://www.insurancebusinessmag.com/us/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599950.aspx" hreflang="en-us" rel="alternate">
+                <link href="https://www.insurancebusinessmag.com/uk/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599951.aspx" hreflang="en-gb" rel="alternate">
+        <link rel="canonical" href="https://www.insurancebusinessmag.com/us/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599950.aspx">
+        <script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"NewsArticle","headline":"Law firm gets Lloyd\u0027s-backed cover for AI agents that work independently","image":"https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png","datePublished":"2026-12-04T13:56:06Z","author":{"@type":"Person","name":"Stephen Owens"},"description":"A New York law firm now insures work that its software does without a lawyer checking it. The model has precedents in other markets, and some clear limits","dateModified":"2026-12-04T13:56:06Z","publisher":{"@type":"Organization","name":"Insurance Business","logo":{"@type":"ImageObject","url":"https://www.insurancebusinessmag.com/images/IB_Logo_h60px.png","width":140,"height":60}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.insurancebusinessmag.com/us/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599950.aspx"}}
+        </script>
+        <meta property="og:url" content="https://www.insurancebusinessmag.com/us/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599950.aspx">
+        <meta property="og:type" content="article">
+        <meta property="og:title" content="Law firm gets Lloyd&#x27;s-backed cover for AI agents that work independently">
+        <meta property="og:description" content="A New York law firm now insures work that its software does without a lawyer checking it. The model has precedents in other markets, and some clear limits">
+        <meta property="og:image" content="https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png">
+        <meta property="article:published_time" content="2026-12-04T08:56:06&#x2B;00:00" />
+            <meta property="article:modified_time" content="2026-12-04T08:56:06&#x2B;00:00" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Law firm gets Lloyd&#x27;s-backed cover for AI agents that work independently">
+    <meta name="twitter:description" content="A New York law firm now insures work that its software does without a lawyer checking it. The model has precedents in other markets, and some clear limits">
+    <meta name="twitter:image" content="https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png">
+    <meta name="twitter:site" content="@InsuranceBizUS">
+        <meta name="keywords" content="AI agents, Lloyd&#x2019;s, insurance">
+
+
+        <!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PVJZ6HP');</script>
+<!-- End Google Tag Manager -->
+    
+    <script>
+        var googletag = googletag || {};
+        googletag.cmd = googletag.cmd || [];
+    </script>
+    <script>
+        googletag.cmd.push(function () {
+            var mapping_wallpaper = googletag.sizeMapping().addSize([1024, 0], [[970, 250], 'fluid']).addSize([0, 0], [300, 250]).build();
+            var mapping_adhesion = googletag.sizeMapping().addSize([1024, 0], [[970, 90], [728, 90]]).addSize([0, 0], [[300, 50]]).build();
+
+            googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_wallpaper', [[970, 250], [300, 250], 'fluid'], 'div-gpt-ad-1796952367157-wallpaper').defineSizeMapping(mapping_wallpaper).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'WALL' } });
+            googletag.defineOutOfPageSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_oop_catfish', 'div-gpt-ad-1796952367157-oop-catfish').addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'CAT' } });
+            googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_640x480_pre', [640, 480], 'div-gpt-ad-1796952367157-prestitial').addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'PRE' } });
+            googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_adhesion', [[970, 90], [728, 90], [300, 50]], 'div-gpt-ad-1796952367157-adhesion').defineSizeMapping(mapping_adhesion).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'ADH' } });
+        });
+    </script>
+    
+    <script>
+        googletag.cmd.push(function () {            
+            var mapping970x250 = googletag.sizeMapping().addSize([1024, 0], [[970, 250], [728, 90], 'fluid']).addSize([0, 0], [[300, 250], 'fluid']).build();
+            var mapping300x600 = googletag.sizeMapping().addSize([1024, 0], [300, 600]).addSize([0, 0], [300, 250]).build();
+            var mapping300x250 = googletag.sizeMapping().addSize([0, 0], [300, 250]).build();
+
+        
+            googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_300x600_hp_01', [[300, 600], [300, 250]], 'div-gpt-ad-1796952367157-2').defineSizeMapping(mapping300x600).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'HP_01' } });
+            googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_300x250_mrec_01', [300, 250], 'div-gpt-ad-1796952367157-3').defineSizeMapping(mapping300x250).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'MREC_01' } });
+            googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_970x250_lb_02', [[970, 250], [728, 90], 'fluid'], 'div-gpt-ad-1796952367157-4').defineSizeMapping(mapping970x250).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'LB_02' } });
+            googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_300x600_hp_02', [[300, 600], [300, 250]], 'div-gpt-ad-1796952367157-5').defineSizeMapping(mapping300x600).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'HP_02' } });       
+
+                        var mapping640x480 = googletag.sizeMapping().addSize([1024, 0], [[640, 480], [640, 360], [970, 250], [728, 90], 'fluid']).addSize([0, 0], [[300, 250], 'fluid']).build();
+                        googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_970x250_lb_03', [[640, 480], [640, 360], [970, 250], [728, 90], 'fluid'], 'div-gpt-ad-1796952367157-6').defineSizeMapping(mapping640x480).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'LB_03' } });
+                    
+                        googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_970x250_lb_04', [[970, 250], [728, 90], 'fluid'], 'div-gpt-ad-1796952367157-7').defineSizeMapping(mapping970x250).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'LB_04' } });
+                    
+                        googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_970x250_lb_05', [[970, 250], [728, 90], 'fluid'], 'div-gpt-ad-1796952367157-8').defineSizeMapping(mapping970x250).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'LB_05' } });
+                    
+                        googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_970x250_lb_06', [[970, 250], [728, 90], 'fluid'], 'div-gpt-ad-1796952367157-9').defineSizeMapping(mapping970x250).addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'LB_06' } });
+                              
+            googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_business-card', ['fluid'], 'div-gpt-ad-1796952367157-business-card').addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'BC' } });
+            
+            googletag.setConfig({ targeting: { 'ibaw_cat': 'news_general', 'page_id': '599950' } });
+        });
+    </script>
+
+    <script>
+        googletag.cmd.push(function () {
+            googletag.setConfig({ collapseDiv: 'ON_NO_FILL' });
+            googletag.setConfig({ centering: true });
+            googletag.pubads().addEventListener('slotRenderEnded', function (event) {
+                var adUnitPath = event.slot.getAdUnitPath();
+
+                if (adUnitPath == '/21873781324/insurance-business/ibaw/ros/ibaw_ros_640x480_pre' && !event.isEmpty) {
+                    document.getElementsByTagName("body")[0].style.overflow = "hidden";
+                    document.getElementById('intromercial-handle').style.visibility = '';
+                    setTimeout(dismissIntromercial.bind(null, false), 3e4);
+                }
+                else if (adUnitPath == '/21873781324/insurance-business/ibaw/ros/ibaw_ros_300x250_pos' && !event.isEmpty) {
+                    document.getElementsByTagName("body")[0].style.overflow = "hidden";
+                    document.getElementById('intromercial-handle-mobile').style.visibility = '';
+                    setTimeout(dismissIntromercial.bind(null, true), 3e4);
+                }
+            });
+            if (location.pathname.split('/').filter(a => a).length == 1) {
+                googletag.setConfig({ singleRequest: true });
+            }
+            else {
+                googletag.setConfig({
+                    lazyLoad: {
+                        fetchMarginPercent: 50,
+                        renderMarginPercent: 50,
+                        mobileScaling: 2.0,
+                    }
+                });
+                googletag.pubads().addEventListener('impressionViewable', function (event) {
+                    let adUnitPath = event.slot.getAdUnitPath();
+                    if (adUnitPath != '/21873781324/insurance-business/ibaw/ros/ibaw_ros_640x480_pre' &&
+                        adUnitPath != '/21873781324/insurance-business/ibaw/ros/ibaw_ros_300x250_pos' &&
+                        adUnitPath != '/21873781324/insurance-business/ibaw/ros/ibaw_ros_oop_catfish' &&
+                        adUnitPath != '/21873781324/insurance-business/ibaw/ros/ibaw_ros_adhesion') {
+                        setTimeout(function () {
+                            googletag.pubads().refresh([event.slot]);
+                        }, 30 * 1000);
+                    }
+                });
+            }
+            googletag.enableServices();
+        });
+    </script>
+   
+   
+
+<script type="text/javascript">!function(T,l,y){var S=T.location,k="script",D="instrumentationKey",C="ingestionendpoint",I="disableExceptionTracking",E="ai.device.",b="toLowerCase",w="crossOrigin",N="POST",e="appInsightsSDK",t=y.name||"appInsights";(y.name||T[e])&&(T[e]=t);var n=T[t]||function(d){var g=!1,f=!1,m={initialize:!0,queue:[],sv:"5",version:2,config:d};function v(e,t){var n={},a="Browser";return n[E+"id"]=a[b](),n[E+"type"]=a,n["ai.operation.name"]=S&&S.pathname||"_unknown_",n["ai.internal.sdkVersion"]="javascript:snippet_"+(m.sv||m.version),{time:function(){var e=new Date;function t(e){var t=""+e;return 1===t.length&&(t="0"+t),t}return e.getUTCFullYear()+"-"+t(1+e.getUTCMonth())+"-"+t(e.getUTCDate())+"T"+t(e.getUTCHours())+":"+t(e.getUTCMinutes())+":"+t(e.getUTCSeconds())+"."+((e.getUTCMilliseconds()/1e3).toFixed(3)+"").slice(2,5)+"Z"}(),iKey:e,name:"Microsoft.ApplicationInsights."+e.replace(/-/g,"")+"."+t,sampleRate:100,tags:n,data:{baseData:{ver:2}}}}var h=d.url||y.src;if(h){function a(e){var t,n,a,i,r,o,s,c,u,p,l;g=!0,m.queue=[],f||(f=!0,t=h,s=function(){var e={},t=d.connectionString;if(t)for(var n=t.split(";"),a=0;a<n.length;a++){var i=n[a].split("=");2===i.length&&(e[i[0][b]()]=i[1])}if(!e[C]){var r=e.endpointsuffix,o=r?e.location:null;e[C]="https://"+(o?o+".":"")+"dc."+(r||"services.visualstudio.com")}return e}(),c=s[D]||d[D]||"",u=s[C],p=u?u+"/v2/track":d.endpointUrl,(l=[]).push((n="SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)",a=t,i=p,(o=(r=v(c,"Exception")).data).baseType="ExceptionData",o.baseData.exceptions=[{typeName:"SDKLoadFailed",message:n.replace(/\./g,"-"),hasFullStack:!1,stack:n+"\nSnippet failed to load ["+a+"] -- Telemetry is disabled\nHelp Link: https://go.microsoft.com/fwlink/?linkid=2128109\nHost: "+(S&&S.pathname||"_unknown_")+"\nEndpoint: "+i,parsedStack:[]}],r)),l.push(function(e,t,n,a){var i=v(c,"Message"),r=i.data;r.baseType="MessageData";var o=r.baseData;return o.message='AI (Internal): 99 message:"'+("SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details) ("+n+")").replace(/\"/g,"")+'"',o.properties={endpoint:a},i}(0,0,t,p)),function(e,t){if(JSON){var n=T.fetch;if(n&&!y.useXhr)n(t,{method:N,body:JSON.stringify(e),mode:"cors"});else if(XMLHttpRequest){var a=new XMLHttpRequest;a.open(N,t),a.setRequestHeader("Content-type","application/json"),a.send(JSON.stringify(e))}}}(l,p))}function i(e,t){f||setTimeout(function(){!t&&m.core||a()},500)}var e=function(){var n=l.createElement(k);n.src=h;var e=y[w];return!e&&""!==e||"undefined"==n[w]||(n[w]=e),n.onload=i,n.onerror=a,n.onreadystatechange=function(e,t){"loaded"!==n.readyState&&"complete"!==n.readyState||i(0,t)},n}();y.ld<0?l.getElementsByTagName("head")[0].appendChild(e):setTimeout(function(){l.getElementsByTagName(k)[0].parentNode.appendChild(e)},y.ld||0)}try{m.cookie=l.cookie}catch(p){}function t(e){for(;e.length;)!function(t){m[t]=function(){var e=arguments;g||m.queue.push(function(){m[t].apply(m,e)})}}(e.pop())}var n="track",r="TrackPage",o="TrackEvent";t([n+"Event",n+"PageView",n+"Exception",n+"Trace",n+"DependencyData",n+"Metric",n+"PageViewPerformance","start"+r,"stop"+r,"start"+o,"stop"+o,"addTelemetryInitializer","setAuthenticatedUserContext","clearAuthenticatedUserContext","flush"]),m.SeverityLevel={Verbose:0,Information:1,Warning:2,Error:3,Critical:4};var s=(d.extensionConfig||{}).ApplicationInsightsAnalytics||{};if(!0!==d[I]&&!0!==s[I]){var c="onerror";t(["_"+c]);var u=T[c];T[c]=function(e,t,n,a,i){var r=u&&u(e,t,n,a,i);return!0!==r&&m["_"+c]({message:e,url:t,lineNumber:n,columnNumber:a,error:i}),r},d.autoExceptionInstrumented=!0}return m}(y.cfg);function a(){y.onInit&&y.onInit(n)}(T[t]=n).queue&&0===n.queue.length?(n.queue.push(a),n.trackPageView({})):a()}(window,document,{
+src: "https://js.monitor.azure.com/scripts/b/ai.2.min.js", // The SDK URL Source
+crossOrigin: "anonymous", 
+cfg: { // Application Insights Configuration
+    connectionString: 'InstrumentationKey=df30986d-3201-4e36-b9af-0e77873ecf59;IngestionEndpoint=https://eastus-8.in.applicationinsights.azure.com/;LiveEndpoint=https://eastus.livediagnostics.monitor.azure.com/'
+}});</script></head>
+<body class="page">
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PVJZ6HP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    
+    <script>
+        function whichTransitionEndEvent() {
+            var a, b = document.createElement("fakeelement"), c = {
+                transition: "transitionend",
+                OTransition: "oTransitionEnd",
+                MozTransition: "transitionend",
+                WebkitTransition: "webkitTransitionEnd"
+            };
+            for (a in c)
+                if (void 0 !== b.style[a])
+                    return c[a]
+        }
+        function dismissIntromercial(isMobile) {
+            var a = document.getElementById(isMobile ? "intromercial-handle-mobile" : "intromercial-handle")
+                , b = whichTransitionEndEvent()
+                , c = function () {
+                    a.removeEventListener(b, c),
+                        a.style.visibility = "hidden",
+                        document.getElementsByTagName("body")[0].style.overflow = "auto"
+                };
+            a.addEventListener(b, c),
+                a.style.opacity = 0,
+                void 0 === b && setTimeout(c, 100);
+        }
+    </script>
+<section id="intromercial-handle" class="backdrop" onClick="javascript:dismissIntromercial(false);" style="visibility:hidden;">
+    <div class="intromercial-container">
+        <div class="intromercial-header">
+            <div class="intromercial-header__logo-area">
+                    <img src="/images/logo_white.svg" alt="Insurance Business" class="logo">
+            </div>
+            <div class="intromercial-header__close-area">
+                <button title="Close" onclick="dismissIntromercial(false);">CONTINUE TO SITE</button>
+            </div>
+        </div>
+        <div>
+            <div class="intromercial-banner" id="div-gpt-ad-1796952367157-prestitial">
+                <script>
+                    googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-prestitial'); });
+                </script>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="intromercial-handle-mobile" class="backdrop" onClick="javascript:dismissIntromercial(true);" style="visibility:hidden;">
+    <div class="intromercial-container">
+        <div class="intromercial-header">
+            <div class="intromercial-header__logo-area">
+                    <img src="/images/logo_white.svg" alt="Insurance Business" class="logo">
+            </div>
+            <div class="intromercial-header__close-area">
+                <button title="Close" onclick="dismissIntromercial(true);">CONTINUE TO SITE</button>
+            </div>
+        </div>
+        <div>
+            <div class="intromercial-banner" id="div-gpt-ad-1796952367157-postitial"></div>
+        </div>
+    </div>
+</section>
+
+    
+    <div class="catfish" id="div-gpt-ad-1796952367157-oop-catfish"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-oop-catfish'); });</script></div>
+
+    
+    <div class="adhesion" id="div-gpt-ad-1796952367157-adhesion"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-adhesion'); });</script></div>
+
+    <div>
+        <header class="header">
+            <nav class="nav">
+                <!--- Nav Bar --->
+                <div class="nav-bar">
+                    <div class="nav-bar__top">
+                        <div class="nav-bar__wrapper nav-bar__wrapper--top ">
+                            <a class="nav-bar__logo " href="/us/">
+                                <img src="/images/logo.svg" alt="Insurance Business" />
+                            </a>
+                        </div>
+                    </div>
+                    <div class="nav-bar__bottom">
+                        <div class="nav-bar__wrapper nav-bar__wrapper--bottom">
+                            <div class="nav-bar__left">
+                                <div class="nav-bar__region__select">
+                                    <select id="regionSelect" onchange="location = this.value;" autocomplete="off">
+                                        <option value="" disabled>
+                                            SELECT REGION
+                                        </option>
+                                        <option value="/us/" selected="selected">
+                                            UNITED STATES
+                                        </option>
+                                        <option value="/ca/">
+                                            CANADA
+                                        </option>
+                                        <option value="/uk/">
+                                            UNITED KINGDOM
+                                        </option>
+                                        <option value="/au/">
+                                            AUSTRALIA
+                                        </option>
+                                        <option value="/nz/">
+                                            NEW ZEALAND
+                                        </option>
+                                        <option value="/asia/">
+                                            ASIA
+                                        </option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="nav-bar__middle">
+                                <ul class="nav__items">
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/news/breaking-news/">News</a>
+        <div class="nav__item__menu">
+            <ul class="nav__item__menu__items">
+                <li><a href="/us/news/breaking-news/">Insurance News</a></li>
+                <li><a href="/us/news/industry-news/">Industry News</a></li>
+                <li><a href="/us/news/columns/">Columns</a></li>
+                <li><a href="/us/news/diversity-inclusion/">Diversity &amp; Inclusion</a></li>
+                <li><a href="/us/news/mergers-acquisitions/">Mergers &amp; Acquisitions</a></li>
+                <li><a href="/us/news/legal-advisory-board/">Legal Advisory Board</a></li>
+                <li><a href="/reinsurance/">Reinsurance</a></li>
+                <li><a href="/us/news/risk-management/">Risk Management</a></li>
+            </ul>
+        </div>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/tv/">TV</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/benefits/">Group Benefits</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/news/technology/">Digital Transformation</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/news/excess-surplus/">E&S</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="#">Resources</a>
+        <div class="nav__item__menu">
+            <ul class="nav__item__menu__items">
+                <li><a href="/us/annual-guides/">Annual Guides</a></li>
+                <li><a href="/us/business-strategy/">Business Strategy</a></li>
+                <li><a href="/us/data-hub/">Data Hub</a></li>
+                <li><a href="/us/e-magazines/">E-mag</a></li>
+                <li><a href="/us/events/">Events</a></li>
+                <li><a href="/us/guides/">Guides</a></li>
+                <li><a href="/us/ib-talk/">IB Talk</a></li>
+                <li><a href="/us/industry-reports/">Industry Reports</a></li>
+                <li><a href="/us/companies/">Insurance Companies</a></li>
+                <li><a href="/us/leaders-network/">Leaders Network</a></li>
+                <li><a href="/us/news/risk-compliance-legal/">Risk, Compliance &amp; Legal</a></li>
+                <li><a href="/us/opinion/">Opinion</a></li>
+                <li><a href="/us/premium/">Premium Content</a></li>
+                <li><a href="/us/webinars/">Webinars</a></li>
+                <li><a href="/us/white-papers/">White papers</a></li>
+            </ul>
+        </div>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/best-insurance/">Best In Insurance</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="#">Specialty</a>
+        <div class="nav__item__menu">
+            <ul class="nav__item__menu__items">
+                <li><a href="/us/news/cannabis/">Cannabis</a></li>
+                <li><a href="/us/news/catastrophe/">Catastrophe &amp; Flood</a></li>
+                <li><a href="/us/news/claims/">Claims</a></li>
+                <li><a href="/us/news/construction/">Construction &amp; Engineering</a></li>
+                <li><a href="/us/news/cyber/">Cyber</a></li>
+                <li><a href="/us/news/technology/">Digital Transformation</a></li>
+                <li><a href="/us/news/environmental/">Environmental</a></li>
+                <li><a href="/us/news/excess-surplus/">E&S</a></li>
+                <li><a href="/us/news/hospitality/">Hospitality</a></li>
+                <li><a href="/us/news/life-insurance/">Life &amp; Health</a></li>
+                <li><a href="/us/news/marine/">Marine</a></li>
+                <li><a href="/us/news/auto-motor/">Motor &amp; Fleet</a></li>
+                <li><a href="/us/news/non-profits/">Non-Profits &amp; Charities</a></li>
+                <li><a href="/us/news/professional-liability/">Professional Risks</a></li>
+                <li><a href="/us/news/programs/">Programs</a></li>
+                <li><a href="/us/news/property/">Property</a></li>
+                <li><a href="/us/news/sme/">SME</a></li>
+                <li><a href="/us/news/travel/">Travel</a></li>
+                <li><a href="/us/news/workers-comp/">Workers Comp</a></li>
+            </ul>
+        </div>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/contact-us/">Contact Us</a>
+        <div class="nav__item__menu">
+            <ul class="nav__item__menu__items">
+                <li><a href="/us/contact-us/">Contact Us</a></li>
+                <li><a href="/us/newsletter/">E-newsletter</a></li>
+                <li><a href="/us/authors/">Authors</a></li>
+                <li><a href="/us/regular-contributors/">Regular Contributors</a></li>
+                <li><a href="https://info.insurancebusinessmag.com/media-kit-ib-us-2026/p/1">Advertise</a></li>
+            </ul>
+        </div>
+    </li>
+</ul>
+                            </div>
+                            <div class="nav-bar__right">
+                                    <div class="nav-bar__pelcro">
+                                        <button class="nav-bar__pelcro__button pelcro-login-button" data-dashboard-text="Login">
+                                            Login
+                                        </button>
+                                        <button class="nav-bar__pelcro__button nav-bar__pelcro__button--orange pelcro-dashboard-button">
+                                            My account
+                                        </button>
+                                        <button class="nav-bar__pelcro__button pelcro-logout-button">
+                                            Logout
+                                        </button>
+                                    </div>
+                                <button class="nav-bar__search__button nav-bar__button--icon algolia-search__btn" data-region="us">
+                                    <i class="fa fa-search"></i>
+                                </button>
+                                <button id="navOverlayOpen" class="nav-bar__overlay__button">
+                                    <i class="fa fa-bars"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <!--- Nav Overlay --->
+        <div id="navOverlay" class="nav-overlay">
+            <div class="nav-overlay__top">
+                <div class="nav-overlay__buttons">
+                        <div class="nav-overlay__pelcro">
+                            <button class="nav-overlay__pelcro__button nav-overlay__pelcro__button--orange pelcro-dashboard-button">
+                                My account
+                            </button>
+                            <button class="nav-overlay__pelcro__button pelcro-logout-button">
+                                Logout
+                            </button>
+                            <button class="nav-overlay__pelcro__button pelcro-login-button" data-dashboard-text="Login">
+                                Login
+                            </button>
+                        </div>
+                    <div class="nav-overlay__search-close">
+                        <button class="nav-overlay__search-close__button algolia-search__btn menu-item__search__btn--padding" data-region="us">
+                            <i class="fa fa-search" aria-hidden="true" tabindex="-1" style="pointer-events: none;"></i>
+                        </button>
+                        <button id="navOverlayClose" class="nav-overlay__search-close__button">
+                            <i class="fa fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="nav-overlay__bottom">
+                <ul class="nav__items">
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/news/breaking-news/">News</a>
+        <div class="nav__item__menu">
+            <ul class="nav__item__menu__items">
+                <li><a href="/us/news/breaking-news/">Insurance News</a></li>
+                <li><a href="/us/news/industry-news/">Industry News</a></li>
+                <li><a href="/us/news/columns/">Columns</a></li>
+                <li><a href="/us/news/diversity-inclusion/">Diversity &amp; Inclusion</a></li>
+                <li><a href="/us/news/mergers-acquisitions/">Mergers &amp; Acquisitions</a></li>
+                <li><a href="/us/news/legal-advisory-board/">Legal Advisory Board</a></li>
+                <li><a href="/reinsurance/">Reinsurance</a></li>
+                <li><a href="/us/news/risk-management/">Risk Management</a></li>
+            </ul>
+        </div>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/tv/">TV</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/benefits/">Group Benefits</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/news/technology/">Digital Transformation</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/news/excess-surplus/">E&S</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="#">Resources</a>
+        <div class="nav__item__menu">
+            <ul class="nav__item__menu__items">
+                <li><a href="/us/annual-guides/">Annual Guides</a></li>
+                <li><a href="/us/business-strategy/">Business Strategy</a></li>
+                <li><a href="/us/data-hub/">Data Hub</a></li>
+                <li><a href="/us/e-magazines/">E-mag</a></li>
+                <li><a href="/us/events/">Events</a></li>
+                <li><a href="/us/guides/">Guides</a></li>
+                <li><a href="/us/ib-talk/">IB Talk</a></li>
+                <li><a href="/us/industry-reports/">Industry Reports</a></li>
+                <li><a href="/us/companies/">Insurance Companies</a></li>
+                <li><a href="/us/leaders-network/">Leaders Network</a></li>
+                <li><a href="/us/news/risk-compliance-legal/">Risk, Compliance &amp; Legal</a></li>
+                <li><a href="/us/opinion/">Opinion</a></li>
+                <li><a href="/us/premium/">Premium Content</a></li>
+                <li><a href="/us/webinars/">Webinars</a></li>
+                <li><a href="/us/white-papers/">White papers</a></li>
+            </ul>
+        </div>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/best-insurance/">Best In Insurance</a>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="#">Specialty</a>
+        <div class="nav__item__menu">
+            <ul class="nav__item__menu__items">
+                <li><a href="/us/news/cannabis/">Cannabis</a></li>
+                <li><a href="/us/news/catastrophe/">Catastrophe &amp; Flood</a></li>
+                <li><a href="/us/news/claims/">Claims</a></li>
+                <li><a href="/us/news/construction/">Construction &amp; Engineering</a></li>
+                <li><a href="/us/news/cyber/">Cyber</a></li>
+                <li><a href="/us/news/technology/">Digital Transformation</a></li>
+                <li><a href="/us/news/environmental/">Environmental</a></li>
+                <li><a href="/us/news/excess-surplus/">E&S</a></li>
+                <li><a href="/us/news/hospitality/">Hospitality</a></li>
+                <li><a href="/us/news/life-insurance/">Life &amp; Health</a></li>
+                <li><a href="/us/news/marine/">Marine</a></li>
+                <li><a href="/us/news/auto-motor/">Motor &amp; Fleet</a></li>
+                <li><a href="/us/news/non-profits/">Non-Profits &amp; Charities</a></li>
+                <li><a href="/us/news/professional-liability/">Professional Risks</a></li>
+                <li><a href="/us/news/programs/">Programs</a></li>
+                <li><a href="/us/news/property/">Property</a></li>
+                <li><a href="/us/news/sme/">SME</a></li>
+                <li><a href="/us/news/travel/">Travel</a></li>
+                <li><a href="/us/news/workers-comp/">Workers Comp</a></li>
+            </ul>
+        </div>
+    </li>
+    <li class="nav__item">
+        <a class="nav__item__link" href="/us/contact-us/">Contact Us</a>
+        <div class="nav__item__menu">
+            <ul class="nav__item__menu__items">
+                <li><a href="/us/contact-us/">Contact Us</a></li>
+                <li><a href="/us/newsletter/">E-newsletter</a></li>
+                <li><a href="/us/authors/">Authors</a></li>
+                <li><a href="/us/regular-contributors/">Regular Contributors</a></li>
+                <li><a href="https://info.insurancebusinessmag.com/media-kit-ib-us-2026/p/1">Advertise</a></li>
+            </ul>
+        </div>
+    </li>
+</ul>
+            </div>
+        </div>
+        
+    
+
+    </div>
+    <div>
+        
+    <section class="wallpaper-billboard-wrapper">
+        <div id="div-gpt-ad-1796952367157-wallpaper"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-wallpaper'); });</script></div>
+    </section>
+
+        <div class="body">
+            
+
+
+        <script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Insurance News","item":"https://www.insurancebusinessmag.com/us/news/breaking-news/"},{"@type":"ListItem","position":2,"name":"Law firm gets Lloyd\u0027s-backed cover for AI agents that work independently","item":"https://www.insurancebusinessmag.com/us/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599950.aspx"}]}
+        </script>
+        <section class="wrapper wrapper--breadcrumb">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="/us/">
+                            <i class="fas fa-home"></i>
+                        </a>
+                    </li>
+                        <li class="breadcrumb-item">
+                            <a href="https://www.insurancebusinessmag.com/us/news/breaking-news/">
+                                Insurance News
+                            </a>
+                        </li>
+                </ol>
+            </nav>
+        </section>
+
+
+<section class="wrapper wrapper--detail-title">
+    <h1>Law firm gets Lloyd&#x27;s-backed cover for AI agents that work independently</h1>
+</section>
+
+<section class="wrapper">
+    <div class="page-section">
+        <div class="page-section__left">
+            <div class="article-detail">
+                <div class="article-detail__head">
+                    <div class="article-detail__head__summary">
+                        A New York law firm now insures work that its software does without a lawyer checking it. The model has precedents in other markets, and some clear limits
+                    </div>
+                        <div class="article-detail__head__image">
+                            <img src="https://cdn-res.keymedia.com/cdn-cgi/image/w=1000,h=600,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png"
+                                 srcset="https://cdn-res.keymedia.com/cdn-cgi/image/w=600,h=360,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png 600w,
+                                         https://cdn-res.keymedia.com/cdn-cgi/image/w=800,h=480,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png 800w,
+                                         https://cdn-res.keymedia.com/cdn-cgi/image/w=1000,h=600,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/023/0343_639319893581002081.png 1000w"
+                                 sizes="(max-width: 767px) calc(100vw - 20px),
+                                        (max-width: 1047px) calc(100vw - 48px), 1000px"
+                                 width="1000" height="600" alt="Law firm gets Lloyd&#x27;s-backed cover for AI agents that work independently" fetchpriority="high" />
+                        </div>
+                </div>
+                <div class="article-detail__passage">
+                    <a class="article-detail__tagvalue" href="/us/news/breaking-news/">
+                        INSURANCE NEWS
+                    </a>
+                        <div class="article-detail__author">
+                            <span>
+                                By
+                            </span>
+                                <span id="author">
+                                    Stephen Owens
+                                </span>
+                        </div>
+                    <div class="article-detail__date-share">
+                        <div class="article-detail__date">
+                            Dec 04, 2026
+                        </div>
+                        <div class="article-detail__share">
+                            <span>
+                                Share
+                            </span>
+                            <!-- ShareThis BEGIN --><div class="sharethis-inline-share-buttons"></div><!-- ShareThis END -->
+                        </div>
+                    </div>
+                </div>
+                <div class="article-detail__body" property="article:body">
+                        <div class="article-detail__body__row">
+                            <p>For decades, a law firm billing by the hour has been paid for its time, and its client has carried most of the risk of the result. It now has a $5 million policy backed by&nbsp;Lloyd&#39;s of London&nbsp;capacity.</p>
+
+<p>Crosby&nbsp;is a New York law firm built around AI that specializes in commercial contracts. It worked with&nbsp;Testudo, a Lloyd&#39;s coverholder that specializes in AI liability, to insure the output of its &quot;paralegal agents.&quot; These AI systems take in client requests, answer questions about documents, reformat agreements and apply set legal rules. The cover started on November 3. From that date, Crosby stopped having lawyers review tasks that do not legally need a licensed attorney. The firm puts those tasks at about a fifth of its workload.</p>
+
+<p>&quot;We needed to invent a safe way for our agents to do client-facing work without human oversight,&quot; founder and CEO Ryan Daniels wrote on LinkedIn. Crosby believes it is the first law firm to buy liability insurance for what its AI agents produce. Its existing&nbsp;<a href="https://www.insurancebusinessmag.com/us/news/professional-liability/ai-liability-claims-emerging-in-lawyers-eando-market-epic-survey-finds-580124.aspx" target="_blank">lawyers&#39; professional liability coverage</a>&nbsp;still covers its attorneys and the AI tools they supervise.</p>
+                        </div>
+                            <div class="article-detail__body__row article-detail__body__row--ad">
+                                <div id="div-gpt-ad-1796952367157-6"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-6'); });</script></div>
+                            </div>
+                        <div class="article-detail__body__row">
+                            
+
+<h2><strong>From billable hours to bearing risk</strong></h2>
+
+<p>Asaf Gilboa-Amir thinks that the policy matters more than the AI it is for. He is CEO and co-founder of WhiteSage, a research lab that studies how AI changes business models. In a column for the Israeli tech outlet Ctech this week, he argued that the debate over whether AI will replace lawyers misses the point. In his view, the model under threat is broader: any professional who charges a high fee for a recommendation while the client lives with the consequences. That includes tax advisers and mortgage brokers as well as lawyers.</p>
+
+<p>His reasoning is that once AI makes expertise close to free, what keeps its value is the willingness to stand behind an answer. He uses a contract review as his example. Today, a company pays for hours of review and gets an opinion. If a bad clause later costs it millions, the company usually takes the loss unless it can prove negligence. In the alternative he describes, the firm charges a fixed fee and agrees to compensate the client for specific failures it should have caught. That promise is capped at an agreed amount and backed by insurance.</p>
+
+<p>The incentives flip under that model. A firm billing by the hour loses revenue when AI cuts an eight-hour job to one hour. A firm selling a fixed-price service with a defined liability can earn more, because it profits from preventing problems rather than from untangling them.</p>
+
+<p>He writes that the firms he talks to can see this coming but are stuck. Partner pay, capital structures and the hourly model all push them to defend the status quo. He gives it three years. His question for every paid adviser is: &quot;why am I unwilling to put my own money on the line?&quot;</p>
+
+<p><strong>Read next:&nbsp;<a href="https://www.insurancebusinessmag.com/us/news/technology/ai-agents-are-moving-faster-than-human-oversight--and-insurers-are-taking-notice-595827.aspx" target="_blank">AI agents are moving faster than human oversight &ndash; and insurers are taking notice</a></strong></p>
+                        </div>
+                            <div class="article-detail__body__row article-detail__body__row--ad">
+                                <div id="div-gpt-ad-1796952367157-7"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-7'); });</script></div>
+                            </div>
+                        <div class="article-detail__body__row">
+                            
+
+<h2><strong>What underwriters are really pricing</strong></h2>
+
+<p>Brokers shouldn&rsquo;t read Crosby&#39;s policy as an outcome guarantee. Gilboa-Amir makes the same point: insurance against professional error is not a promise that a deal will succeed, and many risks cannot be insured at all. He argues that this difference strengthens his case, because the advisers who can define, measure and price risk will have something to sell that software alone cannot offer.</p>
+
+<p>The Crosby deal shows what that pricing work involves. Crosby says Testudo examined its systems and underlying models, its governance controls and its logs of human review before binding. The firm reports that before launch, its agents completed a task or correctly passed it to a lawyer 94% of the time. That is Crosby&#39;s own figure and has not been independently audited. Neither company has disclosed the premium, the retention or the full policy wording. Testudo&#39;s standard generative AI liability form is written on a claims-made basis.</p>
+
+<p>Testudo launched its&nbsp;standalone AI liability product&nbsp;in early 2026 with support from Lloyd&#39;s syndicates, and it distributes through the wholesale channel. Chief executive George Lewin-Smith says that vendor contracts leave the business deploying an AI tool responsible for what it produces. He says that leaves&nbsp;<a href="https://www.insurancebusinessmag.com/us/news/professional-liability/why-your-clients-probably-arent-covered-for-ai-597354.aspx" target="_blank">most commercial clients with AI exposure they don&#39;t know is uninsured</a>.</p>
+
+<p>The legal malpractice market already has its own AI problem. In EPIC&#39;s latest survey of lawyers&#39; professional liability carriers, seven of 13 insurers said AI-related claims had risen over the past year. Most LPL wordings still say nothing specific about AI, which specialists warn leaves room for&nbsp;<a href="https://www.insurancebusinessmag.com/us/news/professional-liability/ai-sharpens-attacks-on-law-firms--is-their-coverage-keeping-up-596699.aspx" target="_blank">disputes over which policy responds</a>.</p>
+
+<p><strong>Read next:&nbsp;<a href="https://www.insurancebusinessmag.com/us/news/technology/insurers-face-hidden-ai-liability-as-agent-risks-multiply-582433.aspx" target="_blank">Insurers face hidden AI liability as agent risks multiply</a></strong></p>
+                        </div>
+                            <div class="article-detail__body__row article-detail__body__row--ad">
+                                <div id="div-gpt-ad-1796952367157-8"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-8'); });</script></div>
+                            </div>
+                        <div class="article-detail__body__row">
+                            
+
+<h2><strong>Insured advice is not new, but unsupervised AI is</strong></h2>
+
+<p>Insurers have been backing professional judgment for some time; they just haven&#39;t called it that.&nbsp;<a href="https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/gallagher-reveals-how-the-manda-insurance-market-is-progressing-570893.aspx" target="_blank">Tax insurance</a>, for example,&nbsp;lets a company pass the cost of a challenged tax position to an insurer, usually one supported by a formal legal opinion. That is close to the advice-plus-cover model Gilboa-Amir describes. <a href="/us/companies/gallagher/66997/">Gallagher</a> has said the tax insurance market could become bigger than the warranty and indemnity market within a decade. Representations and warranties cover works the same way for M&amp;A due diligence.</p>
+
+<p>What is new at Crosby is that no human reviews the work. That step will probably be harder to take in other markets. When the Solicitors Regulation Authority in England and Wales approved&nbsp;<a href="https://www.sra.org.uk/sra/news/press/garfield-ai-authorised/" target="_blank">Garfield.Law</a>&nbsp;as the first purely AI-driven law firm in 2025, its conditions were that the system could not run autonomously, the client had to approve each step, and named solicitors stayed accountable.</p>
+
+<p>Accounting is moving slowly too. <a href="/us/companies/aon/219421/">Aon</a>, which runs the AICPA member insurance program, has said there has been no meaningful claims activity tied to AI at CPA firms so far. Australian specialists point out that a professional indemnity policy responds to failures in professional services, not to the technology. In Canada, brokers are debating&nbsp;<a href="https://www.insurancebusinessmag.com/ca/news/professional-liability/when-ai-becomes-the-product-not-the-tool--the-eando-gap-opening-591051.aspx" target="_blank">the point at which AI stops being a tool and becomes the service itself</a>.</p>
+
+<p>The US has its own limits. In most states, law firms still have to be owned by lawyers. Vincent Rezzouk, a privacy, data and AI partner at Bird &amp; Bird, told&nbsp;<a href="https://news.bloomberglaw.com/legal-ops-and-tech/ai-agent-insurance-points-to-future-of-law-without-lawyers" target="_blank">Bloomberg Law</a>&nbsp;in August, when Crosby first floated the idea, that &quot;there is always a person behind&quot; an AI law firm&#39;s agents. Daniels has said Crosby&#39;s agents could take on more substantive legal work once the rules change. State bars have not yet said whether a policy can cover that.</p>
+
+<p>Demand is another open question. Lockton&#39;s Ashley Bennett Jones has said flexible technology E&amp;O markets have weakened the case for standalone AI policies. She advises clients to assess risk and shift it through contracts before they buy insurance.</p>
+                        </div>
+                            <div class="article-detail__body__row article-detail__body__row--ad">
+                                <div id="div-gpt-ad-1796952367157-9"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-9'); });</script></div>
+                            </div>
+                        <div class="article-detail__body__row">
+                            
+
+<p><strong>Read next:&nbsp;<a href="https://insurancebusinessmag.com/us/news/technology/most-carriers-are-silent-on-ai--and-that-silence-has-a-cost-590236.aspx" target="_blank">Most carriers are silent on AI &ndash; and that silence has a cost</a></strong></p>
+
+<h2><strong>What brokers should be asking professional clients</strong></h2>
+
+<ul>
+	<li>Which tasks do your AI tools now carry out with no human review, and does your PL or E&amp;O wording define those tasks as &quot;professional services&quot;?</li>
+	<li>Do your engagement letters promise clients anything, such as fixed fees or remedies for errors, that your policy would not cover?</li>
+	<li>Do your contracts with AI vendors push liability for outputs back onto you?</li>
+	<li>Would a standalone AI liability policy fill a gap, or duplicate cover you already have in tech E&amp;O or cyber?</li>
+</ul>
+
+<p>Crosby is an early test case, but it shows what brokers may increasingly be asked for: firms that want carriers to stand behind their work, not just a negligence claim after something goes wrong. If Gilboa-Amir is right, the valuable skill in professional services will be pricing the risk of acting on advice, not producing the advice itself. That is the insurance industry&#39;s core business.</p>
+                        </div>
+                </div>
+                <section class="adjust-ad-order">
+                    <section class="wrapper">
+                        <div class="mb-45-30-25" id="div-gpt-ad-1796952367157-4"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-4'); });</script></div>
+                    </section>
+                </section>
+
+                <div class="article-detail__free-newsletter">
+                    <div class="free-newsletter">
+    <div class="free-newsletter__title">
+        Free newsletter
+    </div>
+    <div class="free-newsletter__passage">
+        <p class="free-newsletter__description">
+
+                    We'll keep you up-to-date with the latest breaking news, cutting edge opinion, and expert analysis affecting both your business and the industry as whole.
+                        </p>
+        <form class="free-newsletter__form free-newsletter__form--article" action="/us/newsletter/">
+            <input class="free-newsletter__email" name="email" type="email" placeholder="Enter your Email address here" />
+            <button class="free-newsletter__button free-newsletter__button--article" type="submit">
+                SIGN UP
+            </button>
+        </form>
+    </div>
+</div>
+                </div>
+                <div class="article-detail__business-card">
+                    <div id="div-gpt-ad-1796952367157-business-card"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-business-card'); });</script></div>
+                </div>
+            </div>
+        </div>
+        <div class="page-section__right">
+            <div class="side-section">
+                <div class="side-section__bundle">
+                    <div class="ad-wrapper-300x600">
+                        <div id="div-gpt-ad-1796952367157-2"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-2'); });</script></div>
+                    </div>
+                    <div class="vc-latest-news">
+    <h3 class="vc-latest-news__title">
+        LATEST NEWS
+    </h3>
+    <div class="vc-latest-news__items">
+            <div class="vc-latest-news__item">
+                    <a class="vc-latest-news__item__image" href="/us/news/breaking-news/foreign-hackers-breach-two-us-cyber-command-networks--pentagon-isolates-software-600708.aspx">
+                        <img src="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325309972778267.jpg"
+                            srcset="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325309972778267.jpg 110w,
+                                    https://cdn-res.keymedia.com/cdn-cgi/image/w=220,h=132,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325309972778267.jpg 220w"
+                            sizes="110px"
+                            width="110" height="66" alt="Foreign hackers breach two US Cyber Command networks &#x2013; Pentagon isolates software" loading="lazy">
+                    </a>
+                <div class="vc-latest-news__item__right">
+                    <a class="vc-latest-news__item__title clamp clamp-3" href="/us/news/breaking-news/foreign-hackers-breach-two-us-cyber-command-networks--pentagon-isolates-software-600708.aspx">
+                        Foreign hackers breach two US Cyber Command networks &#x2013; Pentagon isolates software
+                    </a>
+                    <a class="vc-latest-news__item__tagvalue" href="https://www.insurancebusinessmag.com/us/news/breaking-news/">Insurance News</a>
+                </div>
+            </div>
+            <div class="vc-latest-news__item">
+                    <a class="vc-latest-news__item__image" href="/us/news/cyber/shinyhunters-fbi-breach-hits-100000-as-scope-widens-to-judges-white-house-staff-600679.aspx">
+                        <img src="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325202755890916.jpg"
+                            srcset="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325202755890916.jpg 110w,
+                                    https://cdn-res.keymedia.com/cdn-cgi/image/w=220,h=132,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325202755890916.jpg 220w"
+                            sizes="110px"
+                            width="110" height="66" alt="ShinyHunters&#x27; FBI breach hits 100,000 as scope widens to judges, White House staff" loading="lazy">
+                    </a>
+                <div class="vc-latest-news__item__right">
+                    <a class="vc-latest-news__item__title clamp clamp-3" href="/us/news/cyber/shinyhunters-fbi-breach-hits-100000-as-scope-widens-to-judges-white-house-staff-600679.aspx">
+                        ShinyHunters&#x27; FBI breach hits 100,000 as scope widens to judges, White House staff
+                    </a>
+                    <a class="vc-latest-news__item__tagvalue" href="https://www.insurancebusinessmag.com/us/news/cyber/">Cyber</a>
+                </div>
+            </div>
+            <div class="vc-latest-news__item">
+                    <a class="vc-latest-news__item__image" href="/us/news/breaking-news/insurance-business-reveals-the-industrys-hot-100-600678.aspx">
+                        <img src="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325292370448873.png"
+                            srcset="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325292370448873.png 110w,
+                                    https://cdn-res.keymedia.com/cdn-cgi/image/w=220,h=132,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325292370448873.png 220w"
+                            sizes="110px"
+                            width="110" height="66" alt="Insurance Business reveals the industry&#x2019;s Hot 100" loading="lazy">
+                    </a>
+                <div class="vc-latest-news__item__right">
+                    <a class="vc-latest-news__item__title clamp clamp-3" href="/us/news/breaking-news/insurance-business-reveals-the-industrys-hot-100-600678.aspx">
+                        Insurance Business reveals the industry&#x2019;s Hot 100
+                    </a>
+                    <a class="vc-latest-news__item__tagvalue" href="https://www.insurancebusinessmag.com/us/news/breaking-news/">Insurance News</a>
+                </div>
+            </div>
+            <div class="vc-latest-news__item">
+                    <a class="vc-latest-news__item__image" href="/us/news/catastrophe/how-brokers-can-find-the-flood-exposure-hidden-in-clients-supply-chains-600674.aspx">
+                        <img src="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325193703183555.jpg"
+                            srcset="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325193703183555.jpg 110w,
+                                    https://cdn-res.keymedia.com/cdn-cgi/image/w=220,h=132,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325193703183555.jpg 220w"
+                            sizes="110px"
+                            width="110" height="66" alt="How brokers can find the flood exposure hidden in clients&#x27; supply chains" loading="lazy">
+                    </a>
+                <div class="vc-latest-news__item__right">
+                    <a class="vc-latest-news__item__title clamp clamp-3" href="/us/news/catastrophe/how-brokers-can-find-the-flood-exposure-hidden-in-clients-supply-chains-600674.aspx">
+                        How brokers can find the flood exposure hidden in clients&#x27; supply chains
+                    </a>
+                    <a class="vc-latest-news__item__tagvalue" href="https://www.insurancebusinessmag.com/us/news/catastrophe/">Catastrophe &amp; Flood</a>
+                </div>
+            </div>
+            <div class="vc-latest-news__item">
+                    <a class="vc-latest-news__item__image" href="/us/news/excess-surplus/what-retail-brokers-must-ask-before-placing-with-an-mga-600676.aspx">
+                        <img src="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325184758722651.jpg"
+                            srcset="https://cdn-res.keymedia.com/cdn-cgi/image/w=110,h=66,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325184758722651.jpg 110w,
+                                    https://cdn-res.keymedia.com/cdn-cgi/image/w=220,h=132,fit=scale-down,f=auto/https://cdn-res.keymedia.com/cms/images/us/003/0356_639325184758722651.jpg 220w"
+                            sizes="110px"
+                            width="110" height="66" alt="What retail brokers must ask before placing with an MGA" loading="lazy">
+                    </a>
+                <div class="vc-latest-news__item__right">
+                    <a class="vc-latest-news__item__title clamp clamp-3" href="/us/news/excess-surplus/what-retail-brokers-must-ask-before-placing-with-an-mga-600676.aspx">
+                        What retail brokers must ask before placing with an MGA
+                    </a>
+                    <a class="vc-latest-news__item__tagvalue" href="https://www.insurancebusinessmag.com/us/news/excess-surplus/">Excess and Surplus</a>
+                </div>
+            </div>
+    </div>
+</div>
+                </div>
+                <div class="side-section__bundle">
+                    <div class="ad-wrapper-300x250">
+                        <div id="div-gpt-ad-1796952367157-3"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-3'); });</script></div>
+                    </div>
+                    <div class="free-newsletter">
+    <div class="free-newsletter__title">
+        Free newsletter
+    </div>
+    <div class="free-newsletter__passage">
+        <p class="free-newsletter__description">
+
+                    Our daily newsletter is FREE and keeps you up - to - date with the world of Insurance.
+                    Please complete the form below and click on subscribe for daily newsletters from IB US.
+                        </p>
+        <form class="free-newsletter__form " action="/us/newsletter/">
+            <input class="free-newsletter__email" name="email" type="email" placeholder="Enter your Email address here" />
+            <button class="free-newsletter__button " type="submit">
+                SIGN UP
+            </button>
+        </form>
+    </div>
+</div>
+                    <div class="ad-wrapper-300x600">
+                        <div id="div-gpt-ad-1796952367157-5"><script>googletag.cmd.push(function () { googletag.display('div-gpt-ad-1796952367157-5'); });</script></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+        </div>
+        <footer class="footer">
+            <button class="btn-go-top js-btn-go-top" title="Go to top">
+                <i class="fa fa-chevron-up"></i>
+            </button>
+            <div class="footer__wrapper">
+                <div class="footer__left">
+                    <a class="footer__logo" href="/us/">
+                        <img src="/images/logo_footer.svg" alt="Insurance Business" />
+                    </a>
+                        <div class="footer__sns">
+                            <a href="https://www.facebook.com/insuranceBusinessAmerica" target="_blank" rel="nofollow">
+                                <i class="fab fa-facebook-square"></i>
+                            </a>
+                            <a href="https://twitter.com/InsuranceBizUS" target="_blank" rel="nofollow">
+                                <img class="footer-svg-icon" src="/images/square-x.svg" />
+                            </a>
+                            <a href="https://www.linkedin.com/company/13684888" target="_blank" rel="nofollow">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                </div>
+                <div class="footer__right">
+                    <ul class="footer__nav">
+                            <li><a href="/us/tools/people/">People</a></li>
+                        <li><a href="/us/glossary/">Glossary</a></li>
+                        <li><a href="https://www.keymedia.com/terms-and-conditions">Terms & conditions</a></li>
+                        <li><a href="/us/privacy-policy/">Privacy policy</a></li>
+                        <li><a href="/us/cookie-policy/">Cookie policy</a></li>
+                        <li><a class="termly-display-preferences" href="#">Your Privacy Choices</a></li>
+                        <li><a href="/us/conditions-of-use/">Conditions of Use</a></li>
+                        <li><a href="/us/about-us/">About us</a></li>
+                        <li><a href="/us/contact-us/">Contact us</a></li>
+                        <li><a href="/us/sitemap/">Sitemap</a></li>
+                        <li><a href="https://www.insurancebusinessmag.com/us/rss/">Rss</a></li>
+                    </ul>
+                    <div class="footer__award-copyright">
+                            <div class="footer__award">
+                                <img src="/images/audited_media.png" />
+                            </div>
+                        <div class="footer__copyright">
+                            Copyright © 2026 KM Business Information US, Inc
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!--
+        <div id="custom_modal_contact_us" class="custom-modal">
+            <div class="custom-modal-content">
+                <div class="subscription__card subscription__card--right">
+                    <div class="subscription__card__body">
+                        <h2 class="subscription__card__title">
+                            IB+ Data Hub
+                        </h2>
+                        <h3 class="subscription__card__subtitle">
+                            The Ultimate Data Intelligence Platform for Insurance Professionals
+                        </h3>
+                        <p class="subscription__card__description">
+                            Unlock powerful dashboards and industry insights with IB+ Data Hub—your essential subscription for data-driven decision-making.
+                        </p>
+                    </div>
+                    <div class="subscription__card__footer subscription__card__footer--center custom-modal-content-footer--center ">
+                        <a class="subscription__button subscription__button--right" target="_blank" href="https://share.hsforms.com/1KcTZ4JHpQHuyBwubOFZI3Qcys6f?__hstc=226989634.d3aa988593c7d2214744435347143d26.1726773514384.1755700362051.1755724915579.415&__hssc=226989634.7.1755724915579&__hsfp=3474073941">
+                            Register for free access
+                        </a>
+
+                        <span>
+                            Already an IB+ Data Hub Subscriber? <a class="custom-modal-content-footer__login-link login_btn" href="javascript:void(0);">Login here</a>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        -->
+    </div>
+
+    <script>
+        window.jsGlobalConfig = {
+            insurrDefaultSearchType: 'Coverage'
+        }
+    </script>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.9.1/underscore-min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/js-cookie/2.2.0/js.cookie.min.js"></script>
+    <script src="/js/site.min.js?v=KOgM990GmGanvRuYfbJi9syWMJQk8t9JiFLj_X3zdVc"></script>
+    
+    
+    <script type='text/javascript' src='https://platform-api.sharethis.com/js/sharethis.js#property=64ac5b86bb86750019de58da&product=inline-share-buttons' async='async'></script>
+
+
+    
+    <script>
+        function requestPostitialOnScroll() {
+            var currentPosition = window.pageYOffset;
+            var browserHeight = document.documentElement.clientHeight;
+            if (currentPosition > browserHeight) {
+                googletag.cmd.push(function () {
+                    googletag.defineSlot('/21873781324/insurance-business/ibaw/ros/ibaw_ros_300x250_pos', [300, 250], 'div-gpt-ad-1796952367157-postitial').addService(googletag.pubads()).setConfig({ targeting: { 'ibaw_pos': 'POS' } });
+                    googletag.display('div-gpt-ad-1796952367157-postitial');
+                });
+
+                window.removeEventListener('scroll', requestPostitialOnScroll);
+            }
+        }
+
+        window.addEventListener('scroll', requestPostitialOnScroll);
+    </script>
+
+            <div>
+        <div id="search_overlay">
+            <div id="search_inner_overlay"></div>
+        </div>
+        <div id="search_container">
+            <div id="search_modal">
+                <div id="search_box"></div>
+                <div id="search_content">
+                    <div id="search_panel">
+                        <div id="search_stats"></div>
+                        <div>
+                            <div id="search_per_page"></div>
+                            <div id="search_sort"></div>
+                            <div id="search_region_select"></div>
+                        </div>
+                    </div>
+                    <div id="search_region"></div>
+                    <div id="search_results"></div>
+                    <div id="search_pagination"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript">
+        (function () {
+            // Load Algolia libraries on first search click (WI 2413)
+            var searchButton = document.getElementsByClassName('algolia-search__btn');
+            var openSearchFn = null;
+            var loading = null;
+
+            function loadAsset(tag, attrs) {
+                return new Promise(function (resolve, reject) {
+                    var el = document.createElement(tag);
+                    Object.keys(attrs).forEach(function (key) { el.setAttribute(key, attrs[key]); });
+                    el.onload = resolve;
+                    el.onerror = reject;
+                    document.head.appendChild(el);
+                });
+            }
+
+            function loadSearch() {
+                if (!loading) {
+                    loading = Promise.all([
+                        loadAsset('script', { src: 'https://cdn.jsdelivr.net/npm/algoliasearch@4.23.3/dist/algoliasearch-lite.umd.js', integrity: 'sha256-1QNshz86RqXe/qsCBldsUu13eAX6n/O98uubKQs87UI=', crossorigin: 'anonymous' }),
+                        loadAsset('script', { src: 'https://cdn.jsdelivr.net/npm/instantsearch.js@4.68.0/dist/instantsearch.production.min.js', integrity: 'sha256-pk7I7Xu6RA1qVbVU7Haw3ULL8nd5CXM5ith59df0/7I=', crossorigin: 'anonymous' }),
+                        loadAsset('link', { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/npm/instantsearch.css@8.1.0/themes/satellite-min.css', integrity: 'sha256-p/rGN4RGy6EDumyxF9t7LKxWGg6/MZfGhJM/asKkqvA=', crossorigin: 'anonymous' })
+                    ]).then(function () {
+                        openSearchFn = initSearch();
+                    }).catch(function (error) {
+                        loading = null;
+                        console.error('Failed to load Algolia search:', error);
+                    });
+                }
+                return loading;
+            }
+
+            Array.from(searchButton).forEach(function (button) {
+                button.addEventListener('click', function (event) {
+                    event.preventDefault();
+                    if (openSearchFn) {
+                        openSearchFn();
+                        return;
+                    }
+                    loadSearch().then(function () {
+                        if (openSearchFn) openSearchFn();
+                    });
+                });
+            });
+
+            function initSearch() {
+            const searchClient = algoliasearch('G2EY7Y6809', 'd94bfd076b2b98e0c2154b72702ee66d');
+
+            var currentRegion = 'us';
+            var searchCount = 0;
+
+
+            var useRegions = true;
+
+            var regions = [
+                { label: 'All', value: '', count: 0, isRefined: false, exhaustive: true, data: null, order: 0 },
+
+                            { label: 'United Kingdom', value: 'uk', count: 0, isRefined: false, exhaustive: true, data: null, order: 1 },
+                        
+
+                            { label: 'United States', value: 'us', count: 0, isRefined: false, exhaustive: true, data: null, order: 2 },
+                        
+
+                            { label: 'Canada', value: 'ca', count: 0, isRefined: false, exhaustive: true, data: null, order: 3 },
+                        
+
+                            { label: 'Australia', value: 'au', count: 0, isRefined: false, exhaustive: true, data: null, order: 4 },
+                        
+
+                            { label: 'New Zealand', value: 'nz', count: 0, isRefined: false, exhaustive: true, data: null, order: 5 },
+                        
+
+                            { label: 'Asia', value: 'asia', count: 0, isRefined: false, exhaustive: true, data: null, order: 6 },
+                        
+
+                            { label: 'Reinsurance', value: 'reinsurance', count: 0, isRefined: false, exhaustive: true, data: null, order: 7 },
+                        
+            ];
+
+            const search = instantsearch({
+                indexName: 'relevance',
+                searchFunction: function (helper) {
+                    if (helper.state.query === '' && searchCount == 0) {
+                        return;
+                    }
+
+                    document.getElementsByClassName('ais-SearchBox-input')[0].style.borderBottomLeftRadius = 0;
+                    document.getElementsByClassName('ais-SearchBox-input')[0].style.borderBottomRightRadius = 0;
+                    document.getElementById('search_content').style.display = 'contents';
+
+                    if (window.innerWidth < 768) {
+                        document.getElementById('search_modal').style.height = '100%';
+                    }
+
+                    if (useRegions)
+                    {
+                        if (helper.state.hierarchicalFacetsRefinements.region.length > 0) {
+                            if (helper.state.hierarchicalFacetsRefinements.region[0] === undefined) {
+                                helper.state.hierarchicalFacetsRefinements.region.pop();
+                            }
+
+                            currentRegion = helper.state.hierarchicalFacetsRefinements.region[0];
+                        } else {
+                            currentRegion = '';
+                        }
+                    }
+
+                    searchCount++;
+                    helper.search();
+
+                    var searchResults = document.getElementsByClassName('ais-Hits');
+
+                    if (searchResults.length > 0)
+                        document.getElementsByClassName('ais-Hits')[0].scrollTop = 0;
+                },
+                searchClient
+            });
+
+            function debounce(func, wait) {
+                let timeout;
+                return function (...args) {
+                    clearTimeout(timeout);
+                    timeout = setTimeout(() => func.apply(this, args), wait);
+                };
+            }
+
+            search.addWidgets([
+                instantsearch.widgets.searchBox({
+                    container: '#search_box',
+                    placeholder: 'Search',
+                    showSubmit: true,
+                    showReset: true,
+                    autofocus: false,
+                    queryHook: debounce(function (query, search) {
+                        search(query);
+                    }, 250)
+                }),
+                instantsearch.widgets.hitsPerPage({
+                    container: '#search_per_page',
+                    items: [
+                        { label: '15', value: 15, default: true },
+                        { label: '25', value: 25 },
+                        { label: '50', value: 50 },
+                        { label: '100', value: 100 }
+                    ]
+                }),
+                instantsearch.widgets.stats({
+                    container: '#search_stats',
+                    templates: {
+                        text(data, { html }) {
+                            return html`
+                                    ${data.nbHits.toLocaleString()} results for "<strong>${data.query}</strong>"
+                                `;
+                        }
+                    }
+                }),
+                instantsearch.widgets.hits({
+                    container: '#search_results',
+                    templates: {
+                        item(data, { html }) {
+                            return html`
+                                    <h3>
+                                        <a href="${data.url}">${data.title}</a>
+                                    </h3>
+                                    <a href="${data.url}">${data.url}</a>
+                                    <p>${data.summary}</p>
+                                `;
+                        },
+                        empty(data, { html }) {
+                            return html`
+                                    <h1>No results</h1>
+                                    <p>No matches were found for "<strong>${data.query}</strong>"</p>
+                                `;
+                        }
+                    }
+                }),
+                instantsearch.widgets.pagination({
+                    container: '#search_pagination',
+                }),
+                instantsearch.widgets.sortBy({
+                    container: '#search_sort',
+                    items: [
+                        { value: 'relevance', label: 'Relevance' },
+                        { value: 'date_desc', label: 'Latest' }
+                    ]
+                }),
+                {
+                    init: function (options) {
+                        if (useRegions) {
+                            options.helper.state.hierarchicalFacetsRefinements.region.push(currentRegion);
+                        }
+                    }
+                }
+            ]);
+
+            if (useRegions) {
+                search.addWidgets([
+                    instantsearch.widgets.menuSelect({
+                        container: '#search_region_select',
+                        attribute: 'region',
+                        transformItems(items) {
+                            const itemOrder = Object.fromEntries(
+                                regions.map(region => [region.value, region.order])
+                            );
+
+                            const sortedItems = items.sort((a, b) => {
+                                return itemOrder[a.value] - itemOrder[b.value]
+                            });
+
+                            return items;
+                        },
+                        templates: {
+                            defaultOption(data, { html }) {
+                                return html`<span>All</span>`;
+                            },
+                            item(data, { html }) {
+                                return html`<span>
+                                    ${regions.find(item => item.value === data.label).label}</span>`;
+                            }
+                        }
+                    }),
+                    instantsearch.widgets.menu({
+                        container: '#search_region',
+                        attribute: 'region',
+                        transformItems(items) {
+                            const selectedItem = items.find(item => item.isRefined);
+                            regions.forEach(item => {
+                                item.isRefined = false;
+                            });
+
+                            if (selectedItem) {
+                                regions.find(item => item.value === selectedItem.value).isRefined = true;
+                            } else {
+                                regions.find(item => item.value === currentRegion).isRefined = true;
+                            }
+
+                            return regions;
+                        },
+                        templates: {
+                            item(data, { html }) {
+                                return html`
+                                        <a class="${data.cssClasses.link}" href="${data.url}">
+                                            <span class="${data.cssClasses.label}">${data.label}</span>
+                                        </a>
+                                    `;
+                            }
+                        }
+                    })
+                ]);
+            }
+
+            search.start();
+
+            // Shows and Hides search overlay
+            var container = document.getElementById('search_container');
+            var overlay = document.getElementById('search_overlay');
+
+            function openSearch() {
+                container.style.display = 'block';
+                overlay.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+                document.getElementsByClassName('ais-SearchBox-input')[0].focus();
+            }
+
+            if (searchButton.length > 0) {
+                document.addEventListener('keydown', function (event) {
+                    if (event.key === 'Escape' && container.style.display === 'block') {
+                        document.getElementsByClassName('ais-SearchBox-reset')[0].click();
+                    }
+                });
+
+                container.addEventListener('click', function (event) {
+                    if (this === event.target) {
+                        document.getElementsByClassName('ais-SearchBox-reset')[0].click();
+                    }
+                });
+
+                document.getElementsByClassName('ais-SearchBox-reset')[0].addEventListener('click', function (event) {
+                    container.style.display = 'none';
+                    overlay.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                    document.getElementById('search_content').style.display = 'none';
+                    document.getElementById('search_modal').style.height = 'auto';
+                    document.getElementsByClassName('ais-SearchBox-input')[0].style.borderBottomLeftRadius = '10px';
+                    document.getElementsByClassName('ais-SearchBox-input')[0].style.borderBottomRightRadius = '10px';
+                    searchCount = 0;
+                });
+
+                window.addEventListener('resize', function (event) {
+                    if (window.innerWidth < 768 && search.helper.state.query != '') {
+                        document.getElementById('search_modal').style.height = '100%';
+                    } else {
+                        document.getElementById('search_modal').style.height = 'auto';
+                    }
+                });
+            }
+
+            return openSearch;
+            }
+        })();
+    </script>
+    <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        #search_overlay {
+            z-index: 2147483647;
+            position: fixed;
+            inset: 0px;
+            display: none;
+            backdrop-filter: blur(0.25em);
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        #search_inner_overlay {
+            position: absolute;
+            inset: 0px;
+            --bg-opacity: 1;
+            background-color: rgba(55, 65, 81, var(--bg-opacity));
+            opacity: 0.75;
+        }
+
+        #search_container {
+            z-index: 2147483647;
+            position: fixed;
+            inset: 0px;
+            display: none;
+            align-items: flex-start;
+            background-color: rgba(255, 255, 255, var(--bg-opacity));
+            outline: transparent solid 2px;
+            outline-offset: 2px;
+            padding: 0;
+        }
+
+        #search_container div,
+        #search_container p,
+        #search_container table {
+            font-weight: 400;
+        }
+
+        #search_modal {
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 80em;
+            background-color: #fff;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            max-height: 100%;
+        }
+
+        #search_sort {
+            margin-right: 20px;
+        }
+
+        #search_region_select {
+            display: block;
+        }
+
+        #search_region_select > div::before {
+            content: 'Region';
+            margin-right: 10px;
+        }
+
+        #search_region {
+            display: none;
+        }
+
+        .ais-SearchBox-form {
+            background: none;
+            font-size: 1.25rem;
+            height: 4.5rem;
+        }
+
+        .ais-SearchBox-input {
+            border-radius: 10px;
+            padding-left: 3.5rem;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .ais-SearchBox-input, .ais-SearchBox-form::before, .ais-SearchBox-reset {
+            font-size: 1.3em;
+        }
+
+        .ais-SearchBox-reset {
+            display: flex !important;
+        }
+
+        .ais-SearchBox-form::before {
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 28px;
+            height: 28px;
+            margin-top: -13px;
+        }
+
+        .ais-SearchBox-resetIcon {
+            width: 15px;
+            height: 15px;
+        }
+
+        .ais-SearchBox-input:focus, .ais-HitsPerPage-select:focus, .ais-SortBy-select:focus {
+            outline: 0;
+            border: 1px solid #d6d6e7;
+        }
+
+        #search_content {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        #search_panel, #search_region {
+            padding: 0 1.5rem;
+        }
+
+        #search_panel {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.875em;
+            --text-opacity: 1;
+            color: rgba(107, 114, 128, var(--text-opacity));
+            flex-direction: column;
+        }
+
+        .ais-Stats-text {
+            padding: 0px;
+            margin: 0px;
+            font-size: 1.125rem;
+            line-height: 1.75rem;
+            --text-opacity: 1;
+            color: rgba(37, 47, 63, var(--text-opacity));
+        }
+
+        .ais-Stats, .ais-HitsPerPage, .ais-SortBy, .ais-MenuSelect-select {
+            margin-top: 20px;
+        }
+
+        .ais-HitsPerPage-select, .ais-SortBy-select, .ais-MenuSelect-select {
+            width: fit-content;
+            height: 2em;
+        }
+
+        #search_per_page, #search_panel > div {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+
+        #search_panel > div:last-child {
+            flex-wrap: wrap;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #d6d6e7;
+        }
+
+        .ais-HitsPerPage:before {
+            content: 'Result';
+            margin-right: 10px;
+        }
+
+        .ais-SortBy:before {
+            content: 'Sort';
+            margin-left: 20px;
+            margin-right: 10px;
+        }
+
+        .ais-Menu {
+            border-bottom: 1px solid #d6d6e7;
+        }
+
+        .ais-Menu-list {
+            display: flex;
+        }
+
+        .ais-Menu-item {
+            padding: 0.75em 1em;
+        }
+
+        .ais-Menu-item--selected {
+            border-style: solid;
+            border-width: 0px 0px 2px;
+            border-color: transparent transparent rgb(102, 126, 234);
+        }
+
+        .ais-Menu-label {
+            font-weight: 400 !important;
+        }
+
+        .ais-Menu-link {
+            font-size: 16px;
+            --text-opacity: 1;
+            color: rgba(107, 114, 128, var(--text-opacity));
+        }
+
+        .ais-Menu-link:hover {
+            text-decoration: none;
+            --text-opacity: 1;
+            color: rgba(55, 65, 81, var(--text-opacity));
+        }
+
+        .ais-Menu-item--selected .ais-Menu-link, .ais-Menu-item--selected .ais-Menu-link:hover {
+            color: rgb(102, 126, 234);
+        }
+
+        #search_results {
+            display: flex;
+            overflow: hidden;
+        }
+
+        .ais-Hits {
+            overflow-y: scroll;
+            flex-grow: 1;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .ais-Hits-item {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            box-shadow: none;
+        }
+
+        .ais-Hits-item > h3 {
+            margin: 0;
+            font-size: 1rem;
+            font-weight: 500;
+            overflow-wrap: break-word;
+        }
+
+        .ais-Hits-item > h3 > a {
+            margin: 0;
+            font-size: 1rem;
+            font-weight: 500;
+            overflow-wrap: break-word;
+            --text-opacity: 1;
+            color: rgba(37, 47, 63, var(--text-opacity));
+        }
+
+        .ais-Hits-item > a {
+            font-size: 0.75rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            --text-opacity: 1;
+            color: rgba(159, 166, 178, var(--text-opacity));
+        }
+
+        .ais-Hits-item > p {
+            padding: 0px;
+            margin: 0.25em 0px 0px;
+            overflow: hidden;
+            font-size: 0.875rem;
+            --text-opacity: 1;
+            color: rgba(107, 114, 128, var(--text-opacity));
+        }
+
+        .ais-Hits-item a:hover {
+            color: rgb(102, 126, 234) !important;
+        }
+
+        .ais-Hits--empty {
+            padding: 10em 3em;
+            text-align: center;
+        }
+
+        .ais-Hits--empty > h1 {
+            padding: 0px;
+            margin: 0px;
+            --text-opacity: 1;
+            color: rgba(37, 47, 63, var(--text-opacity));
+            font-size: 1.875em;
+            font-weight: 600;
+            text-transform: none;
+            letter-spacing: -0.025em;
+        }
+
+        .ais-Hits--empty > p {
+            padding: 0px;
+            margin: 0px;
+            --text-opacity: 1;
+            color: rgba(107, 114, 128, var(--text-opacity));
+        }
+
+        .ais-Pagination {
+            display: flex;
+            padding: 0.875rem 1.5rem 1.5rem;
+            justify-content: center;
+        }
+
+        .ais-Pagination-link {
+            padding: 20px 17px;
+            font-size: 16px;
+            --text-opacity: 1;
+            color: rgba(107, 114, 128, var(--text-opacity));
+        }
+
+        .ais-Pagination-link:hover {
+            --text-opacity: 1;
+            color: rgba(107, 114, 128, var(--text-opacity));
+            text-decoration: none;
+        }
+
+        .ais-Pagination-item:not(.ais-Pagination-item--selected):not(.ais-Pagination-item--disabled) > .ais-Pagination-link:hover {
+            background: rgb(224, 224, 235);
+        }
+
+        .ais-Pagination-item--selected > .ais-Pagination-link {
+            color: rgb(255, 255, 255);
+            background: rgb(102, 126, 234);
+        }
+
+        .ais-Pagination-item--selected > .ais-Pagination-link:hover {
+            color: rgb(255, 255, 255);
+            background: rgb(90, 103, 216);
+        }
+
+        .ais-Pagination-item--disabled > .ais-Pagination-link:hover {
+            cursor: not-allowed;
+            color: #b6b7d5;
+        }
+
+        @media only screen and (min-width: 768px) {
+            #search_container {
+                padding: 2.5em;
+            }
+
+            #search_modal {
+                max-height: calc(100% - 3em);
+            }
+
+            .ais-Stats {
+                margin: 20px 0;
+            }
+
+            .ais-HitsPerPage, .ais-SortBy, .ais-MenuSelect-select {
+                margin: 0;
+            }
+        }
+
+        @media only screen and (min-width: 992px) {
+            #search_region_select {
+                display: none;
+            }
+
+            #search_region {
+                display: block;
+            }
+
+            #search_panel {
+                flex-direction: row;
+            }
+
+            #search_panel > div:last-child {
+                padding-bottom: 0;
+                border-bottom: none;
+            }
+
+            #search_sort {
+                margin: 0;
+            }
+        }
+    </style>
+
+
+    <script type="text/javascript">
+        (function (d, s, id) {
+            var js, tjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id) || !d.querySelector('[name="termly-embed"]')) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "https://app.termly.io/embed-policy.min.js";
+            tjs.parentNode.insertBefore(js, tjs);
+        }(document, 'script', 'termly-jssdk'));</script>
+
+    <script>
+        (function() {
+            function displayContactUs(value = true) {
+                const modal_container = document.getElementById("custom_modal_contact_us");
+                if (!modal_container) return;
+
+                modal_container.style.display = value ? "block" : "none";
+
+                if (value) {
+                    document.body.classList.add("custom-modal-open");
+                } else {
+                    document.body.classList.remove("custom-modal-open");
+                }
+            }
+
+            function displayElement(query, show = true, displayValue = 'block') {
+                const elements = document.querySelectorAll(query);
+
+                elements.forEach((element) => {
+                    if (show)
+                        element.style.display = displayValue;
+                    else
+                        element.style.display = 'none';
+                });
+            }
+
+            // function checkUserAccessToDataHub(has_data_hub) {
+            //     if (!has_data_hub) return;
+
+            //     try {
+            //         if (!Pelcro.user.isAuthenticated()) {
+            //             displayContactUs(true);
+            //             return;
+            //         }
+
+            //         const hasEntitlement = Pelcro.user.isEntitledTo("data-hub");
+            //         if (!hasEntitlement) {
+            //             displayContactUs(true);
+            //             return;
+            //         }
+
+            //         const user = Pelcro.user.read();
+
+            //         const hasValidSubscription = (user?.subscriptions ?? []).some(sub =>
+            //             (sub.status === "active" || sub.status === "trialing") &&
+            //             sub.plan?.product?.entitlements?.includes("data-hub")
+            //         );
+
+            //         const hasValidMembership = (user?.memberships ?? []).some(membership =>
+            //             membership.status === "active" &&
+            //             (membership.subscription?.status === "active" || membership.subscription?.status === "trialing") &&
+            //             membership.subscription?.plan?.product?.entitlements?.includes("data-hub")
+            //         );
+
+            //         const isValidAccess = hasValidSubscription || hasValidMembership;
+
+            //         displayContactUs(!isValidAccess);
+            //     } catch (error) {
+            //         console.error("Error checking data hub access:", error);
+            //         displayContactUs(true);
+            //     }
+            // }
+
+            document.addEventListener("PelcroSiteLoaded", function() {
+                try {
+                    function pelcroLogin() {
+                        displayElement('.pelcro-dashboard-button');
+                        displayElement('.pelcro-logout-button');
+                        displayElement('.pelcro-login-button', false);
+                    }
+
+                    function pelcroLogout() {
+                        displayElement('.pelcro-dashboard-button', false);
+                        displayElement('.pelcro-logout-button', false);
+                        displayElement('.pelcro-login-button');
+                    }
+
+                    //const page_tags = Pelcro.helpers.getOgArticleTags();
+                    //const has_data_hub = page_tags && page_tags.includes("data-hub");
+                    //const user_isAuthenticated = Pelcro.user.isAuthenticated();
+
+                    // if (has_data_hub) {
+                    //     if (!user_isAuthenticated){
+                    //         displayContactUs(true);
+                    //     }
+                    //     else {
+                    //         displayContactUs(false);
+                    //     }
+                    // }
+
+                    if (!Pelcro.user.isAuthenticated()) {
+                        pelcroLogout();
+                    }
+
+                    const logoutBtn = document.querySelectorAll(".pelcro-logout-button");
+
+                    logoutBtn.forEach((btn) => {
+                        btn.addEventListener('click', function () {
+                            Pelcro.user.logout();
+                            Pelcro.modalManager.show("login");
+                        });
+                    });
+
+                    document.addEventListener('PelcroUserLogout', function() {
+                        pelcroLogout();
+                        // if (has_data_hub) {
+                        //     displayContactUs(true);
+                        // }
+
+                    });
+
+                    document.addEventListener('PelcroUserLoggedIn', function() {
+                        pelcroLogin();
+                        //checkUserAccessToDataHub(has_data_hub);
+                    });
+
+                    document.addEventListener('PelcroUserLoaded', function() {
+                        pelcroLogin();
+                        //checkUserAccessToDataHub(has_data_hub);
+                    });
+                } catch (error) {
+                    console.error("Error in Pelcro site initialization:", error);
+                }
+            });
+
+            function observePelcroApp(callback) {
+                const observer = new MutationObserver((mutations, obs) => {
+                    if (document.getElementById("pelcro-app")) {
+                        obs.disconnect();
+                        callback();
+                    }
+                });
+
+                observer.observe(document.body, { childList: true, subtree: true });
+            }
+
+            observePelcroApp(() => {
+                try {
+                    const buttons =  document.querySelectorAll(".pelcro-subscribe-button, .pelcro-purchase-button");
+                    Array.from(buttons).forEach(button => {
+                        button.classList.add("pelcro-active-button");
+                    });
+                } catch (error) {
+                    console.error("Error processing Pelcro app:", error);
+                }
+            });
+        })();
+    </script>
+
+    
+    
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a680b3067cd741b5',t:'MTc5Njk1MjM2Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a680b3067cd741b5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

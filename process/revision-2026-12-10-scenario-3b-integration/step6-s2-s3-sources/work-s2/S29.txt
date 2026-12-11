@@ -1,0 +1,182 @@
+TMCnet VoIP, CRM, Call Center and Technology Blogs 
+ Menu 
+ CONTACT | LOGIN | SIGNUP | NEWSLETTERS | WEBINARS 
+ Communities Build Your Own 
+ » Business VoIP 
+ » Call Center Management 
+ » Call Center Scheduling 
+ » Call Center QA 
+ » SD-WAN 
+ » Shaping Influence 
+ » TMC Insight 
+ » Virtual PBX 
+ » Workforce Management 
+ Publications Tech Magazines 
+ Internet Telephony Magazine 
+ CUSTOMER 
+ Cloud Computing Magazine 
+ IoT EVOLUTION MAGAZINE 
+ Events TechSuperShow 
+ AI Agent Event 
+ February 9-11, 2027 
+ MSPEXPO 
+ February 9-11, 2027 
+ Future of CX Expo 
+ February 9-11, 2027 
+ ITEXPO 
+ February 9-11, 2027 
+ Generative AI Expo 
+ February 9-11, 2027 
+ Enterprise Cybersecurity Expo 
+ February 9-11, 2027 
+ Enterprise Communications Summit 
+ February 9-11, 2027 
+-->
+ PQC Expo 
+ February 9-11, 2027 
+ 6G EXPO 
+ February 9-11, 2027 
+-->
+ Intelligent Video Expo 
+ February 9-11, 2027 
+-->
+ Awards Apply now 
+ Technologies Industries 
+ CustomerZone360 
+ Future of Work 
+ HealthTechzone 
+ Information Technology 
+ MSP Today 
+ TechZone360 
+ GenAI Today 
+ WebRTC World 
+ More Resources 
+ TMCnet Resources 
+ ApexTechServices 
+ Awards 
+ Blogs 
+ Buyers' Guide 
+-->
+ Content Marketing 
+ TMC Insight 
+ Research Reports 
+ Snapshots 
+ Strategic Solutions Series 
+-->
+ TMCLabs 
+ TMCnet Workplace Excellence Awards 
+-->
+ Videos 
+ Webinars 
+ White Papers 
+ About TMCnet 
+ Contributors 
+ Contact Us 
+ Corporate News 
+ Directions 
+ Employment 
+-->
+ Management 
+ Media Kit 
+ PR Resources 
+ TMCnet Services 
+ Technology Marketing Corporation 
+ Subscriptions 
+ FREE Magazine Subscriptions 
+ FREE eNewsletters 
+ News Alerts and Custom RSS Feeds 
+ HOT TOPICS 
+ MSP Today 
+ IoT Evolution World 
+ Generative AI Expo 
+ Future of Work 
+ VIDEOS 
+ WHITE PAPERS 
+ WEBINARS 
+ TMC Insight 
+ VIDEOS 
+-->
+ MEDIA KIT 
+ FREE eNEWSLETTERS 
+ ITEXPO Begins in:
+ TMCnet BLOGGERS
+ Opportunities for Industry Recognition 
+-->
+ The opinions and views expressed in comments, blogs, etc. are those of the authors
+ alone and not necessarily those of TMC, TMCnet, or its editors. TMCnet reserves
+ the right to edit, delete, or otherwise make changes to the content that appears
+ on these pages at its own discretion and as it deems necessary.
+ News, Analysis and Thought Leadership 
+ By 
+ Rich Tehrani 
+ CEO Insights 
+ By 
+ Bill Miller 
+ UPCOMING WEBINARS
+ The Last SIM You Will Ever Need: How SGP.32 Ends the Physical SIM Era in IoT 
+ REGISTER NOW 
+ VIEW ALL WEBINARS 
+ RESOURCE CENTER
+ eBook: The Power of Emotion in Customer Service 
+ DOWNLOAD NOW 
+ eBook: The Innovator's Guide to the Digital-First Contact Center 
+ DOWNLOAD NOW 
+ Checklist: Power of Emotion. Turn Customers into Fans 
+ DOWNLOAD NOW 
+-->
+ FEATURED WHITEPAPERS
+ Why IoT projects stall - and how to keep them on track 
+ DOWNLOAD NOW 
+ Designing for Longevity: A 5G RedCap Connectivity Guide for Industrial OEMs 
+ DOWNLOAD NOW 
+ Designing a Cyber Resilient Business: A Minimum Viable Company Playbook 
+ DOWNLOAD NOW 
+ Cybersecurity in the Age of AI: Moving from Fragile to Resilient 
+ DOWNLOAD NOW 
+ N-able 2025 Annual Threat Report 
+ DOWNLOAD NOW 
+ Sign up to receive our updates and other TMCnet news!
+ 2 Trap Falls Road Suite 106, Shelton, CT 06484 USA 
+ Ph: +1-203-852-6800, 800-243-6002 
+General comments: [email protected] 
+ Comments about this site: [email protected] 
+ Quick Links 
+ Communities 
+ PUBLICATIONS 
+ EVENTS 
+ AWARDS 
+ TECHNOLOGIES 
+ BLOGS 
+ SUBSCRIPTIONS
+ FREE Magazine Subscriptions 
+ FREE eNewsletters 
+ News Alerts and Custom RSS Feeds 
+ Subscribe to our FREE eNewsletters 
+ CLICK HERE 
+ Powered by TMC 
+ © 2026 Technology Marketing Corporation. All rights reserved | Privacy Policy 
+ adroll_adv_id = "74ULVW4S5ZA33EAH5BQNQK";
+ adroll_pix_id = "S4A7LAOJNFGOXOBTQZ4VN5";
+ /* OPTIONAL: provide email to improve user identification */
+ /* adroll_email = "username@example.com"; */
+ (function () {
+ var _onload = function(){
+ if (document.readyState && !/loaded|complete/.test(document.readyState)){setTimeout(_onload, 10);return}
+ if (!window.__adroll_loaded){__adroll_loaded=true;setTimeout(_onload, 50);return}
+ var scr = document.createElement("script");
+ var host = (("https:" == document.location.protocol) ? "https://s.adroll.com" : "http://a.adroll.com");
+ scr.setAttribute('async', 'true');
+ scr.type = "text/javascript";
+ scr.src = host + "/j/roundtrip.js";
+ ((document.getElementsByTagName('head') || [null])[0] ||
+ document.getElementsByTagName('script')[0].parentNode).appendChild(scr);
+ };
+ if (window.addEventListener) {window.addEventListener('load', _onload, false);}
+ else {window.attachEvent('onload', _onload)}
+ }());
+-->
+ × 
+document.cookie = "poptmcpop=poptmcpop";
+cookieGood = (document.cookie.toString().indexOf("poptmcpop=poptmcpop") >= 0);
+if (navigator.cookieEnabled && cookieGood && document.cookie.toString().indexOf("popnow=yes") 
+-->

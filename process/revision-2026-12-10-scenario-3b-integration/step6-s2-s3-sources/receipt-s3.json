@@ -1,0 +1,1299 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-11T01:59:41Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "S01",
+      "title": "ABA Formal Opinion 512, Generative AI Tools (official ABA page)",
+      "doi": null,
+      "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "S02",
+      "title": "Dahl, Magesh, Suzgun and Ho, Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models (Journal of Legal Analysis 16(1))",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "S03",
+      "title": "Crosby company blog, Building safer lawyer agents (displayed title; page title: AI Agent Insurance: Why Crosby Insured Its Legal Agents)",
+      "doi": null,
+      "url": "https://crosby.ai/blog/ai-agent-insurance",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "AI Agent Insurance: Why Crosby Insured Its Legal Agents | Crosby | The AI-Powered Law Firm"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S04",
+      "title": "NALP press release, Perspectives on 2025 Law Student Recruiting (26 January 2026)",
+      "doi": null,
+      "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S05",
+      "title": "NALP research on lateral hiring, NALP Bulletin+ May 2026",
+      "doi": null,
+      "url": "https://www.nalp.org/0526research",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "NALP | U.S. Law Firm Lateral Hiring Shows Broad Growth in 2025"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S06",
+      "title": "Thomson Reuters Institute, Law Firm Financial Index Q3 2026: Expense pressure dampens law firms' hottest summer",
+      "doi": null,
+      "url": "https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Law Firm Financial Index Q3 2026: Expense pressure dampens law firms’ hottest summer | Thomson Reuters Institute"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S07",
+      "title": "Thoughtworks, Jev and the rise of decision models: what you need to know and why they matter (Ken Mugrage, 12 October 2026)",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S11",
+      "title": "Masanet et al., Recalibrating global data center energy-use estimates (Science)",
+      "doi": "10.1126/science.aba3758",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Recalibrating global data center energy-use estimates",
+            "doi": "10.1126/science.aba3758"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Recalibrating global data center energy-use estimates",
+            "doi": "https://doi.org/10.1126/science.aba3758",
+            "id": "https://openalex.org/W3007855629",
+            "year": 2020
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "S14",
+      "title": "Luccioni, Jernite and Strubell, Power Hungry Processing: Watts Driving the Cost of AI Deployment? (FAccT 2024)",
+      "doi": "10.1145/3630106.3658542",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "10.1145/3630106.3658542"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "https://doi.org/10.1145/3630106.3658542",
+            "id": "https://openalex.org/W4399450035",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "S15",
+      "title": "Amoore, Cloud geographies: Computing, data, sovereignty (Progress in Human Geography)",
+      "doi": "10.1177/0309132516662147",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Cloud geographies: Computing, data, sovereignty",
+            "doi": "https://doi.org/10.1177/0309132516662147",
+            "id": "https://openalex.org/W2513125193",
+            "year": 2016
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by openalex"
+    },
+    {
+      "id": "S22",
+      "title": "ABA Formal Opinion 512 (LawNext-hosted PDF copy of S01, used for the Scenario 2 and 3 content check)",
+      "doi": null,
+      "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S23",
+      "title": "TechCrunch, Sequoia-backed Crosby launches a new kind of AI-powered law firm (Julie Bort, 17 June 2025)",
+      "doi": null,
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S24",
+      "title": "Robert Ambrogi (LawSites/LawNext), In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts (30 July 2024)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S25",
+      "title": "Business Wire (via Yahoo Finance), Testudo Provides AI Agent Insurance to Crosby as Legal AI Adoption Accelerates (25 November 2026)",
+      "doi": null,
+      "url": "https://finance.yahoo.com/technology/ai/articles/testudo-provides-ai-agent-insurance-140000363.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S26",
+      "title": "Artificial Lawyer, Crosby Insures Paralegal Agents - Interview (10 November 2026)",
+      "doi": null,
+      "url": "https://www.artificiallawyer.com/2026/11/10/crosby-insures-paralegal-agents-interview/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Crosby Insures Paralegal Agents – Interview &#8211; Artificial Lawyer"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S27",
+      "title": "Reinsurance News, Testudo provides AI agent insurance to AI-native law firm Crosby (27 November 2026)",
+      "doi": null,
+      "url": "https://www.reinsurancene.ws/testudo-provides-ai-agent-insurance-to-ai-native-law-firm-crosby/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Testudo provides AI agent insurance to AI-native law firm Crosby - Reinsurance News"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S28",
+      "title": "Insurance Business, Law firm gets Lloyd's-backed cover for AI agents that work independently (Stephen Owens, 4 December 2026)",
+      "doi": null,
+      "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599951.aspx",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Law firm gets Lloyd&#x27;s-backed cover for AI agents that work independently | Insurance Business"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S36",
+      "title": "Arizona Judicial Branch, Alternative Business Structure page",
+      "doi": null,
+      "url": "https://www.azcourts.gov/cld/Alternative-Business-Structure",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Alternative Business Structure"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S37",
+      "title": "Above the Law, The Heppner And Warner Rulings: Hobgoblin Consistency Or An Application Of Principle? (March 2026)",
+      "doi": null,
+      "url": "https://abovethelaw.com/2026/03/the-heppner-and-warner-rulings-hobgoblin-consistency-or-an-application-of-principle/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "The Heppner And Warner Rulings: Hobgoblin Consistency Or An Application Of Principle? - Above the Law"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S38",
+      "title": "Above the Law, Does Asking ChatGPT A Legal Question Make It Discoverable? It Depends! (February 2026)",
+      "doi": null,
+      "url": "https://abovethelaw.com/2026/02/does-asking-chatgpt-a-legal-question-make-it-discoverable-it-depends/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Does Asking ChatGPT A Legal Question Make It Discoverable? It Depends! - Above the Law"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S40",
+      "title": "Robert Ambrogi (LawSites/LawNext), Arizona Is First State To Eliminate Ban On Nonlawyer Ownership Of Law Firms (August 2020)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2020/08/arizona-is-first-state-to-eliminate-ban-on-nonlawyer-ownership-of-law-firms.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Arizona Is First State To Eliminate Ban On Nonlawyer Ownership Of Law Firms | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S41",
+      "title": "Robert Ambrogi (LawSites/LawNext), Five Years After Reform: Stanford Study Offers Comprehensive Look at Legal Innovation in Arizona and Utah (June 2025)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2025/06/five-years-after-reform-stanford-study-offers-comprehensive-look-at-legal-innovation-in-arizona-and-utah.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Five Years After Reform: Stanford Study Offers Comprehensive Look at Legal Innovation in Arizona and Utah | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S42",
+      "title": "Robert Ambrogi (LawSites/LawNext), Utah Sandbox OKs Two Programs Enabling Non-Lawyers To Give Legal Advice On Medical Debt (May 2021)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2021/05/utah-sandbox-oks-two-programs-enabling-non-lawyers-to-give-legal-advice-on-medical-debt.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Utah Sandbox OKs Two Programs Enabling Non-Lawyers To Give Legal Advice On Medical Debt | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S43",
+      "title": "Robert Ambrogi (LawSites/LawNext), Norm Ai Raises $50 Million from Blackstone, Launches AI-Native Law Firm (November 2025)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2025/11/norm-ai-raises-50-million-from-blackstone-launches-ai-native-law-firm.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Norm Ai Raises $50 Million from Blackstone, Launches AI-Native Law Firm | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S44",
+      "title": "Robert Ambrogi (LawSites/LawNext), From Product to Practice - Why Casetext's Former CTO Founded General Legal, An AI Native Law Firm (July 2026)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2026/07/lawnext-from-product-to-practice-why-casetexts-former-cto-founded-general-legal-an-ai-native-law-firm.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "LawNext: From Product to Practice - Why Casetext’s Former CTO Founded General Legal, An AI Native Law Firm | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S45",
+      "title": "Robert Ambrogi (LawSites/LawNext), Report From Thomson Reuters and Georgetown Law Says 2024 Was the Beginning of the End for the Traditional Law Firm Business Model (January 2025)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2025/01/report-from-thomson-reuters-and-georgetown-law-says-2024-was-the-beginning-of-the-end-for-the-traditional-law-firm-business-model.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Report from Thomson Reuters and Georgetown Law Says 2024 Was the Beginning of the End for the Traditional Law Firm Business Model | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S47",
+      "title": "Above the Law, Content And Context Matter When Your Clients Use AI (October 2026)",
+      "doi": null,
+      "url": "https://abovethelaw.com/2026/10/content-and-context-matter-when-your-clients-use-ai/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Content And Context Matter When Your Clients Use AI - Above the Law"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S48",
+      "title": "JD Supra, AI Conversations Are Becoming Discoverable Evidence: What a New Federal Court Ruling Means",
+      "doi": null,
+      "url": "https://www.jdsupra.com/legalnews/ai-conversations-are-becoming-5582306/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "AI Conversations Are Becoming Discoverable Evidence: What a New Federal Court Ruling Means for Litigation and Preservation | Rumberger | Kirk - JDSupra"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S51",
+      "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models (Journal of Law, Globalisation and Policy 10(3))",
+      "doi": "10.56201/jlgp.vol.10.no3.2025.pg150.176",
+      "url": "https://doi.org/10.56201/jlgp.vol.10.no3.2025.pg150.176",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models",
+            "doi": "10.56201/jlgp.vol.10.no3.2025.pg150.176"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models",
+            "doi": "https://doi.org/10.56201/jlgp.vol.10.no3.2025.pg150.176",
+            "id": "https://openalex.org/W7220394883",
+            "year": 2026
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models – Abstract | JLGP | IIARD Journals"
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "S52",
+      "title": "ABA Model Rule 1.6, Confidentiality of Information (ABA page as archived 30 December 2024)",
+      "doi": null,
+      "url": "https://web.archive.org/web/20241230033746/https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_6_confidentiality_of_information/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Rule 1.6: Confidentiality of Information"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S53",
+      "title": "Federal Rule of Civil Procedure 26, Duty to Disclose; General Provisions Governing Discovery (Cornell LII)",
+      "doi": null,
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Rule 26. Duty to Disclose; General Provisions Governing Discovery | Federal Rules of Civil Procedure | US Law | LII / Legal Information Institute"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S54",
+      "title": "United States v. Heppner, No. 25 Cr. 503 (JSR), ECF No. 27 (S.D.N.Y. Feb. 17, 2026) (memorandum stating reasons for a Feb. 10, 2026 bench ruling)",
+      "doi": null,
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S55",
+      "title": "United States v. Heppner, CourtListener docket (S.D.N.Y. 1:25-cr-00503)",
+      "doi": null,
+      "url": "https://www.courtlistener.com/docket/71872024/united-states-v-heppner/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "S56",
+      "title": "United States v. Heppner, CourtListener opinion page resolved from 820 F. Supp. 3d 292 (reporter-cite confirmation only)",
+      "doi": null,
+      "url": "https://www.courtlistener.com/opinion/11085399/united-states-v-bradley-heppner/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 202,
+        "title": ""
+      },
+      "status": "verified",
+      "basis": "link answered 202"
+    },
+    {
+      "id": "S57",
+      "title": "Warner v. Gilbarco, Inc., No. 2:24-cv-12333, ECF No. 94 (E.D. Mich. Feb. 10, 2026) (Patti, M.J.)",
+      "doi": null,
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mied.379552/gov.uscourts.mied.379552.94.0.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S58",
+      "title": "Warner v. Gilbarco, Inc., CourtListener opinion page resolved from 820 F. Supp. 3d 629 (reporter-cite confirmation only)",
+      "doi": null,
+      "url": "https://www.courtlistener.com/opinion/11096752/sohyon-warner-v-gilbarco-inc/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 202,
+        "title": ""
+      },
+      "status": "verified",
+      "basis": "link answered 202"
+    },
+    {
+      "id": "S59",
+      "title": "Morgan v. V2X, Inc., No. 1:25-cv-01991-SKC-MDB, Doc. 65 (D. Colo. Mar. 30, 2026) (Dominguez Braswell, M.J.)",
+      "doi": null,
+      "url": "https://websitedc.s3.amazonaws.com/documents/Morgan_v._V2X_USA_30_March_2026.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S60",
+      "title": "Tate Group Automotive, LLC v. Legacy Automotive Capital, LLC, No. 25-BC11B-0020 (Tex. Bus. Ct., 11th Div. June 3, 2026) (Dorfman, J.) (minute entry, stated not to be final)",
+      "doi": null,
+      "url": "https://websitedc.s3.amazonaws.com/documents/Tate_Group_v._LEgacy_USA_3_June_2026.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S61",
+      "title": "Shealy v. Seaside Investments, LLC, No. 2684CV00799-BLS2 (Mass. Super. Ct. June 2026) (Squires-Lee, J.) (hosted copy, date line blank)",
+      "doi": null,
+      "url": "https://masslawyersweekly.com/files/2026/07/09-070-26.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S62",
+      "title": "Nixon Peabody, Lessons from Shealy v. Seaside: When Client AI Use Can Sink Work-Product Protection (29 July 2026)",
+      "doi": null,
+      "url": "https://www.nixonpeabody.com/insights/alerts/2026/07/29/lessons-from-shealy-v-seaside-when-client-ai-use-can-sink-work-product-protection",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Lessons from Shealy v. Seaside: When client AI use can sink work product protection | Nixon Peabody Litigation &amp; Technology Alert | Nixon Peabody LLP"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S64",
+      "title": "Gibson Dunn client alert, AI Privilege Waivers: SDNY Rules Against Privilege Protection for Consumer AI Outputs (20 February 2026)",
+      "doi": null,
+      "url": "https://www.gibsondunn.com/ai-privilege-waivers-sdny-rules-against-privilege-protection-for-consumer-ai-outputs/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S65",
+      "title": "Bloomberg Law Legal Exchange Insights, D'Ambra, Blanchard and Elder, Courts Reject AI Waiver Rule. Chat Use Doesn't Kill Privilege (13 November 2026, updated 18 November 2026)",
+      "doi": null,
+      "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/courts-reject-ai-waiver-rule-chat-use-doesnt-kill-privilege",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Courts Reject AI Waiver Rule. Chat Use Doesn’t Kill Privilege (Correct)"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "a8ad50b5cde2ecc974e132d4d175b304c01e6194a4519192c5cc272185244d6b"
+}

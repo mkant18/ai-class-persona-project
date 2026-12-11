@@ -1,0 +1,286 @@
+-->
+ Texas Courts Strengthen Filing Verification Requirements: What the New Rules Mean for Litigators and the Use of AI | Michael Best - JDSupra 
+ Menu
+ News & Insights 
+ Popular
+ Labor & Employment 
+ Finance & Banking 
+ Intellectual Property 
+ Health & Healthcare 
+ Environmental Issues 
+ more… 
+ Business
+ Insurance 
+ Commercial Real Estate 
+ Corporate Taxes 
+ Immigration 
+ Securities 
+ more… 
+ Personal
+ Residential Real Estate 
+ Estate Planning 
+ Civil Rights 
+ Personal Taxes 
+ Bankruptcy 
+ more… 
+ Jump to: Latest Updates » 
+ Trending [ 7 ] 
+ [Survey] What Do Firms, Clients, and Attorneys Think About Lateral Moves? 
+ [Latest On:] Artificial Intelligence 
+ [Hot Topic] Employer Liability Issues 
+ [Hot Topic] Data Centers 
+ Stay Informed: Popular Reads on JD Supra 
+ Meet JD Supra's Top Authors! 
+ Build a Morning News Digest: Easy, Custom Content, Free! 
+ Browse All Law News Topics » 
+ Find Author 
+ By Business Matters
+ Labor & Employment 
+ Finance & Banking 
+ Intellectual Property 
+ Insurance 
+ Taxes 
+ See All Subjects » 
+-->
+ By Personal Issues
+ Civil Rights 
+ Family Matters 
+ Personal Injury 
+ Wills, Trusts, & Estate Planning 
+ Worker’s Compensation 
+ See All Subjects » 
+-->
+ By Location
+ California 
+ New York 
+ Texas 
+ Canada 
+ United Kingdom 
+ See All Locations » 
+-->
+ Subscribe 
+ Custom Email Digests 
+ Build a custom email digest by following topics, people, and firms published on JD Supra.
+ X (formerly Twitter) 
+ RSS 
+ Feeds for Publishers 
+ For Reporters 
+ My Account 
+ Log In 
+ December 9, 2026 
+ Texas Courts Strengthen Filing Verification Requirements: What the New Rules Mean for Litigators and the Use of AI
+ Katie A. Fillmore 
+ Michael Best 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Contact 
+ LinkedIn
+ Facebook
+ X
+ Send 
+ Embed 
+ To embed, copy and paste the code into your website or blog:
+ Effective January 1, 2027, amendments to Texas procedural rules will expressly require attorneys to verify the accuracy of court filings, including legal citations, quotations, and judicial holdings. The changes also expand and clarify courts’ authority to impose sanctions for noncompliant filings. On December 4, 2026, the Supreme Court of Texas and the Texas Court of Criminal Appeals approved amendments to Texas Rules of Appellate Procedure 9 and 52. The Supreme Court also approved a substantial revision of Texas Rule of Civil Procedure 13 and repealed Rule 57. Although the amendments address several aspects of litigation practice, their central purpose is clear: reinforcing attorneys’ responsibility for the accuracy of materials submitted to courts, particularly as artificial intelligence becomes increasingly integrated into legal research and drafting. The changes do not prohibit attorneys from using AI. Instead, they establish express verification requirements that apply regardless of whether AI was involved in preparing a filing. For Texas litigators, the amendments provide an important reminder that technological tools may assist with legal work, but they do not replace an attorney’s responsibility to ensure the accuracy of submissions to the court. The amendments take effect January 1, 2027.
+ 1. Rule 13: A More Express Obligation to Verify Court Filings
+ Texas Rule of Civil Procedure 13 has long addressed the certification accompanying an attorney’s signature on a pleading and the potential consequences of filing groundless pleadings in bad faith or for purposes of harassment. The amended rule goes further by expressly addressing the accuracy of court filings. Under amended Rule 13(c), an attorney or self-represented party signing a filing represents to the court that the signer has:
+ Reviewed the filing and either verified its accuracy, including that legal citations, quotations, and holdings are not fabricated, or ensured that another attorney verified its accuracy; and
+ Determined, to the best of the signer's knowledge, information, and belief formed after reasonable inquiry, that the filing is not groundless, brought in bad faith, or brought for purposes of harassment.
+ This is a significant development because the rule now expressly addresses the reliability of legal authorities and representations contained in filings. The accompanying comment explains that the verification requirement was adopted principally to address concerns about the improper use of artificial intelligence, which can increase the risk of fabricated authorities, quotations, and holdings appearing in court submissions. Importantly, however, the rule applies regardless of whether AI was used. The comment also clarifies that the rule is not intended to govern disagreements over the interpretation, application, or persuasive force of existing authorities. Nor is it intended to permit sanctions based on an attorney's reasonable reliance on a client's representations of fact.
+ What This Means in Practice
+ The distinction between verifying an authority's existence and debating its meaning is particularly important. An attorney who cites an actual case and advances a reasonable interpretation of its holding is not necessarily violating Rule 13 merely because opposing counsel disagrees with that interpretation. By contrast, citing a nonexistent decision or attributing fabricated language to an actual opinion directly implicates the new verification requirement. For litigation teams, this makes independent verification of authorities an essential component of the drafting and review process. The rule also expressly permits a signing attorney to ensure that another attorney has verified the filing's accuracy. This recognizes the collaborative nature of modern litigation practice, in which research and drafting responsibilities are frequently distributed among multiple attorneys. Nevertheless, the signing attorney must satisfy the rule's requirements and should have a reliable basis for knowing that the necessary verification occurred.
+ 2. Rule 13 Expands and Clarifies Sanctions Authority
+ The amendments also revise the framework governing sanctions. Previously, Rule 13 focused on filings that were groundless and brought in bad faith or for purposes of harassment. The amended rule permits sanctions for filings inconsistent with the representations required by Rule 13(c). Significantly, the accompanying comment explains that the revised rule permits sanctions for groundless filings alone. The revised rule identifies several potential sanctions, including:
+ Reprimand;
+ Contempt;
+ Striking a filing, in whole or in part;
+ Dismissal of proceedings;
+ Costs; and
+ Attorney's fees.
+ However, the rule also establishes procedural protections. Before imposing sanctions, a court must provide notice and a reasonable opportunity to respond. Any sanction must be proportionate to the violation. Further, before holding a signer in contempt, striking a filing without leave to refile, or dismissing a proceeding, the court must impose lesser sanctions or explain in its order why lesser sanctions would be insufficient. The court must also issue a written order stating the reasons for any sanctions imposed. The amended rule retains a presumption that pleadings, motions, and other papers are filed in good faith. It also expressly provides that a general denial or the amount of damages requested does not constitute a violation.
+ Practical Implications for Texas Litigation
+ The revised sanctions framework has implications beyond AI-generated filings. By expressly permitting sanctions for groundless filings alone, the amendments broaden the circumstances in which Rule 13 sanctions may be available. At the same time, the proportionality requirement, presumption of good faith, and procedural protections are intended to prevent sanctions from becoming a routine response to legitimate litigation disagreements. Practitioners should therefore distinguish between a filing that contains fabricated or demonstrably unsupported material and one that advances an aggressive but legally supportable argument. The revised rule reinforces the importance of that distinction.
+ 3. Appellate Rule 9: Verification Requirements Extend to Appellate Filings
+ The amendments to Texas Rule of Appellate Procedure 9 establish similar requirements for appellate filings. Under amended Rule 9.1(d), signing attorneys represent that they have reviewed the filing and either verified its accuracy or ensured that another attorney performed that verification. The appellate rule expressly includes verification that legal citations, quotations, holdings, and record citations are not fabricated. The inclusion of record citations is particularly significant. Appellate briefs depend heavily on accurate representations of the trial court record. An incorrect or fabricated citation to the clerk's record or reporter's record can undermine the court's ability to evaluate the arguments presented. The amended rule makes the accuracy of those citations an express component of the certification accompanying an attorney's signature. Like Rule 13, amended Rule 9 also authorizes sanctions for filings inconsistent with the required representations, subject to notice, an opportunity to respond, proportionality, and a written order. Appellate sanctions may additionally include prohibiting the filing of a document substantially similar to one previously determined to violate the rule. The accompanying comment explains that the express sanctions provision is intended to eliminate uncertainty concerning appellate courts' authority to address these violations, without limiting their existing authority to sanction other forms of noncompliance.
+ Practical Implications for Appellate Practice
+ Appellate practitioners should consider implementing separate verification procedures for legal authorities and record citations. For example:
+ Confirm that each cited case exists and supports the proposition attributed to it.
+ Compare direct quotations against the original opinions.
+ Verify that cited pages of the appellate record contain the referenced evidence or testimony.
+ Confirm that quotations from testimony accurately reflect the underlying transcript.
+ Ensure that the final filed version reflects the authorities and record materials actually reviewed.
+ These practices are particularly important when attorneys use AI tools to summarize lengthy records or assist in drafting appellate briefs. Although such tools may improve efficiency, the amended rule makes clear that responsibility for accuracy remains with the attorneys submitting the filing.
+ 4. Rule 52: Additional Protections Against Misleading Mandamus Records
+ The amendments also affect original proceedings, including petitions for writs of mandamus. Texas Rule of Appellate Procedure 52.11 addresses sanctions involving misleading appendices or records. Under the amended rule, courts may impose appropriate sanctions when an appendix or record is clearly misleading because it omits obviously important and material evidence or documents. The revised rule also expressly incorporates the notice, opportunity-to-respond, and other procedural requirements of Rule 9. The accompanying comment explains that the amendments align Rule 52 more closely with Rules 9 and 53.
+ Practical Implications for Mandamus Practice
+ Mandamus proceedings frequently require courts to evaluate significant legal questions on an expedited basis and without the ordinary development of a complete appellate record. Consequently, the materials selected for inclusion in the mandamus record can substantially influence the court's understanding of the dispute. The amended rule reinforces the importance of presenting a record that does not become misleading through the omission of obviously material information. For practitioners, this means that preparing a mandamus record requires more than identifying documents favorable to the requested relief. Attorneys should also evaluate whether excluding particular documents or evidence would create a materially misleading presentation of the proceedings below.
+ 5. Rule 57 Repealed: Signature Requirements Consolidated Into Rule 13
+ The Supreme Court also repealed Texas Rule of Civil Procedure 57. Previously, Rule 57 addressed the signing of pleadings and certain identifying information required from attorneys and parties. Those requirements have been incorporated into amended Rule 13. Under the revised rule, filings must be signed by an attorney of record when the party is represented or by the party when self-represented. The rule also specifies the contact information that must accompany signatures, including applicable addresses, telephone numbers, email addresses, and attorney identification numbers. This change primarily consolidates related procedural requirements into a single rule rather than eliminating the existing signature obligations.
+ 6. What the Amendments Mean for the Use of AI in Texas Litigation
+ Perhaps the most consequential aspect of these amendments is what they signal about the judiciary's approach to artificial intelligence. Rather than restricting AI use categorically, the Texas courts have adopted rules that focus on the accuracy and reliability of the resulting work product. This approach recognizes that AI can be useful in legal practice while also acknowledging its limitations. Generative AI tools may assist attorneys with research, drafting, document review, and the organization of complex information. But they can also produce inaccurate summaries, nonexistent citations, and quotations that do not appear in the cited authorities. The amendments address these risks by requiring verification, not by prohibiting the underlying technology. Three practical considerations follow.
+ First, AI-generated legal research requires independent verification.
+ Attorneys should not assume that a case citation, quotation, or characterization of a holding is accurate merely because an AI tool presents it confidently. Authorities should be checked against reliable sources, and quotations should be compared against the underlying decisions.
+ Second, verification procedures should be incorporated into existing workflows.
+ Litigation teams may benefit from establishing consistent procedures for confirming citations, quotations, and record references before filings are submitted. These procedures can be integrated into ordinary drafting and review processes rather than treated as a separate requirement applicable only to AI-assisted work.
+ Third, firms should clarify responsibility for verification.
+ The amended rules expressly recognize that an attorney other than the signer may perform verification. That flexibility is useful for litigation teams, but it also underscores the importance of clear internal responsibility. When multiple attorneys contribute to a filing, the team should understand who is responsible for checking authorities and record citations and how that verification is communicated to the signing attorney. These considerations are relevant regardless of whether a particular filing was prepared using AI.
+ 7. Preparing for January 1, 2027
+ With the amendments taking effect January 1, 2027, Texas practitioners should consider reviewing their filing procedures now. Potential steps include:
+ Updating filing checklists to expressly require verification of legal citations, quotations, and holdings.
+ Implementing appellate record checks to confirm the accuracy of record citations and quoted testimony.
+ Establishing clear verification responsibilities among attorneys who research, draft, review, and sign filings.
+ Reviewing AI-related policies to ensure that AI-assisted work receives appropriate independent review.
+ Updating pleading templates to reflect the consolidation of Rule 57's requirements into Rule 13.
+ Reviewing sanctions procedures to account for the revised standards and procedural protections.
+ These measures can help litigation teams incorporate the new requirements without unnecessarily disrupting established workflows.
+ Conclusion
+ The amendments to Texas Rules of Civil Procedure 13 and 57 and Texas Rules of Appellate Procedure 9 and 52 represent an important development in Texas litigation practice. Although prompted principally by concerns surrounding artificial intelligence, their reach extends beyond AI-generated content. The rules expressly reinforce attorneys' obligations to verify the accuracy of court filings, clarify the circumstances in which sanctions may be imposed, and establish procedural protections governing those sanctions. For Texas practitioners, the central takeaway is straightforward: AI may change how legal work is performed, but it does not change who is responsible for the accuracy of what is filed with the court. As AI becomes more integrated into litigation practice, the amendments provide a framework that accommodates technological developments while preserving the professional obligations fundamental to effective advocacy.
+ Primary Authority
+ Supreme Court of Texas, Misc. Docket No. 26-9092; Court of Criminal Appeals, Misc. Docket No. 26-005 (December 4, 2026). Read the final amendments and accompanying comments .
+ Send 
+ Print 
+ Report 
+ Latest Posts
+ Texas Courts Strengthen Filing Verification Requirements: What the New Rules Mean for Litigators and the Use of AI 
+ The Texas Business Court’s Rules Catch Up: Supreme Court Proposes Overhaul of Venue, Authority, and Transfer Procedures 
+ When the Agent Goes Off-Script: What California’s Lawsuit and Arizona’s Investigation Mean for Companies Using AI Agents 
+ Five Hidden Risks in Software Contracts Every Technology Leader Should Know 
+ Regulatory Risks Can Derail Corporate Deals – But Early Planning Preserves Options 
+ See more » 
+ DISCLAIMER: Because of the generality of this update, the information provided herein may not be applicable in all situations and should not be acted upon without specific legal advice based on particular situations.
+ Attorney Advertising.
+ © 
+ Michael Best 
+ Refine your interests » 
+ Written by:
+ Michael Best 
+ Contact 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Katie A. Fillmore 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ more 
+ less 
+ HELP SHAPE OUR RESEARCH
+ Are you...
+ a law firm C-suite leader?
+ general counsel/inhouse legal? or
+ a recent lateral attorney hire?
+ Share your lateral move experience in our confidential 8-minute survey.
+ Take the Survey ⟶ 
+-->
+ Published In:
+ Appeals 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Appellate Practice Guidance 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Artificial Intelligence 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Legal Ethics 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Legal Project Management 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Mandamus Petitions 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ New Rules 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Professional Responsibility 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Rules of Appellate Procedure 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Rules of Civil Procedure 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Sanctions 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Texas 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Verification Requirements 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Young Lawyers 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Civil Procedure 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Civil Remedies 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ Science, Computers & Technology 
+ + Follow 
+ x Following 
+ x Following 
+ - Unfollow 
+ more 
+ less 
+ Michael Best on:
+ "My best business intelligence, in one easy email…"
+ Your first step to building a free, personalized, morning email brief covering pertinent authors and topics on JD Supra:
+ Sign Up 
+ Log in 
+ * By using the service, you signify your acceptance of JD Supra's Privacy Policy. 
+ - hide
+ - hide
+ Back to Top 
+ Home 
+ What Is JD Supra? 
+ Subscribe 
+ Leverage Your Thought Leadership 
+ Privacy Policy 
+ Terms & Conditions 
+ Contact 
+ Team 
+ Explore 2026 Readers' Choice Awards 
+ Do Not Sell or Share My Personal Information 
+ Cookie Preferences 
+ Copyright © JD Supra, LLC

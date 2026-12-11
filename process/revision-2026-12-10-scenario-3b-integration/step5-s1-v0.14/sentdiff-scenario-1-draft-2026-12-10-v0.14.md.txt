@@ -1,0 +1,25 @@
+REMOVED OR CHANGED (old)
+- When AI drafts legal work, two questions follow it: who checks the work, and who pays when an error gets through.
+- The positions below come from a panel of nine personas, listed in the table below.
+- Each is a composite viewpoint, written as a card of priorities such as access, control or the training of junior lawyers.
+- None is a real person; each was played by an AI model working from its card.
+- Each wrote alone, without seeing the others, assumed the scenario without judging whether it would happen, and argued who does the work, who checks it and where the loss lands.
+- Their agreement is not evidence; what they wrote is material for the author's judgment.
+- They also worked from a simple frame, "the map", which sets out two axes, how costly checking is and whether the loss stays with the parties or moves to new third parties, and marks three worlds on them: scaled work, delegated work and an expert bottleneck.
+- Their positions on those branches were written afterward, at the project's request, and are tagged `[COVERAGE SUPPLEMENT]` ([SUPP] below).
+- ## The panel
+- | Persona | Card subtitle | Currency |
+- | Builders | The Access and Capability Builder | Capability, affordable expertise, productive opportunity. |
+- | Displaced | The Worker Voice and Formation Advocate | Livelihood, dignity, bargaining power, professional formation. |
+- | Disruptors | The Contestable Gatekeepers and Commons Builder | Entry, autonomy, access, freedom to challenge gatekeepers. |
+- | Environmental Critics | The Material Limits and Ecological Justice Advocate | Carbon, water, material throughput, ecological justice. |
+- | Geopolitical Hawks | The Strategic Capacity and Sovereignty Advocate | Relative security, resilience, technological sovereignty. |
+- | Humanists | The Judgment and Human Relationship Advocate | Meaning, independent judgment, reciprocity, civic agency. |
+- | Power Critics | The Accountability and Non-Domination Advocate | Contestability, democratic agency, non-domination. |
+- | Safety Community | The Controllability and Course-Correction Advocate | Controllability, reversibility, preserved future options. |
+- | Truth Defenders | The Evidence Commons and Due Process Advocate | Warranted trust, verifiable evidence, public reason. |
+- From each persona's v0.1 card.
+
+ADDED OR CHANGED (new)
++ Their positions on those branches were written afterward, at the project's request.
++ See the shared background page for the panel, the map and the evidence marks.

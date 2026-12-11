@@ -1,0 +1,465 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-11T01:38:42Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "S01",
+      "title": "ABA Formal Opinion 512, Generative AI Tools (official ABA page)",
+      "doi": null,
+      "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "S03",
+      "title": "Crosby company blog, Building safer lawyer agents (displayed title; page title: AI Agent Insurance: Why Crosby Insured Its Legal Agents)",
+      "doi": null,
+      "url": "https://crosby.ai/blog/ai-agent-insurance",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "AI Agent Insurance: Why Crosby Insured Its Legal Agents | Crosby | The AI-Powered Law Firm"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S04",
+      "title": "NALP press release, Perspectives on 2025 Law Student Recruiting (26 January 2026)",
+      "doi": null,
+      "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S05",
+      "title": "NALP research on lateral hiring, NALP Bulletin+ May 2026",
+      "doi": null,
+      "url": "https://www.nalp.org/0526research",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "NALP | U.S. Law Firm Lateral Hiring Shows Broad Growth in 2025"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S07",
+      "title": "Thoughtworks, Jev and the rise of decision models: what you need to know and why they matter (Ken Mugrage, 12 October 2026)",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S15",
+      "title": "Amoore, Cloud geographies: Computing, data, sovereignty (Progress in Human Geography)",
+      "doi": "10.1177/0309132516662147",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Cloud geographies: Computing, data, sovereignty",
+            "doi": "https://doi.org/10.1177/0309132516662147",
+            "id": "https://openalex.org/W2513125193",
+            "year": 2016
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by openalex"
+    },
+    {
+      "id": "S22",
+      "title": "ABA Formal Opinion 512 (LawNext-hosted PDF copy of S01, used for the Scenario 2 and 3 content check)",
+      "doi": null,
+      "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S24",
+      "title": "Robert Ambrogi (LawSites/LawNext), In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts (30 July 2024)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S25",
+      "title": "Business Wire (via Yahoo Finance), Testudo Provides AI Agent Insurance to Crosby as Legal AI Adoption Accelerates (25 November 2026)",
+      "doi": null,
+      "url": "https://finance.yahoo.com/technology/ai/articles/testudo-provides-ai-agent-insurance-140000363.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S26",
+      "title": "Artificial Lawyer, Crosby Insures Paralegal Agents - Interview (10 November 2026)",
+      "doi": null,
+      "url": "https://www.artificiallawyer.com/2026/11/10/crosby-insures-paralegal-agents-interview/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Crosby Insures Paralegal Agents – Interview &#8211; Artificial Lawyer"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S29",
+      "title": "TMCnet blog (Rich Tehrani), An AI law firm insured its agents. Underwriters may become AI's real regulators",
+      "doi": null,
+      "url": "https://blog.tmcnet.com/rich-tehrani/ai/an-ai-law-firm-insured-its-agents-underwriters-may-become-ais-real-regulators.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "TMCnet VoIP, CRM, Call Center and Technology Blogs"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S30",
+      "title": "Cimplifi (via JD Supra), Stepping Up to the Plate: Lawyer Duties in the Age of Generative AI",
+      "doi": null,
+      "url": "https://www.jdsupra.com/legalnews/stepping-up-to-the-plate-lawyer-duties-1693734/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Stepping Up to the Plate: Lawyer Duties in the Age of Generative AI | Cimplifi - JDSupra"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S35",
+      "title": "Digital Insurance (DIG-IN), Insurers using AI agents face audit, access, cyber concerns (Michael Shashoua, 2 December 2026)",
+      "doi": null,
+      "url": "https://www.dig-in.com/news/insurers-using-ai-agents-face-audit-access-cyber-concerns",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S39",
+      "title": "Robert Ambrogi (LawSites/LawNext), A Compendium of Legal Ethics Opinions on Gen AI, as Compiled by - You Guessed It - Gen AI (February 2025)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2025/02/a-compendium-of-legal-ethics-opinions-on-gen-ai-as-compiled-by-you-guessed-it-gen-ai.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "A Compendium of Legal Ethics Opinions on Gen AI (As Compiled by - You Guessed It - Gen AI) | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S45",
+      "title": "Robert Ambrogi (LawSites/LawNext), Report From Thomson Reuters and Georgetown Law Says 2024 Was the Beginning of the End for the Traditional Law Firm Business Model (January 2025)",
+      "doi": null,
+      "url": "https://www.lawnext.com/2025/01/report-from-thomson-reuters-and-georgetown-law-says-2024-was-the-beginning-of-the-end-for-the-traditional-law-firm-business-model.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Report from Thomson Reuters and Georgetown Law Says 2024 Was the Beginning of the End for the Traditional Law Firm Business Model | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "f76265abb47f7c627723c5d53858ad3c23f7dc9c9de595302a31c2905f1b799e"
+}

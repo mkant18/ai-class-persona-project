@@ -1,0 +1,14 @@
+Word counts — Scenario 2 v0.1 (December 10, 2026), measured with the gates.py words() convention
+(footnote markers stripped; pure-punctuation tokens excluded). Gate INFO agrees (final run).
+
+Reader layer total (incl. H1 + standfirst): 1,142 words  (~4.6 pp at 250 w/p)
+  ## Primer                                       189   (target ~180; +9)
+  ## Branch 2a — shared vendor failure             390   (target ~370; +20)
+  ## Branch 2b — clients bypass the billable hour  353   (target ~370; -17)
+  ## Across the branches                           161   (target ~160; +1)
+Sections sum:                                   1,093   (D9 analysis target ~1,080; +13, +1.2%)
+Appendix (Notes/Citations/Methods/About — outside the 27-page count per M10): 2,638 words
+
+Over-length status: the analysis total is +1.2% over D9; the residual sits in 2a (+20 against its
+working split, offset by 2b at -17). Ranked further-cut candidates for an M11 ruling are in
+changelog-v0.1.md §2. None applied without a ruling; v0.1 is a draft, not reported as final length.

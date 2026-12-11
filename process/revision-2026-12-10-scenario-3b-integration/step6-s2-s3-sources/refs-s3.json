@@ -1,0 +1,256 @@
+[
+ {
+  "id": "S01",
+  "title": "ABA Formal Opinion 512, Generative AI Tools (official ABA page)",
+  "year": 2024,
+  "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/"
+ },
+ {
+  "id": "S02",
+  "title": "Dahl, Magesh, Suzgun and Ho, Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models (Journal of Legal Analysis 16(1))",
+  "year": 2024,
+  "doi": "10.1093/jla/laae003",
+  "url": "https://doi.org/10.1093/jla/laae003"
+ },
+ {
+  "id": "S03",
+  "title": "Crosby company blog, Building safer lawyer agents (displayed title; page title: AI Agent Insurance: Why Crosby Insured Its Legal Agents)",
+  "year": 2026,
+  "url": "https://crosby.ai/blog/ai-agent-insurance"
+ },
+ {
+  "id": "S04",
+  "title": "NALP press release, Perspectives on 2025 Law Student Recruiting (26 January 2026)",
+  "year": 2026,
+  "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf"
+ },
+ {
+  "id": "S05",
+  "title": "NALP research on lateral hiring, NALP Bulletin+ May 2026",
+  "year": 2026,
+  "url": "https://www.nalp.org/0526research"
+ },
+ {
+  "id": "S06",
+  "title": "Thomson Reuters Institute, Law Firm Financial Index Q3 2026: Expense pressure dampens law firms' hottest summer",
+  "year": 2026,
+  "url": "https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure"
+ },
+ {
+  "id": "S07",
+  "title": "Thoughtworks, Jev and the rise of decision models: what you need to know and why they matter (Ken Mugrage, 12 October 2026)",
+  "year": 2026,
+  "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+ },
+ {
+  "id": "S11",
+  "title": "Masanet et al., Recalibrating global data center energy-use estimates (Science)",
+  "year": 2020,
+  "doi": "10.1126/science.aba3758"
+ },
+ {
+  "id": "S14",
+  "title": "Luccioni, Jernite and Strubell, Power Hungry Processing: Watts Driving the Cost of AI Deployment? (FAccT 2024)",
+  "year": 2024,
+  "doi": "10.1145/3630106.3658542"
+ },
+ {
+  "id": "S15",
+  "title": "Amoore, Cloud geographies: Computing, data, sovereignty (Progress in Human Geography)",
+  "year": 2016,
+  "doi": "10.1177/0309132516662147"
+ },
+ {
+  "id": "S22",
+  "title": "ABA Formal Opinion 512 (LawNext-hosted PDF copy of S01, used for the Scenario 2 and 3 content check)",
+  "year": 2024,
+  "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf"
+ },
+ {
+  "id": "S23",
+  "title": "TechCrunch, Sequoia-backed Crosby launches a new kind of AI-powered law firm (Julie Bort, 17 June 2025)",
+  "year": 2025,
+  "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm/"
+ },
+ {
+  "id": "S24",
+  "title": "Robert Ambrogi (LawSites/LawNext), In First Ethics Ruling on Gen AI, ABA Says Lawyers Must Have Reasonable Understanding of the Technology, But Need Not Become Experts (30 July 2024)",
+  "year": 2024,
+  "url": "https://www.lawnext.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html"
+ },
+ {
+  "id": "S25",
+  "title": "Business Wire (via Yahoo Finance), Testudo Provides AI Agent Insurance to Crosby as Legal AI Adoption Accelerates (25 November 2026)",
+  "year": 2026,
+  "url": "https://finance.yahoo.com/technology/ai/articles/testudo-provides-ai-agent-insurance-140000363.html"
+ },
+ {
+  "id": "S26",
+  "title": "Artificial Lawyer, Crosby Insures Paralegal Agents - Interview (10 November 2026)",
+  "year": 2026,
+  "url": "https://www.artificiallawyer.com/2026/11/10/crosby-insures-paralegal-agents-interview/"
+ },
+ {
+  "id": "S27",
+  "title": "Reinsurance News, Testudo provides AI agent insurance to AI-native law firm Crosby (27 November 2026)",
+  "year": 2026,
+  "url": "https://www.reinsurancene.ws/testudo-provides-ai-agent-insurance-to-ai-native-law-firm-crosby/"
+ },
+ {
+  "id": "S28",
+  "title": "Insurance Business, Law firm gets Lloyd's-backed cover for AI agents that work independently (Stephen Owens, 4 December 2026)",
+  "year": 2026,
+  "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599951.aspx"
+ },
+ {
+  "id": "S36",
+  "title": "Arizona Judicial Branch, Alternative Business Structure page",
+  "year": 2026,
+  "url": "https://www.azcourts.gov/cld/Alternative-Business-Structure"
+ },
+ {
+  "id": "S37",
+  "title": "Above the Law, The Heppner And Warner Rulings: Hobgoblin Consistency Or An Application Of Principle? (March 2026)",
+  "year": 2026,
+  "url": "https://abovethelaw.com/2026/03/the-heppner-and-warner-rulings-hobgoblin-consistency-or-an-application-of-principle/"
+ },
+ {
+  "id": "S38",
+  "title": "Above the Law, Does Asking ChatGPT A Legal Question Make It Discoverable? It Depends! (February 2026)",
+  "year": 2026,
+  "url": "https://abovethelaw.com/2026/02/does-asking-chatgpt-a-legal-question-make-it-discoverable-it-depends/"
+ },
+ {
+  "id": "S40",
+  "title": "Robert Ambrogi (LawSites/LawNext), Arizona Is First State To Eliminate Ban On Nonlawyer Ownership Of Law Firms (August 2020)",
+  "year": 2020,
+  "url": "https://www.lawnext.com/2020/08/arizona-is-first-state-to-eliminate-ban-on-nonlawyer-ownership-of-law-firms.html"
+ },
+ {
+  "id": "S41",
+  "title": "Robert Ambrogi (LawSites/LawNext), Five Years After Reform: Stanford Study Offers Comprehensive Look at Legal Innovation in Arizona and Utah (June 2025)",
+  "year": 2025,
+  "url": "https://www.lawnext.com/2025/06/five-years-after-reform-stanford-study-offers-comprehensive-look-at-legal-innovation-in-arizona-and-utah.html"
+ },
+ {
+  "id": "S42",
+  "title": "Robert Ambrogi (LawSites/LawNext), Utah Sandbox OKs Two Programs Enabling Non-Lawyers To Give Legal Advice On Medical Debt (May 2021)",
+  "year": 2021,
+  "url": "https://www.lawnext.com/2021/05/utah-sandbox-oks-two-programs-enabling-non-lawyers-to-give-legal-advice-on-medical-debt.html"
+ },
+ {
+  "id": "S43",
+  "title": "Robert Ambrogi (LawSites/LawNext), Norm Ai Raises $50 Million from Blackstone, Launches AI-Native Law Firm (November 2025)",
+  "year": 2025,
+  "url": "https://www.lawnext.com/2025/11/norm-ai-raises-50-million-from-blackstone-launches-ai-native-law-firm.html"
+ },
+ {
+  "id": "S44",
+  "title": "Robert Ambrogi (LawSites/LawNext), From Product to Practice - Why Casetext's Former CTO Founded General Legal, An AI Native Law Firm (July 2026)",
+  "year": 2026,
+  "url": "https://www.lawnext.com/2026/07/lawnext-from-product-to-practice-why-casetexts-former-cto-founded-general-legal-an-ai-native-law-firm.html"
+ },
+ {
+  "id": "S45",
+  "title": "Robert Ambrogi (LawSites/LawNext), Report From Thomson Reuters and Georgetown Law Says 2024 Was the Beginning of the End for the Traditional Law Firm Business Model (January 2025)",
+  "year": 2025,
+  "url": "https://www.lawnext.com/2025/01/report-from-thomson-reuters-and-georgetown-law-says-2024-was-the-beginning-of-the-end-for-the-traditional-law-firm-business-model.html"
+ },
+ {
+  "id": "S47",
+  "title": "Above the Law, Content And Context Matter When Your Clients Use AI (October 2026)",
+  "year": 2026,
+  "url": "https://abovethelaw.com/2026/10/content-and-context-matter-when-your-clients-use-ai/"
+ },
+ {
+  "id": "S48",
+  "title": "JD Supra, AI Conversations Are Becoming Discoverable Evidence: What a New Federal Court Ruling Means",
+  "year": 2026,
+  "url": "https://www.jdsupra.com/legalnews/ai-conversations-are-becoming-5582306/"
+ },
+ {
+  "id": "S51",
+  "title": "Reviewing Legal Privilege and Confidentiality Challenges in Enterprise Deployment of Large Language Models (Journal of Law, Globalisation and Policy 10(3))",
+  "year": 2025,
+  "doi": "10.56201/jlgp.vol.10.no3.2025.pg150.176",
+  "url": "https://doi.org/10.56201/jlgp.vol.10.no3.2025.pg150.176"
+ },
+ {
+  "id": "S52",
+  "title": "ABA Model Rule 1.6, Confidentiality of Information (ABA page as archived 30 December 2024)",
+  "year": 2023,
+  "url": "https://web.archive.org/web/20241230033746/https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_6_confidentiality_of_information/"
+ },
+ {
+  "id": "S53",
+  "title": "Federal Rule of Civil Procedure 26, Duty to Disclose; General Provisions Governing Discovery (Cornell LII)",
+  "year": 2026,
+  "url": "https://www.law.cornell.edu/rules/frcp/rule_26"
+ },
+ {
+  "id": "S54",
+  "title": "United States v. Heppner, No. 25 Cr. 503 (JSR), ECF No. 27 (S.D.N.Y. Feb. 17, 2026) (memorandum stating reasons for a Feb. 10, 2026 bench ruling)",
+  "year": 2026,
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf"
+ },
+ {
+  "id": "S55",
+  "title": "United States v. Heppner, CourtListener docket (S.D.N.Y. 1:25-cr-00503)",
+  "year": 2026,
+  "url": "https://www.courtlistener.com/docket/71872024/united-states-v-heppner/"
+ },
+ {
+  "id": "S56",
+  "title": "United States v. Heppner, CourtListener opinion page resolved from 820 F. Supp. 3d 292 (reporter-cite confirmation only)",
+  "year": 2026,
+  "url": "https://www.courtlistener.com/opinion/11085399/united-states-v-bradley-heppner/"
+ },
+ {
+  "id": "S57",
+  "title": "Warner v. Gilbarco, Inc., No. 2:24-cv-12333, ECF No. 94 (E.D. Mich. Feb. 10, 2026) (Patti, M.J.)",
+  "year": 2026,
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.mied.379552/gov.uscourts.mied.379552.94.0.pdf"
+ },
+ {
+  "id": "S58",
+  "title": "Warner v. Gilbarco, Inc., CourtListener opinion page resolved from 820 F. Supp. 3d 629 (reporter-cite confirmation only)",
+  "year": 2026,
+  "url": "https://www.courtlistener.com/opinion/11096752/sohyon-warner-v-gilbarco-inc/"
+ },
+ {
+  "id": "S59",
+  "title": "Morgan v. V2X, Inc., No. 1:25-cv-01991-SKC-MDB, Doc. 65 (D. Colo. Mar. 30, 2026) (Dominguez Braswell, M.J.)",
+  "year": 2026,
+  "url": "https://websitedc.s3.amazonaws.com/documents/Morgan_v._V2X_USA_30_March_2026.pdf"
+ },
+ {
+  "id": "S60",
+  "title": "Tate Group Automotive, LLC v. Legacy Automotive Capital, LLC, No. 25-BC11B-0020 (Tex. Bus. Ct., 11th Div. June 3, 2026) (Dorfman, J.) (minute entry, stated not to be final)",
+  "year": 2026,
+  "url": "https://websitedc.s3.amazonaws.com/documents/Tate_Group_v._LEgacy_USA_3_June_2026.pdf"
+ },
+ {
+  "id": "S61",
+  "title": "Shealy v. Seaside Investments, LLC, No. 2684CV00799-BLS2 (Mass. Super. Ct. June 2026) (Squires-Lee, J.) (hosted copy, date line blank)",
+  "year": 2026,
+  "url": "https://masslawyersweekly.com/files/2026/07/09-070-26.pdf"
+ },
+ {
+  "id": "S62",
+  "title": "Nixon Peabody, Lessons from Shealy v. Seaside: When Client AI Use Can Sink Work-Product Protection (29 July 2026)",
+  "year": 2026,
+  "url": "https://www.nixonpeabody.com/insights/alerts/2026/07/29/lessons-from-shealy-v-seaside-when-client-ai-use-can-sink-work-product-protection"
+ },
+ {
+  "id": "S64",
+  "title": "Gibson Dunn client alert, AI Privilege Waivers: SDNY Rules Against Privilege Protection for Consumer AI Outputs (20 February 2026)",
+  "year": 2026,
+  "url": "https://www.gibsondunn.com/ai-privilege-waivers-sdny-rules-against-privilege-protection-for-consumer-ai-outputs/"
+ },
+ {
+  "id": "S65",
+  "title": "Bloomberg Law Legal Exchange Insights, D'Ambra, Blanchard and Elder, Courts Reject AI Waiver Rule. Chat Use Doesn't Kill Privilege (13 November 2026, updated 18 November 2026)",
+  "year": 2026,
+  "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/courts-reject-ai-waiver-rule-chat-use-doesnt-kill-privilege"
+ }
+]

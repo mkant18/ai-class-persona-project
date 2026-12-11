@@ -1,0 +1,200 @@
+Law firm gets Lloyd's-backed cover for AI agents that work independently | Insurance Business 
+ CONTINUE TO SITE 
+ CONTINUE TO SITE 
+ SELECT REGION
+ UNITED STATES
+ CANADA
+ UNITED KINGDOM
+ AUSTRALIA
+ NEW ZEALAND
+ ASIA
+ News 
+ Insurance News 
+ Industry News 
+ Columns 
+ Diversity & Inclusion 
+ Mergers & Acquisitions 
+ Legal Advisory Board 
+ Reinsurance 
+ Risk Management 
+ TV 
+ Group Benefits 
+ Digital Transformation 
+ E&S 
+ Resources 
+ Annual Guides 
+ Business Strategy 
+ Data Hub 
+ E-mag 
+ Events 
+ Guides 
+ IB Talk 
+ Industry Reports 
+ Insurance Companies 
+ Leaders Network 
+ Risk, Compliance & Legal 
+ Opinion 
+ Premium Content 
+ Webinars 
+ White papers 
+ Best In Insurance 
+ Specialty 
+ Cannabis 
+ Catastrophe & Flood 
+ Claims 
+ Construction & Engineering 
+ Cyber 
+ Digital Transformation 
+ Environmental 
+ E&S 
+ Hospitality 
+ Life & Health 
+ Marine 
+ Motor & Fleet 
+ Non-Profits & Charities 
+ Professional Risks 
+ Programs 
+ Property 
+ SME 
+ Travel 
+ Workers Comp 
+ Contact Us 
+ Contact Us 
+ E-newsletter 
+ Authors 
+ Regular Contributors 
+ Advertise 
+ Login
+ My account
+ Logout
+ My account
+ Logout
+ Login
+ News 
+ Insurance News 
+ Industry News 
+ Columns 
+ Diversity & Inclusion 
+ Mergers & Acquisitions 
+ Legal Advisory Board 
+ Reinsurance 
+ Risk Management 
+ TV 
+ Group Benefits 
+ Digital Transformation 
+ E&S 
+ Resources 
+ Annual Guides 
+ Business Strategy 
+ Data Hub 
+ E-mag 
+ Events 
+ Guides 
+ IB Talk 
+ Industry Reports 
+ Insurance Companies 
+ Leaders Network 
+ Risk, Compliance & Legal 
+ Opinion 
+ Premium Content 
+ Webinars 
+ White papers 
+ Best In Insurance 
+ Specialty 
+ Cannabis 
+ Catastrophe & Flood 
+ Claims 
+ Construction & Engineering 
+ Cyber 
+ Digital Transformation 
+ Environmental 
+ E&S 
+ Hospitality 
+ Life & Health 
+ Marine 
+ Motor & Fleet 
+ Non-Profits & Charities 
+ Professional Risks 
+ Programs 
+ Property 
+ SME 
+ Travel 
+ Workers Comp 
+ Contact Us 
+ Contact Us 
+ E-newsletter 
+ Authors 
+ Regular Contributors 
+ Advertise 
+ Insurance News
+ Law firm gets Lloyd's-backed cover for AI agents that work independently
+ A New York law firm now insures work that its software does without a lawyer checking it. The model has precedents in other markets, and some clear limits
+ INSURANCE NEWS
+ By
+ Stephen Owens
+ Dec 04, 2026
+ Share
+ For decades, a law firm billing by the hour has been paid for its time, and its client has carried most of the risk of the result. It now has a $5 million policy backed by Lloyd's of London capacity.
+ Crosby is a New York law firm built around AI that specializes in commercial contracts. It worked with Testudo, a Lloyd's coverholder that specializes in AI liability, to insure the output of its "paralegal agents." These AI systems take in client requests, answer questions about documents, reformat agreements and apply set legal rules. The cover started on November 3. From that date, Crosby stopped having lawyers review tasks that do not legally need a licensed attorney. The firm puts those tasks at about a fifth of its workload.
+ "We needed to invent a safe way for our agents to do client-facing work without human oversight," founder and CEO Ryan Daniels wrote on LinkedIn. Crosby believes it is the first law firm to buy liability insurance for what its AI agents produce. Its existing lawyers' professional liability coverage still covers its attorneys and the AI tools they supervise.
+ From billable hours to bearing risk 
+ Asaf Gilboa-Amir thinks that the policy matters more than the AI it is for. He is CEO and co-founder of WhiteSage, a research lab that studies how AI changes business models. In a column for the Israeli tech outlet Ctech this week, he argued that the debate over whether AI will replace lawyers misses the point. In his view, the model under threat is broader: any professional who charges a high fee for a recommendation while the client lives with the consequences. That includes tax advisers and mortgage brokers as well as lawyers.
+ His reasoning is that once AI makes expertise close to free, what keeps its value is the willingness to stand behind an answer. He uses a contract review as his example. Today, a company pays for hours of review and gets an opinion. If a bad clause later costs it millions, the company usually takes the loss unless it can prove negligence. In the alternative he describes, the firm charges a fixed fee and agrees to compensate the client for specific failures it should have caught. That promise is capped at an agreed amount and backed by insurance.
+ The incentives flip under that model. A firm billing by the hour loses revenue when AI cuts an eight-hour job to one hour. A firm selling a fixed-price service with a defined liability can earn more, because it profits from preventing problems rather than from untangling them.
+ He writes that the firms he talks to can see this coming but are stuck. Partner pay, capital structures and the hourly model all push them to defend the status quo. He gives it three years. His question for every paid adviser is: "why am I unwilling to put my own money on the line?"
+ Read next: AI agents are moving faster than human oversight – and insurers are taking notice 
+ What underwriters are really pricing 
+ Brokers shouldn’t read Crosby's policy as an outcome guarantee. Gilboa-Amir makes the same point: insurance against professional error is not a promise that a deal will succeed, and many risks cannot be insured at all. He argues that this difference strengthens his case, because the advisers who can define, measure and price risk will have something to sell that software alone cannot offer.
+ The Crosby deal shows what that pricing work involves. Crosby says Testudo examined its systems and underlying models, its governance controls and its logs of human review before binding. The firm reports that before launch, its agents completed a task or correctly passed it to a lawyer 94% of the time. That is Crosby's own figure and has not been independently audited. Neither company has disclosed the premium, the retention or the full policy wording. Testudo's standard generative AI liability form is written on a claims-made basis.
+ Testudo launched its standalone AI liability product in early 2026 with support from Lloyd's syndicates, and it distributes through the wholesale channel. Chief executive George Lewin-Smith says that vendor contracts leave the business deploying an AI tool responsible for what it produces. He says that leaves most commercial clients with AI exposure they don't know is uninsured .
+ The legal malpractice market already has its own AI problem. In EPIC's latest survey of lawyers' professional liability carriers, seven of 13 insurers said AI-related claims had risen over the past year. Most LPL wordings still say nothing specific about AI, which specialists warn leaves room for disputes over which policy responds .
+ Read next: Insurers face hidden AI liability as agent risks multiply 
+ Insured advice is not new, but unsupervised AI is 
+ Insurers have been backing professional judgment for some time; they just haven't called it that. Tax insurance , for example, lets a company pass the cost of a challenged tax position to an insurer, usually one supported by a formal legal opinion. That is close to the advice-plus-cover model Gilboa-Amir describes. Gallagher has said the tax insurance market could become bigger than the warranty and indemnity market within a decade. Representations and warranties cover works the same way for M&A due diligence.
+ What is new at Crosby is that no human reviews the work. That step will probably be harder to take in other markets. When the Solicitors Regulation Authority in England and Wales approved Garfield.Law as the first purely AI-driven law firm in 2025, its conditions were that the system could not run autonomously, the client had to approve each step, and named solicitors stayed accountable.
+ Accounting is moving slowly too. Aon , which runs the AICPA member insurance program, has said there has been no meaningful claims activity tied to AI at CPA firms so far. Australian specialists point out that a professional indemnity policy responds to failures in professional services, not to the technology. In Canada, brokers are debating the point at which AI stops being a tool and becomes the service itself .
+ The US has its own limits. In most states, law firms still have to be owned by lawyers. Vincent Rezzouk, a privacy, data and AI partner at Bird & Bird, told Bloomberg Law in August, when Crosby first floated the idea, that "there is always a person behind" an AI law firm's agents. Daniels has said Crosby's agents could take on more substantive legal work once the rules change. State bars have not yet said whether a policy can cover that.
+ Demand is another open question. Lockton's Ashley Bennett Jones has said flexible technology E&O markets have weakened the case for standalone AI policies. She advises clients to assess risk and shift it through contracts before they buy insurance.
+ Read next: Most carriers are silent on AI – and that silence has a cost 
+ What brokers should be asking professional clients 
+ Which tasks do your AI tools now carry out with no human review, and does your PL or E&O wording define those tasks as "professional services"?
+ Do your engagement letters promise clients anything, such as fixed fees or remedies for errors, that your policy would not cover?
+ Do your contracts with AI vendors push liability for outputs back onto you?
+ Would a standalone AI liability policy fill a gap, or duplicate cover you already have in tech E&O or cyber?
+ Crosby is an early test case, but it shows what brokers may increasingly be asked for: firms that want carriers to stand behind their work, not just a negligence claim after something goes wrong. If Gilboa-Amir is right, the valuable skill in professional services will be pricing the risk of acting on advice, not producing the advice itself. That is the insurance industry's core business.
+ Free newsletter
+ We'll keep you up-to-date with the latest breaking news, cutting edge opinion, and expert analysis affecting both your business and the industry as whole.
+ SIGN UP
+ LATEST NEWS
+ Foreign hackers breach two US Cyber Command networks – Pentagon isolates software
+ Insurance News 
+ ShinyHunters' FBI breach hits 100,000 as scope widens to judges, White House staff
+ Cyber 
+ Insurance Business reveals the industry’s Hot 100
+ Insurance News 
+ How brokers can find the flood exposure hidden in clients' supply chains
+ Catastrophe & Flood 
+ What retail brokers must ask before placing with an MGA
+ Excess and Surplus 
+ Free newsletter
+ Our daily newsletter is FREE and keeps you up - to - date with the world of Insurance.
+ Please complete the form below and click on subscribe for daily newsletters from IB US.
+ SIGN UP
+ People 
+ Glossary 
+ Terms & conditions 
+ Privacy policy 
+ Cookie policy 
+ Your Privacy Choices 
+ Conditions of Use 
+ About us 
+ Contact us 
+ Sitemap 
+ Rss 
+ Copyright © 2026 KM Business Information US, Inc
+ IB+ Data Hub
+ The Ultimate Data Intelligence Platform for Insurance Professionals
+ Unlock powerful dashboards and industry insights with IB+ Data Hub—your essential subscription for data-driven decision-making.
+ Register for free access
+ Already an IB+ Data Hub Subscriber? Login here 
+ -->

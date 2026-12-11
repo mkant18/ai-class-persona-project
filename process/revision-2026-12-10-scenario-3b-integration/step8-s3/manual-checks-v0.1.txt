@@ -1,0 +1,54 @@
+MANUAL CHECKS, Scenario 3 v0.1 (2026-12-11)
+draft: writing/deliverable/scenario-3-draft-2026-12-10-v0.1.md
+
+1. WORD COUNTS (reader layer; gates.py word rule)
+   reader layer total: 1717   targets per plan v0.5: primer ~180, 3a/3c ~210, stress ~200, across ~70; 3b not squeezed (Q4)
+   # Scenario 3 — The rule-makers move                       42
+   ## Primer                                                 182
+   ## Branch 3a — Courts require certified verification      260
+   ## Branch 3b — A privilege ruling                         529
+   ## Branch 3c — AI-native firms are allowed                363
+   ## The stress question                                    226
+   ## Across the branches                                    82
+
+2. FOOTNOTES
+   markers in reader layer, first-use order: 1 2 3 4 5 6 7 8 9 10 11 12 13
+   sequential 1..N: True | N = 13
+   definitions: 13 | every marker defined: True | every def used: True | duplicates: False
+   short-form repeats ('see note N'): 0
+
+3. URLS
+   unique URLs in draft: 42 | all in receipt: True
+   receipt refs: 42 | unverified rows in receipt: ['S01', 'S55']
+   URLs in reader layer: none
+   marks used in Citations table: ['unverified', 'verified']
+
+4. PERSONA NAMES PER SECTION
+   Primer                                          9/9  missing: -
+   Branch 3a — Courts require certified verifica   9/9  missing: -
+   Branch 3b — A privilege ruling                  9/9  missing: -
+   Branch 3c — AI-native firms are allowed         9/9  missing: -
+   The stress question                             9/9  missing: -
+   Across the branches                             0/9  missing: ['Builders', 'Displaced', 'Disruptors', 'Environmental Critics', 'Geopolitical Hawks', 'Humanists', 'Power Critics', 'Safety Community', 'Truth Defenders']
+
+5. [SUPP] AUDIT (matrix: Disruptors 3a; Builders, Displaced, Environmental Critics, Geopolitical Hawks, Humanists, Safety Community 3b; Power Critics, Truth Defenders 3c)
+   Primer                                          tags on: -   occurrences: 0
+   Branch 3a — Courts require certified verifica   tags on: ['Disruptors']   occurrences: 1
+   Branch 3b — A privilege ruling                  tags on: ['Builders', 'Displaced', 'Environmental Critics', 'Geopolitical Hawks', 'Humanists', 'Safety Community']   occurrences: 10
+   Branch 3c — AI-native firms are allowed         tags on: ['Power Critics', 'Truth Defenders']   occurrences: 4
+   The stress question                             tags on: -   occurrences: 0
+   Across the branches                             tags on: -   occurrences: 0
+   reader-layer [SUPP] total: 15 | whole file: 17 (2 in Methods explain the tag)
+
+6. HOUSE-RULE GREPS (reader layer)
+   'will': 0 | 'likely': 0 | 'probably': 0 | 'inevitab': 0
+   we/our/I: none | coalition: none
+   'split' occurrences in reader layer: 4 (all in the market/loss sense; none about the rulings)
+   dates in reader layer: none
+
+7. TRIAL-COURT SENTENCE (Q3)
+   'Trial-level rulings' occurrences in whole file: 1
+   'Heppner' in reader layer: 0 | whole file: 8
+   'arrest' (only the S54 caveat 'arrest date not stated'): 1
+   'January 11' / 'sentencing': 0 0
+   'differ on whether using a public AI tool': 1

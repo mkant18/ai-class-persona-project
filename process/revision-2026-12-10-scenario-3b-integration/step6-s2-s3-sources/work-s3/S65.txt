@@ -1,0 +1,280 @@
+Courts Reject AI Waiver Rule. Chat Use Doesn’t Kill Privilege (Correct) 
+ Skip to content Bloomberg the Company & Its Products The Company & its Products Bloomberg Terminal Demo Request Bloomberg Anywhere Remote Login Bloomberg Anywhere Login Bloomberg Customer Support Customer Support 
+ Bloomberg 
+ Connecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world 
+ For Customers 
+ Bloomberg Anywhere Remote Login 
+ Software Updates 
+ Manage Products and Account Information 
+ Support 
+ Americas +1 212 318 2000 
+ EMEA +44 20 7330 7500 
+ Asia Pacific +65 6212 1000 
+ Company 
+ About 
+ Careers 
+ Diversity and Inclusion 
+ Tech At Bloomberg 
+ Philanthropy 
+ Sustainability 
+ Bloomberg London 
+ Bloomberg Beta 
+ Communications 
+ Press Announcements 
+ Press Contacts 
+ Follow 
+ Facebook 
+ Instagram 
+ LinkedIn 
+ Twitter 
+ YouTube 
+ Products 
+ Bloomberg Terminal 
+ Data 
+ Trading 
+ Risk 
+ Compliance 
+ Indices 
+ Industry Products 
+ Bloomberg Law 
+ Bloomberg Tax 
+ Bloomberg Government 
+ BloombergNEF 
+ Media 
+ Bloomberg Markets 
+ Bloomberg Technology 
+ Bloomberg Pursuits 
+ Bloomberg Politics 
+ Bloomberg Opinion 
+ Bloomberg Businessweek 
+ Bloomberg Live Conferences 
+ Bloomberg Radio 
+ Bloomberg Television 
+ News Bureaus 
+ Media Services 
+ Bloomberg Media Distribution 
+ Advertising 
+ Company 
+ About 
+ Careers 
+ Diversity and Inclusion 
+ Tech At Bloomberg 
+ Philanthropy 
+ Sustainability 
+ Bloomberg London 
+ Bloomberg Beta 
+ Communications 
+ Press Announcements 
+ Press Contacts 
+ Follow 
+ Facebook 
+ Instagram 
+ LinkedIn 
+ Twitter 
+ YouTube 
+ Products 
+ Bloomberg Terminal 
+ Data 
+ Trading 
+ Risk 
+ Compliance 
+ Indices 
+ Industry Products 
+ Bloomberg Law 
+ Bloomberg Tax 
+ Bloomberg Government 
+ Bloomberg Environment 
+ BloombergNEF 
+ Media 
+ Bloomberg Markets 
+ Bloomberg
+ Technology 
+ Bloomberg Pursuits 
+ Bloomberg Politics 
+ Bloomberg Opinion 
+ Bloomberg
+ Businessweek 
+ Bloomberg Live Conferences 
+ Bloomberg Radio 
+ Bloomberg Television 
+ News Bureaus 
+ Media Services 
+ Bloomberg Media Distribution 
+ Advertising 
+ Bloomberg 
+ Connecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world 
+ For Customers 
+ Bloomberg Anywhere Remote Login 
+ Software Updates 
+ Manage Contracts and Orders 
+ Support 
+ Americas +1 212 318 2000 
+ EMEA +44 20 7330 7500 
+ Asia Pacific +65 6212 1000 
+ News Podcasts Videos Home 
+ Data-Driven Departments 
+ Inside In-House: Legal Departments of the Year 
+ Leading Law Firms Survey 
+ League Tables 
+ Pro Bono Innovators 
+ Bloomberg Law Reports®: Surveys 
+ They've Got Next: The 40 Under 40 
+ Unrivaled 
+ Rankings & Awards Brief Analyzer 
+ Draft Analyzer 
+ Dockets 
+ Practical Guidance 
+ Points of Law 
+ Research Tools 
+ Log In 
+ Sign Up For Newsletters 
+ Bloomberg Law 
+ Antitrust 
+ Artificial Intelligence 
+ Banking 
+ Bankruptcy 
+ Before the Bar 
+ Benefits & Executive Compensation 
+ Bloomberg Law Analysis 
+ Business & Practice 
+ California Brief 
+ Cannabis 
+ Capital Markets 
+ Class Action 
+ Construction Labor 
+ Crypto 
+ Daily Labor Report 
+ Delaware Brief 
+ Employment 
+ Environment & Energy 
+ ESG 
+ Federal Contracting 
+ Health Law & Business 
+ Human Resources 
+ Immigration 
+ In-House Counsel 
+ Insurance 
+ International Trade 
+ IP 
+ Labor Relations 
+ Legal Ethics 
+ Legal Exchange: Insights & Commentary 
+ Legal Ops & Tech 
+ Litigation 
+ Litigation Finance 
+ Mergers & Acquisitions 
+ New York Brief 
+ Occupational Safety & Health 
+ Pharmaceutical & Life Sciences 
+ Privacy & Cybersecurity 
+ Private Equity 
+ Product Liability & Toxics 
+ Securities 
+ Social Justice & Diversity 
+ Tech & Telecom 
+ Texas Brief 
+ US Law Week 
+ White Collar & Criminal 
+ Bloomberg Tax 
+ Daily Tax Report ® 
+ Daily Tax Report International 
+ Daily Tax Report State 
+ Federal Tax Developments from Daily Tax Report ® 
+ Financial Accounting 
+ Payroll 
+ Tariffs 
+ Tax Insights & Commentary 
+ Tax Management International 
+ Tax Management Memo 
+ Transfer Pricing 
+ Legal Exchange: Insights & Commentary 
+ Listen Print Email 
+ Share To: Facebook 
+ LinkedIn 
+ Insight
+ Courts Reject AI Waiver Rule. Chat Use Doesn’t Kill Privilege (Correct)
+ Nov. 13, 2026, 9:30 AM UTC ; Updated: Nov. 18, 2026, 7:22 PM UTC 
+ Andrea D’Ambra 
+ Norton Rose Fulbright 
+ Ellen Blanchard 
+ Norton Rose Fulbright 
+ Marissa Elder 
+ Norton Rose Fulbright 
+ Photographer: Tadamichi/iStock via Getty Images 
+ Related Stories 
+ Anyone With a Subpoena Can Read Your AI Chats. That’s a Risk Oct. 22, 2026, 8:30 AM UTC 
+ Don’t Wait for Appellate Courts to Set Your AI Discovery Tactics Sept. 11, 2026, 8:30 AM UTC 
+ Closed AI Platform Delivers Fast Answers to Lawyers During Trial Aug. 12, 2026, 8:30 AM UTC 
+ Search by Law Firm 
+ Norton Rose Fulbright 
+ Search by Topic 
+ human resources auditing and metrics 
+ artificial intelligence 
+ work product 
+ consumer privacy 
+ invasion of privacy 
+ There are new warnings that artificial intelligence notetakers, applicant screeners, consumer-grade transcription tools, and HR analytics platforms used in internal investigations waive privilege by default because of United States v. Heppner , where a Manhattan federal judge held that a criminal defendant’s chats with the Claude AI tool weren’t privileged both because Claude is “not a lawyer” and because Claude’s developer reserves the right to review prompts and outputs on the publicly available version of Claude.
+ There are legitimate concerns about consumer-grade platforms, inadequate vendor agreements, and undocumented data handling, but the claim that AI use destroys privilege under Heppner overstates the law and grows less tenable by the month.
+ As we have examined , a growing body of post- Heppner authority treats AI platforms as tools for performing legal work, not independent third parties whose use destroys confidentiality. We also have addressed how some state courts, such as the Texas Business Court, have gone further, holding that disclosing privileged material to AI platforms doesn’t automatically waive work-product protection where disclosure isn’t made to an adversary.
+ Some commentators are drawing an enterprise-versus-consumer privilege line from Heppner , framing AI notetakers as third-party interceptors under the Electronic Communications Privacy Act and the California Invasion of Privacy Act .
+ Taken alone, this suggests that any team using AI notetakers, transcription platforms, or HR analytics tools has automatically destroyed privilege. Current case law contradicts that conclusion. By that logic, use of any application, including email, where data is stored on third-party servers could destroy privilege.
+ The critical question is whether AI use constitutes a voluntary third-party disclosure, inconsistent with maintaining confidentiality — and whether an application by itself qualifies as a third-party. Post- Heppner courts have consistently answered: Not automatically, and generally no.
+ Relevant Cases
+ In Heppner, the US District Court for the Southern District of New York held that using a consumer-grade AI platform waived privilege because the vendor could access communications for its own purposes, including model training. The court distinguished consumer-grade tools from enterprise-grade platforms with contractual confidentiality and zero-retention provisions. The decision is fact specific, not a categorical rule against AI.
+ In Morgan v. V2X Inc. , the District of Colorado held that a pro se plaintiff’s prompts and outputs from a publicly available generative AI tool constituted work product under Federal Rule of Civil Procedure 26(b)(3), finding that AI data collection practices do “not eliminate all expectations of privacy or automatically waive protections.” The court thus declined to find that use of AI automatically eliminated work-product protection.
+ The court also recognized the importance of contractual protections when using AI to process confidential discovery materials. It amended the protective order to require safeguards against retention for model training and unauthorized third-party disclosure, observing that enterprise-tier platforms may provide protections unavailable through mainstream consumer tools. Thus while plaintiff’s AI-assisted preparation could qualify for work-product protection, the court separate required safeguards for the confidentiality of discovery materials.
+ In Assini v. Hayward , a New York state trial court quashed a subpoena seeking a pro se litigant’s AI chat logs. Citing Morgan and implicitly endorsing Eastern District of Michigan’s decision in Warner v. Gilbarco Inc ., the court held that publicly available AI tools don’t automatically eliminate privacy expectations or waive protections, and that generative AI prompts and outputs were work product under state civil law .
+ In Tate Group Automotive v. Legacy Automotive Capital , the Texas Business Court delivered perhaps the most affirmative statement yet. It held that a litigant’s generative AI chat logs were protected work product under Texas Rule of Civil Procedure 192.5(a)(1), which expressly extends protection to a party’s own mental impressions.
+ The court also held that disclosing privileged material to AI platforms doesn’t automatically waive work-product protection, absent disclosure to an adversary.
+ The decision signals, however, that courts may still require disclosure of an AI chat log’s existence and identification of shared documents, even if the content remains protected.
+ Key Takeaways
+ AI platforms don’t automatically destroy privilege. Under current case law, using an AI platform — for transcription, document analysis, or legal research — shouldn’t categorically waive attorney-client privilege or work-product protection. Post- Heppner decisions trend toward treating properly deployed enterprise AI tools as instruments of legal work, not independent third-parties whose presence destroys confidentiality.
+ Strong vendor agreements and enterprise-grade tools are critical to protecting privilege. The privilege analysis turns on the AI tool’s nature and vendor agreement protections. Heppner ‘s warning targets consumer-grade platforms deployed without adequate contractual safeguards; enterprise platforms with robust data governance are more defensible.
+ At minimum, companies should consider including the following in AI vendor contracts:
+ Express confidentiality and data-handling obligations 
+ Zero-data-retention provisions (or clearly defined, limited retention) 
+ Explicit carve-outs prohibiting vendors from using client data for model training 
+ Acknowledgment of platforms’ facilitative role in attorney-directed work 
+ Express prohibitions on expert AI use in engagement letters and expert agreements.
+ Work product generated with AI assistance remains work product. AI involvement in preparing investigative materials, summaries, or legal analysis shouldn’t, under the reasoning of recent decisions, strip those materials of work-product protection. The protection attaches to the purpose of the work and the direction of counsel, not the instrument used. Counsel-directed AI outputs prepared in anticipation of litigation are work product under the Morgan and Tate Group decisions.
+ Plan for existence disclosure, even if content remains protected. Tate Group shows that courts may require disclosure of AI use and identification of input materials, even where privilege protects content. Investigation protocols should document AI tool usage and platform disclosures, and privilege logs should account for AI-assisted materials.
+ Don’t abandon AI tools — govern them. The appropriate response to the current legal landscape is not to avoid AI tools, but to manage them through vendor diligence, contract hygiene, clear protocols, and training.
+ Conclusion
+ Post- Heppner decisions confirm that parties on the right side of Heppner ’s enterprise-versus-consumer line — with proper vendor agreements, enterprise-grade platforms, and counsel-directed deployment — stand on much firmer ground. 
+ The law is developing rapidly. Review your AI vendor agreements, document AI governance practices, and consult counsel before deploying AI platforms involving privileged communications or anticipated litigation.
+ This article does not necessarily reflect the opinion of Bloomberg Industry Group Inc., the publisher of Bloomberg Law, Bloomberg Tax, and Bloomberg Government, or its owners. 
+ Author Information
+ Andrea D’Ambra is a partner in Norton Rose Fulbright’s New York office and leads the firm’s US e-discovery and information governance practice.
+ Ellen Blanchard is a partner in Norton Rose Fulbright’s global privacy and cybersecurity group.
+ Marissa Elder is an associate in Norton Rose Fulbright’s regulations, investigations, securities and compliance group.
+ David Kessler, the global head of the firm’s e-discovery and information governance practice, and Susana Medeiros, a partner in the firm’s global cybersecurity and privacy practice, contributed to this article. 
+ Interested in writing? Review our author guidelines and submit pitches to Insights@bloombergindustry.com. 
+ ( Corrects descriptions of decisions in eighth through 10th paragraphs and removes quotation marks in fourth and seventh paragraphs. A previous version corrected the Assini and Tate case names and removed an extraneous word. ) 
+ Learn more about Bloomberg Law or Log In to keep reading: 
+ See Breaking News in Context 
+ Bloomberg Law provides trusted coverage of current events enhanced with legal analysis. 
+ Learn more 
+ Already a subscriber? 
+ Log in to keep reading or access research tools and resources. 
+ Log In 
+ © 2026 Bloomberg Industry Group, Inc. 
+ All Rights Reserved 
+ Sign Up For Newsletters 
+ View Bloomberg Law's YouTube 
+ Submit A News Tip 
+ About Us 
+ Contact Us 
+ pro.bloomberglaw.com 
+ Do Not Sell Or Share My Personal Information 24/7 BLAW® HELP DESK 
+ 888.560.2529 
+ help@bloomberglaw.com 
+ Terms of Service 
+ • 
+ Privacy Policy 
+ Copyright 
+ • 
+ Accessibility 
+ © 2026 Bloomberg Industry Group, Inc.
+ All Rights Reserved 
+ © 2026 Bloomberg Industry Group, Inc.
+ All Rights Reserved
