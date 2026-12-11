@@ -1,0 +1,52 @@
+Gates for writing/deliverable/scenario-1-draft-2026-12-10-v0.15.md vs writing/deliverable/scenario-1-draft-2026-12-10-v0.14.md
+URL audit: 46 occurrences / 23 unique; receipt process/revision-2026-12-10-scenario-3b-integration/step2-s1-v0.13/receipt-v0.13.json
+[PASS] URLs all in receipt []
+[PASS] no tracking/fragment flags []
+[INFO] URLs naming an AI vendor (allowed only as sources): ['https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them', 'https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/']
+[PASS] marks match receipt []
+[PASS] footnotes 1..N in first-use order N=37 order=1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37
+[PASS] every marker defined, every def used undef=[] unused=[]
+[PASS] 'see note N' points to an earlier note []
+[PASS] no provisional/b-note markers []
+[INFO] words reader layer old/new: 1800 / 1800; appendix new: 6115; pages at 250 w/p: 7.2
+   # The price of checking                                      26
+   ## Primer                                                    362
+   ## Branch 1a — Tokens get severely dearer                    374
+   ## Branch 1b — Tiny specialist models become trusted         416
+   ## Branch 1c — Generation nearly free, checking costly       422
+   ## Across the branches                                       169
+[PASS] persona set Across the branches: unchanged
+[PASS] persona set Branch 1a: unchanged
+[PASS] persona set Branch 1b: unchanged
+[PASS] persona set Branch 1c: unchanged
+[PASS] persona set Primer: unchanged
+[PASS] persona set Branch 1a unchanged 
+[PASS] persona set Branch 1b unchanged 
+[PASS] persona set Branch 1c unchanged 
+[PASS] likelihood words in reader layer = 0 {}
+[PASS] no we/I/our in reader layer []
+[PASS] no counting/ranking words {}
+[PASS] American spelling (heuristic) []
+   token '[SUPP]': old=22 new=22
+   token 'not established': old=4 new=4
+   token 'verified': old=2 new=2
+   token 'unverified': old=1 new=1
+   token 'signpost': old=3 new=3
+   token 'the map': old=10 new=10
+   token 'Scenario 3': old=1 new=1
+   token 'Jev': old=2 new=2
+   token 'Dahl': old=2 new=2
+   name Builders: old=8 new=8
+   name Disruptors: old=10 new=10
+   name Displaced: old=7 new=7
+   name Environmental Critics: old=12 new=12
+   name Geopolitical Hawks: old=12 new=12
+   name Humanists: old=10 new=10
+   name Power Critics: old=10 new=10
+   name Safety Community: old=10 new=10
+   name Truth Defenders: old=11 new=11
+[INFO] sentence diff (note markers ignored): 7 removed/changed, 12 added/changed
+[PASS] history guard (all frozen inputs unchanged) []
+
+HARD FAILS: []
+
