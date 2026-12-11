@@ -1,0 +1,25 @@
+REMOVED OR CHANGED (old)
+- Loss lands first on firms and their malpractice cover, then turns contested between vendor indemnities and insurer exclusions; the insurer, not the bar, becomes de facto regulator.
+- Nothing here is gradual: Builders hold that loss-landing shifts onto vendors and insurers overnight even where checking stays expensive; Displaced reads World B's assumption that vendor indemnities "actually pay" as false under correlation: limits exhaust, disclaimers bind; Disruptors read protection as following inspectability, so unmeasurable work stays unprotected; Safety Community finds the map underweights common-mode failure.
+- Geopolitical Hawks add the actor the map has no slot for, the state: procurement or export-control authorities could set standards backed by contracting power, and residency becomes security policy.
+- Humanists give the shared mechanism: insurers price measurable tasks — what gets priced gets checked; what cannot be priced, above all the relational work small clients most need, is quietly dropped.
+- Environmental Critics draw the consequence: sign-off is lawful only if the checker keeps real distance; rubber-stamping is a compliance failure, not a required outcome.
+- Displaced, Disruptors, Environmental Critics, Geopolitical Hawks, Humanists and Power Critics split the clients the same way: large corporates build in-house capacity, while small clients and the self-represented are left with whichever signature they can get — the loss landing on the least-resourced party (Truth Defenders).
+- New third parties — insurers in 2a, clients and in-house teams in 2b — take up loss-bearing, and where indemnities and policies do not pay, the loss snaps back to the parties.
+- The second shared theme is the small-client fault line: protection follows inspectability in 2a, and clients without in-house capacity are left with whichever signature they can get in 2b.
+- The stress question receives its full panel treatment once, in Scenario 3; the duty arguments in these branches already run through contracts and pricing rather than professional rules.
+- v0.1, December 10, 2026.
+
+ADDED OR CHANGED (new)
++ On the personas' shared chain, assumed and not tested, loss lands first on firms and their malpractice cover, then turns contested between vendor indemnities and insurer exclusions; the insurer, not the bar, becomes de facto regulator.
++ Builders hold that loss-landing can shift onto vendors and insurers overnight even where checking stays expensive; Displaced reads World B's assumption that vendor indemnities "actually pay" as false under correlation: limits exhaust, disclaimers bind; Disruptors read protection as following inspectability, so unmeasurable work stays unprotected; Safety Community finds the map underweights common-mode failure.
++ Geopolitical Hawks add the actor the map has no slot for, the state: if correlated failure hits critical matters, procurement or export-control authorities could set standards backed by contracting power rather than premium, and residency becomes security policy.
++ Humanists add a mechanism: insurers price measurable tasks — what gets priced gets checked; what cannot be priced, above all the relational work small clients most need, is quietly dropped.
++ Environmental Critics argue, from that unverified duty source, that sign-off is defensible only if the checker keeps real distance; rubber-stamping is a compliance failure, not a required outcome.
++ Disruptors, Environmental Critics, Geopolitical Hawks, Humanists and Power Critics split the clients the same way: large corporates build in-house capacity, while small clients and the self-represented are left with whichever signature they can get — the loss landing on the least-resourced party (Truth Defenders).
++ Displaced leaves the small-client outcome not established: for small clients with none, hourly practice persists.
++ New third parties — insurers in 2a — take up loss-bearing, and where indemnities and policies do not pay, the loss snaps back to the parties.
++ In 2b the loss stays with the parties but moves to the client side of them, which the map does not separate.
++ The second theme is the small-client fault line: Disruptors hold that protection follows inspectability in 2a, and across the sheets clients without in-house capacity are left with whichever signature they can get in 2b.
++ The stress question receives its full panel treatment once, in Scenario 3.
++ v0.2, December 10, 2026 (v0.1 plus the Haiku cross-review fixes; see step7-s2/changelog-v0.2.md).

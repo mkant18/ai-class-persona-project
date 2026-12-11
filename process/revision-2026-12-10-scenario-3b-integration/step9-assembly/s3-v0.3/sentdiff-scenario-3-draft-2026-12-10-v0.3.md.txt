@@ -1,0 +1,7 @@
+REMOVED OR CHANGED (old)
+- Crosby, a Sequoia-backed firm that has hired lawyers and sells contract review, publicly launched in June 2025, after a January 2025 soft launch.
+- This is v0.2 (v0.1 plus the Haiku cross-review fixes; see step8-s3/changelog-v0.2.md), the first full draft of Scenario 3.
+
+ADDED OR CHANGED (new)
++ Crosby, a Sequoia-backed firm that has hired lawyers and calls itself an AI-powered law firm, publicly launched in June 2025, after a January 2025 soft launch.
++ This is v0.3 (v0.2 plus one wording change: Crosby is described as calling itself an AI-powered law firm, the phrase in the TechCrunch headline S23, instead of "sells contract review", which no source read supports; v0.2 is v0.1 plus the Haiku cross-review fixes, see step8-s3/changelog-v0.2.md), the first full draft of Scenario 3.

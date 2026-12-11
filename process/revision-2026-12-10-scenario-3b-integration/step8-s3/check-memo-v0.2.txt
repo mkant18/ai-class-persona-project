@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "receipt_intact",
+      "ok": true,
+      "detail": "receipt hash matches its content"
+    },
+    {
+      "name": "pinned_skill",
+      "ok": true,
+      "detail": "ARS commit 140a4d60ec04"
+    },
+    {
+      "name": "resolver_calls",
+      "ok": true,
+      "detail": "resolvers answered: arxiv, crossref, openalex, semantic-scholar (need 2)"
+    },
+    {
+      "name": "required_sections",
+      "ok": true,
+      "detail": "Citations and Methods present"
+    },
+    {
+      "name": "citations_match_receipt",
+      "ok": true,
+      "detail": "42 links; problems: none"
+    }
+  ]
+}

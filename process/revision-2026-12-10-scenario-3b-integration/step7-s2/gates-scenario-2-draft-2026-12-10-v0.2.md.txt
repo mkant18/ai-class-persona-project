@@ -1,0 +1,48 @@
+Gates for writing/deliverable/scenario-2-draft-2026-12-10-v0.2.md vs writing/deliverable/scenario-2-draft-2026-12-10-v0.1.md
+URL audit: 22 occurrences / 15 unique; receipt process/revision-2026-12-10-scenario-3b-integration/step6-s2-s3-sources/receipt-s2.json
+[PASS] URLs all in receipt []
+[PASS] no tracking/fragment flags []
+[INFO] URLs naming an AI vendor (allowed only as sources): []
+[PASS] marks match receipt []
+[PASS] footnotes 1..N in first-use order N=8 order=1 2 3 4 5 6 7 8
+[PASS] every marker defined, every def used undef=[] unused=[]
+[PASS] 'see note N' points to an earlier note []
+[PASS] no provisional/b-note markers []
+[INFO] words reader layer old/new: 1142 / 1179; appendix new: 2646; pages at 250 w/p: 4.7
+   # Scenario 2 — The money and the buyers move                 19
+   ## Primer                                                    189
+   ## Branch 2a — A shared vendor failure reprices risk         404
+   ## Branch 2b — Clients bypass the billable hour              371
+   ## Across the branches                                       166
+[INFO] persona set Across the branches: old=[] new=['Disruptors']
+[PASS] persona set Branch 2a: unchanged
+[PASS] persona set Branch 2b: unchanged
+[PASS] persona set Primer: unchanged
+[PASS] persona set Branch 2a unchanged 
+[PASS] persona set Branch 2b unchanged 
+[PASS] likelihood words in reader layer = 0 {}
+[PASS] no we/I/our in reader layer []
+[PASS] no counting/ranking words {}
+[PASS] American spelling (heuristic) []
+   token '[SUPP]': old=0 new=0
+   token 'not established': old=3 new=4
+   token 'verified': old=2 new=3
+   token 'unverified': old=2 new=3
+   token 'signpost': old=2 new=2
+   token 'the map': old=6 new=7
+   token 'Scenario 3': old=2 new=2
+   token 'Jev': old=0 new=0
+   token 'Dahl': old=0 new=0
+   name Builders: old=3 new=3
+   name Disruptors: old=3 new=4
+   name Displaced: old=2 new=2
+   name Environmental Critics: old=3 new=3
+   name Geopolitical Hawks: old=3 new=3
+   name Humanists: old=2 new=2
+   name Power Critics: old=2 new=2
+   name Safety Community: old=4 new=4
+   name Truth Defenders: old=3 new=3
+[INFO] sentence diff (note markers ignored): 10 removed/changed, 12 added/changed
+[PASS] history guard (all frozen inputs unchanged) []
+
+HARD FAILS: []

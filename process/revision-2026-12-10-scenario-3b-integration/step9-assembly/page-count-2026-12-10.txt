@@ -1,0 +1,13 @@
+Page estimate, 2026-12-10 (no LibreOffice/Word here, so this is words / 250 per page at 12-pt TNR double-spaced, not a render)
+Reader layer as assembled (appendices and footnotes excluded; includes the placeholder prompt bullets):
+  background          435
+  Scenario 1 v0.14   1913
+  Scenario 2 v0.2    1308
+  Scenario 3 v0.2    1894
+  methodology stub      8
+  banner               31
+  total              5698 words = 22.8 pages (background v0.2 adds the glosses)
+Planned placeholder text still to be written: 3 x ~750 (commentary) + ~1000 (methodology) = 3250 words = 13 pages
+Projected total: about 36 pages against the 27-page cap, about 9 over.
+Main driver: Scenario 3 (1,894 vs its ~1,080 budget); Michael ruled 3b unsqueezed (Q4) and cuts are his call (M11).
+The DOCX is 11-pt single-spaced for review, so its own page count is not the 27-page figure.

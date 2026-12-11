@@ -1,0 +1,32 @@
+REMOVED OR CHANGED (old)
+- In the first round Disruptors skipped 3a; Builders, Displaced, Environmental Critics, Geopolitical Hawks, Humanists and Safety Community skipped 3b; Power Critics and Truth Defenders skipped 3c.
+- Their positions on those branches were written afterward, at the project's request.
+- Disruptors trace the demand to documented failures: tested public models produced legal hallucinations on federal case-law questions.
+- Builders, Displaced, Humanists, Power Critics, Safety Community and Truth Defenders hold that loss moves to a certifier only where its warranties pay, and no warranty is established (c); Safety Community adds a liability-shield ritual that replaces independent judgment.
+- Every position keeps the duty and the checking with the licensed lawyer, sends sensitive work onto private or local models, and leaves monetary loss with the parties.
+- Power Critics hold that a vendor cannot underwrite work it may not see, so no third-party payer grows and the market splits on infrastructure access.
+- Power Critics, in their own terms, find that the loss axis books a capability denial as no loss, that access logs, retention and subpoena exposure are set by negotiated contract rather than a settled rule, and that hosting terms leave affected non-clients no appeal route.
+- Crosby, a Sequoia-backed firm that has hired lawyers and sells contract review, launched in June 2025.
+- The test case is asked once, and the answers converge before they divide.
+- The branches share one finding about the rule-maker rather than the machine: a court or regulator sets the cost of checking and decides where the loss lands, and each branch moves the loss to a payer the map does not price, a certificate, a private stack, a warranty, or nobody.
+- All are trial-court rulings and none binds another court; the record reviewed as of December 10, 2026 shows no appellate ruling and no reconsideration or objection on the AI point.
+- : Robert Ambrogi, "Sequoia-backed Crosby launches a new kind of AI-powered law firm," TechCrunch (June 17, 2025; byline Julie Bort) [S23; E8], <https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm/> — verified (ARS resolver check, receipt sha256 a8ad50b5).
+- This is v0.1, the first full draft of Scenario 3.
+- The reader layer is 1,717 words: primer 182, branch 3a 260, branch 3b 529, branch 3c 363, the stress question 226 and the closing section 82.
+
+ADDED OR CHANGED (new)
++ In the blind first run Disruptors skipped 3a; Builders, Displaced, Environmental Critics, Geopolitical Hawks, Humanists and Safety Community skipped 3b; Power Critics and Truth Defenders skipped 3c.
++ Positions tagged [SUPP], short for COVERAGE SUPPLEMENT, were written on those branches afterward, at the project's request.
++ Disruptors [SUPP] trace the demand to documented failures: a 2024 study of four 2023-era public models found hallucinated answers to federal case-law questions.
++ Displaced, Humanists, Power Critics and Truth Defenders hold that loss moves to a certifier only where its warranties pay, and no warranty is established (c); Builders see liability following the certificate and pulling the loss back to the parties; Safety Community keeps the loss with the parties plus the certifier's errors-and-omissions cover and adds a liability-shield ritual that replaces independent judgment.
++ The positions that address it keep the duty and the checking with the licensed lawyer and send sensitive work onto private or local models; most leave monetary loss with the parties, and Environmental Critics add host communities as bearers.
++ Power Critics hold, as their own unsourced inference, that a vendor cannot underwrite work it may not see, so no third-party payer grows and the market splits on infrastructure access.
++ Power Critics find that the loss axis books a capability denial as no loss, that access logs, retention and subpoena exposure are set by negotiated contract rather than a settled rule, and that hosting terms leave affected non-clients no appeal route.
++ Crosby, a Sequoia-backed firm that has hired lawyers and sells contract review, publicly launched in June 2025, after a January 2025 soft launch.
++ The test case is asked once; the answers share a premise before they diverge, and that sharing is not evidence.
++ The branches put one question to the rule-maker rather than the machine: whether the rule that sets the cost of checking also decides where the loss lands.
++ The positions answer it differently, and no source settles it.
++ All are trial-court rulings and none binds another court; searches to December 10, 2026 found no appellate ruling, and the docket snapshots (Heppner, Nov. 18, 2026; Warner, Nov. 29, 2026) show no reconsideration or objection on the AI point; no citator check was run, so an unindexed appellate order cannot be excluded.
++ : Julie Bort, "Sequoia-backed Crosby launches a new kind of AI-powered law firm," TechCrunch (June 17, 2025) [S23; E8], <https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm/> — verified (ARS resolver check, receipt sha256 a8ad50b5).
++ This is v0.2 (v0.1 plus the Haiku cross-review fixes; see step8-s3/changelog-v0.2.md), the first full draft of Scenario 3.
++ The reader layer is 1,766 words on the gate's count, title block included: primer 188, branch 3a 289, branch 3b 542, branch 3c 370, the stress question 233 and the closing section 69.
