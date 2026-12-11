@@ -1,0 +1,34 @@
+[
+  {
+    "id": "E1",
+    "title": "American Bar Association, Formal Opinion 512, Generative Artificial Intelligence Tools",
+    "year": 2024,
+    "doi": null,
+    "url": null,
+    "note": "Evidence-sheet source; no link on sheet. Cite only per resolver result."
+  },
+  {
+    "id": "E2",
+    "title": "Dahl, Magesh, Suzgun and Ho, 'Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models', Journal of Legal Analysis 16(1)",
+    "year": 2024,
+    "doi": "10.1093/jla/laae003",
+    "url": "https://doi.org/10.1093/jla/laae003",
+    "note": "Evidence-sheet source."
+  },
+  {
+    "id": "E3",
+    "title": "Crosby company blog post, 'Building safer lawyer agents' (Testudo $5m coverage claim)",
+    "year": 2026,
+    "doi": null,
+    "url": null,
+    "note": "Evidence-sheet source; company self-claim; no link on sheet."
+  },
+  {
+    "id": "E4",
+    "title": "NALP press release on 2025 law-student recruiting",
+    "year": 2026,
+    "doi": null,
+    "url": null,
+    "note": "Evidence-sheet source; no link on sheet."
+  }
+]

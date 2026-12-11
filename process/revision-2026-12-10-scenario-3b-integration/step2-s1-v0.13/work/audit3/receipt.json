@@ -1,0 +1,220 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T23:44:16Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "S15",
+      "title": "Cloud geographies: Computing, data, sovereignty",
+      "doi": "10.1177/0309132516662147",
+      "url": "https://doi.org/10.1177/0309132516662147",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Cloud geographies: Computing, data, sovereignty",
+            "doi": "https://doi.org/10.1177/0309132516662147",
+            "id": "https://openalex.org/W2513125193",
+            "year": 2016
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by openalex"
+    },
+    {
+      "id": "S16",
+      "title": "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content",
+      "doi": null,
+      "url": "https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S17",
+      "title": "Study Estimates 2% of Federal Court Opinions Are Written With the Assistance of AI",
+      "doi": null,
+      "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S18",
+      "title": "It's no hallucination: AI-generated errors persist in court filings",
+      "doi": null,
+      "url": "https://thedailyrecord.com/2026-11-09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S19",
+      "title": "Testing of detection tools for AI-generated text",
+      "doi": "10.1007/s40979-023-00146-z",
+      "url": "https://doi.org/10.1007/s40979-023-00146-z",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Testing of detection tools for AI-generated text",
+            "doi": "10.1007/s40979-023-00146-z"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Testing of detection tools for AI-generated text",
+            "doi": "https://doi.org/10.1007/s40979-023-00146-z",
+            "id": "https://openalex.org/W4390175962",
+            "year": 2023
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "bd3558bc203b5006d5bcdc214bfcc65430c576d1"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Testing of Detection Tools for AI-Generated Text",
+            "year": 2023
+          }
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Testing of detection tools for AI-generated text | International Journal for Educational Integrity | Springer Nature Link"
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "S20",
+      "title": "Between human and AI: assessing the reliability of AI text detection tools",
+      "doi": "10.1080/03007995.2024.2310086",
+      "url": "https://doi.org/10.1080/03007995.2024.2310086",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Between human and AI: assessing the reliability of AI text detection tools",
+            "doi": "10.1080/03007995.2024.2310086"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Between human and AI: assessing the reliability of AI text detection tools",
+            "doi": "https://doi.org/10.1080/03007995.2024.2310086",
+            "id": "https://openalex.org/W4391169883",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "84823c397546a517ccc189630f958ddf44e17715"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex, semantic-scholar"
+    }
+  ],
+  "receipt_sha256": "5ffc2b536cd2d053cbcbb5c3545fa3089d5f26c41f7a61c1762935cc2a9e4494"
+}

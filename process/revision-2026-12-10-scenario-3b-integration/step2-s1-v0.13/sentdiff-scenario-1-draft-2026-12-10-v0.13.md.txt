@@ -1,0 +1,312 @@
+REMOVED OR CHANGED (old)
+- The professional duty stays with licensed lawyers throughout, apart from one test case in the third scenario, so the cost of checking decides how far using AI pays.
+- In 1a, tokens, the units in which AI use is billed, get severely dearer for frontier models, the most capable general-purpose systems, through the end of subsidized pricing, limits on compute and energy, or export controls.
+- One item, a 2024 study by Dahl and colleagues, is verified: tested public models produced legal hallucinations on U.S. case-law questions, at rates that varied by task and jurisdiction.
+- On junior lawyers the personas split along the same lines.
+- Power Critics and Geopolitical Hawks hold that training concentrates in fewer places and tool-mediated review weakens judgment.
+- The personas agree on the price chain and split on what follows from it, for two reasons.
+- One is priority: personas whose cards put access, control or formation first read the same shock differently.
+- The other is evidence posture: some positions took ABA Formal Opinion 512 as grounding, others downgraded it to an assumption of their own card.
+- On a second point the personas come close to a coalition around one complaint about the map: a gate changes who decides as well as who pays.
+- The sharpest disagreement is over who answers when a gate passes a frontier model's error.
+- Unusually, the personas' signposts converge on one event: an insurer, a court or a bar body publishing audit or acceptance criteria for legal gates.
+- They also agree on junior lawyers.
+- Reading exceptions and calibrating the gate replace primary judgment, and the apprenticeship narrows; no position establishes by how much.
+- Who funds adversarial checking is not established.
+- The signposts here concern the courts: published triage rules with error-handling standards and a route of appeal.
+- Detector-only verdicts with no path to challenge them would falsify those signposts.
+- In every branch the loss ends with the parties, because no payer measured the work, whether through a gate, a triage classifier or a token budget.
+- Yet the gate vendor and the triage owner would be the natural loss-bearers, and the chains above show where such a transfer would break.
+- The second theme is where to look.
+- In every branch the signpost is an insurer, a court or a bar body publishing audit or acceptance standards, and such publication is what would move any branch off its default.
+- - Your judgment on who funds checking in 1c, given that no position establishes it.
+- : Thoughtworks (K.
+- Mugrage), "Jev and the rise of decision models: what you need to know and why they matter" (October 12, 2026) [S07; E7], <https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why> — verified (ARS resolver check, receipt 637ee41f).
+- : Dahl, Magesh, Suzgun & Ho, "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models," 16(1) *J.
+- Legal Analysis* (2024) [S02; E2], <https://doi.org/10.1093/jla/laae003> — verified (ARS resolver check, receipt 637ee41f).
+- Content check: supports the finding that public LLMs hallucinated on 58–88% of federal case-law queries, varying by task and court.
+- : ABA Standing Committee on Ethics and Professional Responsibility, Formal Opinion 512, *Generative Artificial Intelligence Tools* (July 29, 2024) [S01; E1], <https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/> — unverified (ARS resolver check, receipt 637ee41f).
+- Content check (read from the ACC-hosted copy, S21, because americanbar.org blocks automated fetch): the opinion supports the duties of competence, independent review of AI output scaled to the task, and supervision.
+- It does not address price or who bears loss; those readings are the personas'.
+- : ACC-hosted PDF copy of ABA Formal Opinion 512 (used for the content check of S01) [S21], <https://www.acc.com/sites/default/files/2024-08/2024.07.29-ABA-formal-opinion-512.pdf> — verified (ARS resolver check, receipt 637ee41f).
+- : Crosby, "AI Agent Insurance: Why Crosby Insured Its Legal Agents" (company blog; packet title "Building safer lawyer agents," November 9, 2026) [S03; E3], <https://www.crosbylegal.com/blog/ai-agent-insurance> — verified (ARS resolver check, receipt 637ee41f).
+- : NALP, 2026 press release on 2025 law-student recruiting (January 26, 2026) [S04; E4], <https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf> — verified (ARS resolver check, receipt 637ee41f).
+- Content check: supports about 80% employer-sponsored offers, an average 2L summer class per office of eight (2025) versus nine (2024), and total offers roughly flat (+0.4%).
+- : NALP, 2026 research on lateral and 3L hiring (May 2026) [S05; E5], <https://www.nalp.org/0526research> — verified (ARS resolver check, receipt 637ee41f).
+- The largest gain was at firms of 250 or fewer lawyers (+44%), not larger firms; no AI cause.
+- : Thomson Reuters Institute, Law Firm Financial Index Q3 2026 (November 3, 2026) [S06; E6], <https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure> — verified (ARS resolver check, receipt 637ee41f).
+- Content check: supports demand growth of 3.2% in Q3 2026, rising expenses and a September slowdown.
+- Q3 was the strongest quarter of 2026, and the report shows no AI effect.
+- Thomson Reuters Institute, Law Firm Financial Index Q3 2026 [S06; E6]; see note 8.
+- : Thomson Reuters, "Law Firms Thrive as Demand and Worked Rates Increase" (press release, August 2025) [S08; Builders N7], <https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase> — verified (ARS resolver check, receipt 637ee41f).
+- Dahl, Magesh, Suzgun & Ho, "Large Legal Fictions" [S02; E2]; see note 2.
+- Masanet et al., "Recalibrating global data center energy-use estimates," 367 *Science* (2020) [S11; Env.
+- Hawks N2], <https://doi.org/10.1126/science.aba3758> — verified (ARS resolver check, receipt 637ee41f).
+- Content check (abstract level; the publisher blocks fetch): supports a recalibrated, modelled estimate of data-center electricity use.
+- It does not show that compute scale is a "measured policy object," as the Geopolitical Hawks memo put it.
+- Strubell, Ganesh & McCallum, "Energy and Policy Considerations for Deep Learning in NLP," *Proc.
+- ACL* (2019) [S12; Env.
+- Critics N2], <https://aclanthology.org/P19-1355/> — verified (ARS resolver check, receipt 637ee41f).
+- Content check (abstract level): supports existence, title and subject; figures not checked.
+- Li, Yang, Islam & Ren, "Making AI Less 'Thirsty': Uncovering and Addressing the Secret Water Footprint of AI Models," arXiv:2304.03271 (2023) [S13; Env.
+- Critics N3], <https://arxiv.org/abs/2304.03271> — verified (ARS resolver check, receipt 637ee41f).
+- Content check (abstract level): supports that the paper estimates the water footprint of AI models; figures not checked.
+- Amoore, "Cloud geographies: Computing, data, sovereignty," *Progress in Human Geography* (2016) [S15; Geo.
+- Hawks N1], <https://doi.org/10.1177/0309132516662147> — verified (ARS resolver check, receipt 637ee41f).
+- Content check (abstract level): the abstract ties cloud architecture to geopolitics and sovereignty; it does not say "reorders sovereignty." The Geopolitical Hawks memo recorded no resolver match, but the DOI resolves and OpenAlex indexes it.
+- LawNext, "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content" (August 2026) [S16; Geo.
+- Hawks N7], <https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html> — verified (ARS resolver check, receipt 637ee41f).
+- NALP, 2026 press release on 2025 law-student recruiting [S04; E4]; see note 6.
+- NALP, 2026 research on lateral and 3L hiring [S05; E5]; see note 7.
+- The National Jurist, "NALP report: Law student recruiting moves earlier as employer-sponsored hiring dominates" [S09; Displaced N5], <https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/> — verified (ARS resolver check, receipt 637ee41f).
+- The National Jurist, "Entry-level associate hires exceed lateral hires at large law firms in 2024, says NALP Foundation" [S10; Displaced N6], <https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/> — verified (ARS resolver check, receipt 637ee41f).
+- Mugrage), "Jev and the rise of decision models" [S07; E7]; see note 1.
+- Dahl, Magesh, Suzgun & Ho, "Large Legal Fictions" [S02; E2]; see note 2.
+- The Dahl finding concerns frontier models, not gates; that gates inherit a frontier model's error profile is the persona's inference, and no source on the sheet tests it.
+- Luccioni, Jernite & Strubell, "Power Hungry Processing: Watts Driving the Cost of AI Deployment?" *FAccT* (2024) [S14; Env.
+- Critics L1], <https://doi.org/10.1145/3630106.3658542> — verified (ARS resolver check, receipt 637ee41f).
+- Content check (full text): measures energy and carbon per 1,000 inferences, not "watts." It does not support the memo's gloss about siting decisions made away from the user.
+- Crosby, "AI Agent Insurance: Why Crosby Insured Its Legal Agents" [S03; E3]; see note 5.
+- ABA Formal Opinion 512, *Generative Artificial Intelligence Tools* [S01; E1]; see note 3.
+- ABA Formal Opinion 512, *Generative Artificial Intelligence Tools* [S01; E1]; see note 3.
+- The Daily Record (Maryland), "It's no hallucination: AI-generated errors persist in court filings" (November 9, 2026) [S18; Safety N6; Truth Def.
+- N6], <https://thedailyrecord.com/2026-11-09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/> — verified (ARS resolver check, receipt 637ee41f).
+- LawNext, "Study Estimates 2% of Federal Court Opinions Are Written With the Assistance of AI" (December 2026) [S17; Humanists N7], <https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html> — verified (ARS resolver check, receipt 637ee41f).
+- Content check: supports the headline ~2% estimate, which is detector-based, sponsor-funded, not peer reviewed, and which its authors say does not prove judges used AI.
+- "Testing of detection tools for AI-generated text," *Int'l J. for Educational Integrity* (2023) [S19; Truth Def.
+- N8], <https://doi.org/10.1007/s40979-023-00146-z> — verified (ARS resolver check, receipt 637ee41f).
+- Content check (abstract level only): a test of 14 AI-text detection tools; supports that detector reliability is contested.
+- "Between human and AI: assessing the reliability of AI text detection tools," *Current Medical Research and Opinion* (2024) [S20; Truth Def.
+- N9], <https://doi.org/10.1080/03007995.2024.2310086> — verified (ARS resolver check, receipt 637ee41f).
+- Content check (abstract level only; publisher blocks fetch): a very small study (three texts, four tools); supports only that detector reliability is contested.
+- Every link below is in the December 10 receipt (sha256 637ee41fb759c2741f0321075f9918e4dbad3f32611452bd71e1c10cf2ab70d5) with the mark shown.
+- The Content check column records what four independent auditors found when they read the source against the persona claims (full tables: `process/setup-2026-12-10-scenario-1-sources-verification/audit-A.md` to `audit-D.md`).
+- | S01 | E1 | ABA Standing Committee on Ethics and Professional Responsibility, Formal Opinion 512, *Generative Artificial Intelligence Tools* (July 29, 2024) | <https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/> unverified | Core duties supported; no price or loss content |
+- | S02 | E2 | Dahl, Magesh, Suzgun & Ho, "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models," 16(1) *J.
+- Legal Analysis* (2024) | <https://doi.org/10.1093/jla/laae003> verified | Finding supported; cost/volume/gate extensions not in source |
+- | S03 | E3 | Crosby, "AI Agent Insurance: Why Crosby Insured Its Legal Agents" (company blog; packet title "Building safer lawyer agents," November 9, 2026) | <https://www.crosbylegal.com/blog/ai-agent-insurance> verified | Supported as company claim only |
+- | S04 | E4 | NALP, 2026 press release on 2025 law-student recruiting (January 26, 2026) | <https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf> verified | Supported |
+- | S05 | E5 | NALP, 2026 research on lateral and 3L hiring (May 2026) | <https://www.nalp.org/0526research> verified | Rise supported; "mostly larger firms" contradicted |
+- | S06 | E6 | Thomson Reuters Institute, Law Firm Financial Index Q3 2026 (November 3, 2026) | <https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure> verified | Figures supported; "weakening" overstated |
+- | S07 | E7 | Thoughtworks (K.
+- Mugrage), "Jev and the rise of decision models: what you need to know and why they matter" (October 12, 2026) | <https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why> verified | Supported; legal use is extrapolation |
+- | S08 | Builders N7 | Thomson Reuters, "Law Firms Thrive as Demand and Worked Rates Increase" (press release, August 2025) | <https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase> verified | Real page; wrong quarter for E6 |
+- | S09 | Displaced N5 | The National Jurist, "NALP report: Law student recruiting moves earlier as employer-sponsored hiring dominates" | <https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/> verified | Supported (secondary) |
+- | S10 | Displaced N6 | The National Jurist, "Entry-level associate hires exceed lateral hires at large law firms in 2024, says NALP Foundation" | <https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/> verified | Not coverage of S05 |
+- Hawks N2 | Masanet et al., "Recalibrating global data center energy-use estimates," 367 *Science* (2020) | <https://doi.org/10.1126/science.aba3758> verified | Supported at abstract level; "measured policy object" overstated |
+- Critics N2 | Strubell, Ganesh & McCallum, "Energy and Policy Considerations for Deep Learning in NLP," *Proc.
+- ACL* (2019) | <https://aclanthology.org/P19-1355/> verified | Existence/title supported (abstract) |
+- Critics N3 | Li, Yang, Islam & Ren, "Making AI Less 'Thirsty': Uncovering and Addressing the Secret Water Footprint of AI Models," arXiv:2304.03271 (2023) | <https://arxiv.org/abs/2304.03271> verified | Supported (abstract) |
+- Critics L1 | Luccioni, Jernite & Strubell, "Power Hungry Processing: Watts Driving the Cost of AI Deployment?" *FAccT* (2024) | <https://doi.org/10.1145/3630106.3658542> verified | Partly supported; "watts" and siting gloss not |
+- Hawks N1 | Amoore, "Cloud geographies: Computing, data, sovereignty," *Progress in Human Geography* (2016) | <https://doi.org/10.1177/0309132516662147> verified | Partly supported (abstract); framing only |
+- Hawks N7 | LawNext, "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content" (August 2026) | <https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html> verified | Launch supported; consolidation claim not |
+- | S17 | Humanists N7 | LawNext, "Study Estimates 2% of Federal Court Opinions Are Written With the Assistance of AI" (December 2026) | <https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html> verified | Figure supported; "establishes" overstated |
+- N6 | The Daily Record (Maryland), "It's no hallucination: AI-generated errors persist in court filings" (November 9, 2026) | <https://thedailyrecord.com/2026-11-09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/> verified | Supported as discussion, not finding |
+- N8 | "Testing of detection tools for AI-generated text," *Int'l J. for Educational Integrity* (2023) | <https://doi.org/10.1007/s40979-023-00146-z> verified | Supported (abstract only) |
+- N9 | "Between human and AI: assessing the reliability of AI text detection tools," *Current Medical Research and Opinion* (2024) | <https://doi.org/10.1080/03007995.2024.2310086> verified | Supported (abstract only; tiny study) |
+- | S21 | mirror of E1 | ACC-hosted PDF copy of ABA Formal Opinion 512 (used for the content check of S01) | <https://www.acc.com/sites/default/files/2024-08/2024.07.29-ABA-formal-opinion-512.pdf> verified | Same text as S01 |
+- Inertia rival, Arizona and Utah reforms and privilege rulings: not established.
+- followed the ARS deep-research protocol (quick mode) at 140a4d6 via ars_portable; receipt sha256 637ee41fb759c2741f0321075f9918e4dbad3f32611452bd71e1c10cf2ab70d5
+- Power Critics: power-critics.md:31.
+- Geopolitical Hawks: geopolitical-hawks.md:23.
+- No net effect established: environmental-critics.md:25; displaced.md:25; humanists.md:19; truth-defenders.md:27. | Builders' point is limited to human-intensive firms.
+- Geopolitical Hawks: training volume shrinks and juniors may be hired as verifiers; concentration and weaker judgment are not on this sheet.
+- That the split follows "the same lines" as the earlier disputes is the author's reading. |
+- | 1a, two reasons for the split (b9) | Cards (`agents/persona-*-v0.1.json`, "Priorities" line): Builders put useful capability and access first; Safety Community, controllability; Power Critics, contestation; Humanists, human agency; Displaced, worker voice and dignity, with skill formation second.
+- Opinion 512: power-critics.md:33 records Power Critics leaning on it in the first round and treating it as a card or map assumption later; builders.md:19 and truth-defenders.md:23 cite it as unverified. | That these are the two reasons for the split is the author's reading, not a sheet's. |
+- | 1b, who decides (b11) | power-critics.md:15, 37 (metric power); disruptors.md:32, 34 (the gate owner decides; cheap checking can coexist with concentrated gate power); geopolitical-hawks.md:33 (supplement); builders.md:25. | The 1b sections of Displaced, Environmental Critics, Humanists, Safety Community and Truth Defenders carry no equivalent complaint; "close to a coalition" is the author's reading. |
+- | 1b, re-concentration and false confidence (b12) | disruptors.md:8, 32, 42 (the gate-rental point made explicit in the edited generation); truth-defenders.md:15, 33. | Note 21 cites the Jev source, which does not bear on the Truth Defenders claim. |
+- Loss on the parties, the lawyer or the firm: builders.md:25; disruptors.md:30; displaced.md:35, 37; environmental-critics.md:33, 35; geopolitical-hawks.md:33, 35; humanists.md:31, 33; power-critics.md:41; safety-community.md:39; truth-defenders.md:33. | On who answers, each 1b section puts the loss on the parties, the lawyer or the firm; they differ on mechanism, and "sharpest disagreement" is the author's framing. |
+- | 1b, material layer (b15) | environmental-critics.md:35, 41 (supplement). | The sheet says "watts, not assurances"; "energy and carbon" follows the source, note 23. |
+- Notes 24 and 25 do not show any such criteria published. |
+- Note 26 cites Opinion 512 for the duty only. |
+- Note 28 concerns judges' use of AI, not firms passing work to courts. |
+- Notes 29 and 30 show only that detector reliability is contested. |
+- Loss with the parties: all nine 1a sections (row "1a, price chain"); in 1c, humanists.md:47. | In 1b, Power Critics and Safety Community leave the loss open (power-critics.md:37; safety-community.md:37); in 1c, Humanists add a transfer to courts and the public (humanists.md:47).
+- The "because no payer measured" reason is close only to environmental-critics.md:33 (supplement). |
+- The 1c clause: safety-community.md:55. | No sheet names the gate vendor or triage owner as natural loss-bearers; the stress answers name contracts, insurers, capital or certifiers. |
+- | Across the branches, where to look (b26) | 1b signposts: row "1b, signposts and juniors". 1a signposts: builders.md:19; disruptors.md:24; displaced.md:23; environmental-critics.md:23; geopolitical-hawks.md:21; humanists.md:21; power-critics.md:29; bar guidance at safety-community.md:31 and truth-defenders.md:25. 1c signposts: row "1c, signposts". | The 1b signposts fit; the 1a signposts are mostly vendor pricing or firm behavior; the 1c signposts are court or agency triage rules.
+- That publication would move a branch off its default is the author's reading. |
+- **Limits.** Abstract-level reads only for S11–S13, S15, S19, S20 (publisher pages blocked automated access); S01 was read from the hosted copy S21.
+
+ADDED OR CHANGED (new)
++ # The price of checking
++ *When the price of machine intelligence moves, the costly part of legal work becomes checking it.
++ The open question is who pays when the checking fails.*
++ The professional duty stays with licensed lawyers throughout, apart from one test case in the third scenario.
++ The study's working hypothesis is that, at any given level of capability, the cost of checking helps decide how far using AI pays.
++ In 1a, tokens, the units of text that AI models process and by which their use is billed, get severely dearer for frontier models, the most advanced general-purpose models, through the end of subsidized pricing, limits on compute and energy, or export controls.
++ One item, a 2024 study by Dahl and colleagues, is verified: tested public models produced legal hallucinations on federal case-law questions, at rates that varied by task and jurisdiction.
++ On junior lawyers the personas also split.
++ Power Critics hold that training concentrates in fewer places and tool-mediated review weakens judgment; Geopolitical Hawks hold that training volume shrinks, though firms could hire juniors as verifiers.
++ On a second point, Power Critics, Disruptors, Builders and Geopolitical Hawks [SUPP] share one complaint about the map: a gate changes who decides as well as who pays.
++ A third point is who answers when a gate passes a frontier model's error.
++ Displaced [SUPP], Environmental Critics [SUPP], Power Critics, Safety Community and Truth Defenders watch for one event: an insurer or a court, or for Environmental Critics a bar body, publishing audit or acceptance criteria for legal gates.
++ Builders, Disruptors, Geopolitical Hawks [SUPP] and Humanists look instead for acceptance by an insurer or a court.
++ On junior lawyers, Disruptors, Humanists, Power Critics, Truth Defenders, Environmental Critics [SUPP] and Geopolitical Hawks [SUPP] hold that reading exceptions and calibrating the gate replace primary judgment, so the apprenticeship narrows; no position establishes by how much.
++ Humanists call who funds adversarial checking not established and Disruptors call it open; the other positions place the cost on different parties.
++ Builders, Disruptors, Environmental Critics, Humanists, Safety Community and Truth Defenders look to courts and agencies for published triage rules with error-handling standards, and Power Critics [SUPP] for a route of appeal; Displaced and Geopolitical Hawks watch job postings and firm review times instead.
++ For Truth Defenders, detector-only verdicts with no path to challenge them would falsify the court signposts.
++ Environmental Critics [SUPP] make this point about 1b gates: when a gate passes an error, the loss lands on the signing lawyer, firm and client because no payer priced the gate.
++ The second theme is where to look, and the signposts differ by branch.
++ In 1a they are vendor pricing and firm behavior, with bar guidance added by Safety Community [SUPP] and Truth Defenders [SUPP].
++ In 1b they are audit or acceptance criteria for gates, published or applied by insurers and courts.
++ In 1c they are court or agency rules on machine-made filings, with a route of appeal added by Power Critics [SUPP].
++ - Your judgment on who funds checking in 1c, given that Humanists call it not established, Disruptors call it open, and the other positions place the cost on different parties.
++ : Study scope: project brief, line 7 ("Under what conditions could AI change who performs legal work, who verifies its quality, and who bears responsibility for its consequences?
++ Map plausible futures for U.S. legal services through 2035, with a 2030 checkpoint."); working title and question in outline v3, lines 5 and 31.
++ Three scenarios: decision record D6, line 13, and line 15 ("~4.3 pp per scenario").
++ Repo records only; no outside source is needed for a description of the study itself.
++ Short labels for repo records are defined in Methods.
++ : The duty is fixed in the map the personas received: "In every world and every shock, the professional duty stays with licensed lawyers ...
++ The only exception is the one stress question at the end of the instructions" (pass-1 prompt, line 33; same text in all nine prompt copies).
++ The stress question is sub-question 5 of Shock 3 (pass-1 prompt, line 104; outline v3, line 90) and is restated in the closing instructions (pass-1 prompt, line 137).
++ : The thesis is stated in outline v3, line 32 ("at any given level of capability: where checking costs more than doing, expert review stays the bottleneck; where checking is cheap, the loss moves to whoever can price and hold it") and the working hypothesis in project brief, line 9, which says it is to be tested and is not an established result.
++ "Helps decide how far using AI pays" is a plain-language paraphrase of that thesis, not a finding.
++ : Branch definition for 1a: frontier model prices rise sharply through the end of subsidized pricing, compute or energy limits, or export controls (pass-1 prompt, line 67; outline v3, line 47).
++ Tokens: OpenAI Help Center, "Understanding and counting tokens" (undated; the page showed "Updated: 9 days ago" on December 10, 2026) [S22; W3], <https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them> — verified (ARS resolver check, receipt 82def265).
++ Content check (full page text): "Tokens are the units that OpenAI models use to process text"; reasoning tokens "count toward output usage and are billed as output tokens"; "For token-based API pricing, the rate depends on the model and token category." This is one vendor's definition; applying it to AI models generally is the draft's gloss.
++ : Frontier models: Google (The Keyword), "Frontier Model Forum: A new partnership to promote responsible AI" (July 26, 2023; joint announcement by Anthropic, Google, Microsoft and OpenAI) [S23; W4], <https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/> — verified (ARS resolver check, receipt 82def265).
++ Content check (full page text): "The Forum defines frontier models as large-scale machine-learning models that exceed the capabilities currently present in the most advanced existing models, and can perform a wide variety of tasks." The Forum's definition is relative to existing models; "the most advanced general-purpose models" is a plain-language paraphrase of it.
++ : Thoughtworks (Ken Mugrage), "Jev and the rise of decision models: what you need to know and why they matter" (October 12, 2026) [S07; E7], <https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why> — verified (ARS resolver check, receipt 82def265).
++ : Branch definitions 1b and 1c: pass-1 prompt, lines 68–69; outline v3, lines 48–49.
++ The shock title "Intelligence gets repriced" is at pass-1 prompt, line 64, and outline v3, line 43.
++ The confidence-gate gloss in 1b rests on note 6 (S07); "before anyone relies on it" is the draft's own gloss, not Thoughtworks' wording.
++ : The evidence sheet is items E1–E8 plus a closing line (pass-1 prompt, lines 107–125; identical in all nine prompt copies; the same sheet is in the setup packet, key evidence_sheet).
++ The sheet marks its own limits: E3 "It is the company's own claim" (line 113); E6 "The publisher sells legal technology" (line 119); E7 and E8 "Not yet read for this sheet" (lines 121, 123); the inertia rival, the Arizona and Utah reforms and privilege rulings are "not established" (line 125).
++ "Short" and "uneven" are the draft's characterization of these labels.
++ : Matthew Dahl, Varun Magesh, Mirac Suzgun & Daniel E.
++ Ho, "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models," 16(1) *J.
++ Legal Analysis* 64 (2024) (published June 26, 2024) [S02; E2], <https://doi.org/10.1093/jla/laae003> — verified (ARS resolver check, receipt 82def265).
++ Content check: supports the finding that four public LLMs (ChatGPT 4, ChatGPT 3.5, PaLM 2 and Llama 2) hallucinated at least 58% of the time (the journal abstract) and, in the Introduction (section 1), between 58% (ChatGPT 4) and 88% (Llama 2) of the time on a direct, verifiable question about a randomly selected federal court case.
++ The range is across models, not across task and court; rates also varied by task complexity, court level and jurisdiction (sections 5.1.1–5.1.6).
++ : ABA Standing Committee on Ethics and Professional Responsibility, Formal Opinion 512, *Generative Artificial Intelligence Tools* (July 29, 2024) [S01; E1], <https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/> — unverified (ARS resolver check, receipt 82def265).
++ Content check (read from the ACC-hosted copy, S21, because americanbar.org blocks automated fetch; the copy is byte-identical, sha256 f6c42f21, to the ABA's own PDF as archived by the Wayback Machine on August 1, 2024): the opinion supports the duties of competence, independent review of AI output scaled to the task, and supervision.
++ It does not address privilege, waiver or work product; its confidentiality analysis under Rule 1.6 is at pp. 6–7.
++ Its fees section (pp. 11–13) covers what lawyers may charge clients, but the opinion has nothing on AI pricing or on who bears the loss from an AI error; those readings are the personas'.
++ : ACC-hosted PDF copy of ABA Formal Opinion 512 (used for the content check of S01) [S21], <https://www.acc.com/sites/default/files/2024-08/2024.07.29-ABA-formal-opinion-512.pdf> — verified (ARS resolver check, receipt 82def265).
++ Byte-identical (sha256 f6c42f21) to the ABA's own PDF as archived by the Wayback Machine on August 1, 2024.
++ : Ryan Daniels, "Building safer lawyer agents" (Crosby Journal, the company's own site, November 9, 2026; the page's HTML title is "AI Agent Insurance: Why Crosby Insured Its Legal Agents") [S03; E3], <https://www.crosbylegal.com/blog/ai-agent-insurance> — verified (ARS resolver check, receipt 82def265).
++ : NALP, "Law Student Recruiting Moves Earlier as Employer-Sponsored Hiring Expands, New Report Finds" (press release on *Perspectives on 2025 Law Student Recruiting*, January 26, 2026) [S04; E4], <https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf> — verified (ARS resolver check, receipt 82def265).
++ Content check: supports about 80% of offers for 2026 2L summer programs resulting from employer-sponsored recruiting, an average 2L summer class per office of eight (2025) versus nine (2024), and total offer volume for those programs essentially flat (+0.4%).
++ : NALP, "U.S.
++ Law Firm Lateral Hiring Shows Broad Growth in 2025," *NALP Bulletin+* (May 2026) [S05; E5], <https://www.nalp.org/0526research> — verified (ARS resolver check, receipt 82def265).
++ The largest gain was at firms of 250 or fewer lawyers (nearly 44%), not larger firms; NALP's own figure for the smallest gain, +10.6%, is at firms of more than 1,000 lawyers (NALP's combined figure for its 305 respondents; for single-office reports alone the smallest rise is in the 251–1,000 band).
++ No AI cause.
++ : Thomson Reuters Institute, "Law Firm Financial Index Q3 2026: Expense pressure dampens law firms' hottest summer" (November 3, 2026) [S06; E6], <https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure> — verified (ARS resolver check, receipt 82def265).
++ Content check: supports weekday-adjusted demand growth of 3.2% in Q3 2026, rising expenses and a September slowdown.
++ Q3 was the strongest quarter for demand so far in 2026.
++ The report attributes no Q3 2026 effect to AI; it mentions an "AI frenzy" only as one factor in Q3 2025 demand, and it shows technology spending as 1.3 of the 5.8 points of overhead growth per lawyer without saying what the spending bought.
++ Thomson Reuters Institute, Law Firm Financial Index Q3 2026 [S06; E6]; see note 15.
++ : Thomson Reuters, "Law Firms Thrive as Demand and Worked Rates Increase" (press release, August 11, 2025) [S08; Builders N7], <https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase> — verified (ARS resolver check, receipt 82def265).
++ Dahl, Magesh, Suzgun & Ho, "Large Legal Fictions" [S02; E2]; see note 9.
++ Eric Masanet, Arman Shehabi, Nuoa Lei, Sarah Smith & Jonathan Koomey, "Recalibrating global data center energy-use estimates," 367(6481) *Science* 984 (Feb. 28, 2020) [S11; Env.
++ Hawks N2], <https://doi.org/10.1126/science.aba3758> — verified (ARS resolver check, receipt 82def265).
++ Content check (full text, read from the LBNL-hosted copy of the Science Policy Forum article; the publisher blocks fetch): supports a recalibrated, modeled estimate of data-center electricity use (205 TWh in 2018, about 1% of global electricity use, a 6% rise over 2010).
++ It does not show that compute scale is a "measured policy object," as the Geopolitical Hawks memo put it: the paper estimates data-center energy use, not compute, and calls for public data collection because reliable measurement is lacking.
++ Strubell, Ganesh & McCallum, "Energy and Policy Considerations for Deep Learning in NLP," *Proc. 57th Ann.
++ Meeting of the ACL* 3645–3650 (2019) [S12; Env.
++ Critics N2], <https://aclanthology.org/P19-1355/> — verified (ARS resolver check, receipt 82def265).
++ Content check (full text): supports the paper's existence, title and subject.
++ Its figures are estimates (for example, about 626,000 lbs CO2e for one neural-architecture-search run, against 126,000 lbs for an average U.S. car over its lifetime, Table 1); the paper covers training, not inference.
++ Pengfei Li, Jianyi Yang, Mohammad A.
++ Islam & Shaolei Ren, "Making AI Less 'Thirsty': Uncovering and Addressing the Secret Water Footprint of AI Models," arXiv:2304.03271 (v1, April 6, 2023; v5, March 26, 2025; published in *Commun.
++ ACM* 68(7): 54–61 (2025)) [S13; Env.
++ Critics N3], <https://arxiv.org/abs/2304.03271> — verified (ARS resolver check, receipt 82def265).
++ Content check (full text, arXiv v1 and v5): the paper estimates the water footprint of AI models with a stated methodology; its figures are modeled estimates, and they changed between versions (for example, 500 ml per 20–50 questions in v1, per 10–50 medium-length responses in v5).
++ Cite the version used.
++ Louise Amoore, "Cloud geographies: Computing, data, sovereignty," *Progress in Human Geography* 42(1): 4–24 (2018; online August 11, 2016) [S15; Geo.
++ Hawks N1], <https://doi.org/10.1177/0309132516662147> — verified (ARS resolver check, receipt 82def265).
++ Content check (abstract level; full text blocked to automated fetch): the abstract says the architecture of cloud computing is "ever more closely intertwined with geopolitics" (intelligence sharing, border controls, drone strikes); "sovereignty" appears only in the subtitle, and the abstract does not say the cloud "reorders sovereignty." The Geopolitical Hawks memo recorded no resolver match, but the DOI resolves and OpenAlex and Crossref index it.
++ Robert Ambrogi, "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content," LawSites (LawNext.com), August 24, 2026 [S16; Geo.
++ Hawks N7], <https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html> — verified (ARS resolver check, receipt 82def265).
++ NALP, 2026 press release on 2025 law-student recruiting [S04; E4]; see note 13.
++ NALP, 2026 research on lateral and 3L hiring [S05; E5]; see note 14.
++ National Jurist Editors, "NALP report: Law student recruiting moves earlier as employer-sponsored hiring dominates," *The National Jurist* (January 30, 2026) [S09; Displaced N5], <https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/> — verified (ARS resolver check, receipt 82def265).
++ National Jurist Editors, "Entry-level associate hires exceed lateral hires at large firms in 2024, says NALP Foundation," *The National Jurist* (April 29, 2025) [S10; Displaced N6], <https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/> — verified (ARS resolver check, receipt 82def265).
++ Mugrage), "Jev and the rise of decision models" [S07; E7]; see note 6.
++ Dahl, Magesh, Suzgun & Ho, "Large Legal Fictions" [S02; E2]; see note 9.
++ The Dahl finding concerns general-purpose public LLMs of 2023, not gates; that gates inherit a frontier model's error profile is the persona's inference, and no source on the sheet tests it.
++ Alexandra Sasha Luccioni, Yacine Jernite & Emma Strubell, "Power Hungry Processing: Watts Driving the Cost of AI Deployment?" *Proc. 2024 ACM Conf. on Fairness, Accountability, and Transparency (FAccT '24)* 85–99 (2024) [S14; Env.
++ Critics L1], <https://doi.org/10.1145/3630106.3658542> — verified (ARS resolver check, receipt 82def265).
++ Content check (full text, read from the arXiv v3 preprint; the ACM page blocks fetch): measures energy and carbon per 1,000 inferences, not "watts." It does not study where inference is sited: all experiments ran in one region (AWS us-west-2), and the paper notes that emissions vary with the regional energy source.
++ It gives no support to the memo's gloss about siting decisions made away from the user.
++ Crosby, "AI Agent Insurance: Why Crosby Insured Its Legal Agents" [S03; E3]; see note 12.
++ ABA Formal Opinion 512, *Generative Artificial Intelligence Tools* [S01; E1]; see note 10.
++ ABA Formal Opinion 512, *Generative Artificial Intelligence Tools* [S01; E1]; see note 10.
++ Legal Tech Correspondent (no named author), "It's no hallucination: AI-generated errors persist in court filings," Maryland Daily Record, November 9, 2026 [S18; Safety N6; Truth Def.
++ N6], <https://thedailyrecord.com/2026/11/09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/> — verified (ARS resolver check, receipt 82def265).
++ Robert Ambrogi, "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI," LawSites (LawNext.com), December 8, 2026 [S17; Humanists N7], <https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html> — verified (ARS resolver check, receipt 82def265).
++ Reports a Princeton Polaris Lab study (Liu, Liao, Saebo and Henderson; published December 3 as a blog post, paper forthcoming).
++ Content check: supports the headline ~2% estimate (1.95% of federal appellate, 2.02% of federal district, 3.22% of state supreme court and 1.22% of state appellate opinions; none at the U.S.
++ Supreme Court), which is detector-based (Pangram), funded by a research grant from Pangram, not peer reviewed, and which its authors say does not "definitively prove that a judge used AI."
++ Debora Weber-Wulff et al., "Testing of detection tools for AI-generated text," *International Journal for Educational Integrity* 19(1): art. 26 (2023) [S19; Truth Def.
++ N8], <https://doi.org/10.1007/s40979-023-00146-z> — verified (ARS resolver check, receipt 82def265).
++ Content check (preprint full text, read via the authors' arXiv preprint 2306.15666v2; the published abstract matches, and the version of record was not compared line by line): a test of 14 detection tools (12 public tools plus Turnitin and PlagiarismCheck); the authors conclude the tools are "neither accurate nor reliable" (all below 80% accuracy, only 5 above 70%).
++ Supports that detector reliability is poor, not merely contested.
++ Valentina Bellini et al., "Between human and AI: assessing the reliability of AI text detection tools," *Current Medical Research and Opinion* 40(3): 353–358 (2024) [S20; Truth Def.
++ N9], <https://doi.org/10.1080/03007995.2024.2310086> — verified (ARS resolver check, receipt 82def265).
++ Content check (abstract level only; publisher blocks fetch, abstract read from PubMed and Europe PMC): a very small study of three texts (two from ChatGPT-4, one human) run through four online tools (GPTZero, ZeroGPT, Writer ACD, Originality); supports only that detector reliability is contested.
++ Every link below is in the v0.13 receipt (sha256 82def265a178ef888902d10ef9615e626eb0e7136b67d77bf1e32c9ca67ad994) with the mark shown.
++ The Content check column records what four independent auditors found when they read the source against the persona claims (full tables: `process/setup-2026-12-10-scenario-1-sources-verification/audit-A.md` to `audit-D.md`) and, for this version, what three further citation audits found when they re-read S01–S21 (`process/revision-2026-12-10-scenario-3b-integration/step2-s1-v0.13/citation-audit-1.md` to `citation-audit-3.md`); S22 and S23 were checked in `uncited-14-v0.13-proposals.md` in the same folder.
++ | S01 | E1 | ABA Standing Committee on Ethics and Professional Responsibility, Formal Opinion 512, *Generative Artificial Intelligence Tools* (July 29, 2024) | <https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/> unverified | Core duties supported; fees but not AI pricing; nothing on loss or privilege |
++ | S02 | E2 | Matthew Dahl, Varun Magesh, Mirac Suzgun & Daniel E.
++ Ho, "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models," 16(1) *J.
++ Legal Analysis* 64 (2024) (published June 26, 2024) | <https://doi.org/10.1093/jla/laae003> verified | Finding supported (58–88% range is across four models, not task and court); cost/volume/gate extensions not in source |
++ | S03 | E3 | Ryan Daniels, "Building safer lawyer agents" (Crosby Journal, the company's own site, November 9, 2026; the page's HTML title is "AI Agent Insurance: Why Crosby Insured Its Legal Agents") | <https://www.crosbylegal.com/blog/ai-agent-insurance> verified | Supported as company claim only |
++ | S04 | E4 | NALP, "Law Student Recruiting Moves Earlier as Employer-Sponsored Hiring Expands, New Report Finds" (press release on *Perspectives on 2025 Law Student Recruiting*, January 26, 2026) | <https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf> verified | Supported |
++ | S05 | E5 | NALP, "U.S.
++ Law Firm Lateral Hiring Shows Broad Growth in 2025," *NALP Bulletin+* (May 2026) | <https://www.nalp.org/0526research> verified | Rise supported; "mostly larger firms" contradicted |
++ | S06 | E6 | Thomson Reuters Institute, "Law Firm Financial Index Q3 2026: Expense pressure dampens law firms' hottest summer" (November 3, 2026) | <https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure> verified | Figures supported; "weakening" overstated; no Q3 2026 AI effect shown |
++ | S07 | E7 | Thoughtworks (Ken Mugrage), "Jev and the rise of decision models: what you need to know and why they matter" (October 12, 2026) | <https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why> verified | Supported; legal use is extrapolation |
++ | S08 | Builders N7 | Thomson Reuters, "Law Firms Thrive as Demand and Worked Rates Increase" (press release, August 11, 2025) | <https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase> verified | Real page; wrong quarter for E6 |
++ | S09 | Displaced N5 | National Jurist Editors, "NALP report: Law student recruiting moves earlier as employer-sponsored hiring dominates," *The National Jurist* (January 30, 2026) | <https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/> verified | Supported (secondary) |
++ | S10 | Displaced N6 | National Jurist Editors, "Entry-level associate hires exceed lateral hires at large firms in 2024, says NALP Foundation," *The National Jurist* (April 29, 2025) | <https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/> verified | Not coverage of S05 |
++ Hawks N2 | Eric Masanet, Arman Shehabi, Nuoa Lei, Sarah Smith & Jonathan Koomey, "Recalibrating global data center energy-use estimates," 367(6481) *Science* 984 (Feb. 28, 2020) | <https://doi.org/10.1126/science.aba3758> verified | Supported (full text); "measured policy object" overstated |
++ Critics N2 | Strubell, Ganesh & McCallum, "Energy and Policy Considerations for Deep Learning in NLP," *Proc. 57th Ann.
++ Meeting of the ACL* 3645–3650 (2019) | <https://aclanthology.org/P19-1355/> verified | Supported (full text); figures are estimates of training emissions |
++ Critics N3 | Pengfei Li, Jianyi Yang, Mohammad A.
++ Islam & Shaolei Ren, "Making AI Less 'Thirsty': Uncovering and Addressing the Secret Water Footprint of AI Models," arXiv:2304.03271 (v1, April 6, 2023; v5, March 26, 2025; published in *Commun.
++ ACM* 68(7): 54–61 (2025)) | <https://arxiv.org/abs/2304.03271> verified | Supported (full text); figures are modeled and version-dependent |
++ Critics L1 | Alexandra Sasha Luccioni, Yacine Jernite & Emma Strubell, "Power Hungry Processing: Watts Driving the Cost of AI Deployment?" *Proc. 2024 ACM Conf. on Fairness, Accountability, and Transparency (FAccT '24)* 85–99 (2024) | <https://doi.org/10.1145/3630106.3658542> verified | Partly supported (preprint full text); "watts" and siting gloss not |
++ Hawks N1 | Louise Amoore, "Cloud geographies: Computing, data, sovereignty," *Progress in Human Geography* 42(1): 4–24 (2018; online August 11, 2016) | <https://doi.org/10.1177/0309132516662147> verified | Partly supported (abstract only); "sovereignty" in subtitle only; framing only |
++ Hawks N7 | Robert Ambrogi, "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content," LawSites (LawNext.com), August 24, 2026 | <https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html> verified | Launch supported; consolidation claim not |
++ | S17 | Humanists N7 | Robert Ambrogi, "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI," LawSites (LawNext.com), December 8, 2026 | <https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html> verified | Figure supported; "establishes" overstated |
++ N6 | Legal Tech Correspondent (no named author), "It's no hallucination: AI-generated errors persist in court filings," Maryland Daily Record, November 9, 2026 | <https://thedailyrecord.com/2026/11/09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/> verified | Supported as discussion, not finding |
++ N8 | Debora Weber-Wulff et al., "Testing of detection tools for AI-generated text," *International Journal for Educational Integrity* 19(1): art. 26 (2023) | <https://doi.org/10.1007/s40979-023-00146-z> verified | Supported (preprint full text); tools "neither accurate nor reliable" |
++ N9 | Valentina Bellini et al., "Between human and AI: assessing the reliability of AI text detection tools," *Current Medical Research and Opinion* 40(3): 353–358 (2024) | <https://doi.org/10.1080/03007995.2024.2310086> verified | Supported (abstract only; tiny study) |
++ | S21 | mirror of E1 | ACC-hosted PDF copy of ABA Formal Opinion 512 (used for the content check of S01) | <https://www.acc.com/sites/default/files/2024-08/2024.07.29-ABA-formal-opinion-512.pdf> verified | Same text as S01 (byte-identical to the ABA PDF archived August 1, 2024) |
++ | S22 | Primer gloss (tokens) | OpenAI Help Center, "Understanding and counting tokens" (undated; page showed "Updated: 9 days ago" on December 10, 2026) | <https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them> verified | Supported as one vendor's definition |
++ | S23 | Primer gloss (frontier models) | Google (The Keyword), "Frontier Model Forum: A new partnership to promote responsible AI" (July 26, 2023) | <https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/> verified | Supported as the Forum's definition; "most advanced" paraphrases it
++ Inertia rival, Arizona and Utah reforms: not established.
++ No controlling or appellate ruling on third-party AI and privilege is established; narrower trial-level rulings exist and are treated in Scenario 3.
++ followed the ARS deep-research protocol (quick mode) at 140a4d6 via ars_portable; receipt sha256 82def265a178ef888902d10ef9615e626eb0e7136b67d77bf1e32c9ca67ad994
++ **Short labels for repo records.** The notes cite repo records by short label: "project brief" is `docs/project-brief.md`; "outline v3" is `writing/plan/outline-three-shocks-2026-12-08-v3.md`; "pass-1 prompt" is `process/setup-2026-12-08-shocks-exploratory/pass1/prompts/builders.txt` (the map block and the evidence sheet are byte-identical in all nine prompt copies); "decision record D6" is `process/decision-2026-12-10-shock-document-deliverable.md`; "setup packet" is `process/setup-2026-12-08-shocks-exploratory/packet.json`.
++ Line numbers refer to those files as of December 10, 2026.
++ **Changes in v0.13 (December 10, 2026).** Title and standfirst added; the 14 uncited sentences handled per the proposals file (items 3 and 5 needed no change because the text was cut in v0.12); evidence corrections D1–D4 applied; bibliographic details and content checks aligned with three citation audits; notes renumbered in order of first use (note numbers in the v0.12 paragraph above and in earlier versions refer to those versions); S22 and S23 added.
++ `ars_portable verify` was rerun on all 23 references (`process/revision-2026-12-10-scenario-3b-integration/step2-s1-v0.13/receipt-v0.13.json`) and `check-memo` on this file against that receipt (`check-memo-v0.13.txt` in the same folder).
++ Every change is itemized in `changelog-v0.13.md` and every removed sentence is kept verbatim in `cuts-from-v0.13.md`, both in that folder.
++ Power Critics: power-critics.md:31 (training concentrates in fewer places; tool-mediated review may thin judgment training).
++ Geopolitical Hawks: geopolitical-hawks.md:23 (training volume shrinks; firms could hire juniors as verifiers; whether they do is not established).
++ No net effect established: environmental-critics.md:25; displaced.md:25; humanists.md:19; truth-defenders.md:27. | Builders' point is limited to human-intensive firms (builders.md:19).
++ Geopolitical Hawks' sheet has no concentration or weaker-judgment claim.
++ The sheets give restoration, concentration and shrinkage as separate readings; that the personas "also split" is the author's summary. |
++ | 1b, who decides (b11) | power-critics.md:15, 37 (metric power; "A gate changes who *decides*, not just who pays"); disruptors.md:32, 34 (the gate owner decides; cheap checking can coexist with concentrated gate power); geopolitical-hawks.md:33 (supplement; the gate owner sets the threshold for what counts as checked); builders.md:25 (who owns the gate; a cheap gate concentrates judgment power in whoever controls the model). | The 1b sections of Displaced, Environmental Critics, Humanists, Safety Community and Truth Defenders carry no equivalent complaint.
++ Builders' own map challenge is under-checking (builders.md:25); their ownership point comes in the mechanism and the objection-and-answer. |
++ | 1b, re-concentration and false confidence (b12) | disruptors.md:8, 32, 42 (the gate-rental point made explicit in the edited generation); truth-defenders.md:15, 33. | Note 28 cites the Jev source, which does not bear on the Truth Defenders claim. |
++ Positions on who answers: builders.md:25; disruptors.md:30; displaced.md:35, 37; environmental-critics.md:33, 35; geopolitical-hawks.md:33, 35; humanists.md:31, 33; power-critics.md:37, 41; safety-community.md:37, 39; truth-defenders.md:33. | Several 1b sheets put the loss on the parties, the lawyer or the firm; Power Critics and Safety Community leave loss allocation open (power-critics.md:37; safety-community.md:37).
++ They differ on mechanism.
++ No ranking of the disagreements is claimed. |
++ | 1b, material layer (b15) | environmental-critics.md:35, 41 (supplement). | The sheet says "watts, not assurances"; "energy and carbon" follows the source, note 30. |
++ Notes 31 and 32 do not show any such criteria published. |
++ Note 33 cites Opinion 512 for the duty only. |
++ Note 35 concerns judges' use of AI, not firms passing work to courts. |
++ Notes 36 and 37 bear only on detector reliability (note 36: the authors call the tools "neither accurate nor reliable"; note 37: a very small study). |
++ Loss on the signing lawyer, firm and client "because no payer priced the gate": environmental-critics.md:33 (1b, supplement). | No other sheet gives the "no payer priced it" reason.
++ In 1b, Power Critics and Safety Community leave the loss open (power-critics.md:37; safety-community.md:37); in 1c, Humanists add a transfer to courts and the public (humanists.md:47).
++ The 1a sections keep the loss with the parties (row "1a, price chain"), but not for this reason. |
++ The 1c clause: safety-community.md:55. | None stated. |
++ | Across the branches, where to look (b26) | 1b signposts: row "1b, signposts and juniors" (published criteria: displaced.md:43 and environmental-critics.md:37, both supplement; power-critics.md:41; safety-community.md:47; truth-defenders.md:35). 1c signposts: builders.md:31; disruptors.md:56; environmental-critics.md:49; humanists.md:51; safety-community.md:63; truth-defenders.md:45; appeal route: power-critics.md:53 (supplement). 1a signposts: vendor pricing or firm behavior at builders.md:19; disruptors.md:24; displaced.md:23; environmental-critics.md:23; geopolitical-hawks.md:21; humanists.md:21; power-critics.md:29; bar guidance at safety-community.md:31 (supplement) and truth-defenders.md:25 (supplement). | "Bar body" is on environmental-critics.md:37 only.
++ Displaced (displaced.md:61, job postings) and Geopolitical Hawks (geopolitical-hawks.md:49, firm review-time metrics) name other 1c signposts.
++ Whether publication would move a branch off its default is on no sheet and is no longer claimed. |
++ **Limits.** Read levels after the December 10 citation audits: full text for S02–S13, S16, S17, S22 and S23, and for S21; S01 was read from the hosted copy S21 (byte-identical to the ABA's own PDF archived on August 1, 2024); S14 from the arXiv v3 preprint (the ACM version of record was not read); S19 from the authors' arXiv preprint (the version of record was not compared line by line); S17 is LawNext's report of the Princeton study, which was not read; S18 was read to the end of its "AI roulette" section; abstract only for S15 and S20 (publisher pages blocked automated access).

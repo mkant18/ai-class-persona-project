@@ -1,0 +1,206 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T22:50:27Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "E1",
+      "title": "Formal Opinion 512, Generative Artificial Intelligence Tools (copy hosted by LawNext, byte-identical to the ABA PDF as archived by the Internet Archive)",
+      "doi": "",
+      "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E2",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "3d3a55074000b375625c6233332f08648430d413"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "year": 2024
+          }
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "E4",
+      "title": "Law Student Recruiting Moves Earlier as Employer-Sponsored Hiring Expands, New Report Finds (NALP press release)",
+      "doi": "",
+      "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E8",
+      "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm",
+      "doi": "",
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E3",
+      "title": "Building safer lawyer agents (Crosby blog post, 9 November 2026)",
+      "doi": "",
+      "url": "https://crosby.ai/blog/ai-agent-insurance",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "AI Agent Insurance: Why Crosby Insured Its Legal Agents | Crosby | The AI-Powered Law Firm"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "HEPPNER",
+      "title": "United States v. Heppner, Memorandum (ECF No. 27), S.D.N.Y., 17 February 2026",
+      "doi": "",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "6f83d7f21ee68bead55e9cea1292b018447d24716a3513764ea8d08b31e86578"
+}

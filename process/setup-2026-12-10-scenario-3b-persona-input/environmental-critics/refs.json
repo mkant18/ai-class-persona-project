@@ -1,0 +1,23 @@
+[
+  {
+    "id": "e1",
+    "title": "ABA Formal Opinion 512: Generative Artificial Intelligence Tools",
+    "year": 2024,
+    "doi": null,
+    "url": null
+  },
+  {
+    "id": "e2",
+    "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+    "year": 2024,
+    "doi": "10.1093/jla/laae003",
+    "url": "https://doi.org/10.1093/jla/laae003"
+  },
+  {
+    "id": "l1",
+    "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+    "year": 2023,
+    "doi": "10.1145/3630106.3658542",
+    "url": "https://doi.org/10.1145/3630106.3658542"
+  }
+]

@@ -1,0 +1,171 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T20:43:56Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "E1",
+      "title": "ABA Formal Opinion 512: Generative Artificial Intelligence Tools",
+      "doi": null,
+      "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "E1-secondary",
+      "title": "Take heed before using artificial intelligence, new ABA ethics opinion says",
+      "doi": null,
+      "url": "https://www.abajournal.com/web/article/take-heed-before-using-ai-according-to-new-opinion",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Take heed before using artificial intelligence, new ABA ethics opinion says"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E2",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+      "doi": "10.1093/jla/laae003",
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "year": 2024
+          }
+        }
+      },
+      "link": null,
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex"
+    },
+    {
+      "id": "E4",
+      "title": "Law Student Recruiting Moves Earlier as Employer-Sponsored Hiring Expands, New Report Finds (NALP press release)",
+      "doi": null,
+      "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "E8",
+      "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm",
+      "doi": null,
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "bc77e2a3b1a1d5ec902e34c4bc78bb089f691f92d59ef12e3b7ae5c0048f19c8"
+}

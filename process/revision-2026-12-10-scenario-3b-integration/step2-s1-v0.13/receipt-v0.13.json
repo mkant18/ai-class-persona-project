@@ -1,0 +1,770 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-11T00:02:42Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "S01",
+      "title": "Formal Opinion 512: Generative Artificial Intelligence Tools",
+      "doi": null,
+      "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "S02",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "3d3a55074000b375625c6233332f08648430d413"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "year": 2024
+          }
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "S03",
+      "title": "AI Agent Insurance: Why Crosby Insured Its Legal Agents",
+      "doi": null,
+      "url": "https://www.crosbylegal.com/blog/ai-agent-insurance",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "AI Agent Insurance: Why Crosby Insured Its Legal Agents | Crosby | The AI-Powered Law Firm"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S04",
+      "title": "Law Student Recruiting Moves Earlier as Employer-Sponsored Hiring Expands, New Report Finds",
+      "doi": null,
+      "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S05",
+      "title": "U.S. Law Firm Lateral Hiring Shows Broad Growth in 2025",
+      "doi": null,
+      "url": "https://www.nalp.org/0526research",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "NALP | U.S. Law Firm Lateral Hiring Shows Broad Growth in 2025"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S06",
+      "title": "Law Firm Financial Index Q3 2026: Expense pressure dampens law firms' hottest summer",
+      "doi": null,
+      "url": "https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Law Firm Financial Index Q3 2026: Expense pressure dampens law firms’ hottest summer | Thomson Reuters Institute"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S07",
+      "title": "Jev and the rise of decision models: what you need to know and why they matter",
+      "doi": null,
+      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Jev and the rise of decision models: what you need to know and why they matter | Thoughtworks"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S08",
+      "title": "Law Firms Thrive as Demand and Worked Rates Increase",
+      "doi": null,
+      "url": "https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Law Firms Thrive as Demand and Worked Rates Increase | Thomson Reuters"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S09",
+      "title": "NALP report: Law student recruiting moves earlier as employer-sponsored hiring dominates",
+      "doi": null,
+      "url": "https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S10",
+      "title": "Entry-level associate hires exceed lateral hires at large firms in 2024, says NALP Foundation",
+      "doi": null,
+      "url": "https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S11",
+      "title": "Recalibrating global data center energy-use estimates",
+      "doi": "10.1126/science.aba3758",
+      "url": "https://doi.org/10.1126/science.aba3758",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Recalibrating global data center energy-use estimates",
+            "doi": "10.1126/science.aba3758"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Recalibrating global data center energy-use estimates",
+            "doi": "https://doi.org/10.1126/science.aba3758",
+            "id": "https://openalex.org/W3007855629",
+            "year": 2020
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "70082b428b794d1d5e47c04ed4c3167a75aed22f"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "S12",
+      "title": "Energy and Policy Considerations for Deep Learning in NLP",
+      "doi": null,
+      "url": "https://aclanthology.org/P19-1355/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Energy and Policy Considerations for Deep Learning in NLP",
+            "doi": "10.18653/v1/p19-1355"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Energy and Policy Considerations for Deep Learning in NLP",
+            "doi": "https://doi.org/10.18653/v1/p19-1355",
+            "id": "https://openalex.org/W2948223045",
+            "year": 2019
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Energy and Policy Considerations for Deep Learning in NLP",
+            "year": 2019
+          }
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Energy and Policy Considerations for Deep Learning in NLP - ACL Anthology"
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex"
+    },
+    {
+      "id": "S13",
+      "title": "Making AI Less Thirsty: Uncovering and Addressing the Secret Water Footprint of AI Models",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2304.03271",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Making AI Less \"Thirsty\": Uncovering and Addressing the Secret Water Footprint of AI Models",
+            "year": 2023
+          }
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "[2304.03271] Making AI Less &#34;Thirsty&#34;: Uncovering and Addressing the Secret Water Footprint of AI Models"
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv"
+    },
+    {
+      "id": "S14",
+      "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+      "doi": "10.1145/3630106.3658542",
+      "url": "https://doi.org/10.1145/3630106.3658542",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "10.1145/3630106.3658542"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "https://doi.org/10.1145/3630106.3658542",
+            "id": "https://openalex.org/W4399450035",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "year": 2023
+          }
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex"
+    },
+    {
+      "id": "S15",
+      "title": "Cloud geographies: Computing, data, sovereignty",
+      "doi": "10.1177/0309132516662147",
+      "url": "https://doi.org/10.1177/0309132516662147",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Cloud geographies: Computing, data, sovereignty",
+            "doi": "https://doi.org/10.1177/0309132516662147",
+            "id": "https://openalex.org/W2513125193",
+            "year": 2016
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by openalex"
+    },
+    {
+      "id": "S16",
+      "title": "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content",
+      "doi": null,
+      "url": "https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S17",
+      "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
+      "doi": null,
+      "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI | LawSites"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S18",
+      "title": "It's no hallucination: AI-generated errors persist in court filings",
+      "doi": null,
+      "url": "https://thedailyrecord.com/2026/11/09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex HTTP 503: Service Unavailable"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S19",
+      "title": "Testing of detection tools for AI-generated text",
+      "doi": "10.1007/s40979-023-00146-z",
+      "url": "https://doi.org/10.1007/s40979-023-00146-z",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Testing of detection tools for AI-generated text",
+            "doi": "10.1007/s40979-023-00146-z"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Testing of detection tools for AI-generated text",
+            "doi": "https://doi.org/10.1007/s40979-023-00146-z",
+            "id": "https://openalex.org/W4390175962",
+            "year": 2023
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Testing of Detection Tools for AI-Generated Text",
+            "year": 2023
+          }
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Testing of detection tools for AI-generated text | International Journal for Educational Integrity | Springer Nature Link"
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex"
+    },
+    {
+      "id": "S20",
+      "title": "Between human and AI: assessing the reliability of AI text detection tools",
+      "doi": "10.1080/03007995.2024.2310086",
+      "url": "https://doi.org/10.1080/03007995.2024.2310086",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Between human and AI: assessing the reliability of AI text detection tools",
+            "doi": "10.1080/03007995.2024.2310086"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Between human and AI: assessing the reliability of AI text detection tools",
+            "doi": "https://doi.org/10.1080/03007995.2024.2310086",
+            "id": "https://openalex.org/W4391169883",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by crossref, openalex"
+    },
+    {
+      "id": "S21",
+      "title": "Formal Opinion 512: Generative Artificial Intelligence Tools (ACC-hosted PDF copy)",
+      "doi": null,
+      "url": "https://www.acc.com/sites/default/files/2024-08/2024.07.29-ABA-formal-opinion-512.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex HTTP 503: Service Unavailable"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S22",
+      "title": "Understanding and counting tokens",
+      "doi": null,
+      "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex HTTP 503: Service Unavailable"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "S23",
+      "title": "Frontier Model Forum: A new partnership to promote responsible AI",
+      "doi": null,
+      "url": "https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": true,
+          "match": null
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Anthropic, Google, Microsoft and OpenAI launch Frontier Model Forum"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "82def265a178ef888902d10ef9615e626eb0e7136b67d77bf1e32c9ca67ad994"
+}

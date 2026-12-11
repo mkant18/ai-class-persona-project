@@ -1,0 +1,509 @@
+As demand for data centers rises, energy efficiency
+improvements to the IT devices and cooling systems
+they house can keep energy use in check.
+
+Recalibrating global data center
+energy-use estimates
+Growth in energy use has slowed owing to efficiency gains
+that smart policies can help maintain in the near term
+By Eric Masanet1,2, Arman Shehabi3,
+Nuoa Lei1, Sarah Smith3, Jonathan Koomey4
+
+D
+
+ata centers represent the information backbone of an increasingly
+digitalized world. Demand for their
+services has been rising rapidly (1),
+and data-intensive technologies
+such as artificial intelligence, smart
+and connected energy systems, distributed
+manufacturing systems, and autonomous
+vehicles promise to increase demand further (2). Given that data centers are energyintensive enterprises, estimated to account
+for around 1% of worldwide electricity use,
+these trends have clear implications for
+global energy demand and must be analyzed rigorously. Several oft-cited yet simplistic analyses claim that the energy used
+by the world’s data centers has doubled
+over the past decade and that their energy
+use will triple or even quadruple within the
+next decade (3–5). Such estimates contribute to a conventional wisdom (5, 6) that as
+
+1
+
+McCormick School of Engineering and Applied Science,
+Northwestern University, Evanston, IL, USA. 2Bren School
+of Environmental Science and Management, University of
+California, Santa Barbara, CA, USA. 3Energy Technologies
+Area, Lawrence Berkeley National Laboratory, Berkeley, CA,
+USA. 4Koomey Analytics, Burlingame, CA, USA.
+Email: eric.masanet@northwestern.edu
+
+984
+
+demand for data center services rises rapidly, so too must their global energy use. But
+such extrapolations based on recent service
+demand growth indicators overlook strong
+countervailing energy efficiency trends that
+have occurred in parallel (see the first figure). Here, we integrate new data from different sources that have emerged recently
+and suggest more modest growth in global
+data center energy use (see the second figure). This provides policy-makers and energy analysts a recalibrated understanding
+of global data center energy use, its drivers,
+and near-term efficiency potential.
+Assessing implications of growing demand for data centers requires robust
+understanding of the scale and drivers
+of global data center energy use that has
+eluded many policy-makers and energy
+analysts. The reason for this blind spot is a
+historical lack of “bottom-up” information
+on data center types and locations, their information technology (IT) equipment, and
+their energy efficiency trends. This has led
+to a sporadic and often contradictory literature on global data center energy use.
+Understanding where data center energy
+use is heading requires considering service
+demand growth factors alongside myriad
+equipment, energy efficiency, and market structure factors (see the first figure).
+
+sciencemag.org SCIENCE
+
+28 FEBRUARY 2020 • VOL 367 ISSUE 6481
+
+Published by AAAS
+
+Downloaded from http://science.sciencemag.org/ on March 20, 2020
+
+ENERGY
+
+Bottom-up analyses tend to best reflect this
+broad range of factors, generating the most
+credible historical and near-term energyuse estimates (7). Despite several recent national studies (8), the latest fully replicable
+bottom-up estimates of global data center
+energy use appeared nearly a decade ago.
+These estimates suggested that the worldwide energy use of data centers had grown
+from 153 terawatt-hours (TWh) in 2005 to
+between 203 and 273 TWh by 2010, totaling
+1.1 to 1.5% of global electricity use (9).
+Since 2010, however, the data center
+landscape has changed dramatically (see
+the first figure). By 2018, global data center workloads and compute instances had
+increased more than sixfold, whereas data
+center internet protocol (IP) traffic had increased by more than 10-fold (1). Data center storage capacity has also grown rapidly,
+increasing by an estimated factor of 25 over
+the same time period (1, 8). There has been
+a tendency among analysts to use such service demand trends to simply extrapolate
+earlier bottom-up energy values, leading to
+unreliable predictions of current and future
+global data center energy use (3–5). They
+might, for example, scale up previous bottom-up values (e.g., total data center energy
+use in 2010) on the basis of the growth rate
+of a service demand indicator (e.g., growth
+in global IP traffic from 2010 to 2020) to arrive at an estimate of future energy use (e.g.,
+total data center energy use in 2020).
+But since 2010, electricity use per computation of a typical volume server—the workhorse of the data center—has dropped by a
+factor of four, largely owing to processorefficiency improvements and reductions
+in idle power (10). At the same time, the
+watts per terabyte of installed storage has
+dropped by an estimated factor of nine owing to storage-drive density and efficiency
+gains (8). Furthermore, growth in the number of servers has slowed considerably owing to a fivefold increase in the average
+number of compute instances hosted per
+server (owing to virtualization), alongside
+steady reductions in data center power usage effectiveness (PUE, the total amount
+of energy used by a data center divided by
+the energy used by its IT equipment). Both
+of these trends have been largely driven
+by shifts in compute instances to energyefficient cloud and “hyperscale” data centers, the largest data center type (1, 2). In
+the United States—the world’s largest data
+center market—industry-vetted bottom-up
+analyses of these efficiency trends identified a plateau in national data center en-
+
+PHOTO: GOOGLE
+
+P OLICY FORUM
+
+INSIGHTS
+
+GRAPHIC: X. LIU/SCIENCE
+
+Relative change from 2010 to 2018 (2018/2010)
+
+SCIENCE sciencemag.org
+
+28 FEBRUARY 2020 • VOL 367 ISSUE 6481
+
+Published by AAAS
+
+985
+
+Downloaded from http://science.sciencemag.org/ on March 20, 2020
+
+ergy use since 2010, despite rapid increases
+The new integrated data illuminate some
+Yet given ever-growing demand for data
+in demand for U.S. data center services (11).
+key technological and structural trends that
+center services, how much longer can these
+We now expand that analysis to the global
+help explain these large energy intensity
+current efficiency trends last? Predicting
+level and show that strong continued effiimprovements (see the first figure and the
+the long-term efficiency limits of IT devices
+ciency progress can maintain an energy use
+second figure, second graph). The combiis notoriously difficult, especially in light of
+plateau for the next few years through pronation of increased server efficiencies and
+potential game-changing technologies such
+active policy initiatives and data center engreater server virtualization (which reduces
+as quantum computing, for which energy use
+ergy-management practices. These new botthe amount of server power required for
+is unclear (2). Yet over the near term, martom-up estimates form the basis of recent
+each compute instance) has enabled a sixket analysts predict that even greater levels
+global data center energy values utilized by
+fold increase in compute instances with
+of server virtualization are feasible (1), and
+the International Energy Agency (12).
+only a 25% increase in global server energy
+technology studies indicate remaining poThe data leveraged here facilitate a more
+use, whereas the combination of increased
+tential for IT device efficiency gains, includtechnology-rich and temporally consistent
+storage-drive efficiencies and densities has
+ing more shifts to low-power storage devices
+approach than was available previously.
+enabled a 25-fold increase in storage capac(8). On the infrastructure side, world-class
+Since 2011, analysts at Cisco have published
+ity with only a threefold increase in global
+hyperscale data centers are already operatdata and outlooks for worldwide server
+storage energy use. Shifts to faster and more
+ing with PUEs of 1.1 or lower, which is close
+stocks, data center workloads, server virtualenergy-efficient port technologies have ento the practical minimum value. Additional
+ization levels, and storage estimates for tradiabled a 10-fold increase in data center IP
+structural shifts from smaller traditional data
+tional, cloud, and, most recently, hyperscale
+traffic with only modest increases in netcenters to hyperscale data centers are predata centers (1). In a series of reports startwork device energy use. In sum, although
+dicted in the near term (1), indicating that ining in 2016, Lawrence Berkeley
+frastructure energy use may be
+National Laboratory has pubdampened even further. Should
+lished energy trend analyses
+these trends play out over the
+Trends in global data center energy-use drivers
+of servers, storage devices, and
+next few years, our approach inGlobal installed storage
+network devices commonly used
+dicates that there is a sufficient
+100
+capacity (exabytes)
+within data centers (8, 11, 13).
+energy efficiency resource to ab26
+Global data center IP
+Analysts have documented the
+sorb the next doubling of data
+trafc (zettabytes/year)
+numbers and locations of hypercenter compute instances that
+11
+Data center workloads and
+10
+6.5
+scale data centers that represent
+would occur in parallel with a
+Service
+compute instances (millions) demands
+a substantial fraction of global
+negligible increase in global data
+have risen
+Global installed base of
+1.3
+data center compute instances,
+center energy use (see the secservers (millions)
+and major data center operators
+ond figure, second graph).
+1
+are increasingly reporting their
+These findings lie in contrast
+0.75
+PUE (14).
+to recent predictions of rapid
+Average PUE
+Energy
+When integrated into a
+and unavoidable near-term enTypical server energy intensity
+efciency
+(watt-hour per computation) 0.24 0.19
+has
+bottom-up modeling frameergy demand growth. Yet the IT
+increased
+0.1
+Average number of servers
+0.11
+work, these data suggest that,
+industry, data center operators,
+per workload
+although global data center
+and policy-makers can’t rest on
+Average storage drive energy
+energy has increased slightly
+their laurels; diligent efforts will
+use (kilowatt-hour/terabyte)
+since 2010, growth in energy
+be required to manage possibly
+PUE, power usage efectiveness; IP, internet protocol.
+use has been substantially desharp energy demand growth
+coupled from growth in data
+once the existing efficiency recenter compute instances over the same
+overall energy use of IT devices (servers,
+source is fully tapped. The next doubling of
+time period (see the second figure, second
+storage, and network) has increased from
+global data center compute instances may ocgraph). Moreover, the refined view provided
+around 92 TWh in 2010 to around 130 TWh
+cur within the next 3 to 4 years (1).
+by these new data suggests that global data
+in 2018, technological and operational efFor policy-makers, there are three main
+center energy use in 2010 was around 194
+ficiency gains have enabled substantial
+areas of action. First, policy support can
+TWh, slightly less than the lower-bound
+growth in services with comparatively
+help data centers seize the remaining effiestimate in the 2010 bottom-up study (203
+much smaller growth in energy use.
+ciency potential of current technology and
+TWh) when fewer data were available (9).
+Notably, the new data also suggest a large
+structural trends. One key strategy includes
+In 2018, we estimated that global data
+decrease in the energy use of data center infurther strengthening and promotion of efcenter energy use rose to 205 TWh, or
+frastructure systems (i.e., cooling and power
+ficiency standards such as Energy Star for
+around 1% of global electricity consumpprovisioning), enough to mostly offset the
+servers, storage, and network devices while
+tion. This represents a 6% increase comgrowth in total IT device energy use. This
+requiring such certifications in public IT
+pared with 2010, whereas global data center
+decrease is explainable by ongoing shifts
+procurement programs. Efficiency standards
+compute instances increased by 550% over
+in servers away from smaller traditional
+give data center operators access to more efthe same time period. Expressed as energy
+data centers (79% of compute instances in
+ficient IT devices while creating strong maruse per compute instance, the energy in2010) and toward larger and more energyket incentives to manufacturers to continue
+tensity of global data centers has decreased
+efficient cloud (including hyperscale) data
+innovating energy-efficient products. To supby 20% annually since 2010, a notable imcenters (89% of compute instances in 2018)
+port such standards, greater investments are
+provement compared with recent annual
+(see the second figure, third graph), which
+needed to develop energy efficiency benchefficiency gains in other major demand sechave much lower reported PUE values owmarks for storage and network devices—simitors (e.g., aviation and industry), which are
+ing to cutting-edge cooling-system and
+lar to the Standard Performance Evaluation
+an order of magnitude lower (12).
+power-supply efficiencies (1, 11).
+Corporation’s (SPEC’s) SPEC Power bench-
+
+INS IGHTS | P O L I C Y F O RU M
+
+Historical energy usage and projected energy usage under doubled computing demand
+Doubled demand (relative to 2018) reflects current efficiency trends continuing alongside predicted growth in compute instances.
+Major end-use category
+Servers
+Network
+
+Global data center
+compute instances
+
+Data center type
+
+Storage
+Infrastructure
+
+Data center region
+Asia Pacifc
+North America
+
+Traditional
+Hyperscale
+Cloud (nonhyperscale)
+
+CEE, LA, and MEA
+Western Europe
+
+2010
+
+2018
+
+Doubled
+demand
+0
+200 400 600 800 1000
+Global compute instances (millions)
+
+0
+
+50 100 150 200 250
+Electricity use (TWh/year)
+
+0
+
+50 100 150 200 250
+Electricity use (TWh/year)
+
+0
+
+50 100 150 200 250
+Electricity use (TWh/year)
+
+CEE, LA, and MEA, Central and Eastern Europe, Latin America, and Middle East and Africa; TWh, terrawatt-hour.
+
+986
+
+play in future energy systems, the historical dearth of knowledge on their energy use
+and the mixed signals given to policy-makers by contradictory findings are unacceptable. Global data center energy use is entering a critical transition phase; to ensure a
+low-carbon and energy-efficient future, we
+cannot wait another decade for the next reliable bottom-up estimates. j
+RE FERENCES AND NOTES
+
+1. Cisco,“Cisco Global Cloud Index: Forecast and methodology, 2016–2021 white paper” (Cisco, document
+1513879861264127, 2018).
+2. International Energy Agency (IEA), Digitalization & Energy
+(IEA, 2017).
+3. L. Belkhir, A. Elmeligi, J. Clean. Prod. 177, 448 (2018).
+4. A.S.G. Andrae, T. Edler, Challenges 6, 117 (2015).
+5. T. Bawdy,“Global warming: Data centres to consume three
+times as much energy in next decade, experts warn,” The
+Independent, 23 January 2016.
+6. N. Jones, Nature 561, 163 (2018).
+7. E. Masanet, R. E. Brown, A. Shehabi, J. G. Koomey,
+B. Nordman, Proc. IEEE 99, 1440 (2011).
+8. A. Shehabi et al.,“United States data center energy usage
+report” (Lawrence Berkeley National Laboratory, LBNL1005775, 2016).
+9. J. G. Koomey,“Growth in data center electricity use 2005
+to 2010” (Analytics Press for the New York Times, 2011).
+10. B. Wagner,“Intergenerational energy efficiency of Dell
+EMC PowerEdge servers” (Dell, DellEMC white paper,
+2018).
+11. A. Shehabi, S. J. Smith, E. Masanet, J. Koomey, Environ. Res.
+Lett. 13, 124030 (2018).
+12. IEA,“Tracking clean energy progress” (IEA, 2019);
+www.iea.org/tcep/.
+13. H. Fuchs et al., Energy Effic. 10.1007/s12053-019-09809-8
+(2019).
+14. M. Avgerinou, P. Bertoldi, L. Castellazzi, Energies 10, 1470
+(2017).
+15. E. Masanet, A. Shehabi, J. G. Koomey, Nat. Clim. Chang. 3,
+627 (2013).
+ACKNOWL EDGMENTS
+
+This material includes work conducted by Lawrence Berkeley
+National Laboratory (LBNL) with support from the U.S.
+Department of Energy (DOE) Advanced Manufacturing Office.
+LBNL is supported by the Office of Science of the DOE and
+operated under contract grant No. DE-AC02-05CH11231. E.M.
+and N.L. are grateful for financial support provided by Leslie
+and Mac McQuown. The global data center analysis modeling
+file with all data inputs, results, methodological notes, figures,
+discussion of uncertainties, and sources is available on
+GitHub (doi: 10.5281/zenodo.3668743).
+10.1126/science.aba3758
+
+sciencemag.org SCIENCE
+
+28 FEBRUARY 2020 • VOL 367 ISSUE 6481
+
+Published by AAAS
+
+GRAPHIC: X. LIU/SCIENCE
+
+immersion cooling technologies. However,
+it is crucial to increase investments immediately to ensure such technologies are
+economical and scalable in time to prevent
+a demand surge later this decade, which
+would also make required renewable capacity additions more challenging.
+Third, much greater public data and
+modeling capacities are required for understanding and monitoring data center
+energy use and its drivers and for designing
+and evaluating effective policies. National
+policy-makers should enact robust data collection and open data repository systems for
+data center energy use, in much the same
+way as has been done historically for other
+demand sectors. Proprietary data concerns
+can be addressed through data reporting
+and aggregation protocols, similar to energy
+data for the industrial sector, which shares
+many of the same confidentiality concerns
+(see, for example, the U.S. Manufacturing
+Energy Consumption Survey). Such efforts
+are important in all world regions and particularly in Asia, where data center energy
+use is poised to grow (see the second figure,
+fourth graph), but reliable data are scarce,
+especially for China, where data centers are
+multiplying quickly. In parallel, more public reporting by large data center operators
+should be encouraged and incentivized (e.g.,
+through efficiency rating systems) for greater
+energy-use transparency and accountability.
+To make full use of these important data,
+more research funding is needed for developing policy-relevant data center energy
+models and for model sharing and research
+community building that can disseminate
+and ensure best analytical practices. With
+better data, analysts should also quantify
+uncertainties in future modeling results,
+leading to more robust policy decisions.
+Given the important role data centers will
+
+Downloaded from http://science.sciencemag.org/ on March 20, 2020
+
+mark for servers—while policy should require
+that measured performance of all certified IT
+devices be made public to spur ongoing competition. Another strategy is to incentivize
+shifts to cloud services when economically
+and institutionally feasible—for example,
+through procurement standards and utility
+rebates—ensuring that future compute instances are delivered by data centers at the
+cutting edge of energy efficiency. Yet another
+is to encourage and incentivize continuous
+reductions in PUE, some of which are attainable through low-cost measures such as
+improved airflow management and temperature set-point optimization and through vehicles such as subsidized energy efficiency audits and tax credits. These and other proven
+data center efficiency strategies (2, 7, 8) can
+bring about a near-term plateau in energy
+use, which provides critical time to prepare
+for the possibility of future energy demand
+growth. But this time must be used wisely.
+Second, investment in new technologies
+is needed to manage future energy demand
+growth in the cleanest manner possible
+once current efficiency trends reach their
+feasible limits. Strong deployment incentives should be provided to accelerate the
+pace of renewable energy adoption by data
+centers, including low-carbon procurement
+standards and corporate tax credits, so that
+the carbon intensity of current and future
+energy demand is reduced substantially (15).
+And greater public funding should be allocated to advancements in computing, data
+storage, communications, and heat removal
+technologies that may extend the IT industry’s historical efficiency gains well into
+the future. Key examples include quantum
+computing, materials for ultrahigh density
+storage, increased chip specialization, artificial intelligence for computing resource and
+infrastructure management, and liquid and
+
+Recalibrating global data center energy-use estimates
+Eric Masanet, Arman Shehabi, Nuoa Lei, Sarah Smith and Jonathan Koomey
+
+Science 367 (6481), 984-986.
+DOI: 10.1126/science.aba3758
+
+http://science.sciencemag.org/content/367/6481/984
+
+REFERENCES
+
+This article cites 7 articles, 0 of which you can access for free
+http://science.sciencemag.org/content/367/6481/984#BIBL
+
+PERMISSIONS
+
+http://www.sciencemag.org/help/reprints-and-permissions
+
+Use of this article is subject to the Terms of Service
+Science (print ISSN 0036-8075; online ISSN 1095-9203) is published by the American Association for the Advancement of
+Science, 1200 New York Avenue NW, Washington, DC 20005. The title Science is a registered trademark of AAAS.
+Copyright © 2020, American Association for the Advancement of Science
+
+Downloaded from http://science.sciencemag.org/ on March 20, 2020
+
+ARTICLE TOOLS
+
+

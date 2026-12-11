@@ -1,0 +1,250 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T22:38:24Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref"
+  ],
+  "refs": [
+    {
+      "id": "aba-fop-512-lawnext",
+      "title": "ABA Formal Opinion 512 (29 July 2024), copy hosted by LawNext (byte-identical to the ABA-hosted file as archived by the Internet Archive)",
+      "doi": "",
+      "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "aba-rule-1-6-ia",
+      "title": "ABA Model Rule 1.6, ABA page as archived by the Internet Archive (capture of 30 Dec 2024)",
+      "doi": "",
+      "url": "https://web.archive.org/web/20241230033746/https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_6_confidentiality_of_information/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Rule 1.6: Confidentiality of Information"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "heppner-docket",
+      "title": "United States v. Heppner, No. 25 Cr. 503 (S.D.N.Y.), docket on CourtListener (ECF No. 27 memorandum, 17 Feb 2026; the PDF is a scan, text read from an OCR copy)",
+      "doi": "",
+      "url": "https://www.courtlistener.com/docket/71872024/united-states-v-heppner/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "warner-ecf94",
+      "title": "Warner v. Gilbarco, Inc., No. 2:24-cv-12333 (E.D. Mich.), ECF No. 94, opinion and order of 10 Feb 2026 (PDF hosted by CourtListener)",
+      "doi": "",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mied.379552/gov.uscourts.mied.379552.94.0.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "hlr-heppner",
+      "title": "Harvard Law Review blog, United States v. Heppner, 23 March 2026 (secondary)",
+      "doi": "",
+      "url": "https://harvardlawreview.org/blog/2026/03/united-states-v-heppner/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "United States v. Heppner Harvard Law Review"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "gibsondunn-heppner",
+      "title": "Gibson Dunn client alert on Heppner, 20 February 2026 (secondary)",
+      "doi": "",
+      "url": "https://www.gibsondunn.com/ai-privilege-waivers-sdny-rules-against-privilege-protection-for-consumer-ai-outputs/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "techcrunch-crosby",
+      "title": "TechCrunch, Crosby launch, 17 June 2025 (secondary; company claims are the company's own)",
+      "doi": "",
+      "url": "https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Sequoia-backed Crosby launches a new kind of AI-powered law firm | TechCrunch"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "dahl-large-legal-fictions",
+      "title": "Dahl et al., Large Legal Fictions, Journal of Legal Analysis 16(1), 2024",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    }
+  ],
+  "receipt_sha256": "2ad19b0867f6f5fca92e31b694fb6d0d2880bd1e8a23f4493d6937856751b69f"
+}

@@ -1,0 +1,170 @@
+ 
+ United States v. Heppner (United States v. Heppner, 820 F.Supp.3d 292 (S.D. N.Y. 2026)) - vLex United States
+ VINCENT AI 
+ Legal Research 
+ Coverage 
+ DOCKET ALARM 
+ Login 
+ Sign Up
+ Home
+ Case Law 
+ United States v. Heppner 
+ Document 
+ Cited authorities (13) 
+ Cited in (8) 
+ Precedent Map 
+ Related 
+ Court U.S. District Court — Southern District of New York 
+ Writing for the Court JED S. RAKOFF, United States District Judge 
+ Citation United States v. Heppner, 820 F.Supp.3d 292 (S.D. N.Y. 2026) 
+ Docket Number 25 Cr. 503 (JSR) 
+ Decision Date 17 February 2026 
+ Parties UNITED STATES of America, v. Bradley HEPPNER, Defendant. 
+ 820 F.Supp.3d 292 
+ UNITED STATES of America , v. Bradley HEPPNER , Defendant . 
+ 25 Cr. 503 (JSR) 
+ United States District Court, S.D. New York 
+ Signed February 17, 2026 
+ Daniel George Nessim , Assistant U.S. Attorney , Alexandra Rothman , DOJ-United States Attorney's Office , New York, NY, for United States of America. 
+ Benjamin Almond O'Neil , John Scanlon , Robert Zink , Pro Hac Vice, Quinn Emanuel Urquhart & Sullivan, LLP , Washington, DC, Christopher Jordan Clore , Quinn Emanuel Urquhart & Sullivan, LLP , New York, NY, for Defendant . 
+ MEMORANDUM 
+ JED S. RAKOFF , United States District Judge : 
+ At a pretrial conference in this matter held on February 10, 2026 , the Court , after hearing the arguments of counsel , granted from the bench the Government's motion for a ruling that certain written exchanges that defendant Benjamin Heppner had with a generative artificial intelligence ( "AI" ) platform were not protected from Government inspection by either the attorney-client privilege or the work product doctrine. See ECF No. 22 ( "Gov't Mot." ) . This Memorandum sets forth the reasons for the Court 's ruling . 
+ I. Background and Procedural History Generative artificial intelligence tools have become increasingly prevalent across various domains of human activity. It has reliably been estimated, for instance, that more than half of United States households have adopted AI in some form. See Bond, Trends - Artificial Intelligence ( 2025 ) , https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf at 59 (accessed February 12, 2026 ) . Only three years after its release, one prominent AI platform is being used by more than 800 million people worldwide every week. Id. at 55 . Yet the implications of AI for the law are only beginning to be explored. Thus, the Court 's ruling in this case appears to answer a question of first impression nationwide: whether, when a user communicates with a publicly available AI platform in connection with a pending criminal investigation, are the AI user's communications protected by attorney-client privilege or the work product doctrine? 1 For the reasons that follow, the answer is no. 
+ On October 28, 2025 , a grand jury in this District returned an indictment charging Heppner with securities fraud, wire fraud, conspiracy to commit securities fraud and wire fraud, making false statements to auditors, and falsifying corporate records. ECF No. 3 . The indictment was unsealed on November 4 , 2 025, see ECF No. 4 , and Heppner was arrested the following day in the Northern District of Texas . On November 10, 2025 , Heppner pleaded not guilty before this Court to all the charges against him and was released on bond. See ECF Nos. 16, 18 . Trial is set to commence April 6, 2026 . See ECF No. 16 . 
+ The charges against Heppner arise from his alleged misconduct as an executive of several corporate entities, including the publicly traded company GWG Holdings, Inc. ( "GWG" ) . See generally ECF No. 3 . At a high level, the indictment charges that Heppner defrauded GWG's investors out of more than $150 million by making false representations about, and causing GWG to enter into undisclosed self-serving transactions concerning, two privately held companies that Heppner controlled, Beneficient Company Group, L.P. and Highland Consolidated L.P. See id. ¶¶ 1-3 . 
+ In connection with Heppner's arrest on November 4, 2025 , agents with the Federal Bureau of Investigation executed a search warrant at Heppner's home and seized numerous documents and electronic devices. See Gov't Mot. at 3 ; ECF No. 23-1 at 1 . Heppner's counsel later represented to the Government that among the seized materials were approximately thirty-one documents that memorialize communications that Heppner had with the generative AI platform "Claude," which is operated by the private company Anthropic. See Gov't Mot. at 3 ; ECF Nos. 23-1 23-2. According to Heppner's counsel , the documents represent communications between Heppner and Claude that took place "in 2025 , after Mr. Heppner had received a grand jury subpoena [and] after it was clear with discussions with the government that Mr. Heppner was the target of this investigation." Transcript, February 10, 2026 ( "Tr." ) at 4 . Without any suggestion from counsel that he do so, Heppner "prepared reports that outlined defense strategy, that outlined what he might argue with respect to the facts and the law that we anticipated that the government might be charging." Id. Thus, counsel asserted, Heppner "was preparing these reports in anticipation of a potential indictment." Id. 
+ In exchanges with the Government, Heppner, through his counsel , asserted privilege over these documents (the "AI Documents" ) , arguing that (1) Heppner had inputted into Claude, among other things, information that Heppner had learned from counsel ; (2) Heppner had created the AI Documents for the purpose of speaking with counsel to obtain legal advice; and (3) Heppner had subsequently shared the contents of the AI Documents with counsel . See Gov't Mot. at 3-4, 11 ; ECF Nos. 23-2 , 23-4 , 23-5 . Heppner's counsel conceded, however, that counsel "did not direct [Heppner] to run Claude searches." ECF No. 23-5 . Pursuant to a "Privilege Protocol Stipulation," the Government and Heppner's counsel agreed that the Government would segregate the AI Documents and not inspect them pending the resolution of Heppner's claims of privilege, and Heppner's counsel listed the AI Documents in Heppner's privilege log. See Gov't Mot. at 3-4 & n.1 ; ECF Nos. 23-1 , 23-2 . 
+ On February 6, 2026 , the Government moved, in writing, for a ruling that the AI Documents are protected by neither the attorney-client privilege nor the work product doctrine. Gov't Mot. The Court heard oral argument on the Government's motion at the pretrial conference held on February 10, 2026 , and, as noted, orally granted the motion. 
+ II. Attorney-Client Privilege It is well established that the attorney-client privilege attaches to, and protects from disclosure, "communications (1) between a client and his or her attorney (2) that are intended to be, and in fact were, kept confidential (3) for the purpose of obtaining or providing legal advice." United States v. Mejia , 655 F.3d 126, 132 ( 2d Cir. 2011 ) . 2 Courts construe the attorney-client privilege narrowly because it operates as an exception to the rule that "all relevant proof is essential" for a complete record and for "confidence in the fair administration of justice." In re Six Grand Jury Witnesses , 979 F.2d 939, 943 ( 2d Cir. 1992 ) . See also , e.g. , Calvin Klein Trademark Tr. v. Wachner , 198 F.R.D. 53, 55 ( S.D.N.Y. 2000 ) . 
+ Applying these principles here, the AI Documents lack at least two, if not all three, elements of the attorney-client privilege. First , the AI Documents are not communications between Heppner and his counsel . Heppner does not, and indeed could not, maintain that Claude is an attorney. "In the absence of an attorney-client relationship, the discussion of legal issues between two non-attorneys is not protected by attorney-client privilege." E.g. , In re OpenAI, Inc., Copyright Infringement Litig. , 802 F. Supp. 3d 688, 699 ( S.D.N.Y. 2025 ) . Because Claude is not an attorney, see ECF No. 23-6 , that alone disposes of Heppner's claim of privilege. 
+ The Court is aware that some commentators have argued that whether Claude is an attorney is irrelevant because a user's AI inputs, rather than being communications, are more akin to the use of other Internet-based software, such as cloud-based word processing applications. But the use of such applications is not intrinsically privileged in any case, and the argument that Claude is like any other form of software only cuts against the invocation of privilege because all " [r] ecognized privileges" require, among other things, "a trusting human relationship," such as, in the attorney-client context, a relationship "with a licensed professional who owes fiduciary duties and is subject to discipline." See Ira P. Robbins , Against an AI Privilege , JOLT Dig., Harvard L. Sch. ( Nov. 7, 2025 ) , https://jolt.law.harvard.edu/digest/against-an-ai-privilege. No such relationship exists, or could exist, between an AI user and a platform such as Claude. 
+ Second , the communications memorialized in the AI Documents were not confidential. This is not merely because Heppner communicated with a third- party AI platform but also because the written privacy policy to which users of Claude consent provides that Anthropic collects data on both users' "inputs" and Claude's "outputs," that it uses such data to "train" Claude, and that Anthropic reserves the right to disclose such data to a host of "third parties ," including "governmental regulatory authorities." See Anthropic, Privacy Policy (as of February 19, 2025 ) , https://www.anthropic.com/legal/archive/a2eecf43-807a-4a53-89dd-04c44c351138. The policy clearly puts Claude's users on notice that Anthropic, even in the absence of a subpoena compelling it to do so, may "disclose personal data to third parties in connection with claims, disputes [,] or litigation." Id. More generally, as another court in this District recently observed, AI users do not have substantial privacy interests in their "conversations with [another publicly accessible AI platform] which users voluntarily disclosed" to the platform and which the platform "retains in the normal course of its business." In re OpenAI, Inc., Copyright Infringement Litig. , No. 25 MD 3143 , ECF No. 1021 at 3 ( Jan. 5, 2026 ) . For these reasons, Heppner could have had no "reasonable expectation of confidentiality in his communications" with Claude. See Mejia , 655 F.3d at 132-34 . And the AI Documents are not like confidential notes that a client prepares with the intent of sharing them with an attorney because Heppner first shared the equivalent of his notes with a third- party , Claude. Cf. United States v. DeFonte , 441 F.3d 92, 95-96 ( 2d Cir. 2006 ) (per curiam) . 
+ Third , Heppner did not communicate with Claude for the purpose of obtaining legal advice. This ... 
+ Get this document and AI-powered insights with a free trial of vLex and Vincent AI 
+ Get Started for Free 
+ Start Your Free Trial of vLex and Vincent AI, Your Precision-Engineered Legal Assistant
+ Access comprehensive legal content with no limitations across vLex's unparalleled global legal database
+ Build stronger arguments with verified citations and CERT citator that tracks case history and
+ precedential strength 
+ Transform your legal research from hours to minutes with Vincent AI's intelligent search and analysis
+ capabilities 
+ Elevate your practice by focusing your expertise where it matters most while Vincent handles the heavy
+ lifting 
+ Get Started for Free
+ Start Your Free Trial of vLex and Vincent AI, Your Precision-Engineered Legal Assistant
+ Access comprehensive legal content with no limitations across vLex's unparalleled global legal database
+ Build stronger arguments with verified citations and CERT citator that tracks case history and
+ precedential strength 
+ Transform your legal research from hours to minutes with Vincent AI's intelligent search and analysis
+ capabilities 
+ Elevate your practice by focusing your expertise where it matters most while Vincent handles the heavy
+ lifting 
+ Get Started for Free
+ Start Your Free Trial of vLex and Vincent AI, Your Precision-Engineered Legal Assistant
+ Access comprehensive legal content with no limitations across vLex's unparalleled global legal database
+ Build stronger arguments with verified citations and CERT citator that tracks case history and
+ precedential strength 
+ Transform your legal research from hours to minutes with Vincent AI's intelligent search and analysis
+ capabilities 
+ Elevate your practice by focusing your expertise where it matters most while Vincent handles the heavy
+ lifting 
+ Get Started for Free
+ Start Your Free Trial of vLex and Vincent AI, Your Precision-Engineered Legal Assistant
+ Access comprehensive legal content with no limitations across vLex's unparalleled global legal database
+ Build stronger arguments with verified citations and CERT citator that tracks case history and
+ precedential strength 
+ Transform your legal research from hours to minutes with Vincent AI's intelligent search and analysis
+ capabilities 
+ Elevate your practice by focusing your expertise where it matters most while Vincent handles the heavy
+ lifting 
+ Get Started for Free
+ Start Your Free Trial of vLex and Vincent AI, Your Precision-Engineered Legal Assistant
+ Access comprehensive legal content with no limitations across vLex's unparalleled global legal database
+ Build stronger arguments with verified citations and CERT citator that tracks case history and
+ precedential strength 
+ Transform your legal research from hours to minutes with Vincent AI's intelligent search and analysis
+ capabilities 
+ Elevate your practice by focusing your expertise where it matters most while Vincent handles the heavy
+ lifting 
+ Get Started for Free
+ Start Your Free Trial of vLex and Vincent AI, Your Precision-Engineered Legal Assistant
+ Access comprehensive legal content with no limitations across vLex's unparalleled global legal database
+ Build stronger arguments with verified citations and CERT citator that tracks case history and
+ precedential strength 
+ Transform your legal research from hours to minutes with Vincent AI's intelligent search and analysis
+ capabilities 
+ Elevate your practice by focusing your expertise where it matters most while Vincent handles the heavy
+ lifting 
+ Get Started for Free
+ Start Your Free Trial of vLex and Vincent AI, Your Precision-Engineered Legal Assistant
+ Access comprehensive legal content with no limitations across vLex's unparalleled global legal database
+ Build stronger arguments with verified citations and CERT citator that tracks case history and
+ precedential strength 
+ Transform your legal research from hours to minutes with Vincent AI's intelligent search and analysis
+ capabilities 
+ Elevate your practice by focusing your expertise where it matters most while Vincent handles the heavy
+ lifting 
+ Get Started for Free
+ &times; 
+ Start Your Free Trial 
+ 3 cases 
+ Fontainebleau Fla. Hotel, LLC v. Jacob 
+ United States 
+ U.S. District Court — Southern District of Florida 
+ October 21, 2026 
+ ...materials: United States v. Heppner, 820 F.Supp.3d 292 (S.D.N.Y. 2026) and Warner v. Gilbarco, Inc., 820 F.Supp.3d 629 (E.D. Mich. 2026). In Heppner , the court concluded that certain AI communications independently generated by a represented defendant were not protected work product where t...... 
+ Assini v. Hayward 
+ United States 
+ New York Supreme Court 
+ June 4, 2026 
+ ...cites to the matter of United States v. Heppner, for the proposition that defendant Recchio’s use of AI is not privileged. 820 F.Supp.3d 292 (S.D.N.Y. 2026) . In Heppner, the Court found that AI communications with Claude not privileged or confidential and not subject to work-product protect...... 
+ Tov Realty, LLC v. Suarez 
+ United States 
+ Connecticut Supreme Court 
+ July 31, 2026 
+ ...a client, and the work product doctrine, particularly when a public access platform is involved. See, e.g., United States v. Heppner, 820 F. Supp. 3d 292, 296–99 (S.D.N.Y. 2026) .3. As noted previously, counsel represented to this court that partners of the law firm in addition to Attorney G...... 
+ 4 firm&#x27;s commentaries 
+ Artificial Intelligence, Privilege, And Work Product: Emerging Risks In The Life Sciences Industry 
+ United States 
+ Mondaq United States 
+ July 7, 2026 
+ ...questions differently, with results that often track the particular protection at issue, attorney-client privilege, or work product. United States v. Heppner : AI Communications and the Limits of Attorney-Client As we have discussed, in United States v. Heppner, 820 F. Supp. 3d 292 (S.D.N.Y....... 
+ Artificial Intelligence, Privilege, And Work Product: Emerging Risks In The Life Sciences Industry 
+ United States 
+ Mondaq United States 
+ July 3, 2026 
+ ...questions differently, with results that often track the particular protection at issue, attorney-client privilege, or work product. United States v. Heppner : AI Communications and the Limits of Attorney-Client As we have discussed, in United States v. Heppner, 820 F. Supp. 3d 292 (S.D.N.Y....... 
+ Subpoena For AI Prompts Of Pro Se Civil Litigant Denied 
+ United States 
+ Mondaq United States 
+ July 16, 2026 
+ ...and storing their information. The ruling is from a lower New York State civil court, and contrasts with United States v. Heppner, 820 F.Supp.3d 292 (S.D.N.Y. 2026) , where AI use by a criminal defendant in federal court (who had counsel, and used AI separate from his consultation with his c...... 
+ AI Challenges To Attorney-Client Privilege And The Work Product Doctrine 
+ United States 
+ Mondaq United States 
+ July 29, 2026 
+ ...the prying eyes of opponents. In what was described by the presiding judge as “a question of first impression nationwide,”1 in the United States v. Heppner , Judge Rakoff of the Southern District of New York ruled that written exchanges between a criminal defendant and the generative AI plat...... 
+ 1 books & journal articles 
+ Mcle Self-study: Litigating in the Age of Ai: New Technology, Same Old Ethical Duties 
+ United States 
+ California Lawyers Association California Labor & Employment Law Review (CLA) No. 40-6, November 2026 
+ November 1, 2026 
+ ...result in loss of the confidentiality that forms the basis for attorney-client privilege and work product doctrine protections. In United States v. Heppner ,21 the U.S. District Court for the Southern District of New York admonished: &quot;AI&#39;s novelty does not mean that its use is not subject to...... 
+ Add as a preferred source on Google 
+ 1-929-605-4013 
+ Legislation 
+ Contracts 
+ Acts and Session Laws 
+ All sources 
+ Case Law 
+ Congressional Materials 
+ Constitutions 
+ Administrative Materials 
+ Regulations 
+ Rules and Guidelines 
+ Books and Journals 
+ Corporate Filings 
+ Statutes 
+ Terms of use 
+ ©2026 vLex.com All rights reserved 

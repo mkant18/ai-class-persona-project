@@ -1,0 +1,37 @@
+[
+  {
+    "id": "E1",
+    "title": "Generative Artificial Intelligence Tools (ABA Formal Opinion 512)",
+    "year": 2024,
+    "doi": null,
+    "url": null
+  },
+  {
+    "id": "E2",
+    "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+    "year": 2024,
+    "doi": "10.1093/jla/laae003",
+    "url": "https://doi.org/10.1093/jla/laae003"
+  },
+  {
+    "id": "E4",
+    "title": "NALP press release on 2025 law-student recruiting",
+    "year": 2026,
+    "doi": null,
+    "url": null
+  },
+  {
+    "id": "MR16",
+    "title": "Model Rules of Professional Conduct Rule 1.6 Confidentiality of Information",
+    "year": null,
+    "doi": null,
+    "url": "https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_6_confidentiality_of_information/"
+  },
+  {
+    "id": "FRCP26",
+    "title": "Federal Rules of Civil Procedure Rule 26: General Provisions Governing Discovery; Duty of Disclosure",
+    "year": null,
+    "doi": null,
+    "url": "https://www.law.cornell.edu/rules/frcp/rule_26"
+  }
+]

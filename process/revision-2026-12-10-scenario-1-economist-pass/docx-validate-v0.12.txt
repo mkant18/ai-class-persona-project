@@ -1,0 +1,8 @@
+docx: /home/micha/dev/ai_ap_outcomes/writing/deliverable/scenario-1-draft-2026-12-10-v0.12.docx
+zip CRC ok: True
+XML parts parsed without error: 17
+footnotes defined: 30 ids 1..30: True
+footnote references in body, in order: True 30
+tables: 3 (panel, Citations, sheet-locator)
+leftover [^ markers: False
+build.js output: footnotes 30, missingRefs [], undefined [], map identity 1..30

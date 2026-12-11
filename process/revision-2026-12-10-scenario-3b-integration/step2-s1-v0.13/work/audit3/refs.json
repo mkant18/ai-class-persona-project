@@ -1,0 +1,41 @@
+[
+ {
+  "id": "S15",
+  "title": "Cloud geographies: Computing, data, sovereignty",
+  "year": 2016,
+  "doi": "10.1177/0309132516662147",
+  "url": "https://doi.org/10.1177/0309132516662147"
+ },
+ {
+  "id": "S16",
+  "title": "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content",
+  "year": 2026,
+  "url": "https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html"
+ },
+ {
+  "id": "S17",
+  "title": "Study Estimates 2% of Federal Court Opinions Are Written With the Assistance of AI",
+  "year": 2026,
+  "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html"
+ },
+ {
+  "id": "S18",
+  "title": "It's no hallucination: AI-generated errors persist in court filings",
+  "year": 2026,
+  "url": "https://thedailyrecord.com/2026-11-09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/"
+ },
+ {
+  "id": "S19",
+  "title": "Testing of detection tools for AI-generated text",
+  "year": 2023,
+  "doi": "10.1007/s40979-023-00146-z",
+  "url": "https://doi.org/10.1007/s40979-023-00146-z"
+ },
+ {
+  "id": "S20",
+  "title": "Between human and AI: assessing the reliability of AI text detection tools",
+  "year": 2024,
+  "doi": "10.1080/03007995.2024.2310086",
+  "url": "https://doi.org/10.1080/03007995.2024.2310086"
+ }
+]

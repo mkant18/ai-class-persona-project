@@ -1,0 +1,125 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T20:16:13Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "openalex",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "e1",
+      "title": "ABA Formal Opinion 512: Generative Artificial Intelligence Tools",
+      "doi": null,
+      "url": null,
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": null,
+      "status": "unverified",
+      "basis": "no resolver match and no live link"
+    },
+    {
+      "id": "e2",
+      "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+      "doi": "10.1093/jla/laae003",
+      "url": "https://doi.org/10.1093/jla/laae003",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "10.1093/jla/laae003"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "doi": "https://doi.org/10.1093/jla/laae003",
+            "id": "https://openalex.org/W4400047099",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "3d3a55074000b375625c6233332f08648430d413"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+            "year": 2024
+          }
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    },
+    {
+      "id": "l1",
+      "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+      "doi": "10.1145/3630106.3658542",
+      "url": "https://doi.org/10.1145/3630106.3658542",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "10.1145/3630106.3658542"
+          }
+        },
+        "openalex": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "doi": "https://doi.org/10.1145/3630106.3658542",
+            "id": "https://openalex.org/W4399450035",
+            "year": 2024
+          }
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": {
+            "paperId": "9eb476cd15becf02163d6f3dab75d207eed52214"
+          }
+        },
+        "arxiv": {
+          "answered": true,
+          "match": {
+            "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+            "year": 2023
+          }
+        }
+      },
+      "link": {
+        "status": 403
+      },
+      "status": "verified",
+      "basis": "indexed by arxiv, crossref, openalex, semantic-scholar"
+    }
+  ],
+  "receipt_sha256": "bc7881e74942d897b0b9b97c809a89a01221607cd9a30fd0568f83940f2dfce8"
+}

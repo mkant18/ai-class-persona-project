@@ -1,0 +1,253 @@
+{
+  "mode": "ars-portable-v1",
+  "ars_commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "checked_at": "2026-12-10T23:54:34Z",
+  "resolvers_answered": [
+    "arxiv",
+    "crossref",
+    "semantic-scholar"
+  ],
+  "refs": [
+    {
+      "id": "heppner",
+      "title": "United States v. Heppner, No. 25 Cr. 503 (JSR), ECF 27 (S.D.N.Y. Feb. 17, 2026)",
+      "doi": null,
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "heppner-cl-opinion",
+      "title": "United States v. Heppner (CourtListener opinion page resolved from 820 F. Supp. 3d 292)",
+      "doi": null,
+      "url": "https://www.courtlistener.com/opinion/11085399/united-states-v-bradley-heppner/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 202,
+        "title": ""
+      },
+      "status": "verified",
+      "basis": "link answered 202"
+    },
+    {
+      "id": "warner",
+      "title": "Warner v. Gilbarco, Inc., No. 2:24-cv-12333, ECF 94 (E.D. Mich. Feb. 10, 2026)",
+      "doi": null,
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mied.379552/gov.uscourts.mied.379552.94.0.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "warner-cl-opinion",
+      "title": "Warner v. Gilbarco (CourtListener opinion page resolved from 820 F. Supp. 3d 629)",
+      "doi": null,
+      "url": "https://www.courtlistener.com/opinion/11096752/sohyon-warner-v-gilbarco-inc/",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 202,
+        "title": ""
+      },
+      "status": "verified",
+      "basis": "link answered 202"
+    },
+    {
+      "id": "morgan",
+      "title": "Morgan v. V2X, Inc., No. 1:25-cv-01991-SKC-MDB, Doc. 65 (D. Colo. Mar. 30, 2026)",
+      "doi": null,
+      "url": "https://websitedc.s3.amazonaws.com/documents/Morgan_v._V2X_USA_30_March_2026.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "tate",
+      "title": "Tate Group Automotive, LLC v. Legacy Automotive Capital, LLC, No. 25-BC11B-0020 (Tex. Bus. Ct. June 3, 2026)",
+      "doi": null,
+      "url": "https://websitedc.s3.amazonaws.com/documents/Tate_Group_v._LEgacy_USA_3_June_2026.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": true,
+          "match": null
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "shealy",
+      "title": "Shealy v. Seaside Investments, LLC, No. 2684CV00799-BLS2 (Mass. Super. Ct. June 2026)",
+      "doi": null,
+      "url": "https://masslawyersweekly.com/files/2026/07/09-070-26.pdf",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": null
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    },
+    {
+      "id": "nixon-shealy",
+      "title": "Nixon Peabody, Lessons from Shealy v. Seaside (July 29, 2026)",
+      "doi": null,
+      "url": "https://www.nixonpeabody.com/insights/alerts/2026/07/29/lessons-from-shealy-v-seaside-when-client-ai-use-can-sink-work-product-protection",
+      "resolvers": {
+        "crossref": {
+          "answered": true,
+          "match": null
+        },
+        "openalex": {
+          "answered": false,
+          "error": "OpenAlexUnavailable: OpenAlex daily budget exhausted (X-RateLimit-Remaining: 0, refills midnight UTC)"
+        },
+        "semantic-scholar": {
+          "answered": false,
+          "error": "SemanticScholarUnavailable: S2 API HTTP 429 after 3 retries"
+        },
+        "arxiv": {
+          "answered": true,
+          "match": null
+        }
+      },
+      "link": {
+        "status": 200,
+        "title": "Lessons from Shealy v. Seaside: When client AI use can sink work product protection | Nixon Peabody Litigation &amp; Technology Alert | Nixon Peabody LLP"
+      },
+      "status": "verified",
+      "basis": "link answered 200"
+    }
+  ],
+  "receipt_sha256": "a2f02ba60890dd31c34077ccd4db9b82a01c72c43f033a8617c4837342779964"
+}

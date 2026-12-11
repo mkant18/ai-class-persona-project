@@ -1,0 +1,33 @@
+URL audit, writing/deliverable/scenario-1-draft-2026-12-10-v0.11.md, against process/setup-2026-12-10-scenario-1-sources-verification/receipt.json
+Regex: https?://[^\s<>()\]|]+ ; flags: ? # & utm_ ref= source= srsltid gclid fbclid msclkid :~:text= and AI-tool names
+v0.10 baseline: 51 occurrences / 21 unique / 0 flagged. v0.11 has 9 fewer occurrences because notes 9, 11, 17, 18, 21, 22, 24, 25 and 26 are short-form (expected).
+
+42 occurrences / 21 unique / 0 flagged
+flagged: []
+not in receipt: []
+unique URLs present in the Citations table: 21 of 21
+URL lines without a verified/unverified mark: []
+URLs in reader layer (lines 1-100): []
+non-URL AI-tool mentions (line: text):
+  252: **Skill steps run (December 10, 2026).** (1) `ars_portable check`: pinned checkout at 140a4d60ec04, clean tree. (2) Sour
+   https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why lines [104, 230]
+   https://doi.org/10.1093/jla/laae003 lines [106, 225]
+   https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/ lines [108, 224]
+   https://www.acc.com/sites/default/files/2024-08/2024.07.29-ABA-formal-opinion-512.pdf lines [110, 244]
+   https://www.crosbylegal.com/blog/ai-agent-insurance lines [112, 226]
+   https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf lines [114, 227]
+   https://www.nalp.org/0526research lines [116, 228]
+   https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure lines [118, 229]
+   https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase lines [122, 231]
+   https://doi.org/10.1126/science.aba3758 lines [126, 234]
+   https://aclanthology.org/P19-1355/ lines [128, 235]
+   https://arxiv.org/abs/2304.03271 lines [130, 236]
+   https://doi.org/10.1177/0309132516662147 lines [132, 238]
+   https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html lines [134, 239]
+   https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/ lines [140, 232]
+   https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/ lines [142, 233]
+   https://doi.org/10.1145/3630106.3658542 lines [148, 237]
+   https://thedailyrecord.com/2026-11-09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/ lines [156, 241]
+   https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html lines [158, 240]
+   https://doi.org/10.1007/s40979-023-00146-z lines [160, 242]
+   https://doi.org/10.1080/03007995.2024.2310086 lines [162, 243]

@@ -1,0 +1,52 @@
+Gates for writing/deliverable/scenario-1-draft-2026-12-10-v0.13.md vs writing/deliverable/scenario-1-draft-2026-12-10-v0.12.md
+URL audit: 46 occurrences / 23 unique; receipt process/revision-2026-12-10-scenario-3b-integration/step2-s1-v0.13/receipt-v0.13.json
+[PASS] URLs all in receipt []
+[PASS] no tracking/fragment flags []
+[INFO] URLs naming an AI vendor (allowed only as sources): ['https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them', 'https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/']
+[PASS] marks match receipt []
+[PASS] footnotes 1..N in first-use order N=37 order=1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37
+[PASS] every marker defined, every def used undef=[] unused=[]
+[PASS] 'see note N' points to an earlier note []
+[PASS] no provisional/b-note markers []
+[INFO] words reader layer old/new: 1984 / 2084; appendix new: 5986; pages at 250 w/p: 8.3
+   # The price of checking                                      26
+   ## Primer                                                    518
+   ## The panel                                                 126
+   ## Branch 1a — Tokens get severely dearer                    374
+   ## Branch 1b — Tiny specialist models become trusted         416
+   ## Branch 1c — Generation nearly free, checking costly       422
+   ## Across the branches                                       169
+[INFO] persona set Across the branches: old=[] new=['Environmental Critics', 'Power Critics', 'Safety Community', 'Truth Defenders']
+[PASS] persona set Branch 1a: unchanged
+[PASS] persona set Branch 1b: unchanged
+[INFO] persona set Branch 1c: old=['Builders', 'Displaced', 'Disruptors', 'Environmental Critics', 'Geopolitical Hawks', 'Humanists', 'Safety Community', 'Truth Defenders'] new=['Builders', 'Displaced', 'Disruptors', 'Environmental Critics', 'Geopolitical Hawks', 'Humanists', 'Power Critics', 'Safety Community', 'Truth Defenders']
+[PASS] persona set Primer: unchanged
+[PASS] persona set Branch 1a unchanged 
+[PASS] persona set Branch 1b unchanged 
+[FAIL] persona set Branch 1c unchanged 
+[PASS] likelihood words in reader layer = 0 {}
+[PASS] no we/I/our in reader layer []
+[PASS] no counting/ranking words {}
+[PASS] American spelling (heuristic) []
+   token '[SUPP]': old=12 new=23
+   token 'not established': old=4 new=4
+   token 'verified': old=2 new=2
+   token 'unverified': old=1 new=1
+   token 'signpost': old=5 new=3
+   token 'the map': old=10 new=10
+   token 'Scenario 3': old=1 new=1
+   token 'Jev': old=2 new=2
+   token 'Dahl': old=2 new=2
+   name Builders: old=6 new=9
+   name Disruptors: old=6 new=11
+   name Displaced: old=6 new=8
+   name Environmental Critics: old=8 new=13
+   name Geopolitical Hawks: old=9 new=13
+   name Humanists: old=7 new=11
+   name Power Critics: old=6 new=11
+   name Safety Community: old=8 new=11
+   name Truth Defenders: old=7 new=12
+[INFO] sentence diff (note markers ignored): 129 removed/changed, 180 added/changed
+[PASS] history guard (all frozen inputs unchanged) []
+
+HARD FAILS: ['persona set Branch 1c unchanged']

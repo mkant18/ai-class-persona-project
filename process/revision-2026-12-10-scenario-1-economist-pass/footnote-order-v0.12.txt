@@ -1,0 +1,20 @@
+Footnote order and integrity check, writing/deliverable/scenario-1-draft-2026-12-10-v0.12.md (reader layer = start to "## Appendix")
+
+numeric markers, first-use order: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+numeric order is 1..30 with no gaps: True
+sheet (b) markers anywhere: []; sheet (b) definitions: []
+markers outside the reader layer (appendix references): []
+definitions: 30; duplicates: []
+markers without definition: []
+definitions without marker: []
+reused markers in reader layer (same label twice): []
+short note 9 -> note 8: earlier=True, target has URL=True, same S-ID=True (['S06']), short has URL=False
+short note 11 -> note 2: earlier=True, target has URL=True, same S-ID=True (['S02']), short has URL=False
+short note 17 -> note 6: earlier=True, target has URL=True, same S-ID=True (['S04']), short has URL=False
+short note 18 -> note 7: earlier=True, target has URL=True, same S-ID=True (['S05']), short has URL=False
+short note 21 -> note 1: earlier=True, target has URL=True, same S-ID=True (['S07']), short has URL=False
+short note 22 -> note 2: earlier=True, target has URL=True, same S-ID=True (['S02']), short has URL=False
+short note 24 -> note 5: earlier=True, target has URL=True, same S-ID=True (['S03']), short has URL=False
+short note 25 -> note 3: earlier=True, target has URL=True, same S-ID=True (['S01']), short has URL=False
+short note 26 -> note 3: earlier=True, target has URL=True, same S-ID=True (['S01']), short has URL=False
+note cross-references in the sheet-locator table: ['Note 21', 'Note 26', 'Note 28', 'Notes 24 and 25', 'Notes 29 and 30', 'note 23'] (numbers as in v0.11; valid because numeric note numbering is unchanged; the docx converter maps each to itself)

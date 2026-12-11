@@ -1,0 +1,54 @@
+Formal Opinion 512                                                                                                   13
+
+
+client for disbursements incurred in providing legal services to the client. For example, a lawyer
+typically may bill to the client the actual cost incurred in paying a court reporter to transcribe a
+deposition or the actual cost to travel to an out-of-town hearing.66 Absent contrary disclosure to
+the client, the lawyer should not add a surcharge to the actual cost of such expenses and should
+pass along to the client any discounts the lawyer receives from a third-party provider.67 At the same
+time, lawyers may not bill clients for general office overhead expenses including the routine costs
+of “maintaining a library, securing malpractice insurance, renting of office space, purchasing
+utilities, and the like.”68 Formal Opinion 93-379 noted, “[i]n the absence of disclosure to a client
+in advance of the engagement to the contrary,” such overhead should be “subsumed within” the
+lawyer’s charges for professional services.69
+
+         In applying the principles set out in ABA Formal Ethics Opinion 93-379 to a lawyer’s use
+of a GAI tool, lawyers should analyze the characteristics and uses of each GAI tool, because the
+types, uses, and cost of GAI tools and services vary significantly. To the extent a particular tool or
+service functions similarly to equipping and maintaining a legal practice, a lawyer should consider
+its cost to be overhead and not charge the client for its cost absent a contrary disclosure to the client
+in advance. For example, when a lawyer uses a GAI tool embedded in or added to the lawyer’s
+word processing software to check grammar in documents the lawyer drafts, the cost of the tool
+should be considered to be overhead. In contrast, when a lawyer uses a third-party provider’s GAI
+service to review thousands of voluminous contracts for a particular client and the provider charges
+the lawyer for using the tool on a per-use basis, it would ordinarily be reasonable for the lawyer to
+bill the client as an expense for the actual out-of-pocket expense incurred for using that tool.
+
+        As acknowledged in ABA Formal Opinion 93-379, perhaps the most difficult issue is
+determining how to charge clients for providing in-house services that are not required to be
+included in general office overhead and for which the lawyer seeks reimbursement. The opinion
+concluded that lawyers may pass on reasonable charges for “photocopying, computer research, . .
+. and similar items” rather than absorbing these expenses as part of the lawyers’ overhead as many
+lawyers would do.70 For example, a lawyer may agree with the client in advance on the specific
+rate for photocopying, such as $0.15 per page. Absent an advance agreement, the lawyer “is
+obliged to charge the client no more than the direct cost associated with the service (i.e., the actual
+cost of making a copy on the photocopy machine) plus a reasonable allocation of overhead
+expenses directly associated with the provision of the service (e.g., the salary of the photocopy
+machine operator).”71
+
+66 ABA Formal Op. 93-379 at 7.
+67 Id. at 8.
+68 Id. at 7.
+69 Id.
+70 Id. at 8.
+71 Id. Opinion 93-379 also explained, “It is not appropriate for the Committee, in addressing ethical standards, to opine
+
+on the various accounting issues as to how one calculates direct cost and what may or may not be included in allocated
+overhead. These are questions which properly should be reserved for our colleagues in the accounting profession.
+Rather, it is the responsibility of the Committee to explain the principles it draws from the mandate of Model Rule
+1.5’s injunction that fees be reasonable. Any reasonable calculation of direct costs as well as any reasonable allocation
+of related overhead should pass ethical muster. On the other hand, in the absence of an agreement to the contrary, it is
+impermissible for a lawyer to create an additional source of profit for the law firm beyond that which is contained in
+the provision of professional services themselves. The lawyer’s stock in trade is the sale of legal services, not
+photocopy paper, tuna fish sandwiches, computer time or messenger services.” Id.
+

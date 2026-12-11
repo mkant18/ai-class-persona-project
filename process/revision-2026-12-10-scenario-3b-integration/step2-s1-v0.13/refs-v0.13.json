@@ -1,0 +1,146 @@
+[
+ {
+  "id": "S01",
+  "title": "Formal Opinion 512: Generative Artificial Intelligence Tools",
+  "year": 2024,
+  "url": "https://www.americanbar.org/groups/professional_responsibility/resources/ethics/faq/formal_opinions/formal-opinion-512/"
+ },
+ {
+  "id": "S02",
+  "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+  "year": 2024,
+  "doi": "10.1093/jla/laae003",
+  "url": "https://doi.org/10.1093/jla/laae003"
+ },
+ {
+  "id": "S03",
+  "title": "AI Agent Insurance: Why Crosby Insured Its Legal Agents",
+  "year": 2026,
+  "url": "https://www.crosbylegal.com/blog/ai-agent-insurance"
+ },
+ {
+  "id": "S04",
+  "title": "Law Student Recruiting Moves Earlier as Employer-Sponsored Hiring Expands, New Report Finds",
+  "year": 2026,
+  "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf"
+ },
+ {
+  "id": "S05",
+  "title": "U.S. Law Firm Lateral Hiring Shows Broad Growth in 2025",
+  "year": 2026,
+  "url": "https://www.nalp.org/0526research"
+ },
+ {
+  "id": "S06",
+  "title": "Law Firm Financial Index Q3 2026: Expense pressure dampens law firms' hottest summer",
+  "year": 2026,
+  "url": "https://www.thomsonreuters.com/en/institute/reports/lffi-q3-2026-expense-pressure"
+ },
+ {
+  "id": "S07",
+  "title": "Jev and the rise of decision models: what you need to know and why they matter",
+  "year": 2026,
+  "url": "https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why"
+ },
+ {
+  "id": "S08",
+  "title": "Law Firms Thrive as Demand and Worked Rates Increase",
+  "year": 2025,
+  "url": "https://www.thomsonreuters.com/en/press-releases/2025/august/law-firms-thrive-as-demand-and-worked-rates-increase"
+ },
+ {
+  "id": "S09",
+  "title": "NALP report: Law student recruiting moves earlier as employer-sponsored hiring dominates",
+  "year": 2026,
+  "url": "https://nationaljurist.com/nalp-report-law-student-recruiting-moves-earlier-as-employer-sponsored-hiring-dominates/"
+ },
+ {
+  "id": "S10",
+  "title": "Entry-level associate hires exceed lateral hires at large firms in 2024, says NALP Foundation",
+  "year": 2025,
+  "url": "https://nationaljurist.com/entry-level-associate-hires-exceed-lateral-hires-at-large-law-firms-in-2024-says-nalp-foundation/"
+ },
+ {
+  "id": "S11",
+  "title": "Recalibrating global data center energy-use estimates",
+  "year": 2020,
+  "doi": "10.1126/science.aba3758",
+  "url": "https://doi.org/10.1126/science.aba3758"
+ },
+ {
+  "id": "S12",
+  "title": "Energy and Policy Considerations for Deep Learning in NLP",
+  "year": 2019,
+  "url": "https://aclanthology.org/P19-1355/"
+ },
+ {
+  "id": "S13",
+  "title": "Making AI Less Thirsty: Uncovering and Addressing the Secret Water Footprint of AI Models",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2304.03271"
+ },
+ {
+  "id": "S14",
+  "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+  "year": 2024,
+  "doi": "10.1145/3630106.3658542",
+  "url": "https://doi.org/10.1145/3630106.3658542"
+ },
+ {
+  "id": "S15",
+  "title": "Cloud geographies: Computing, data, sovereignty",
+  "year": 2016,
+  "doi": "10.1177/0309132516662147",
+  "url": "https://doi.org/10.1177/0309132516662147"
+ },
+ {
+  "id": "S16",
+  "title": "Thomson Reuters Launches Thomson, Its Own Proprietary LLM Trained on Westlaw and Practical Law Content",
+  "year": 2026,
+  "url": "https://www.lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html"
+ },
+ {
+  "id": "S17",
+  "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
+  "year": 2026,
+  "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html"
+ },
+ {
+  "id": "S18",
+  "title": "It's no hallucination: AI-generated errors persist in court filings",
+  "year": 2026,
+  "url": "https://thedailyrecord.com/2026/11/09/its-no-hallucination-ai-generated-errors-persist-in-court-filings/"
+ },
+ {
+  "id": "S19",
+  "title": "Testing of detection tools for AI-generated text",
+  "year": 2023,
+  "doi": "10.1007/s40979-023-00146-z",
+  "url": "https://doi.org/10.1007/s40979-023-00146-z"
+ },
+ {
+  "id": "S20",
+  "title": "Between human and AI: assessing the reliability of AI text detection tools",
+  "year": 2024,
+  "doi": "10.1080/03007995.2024.2310086",
+  "url": "https://doi.org/10.1080/03007995.2024.2310086"
+ },
+ {
+  "id": "S21",
+  "title": "Formal Opinion 512: Generative Artificial Intelligence Tools (ACC-hosted PDF copy)",
+  "year": 2024,
+  "url": "https://www.acc.com/sites/default/files/2024-08/2024.07.29-ABA-formal-opinion-512.pdf"
+ },
+ {
+  "id": "S22",
+  "title": "Understanding and counting tokens",
+  "year": 2026,
+  "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+ },
+ {
+  "id": "S23",
+  "title": "Frontier Model Forum: A new partnership to promote responsible AI",
+  "year": 2023,
+  "url": "https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/"
+ }
+]

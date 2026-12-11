@@ -1,0 +1,29 @@
+# Sourcing note: displaced, memo-v1 (editor: Claude Sonnet, 10 Dec 2026)
+
+Receipt v1: 7 of 7 verified (original: 2 of 3 verified, ABA unverified). Gate v1: exit 0. Marks below are copied from receipt-v1.json.
+
+| Claim (quote from original) | Action | Evidence (exact quote from source) | Link | Mark |
+|---|---|---|---|---|
+| "ABA Formal Opinion 512 ties generative-AI use to existing duties, including competence and independent review of AI output (unverified, Citations)" | supported, rewritten with the opinion's own words | "a lawyer's reliance on, or submission of, a GAI tool's output—without an appropriate degree of independent verification or review of its output—could violate the duty to provide competent representation as required by Model Rule 1.1." | https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf (copy; ABA's own PDF and news page returned 403) | verified |
+| "whether it addresses third-party processing or waiver is not in source" | replaced with what the opinion says | Third-party processing: "when outsourcing legal and nonlegal services to third-party providers, lawyers must ensure, for example, that the third party will do the work capably and protect the confidentiality of information relating to the representation" and "These concepts also apply to GAI providers and tools." Consent: "a client's informed consent is required prior to inputting information relating to the representation into such a GAI tool" (for self-learning tools). Waiver: not addressed; the only "privileged" is "segregate privileged documents" in the e-discovery example. | same | verified |
+| "Court decisions on waiver for third-party AI: not established on the evidence sheet" | softened and extended: two real Feb 2026 rulings added, premise ruling still "not established" | Heppner (HLR blog): ruled exchanges with Claude "not protected by attorney-client privilege or the work product doctrine"; defendant "communicated with a third-party AI platform." Gibson Dunn: court acknowledged result "may have been different" had counsel directed the use. Warner (Proskauer): rejected waiver because waiver needs disclosure "to an adversary or in a way likely to get in an adversary's hand"; "ChatGPT (and other generative AI programs) are tools, not persons". | HLR, Gibson Dunn, Proskauer URLs in memo | verified (reachable) |
+| "Model Rule text on vendor-side processing: not established here" | softened: 1.6(c) text read; stays "not established" for vendors | "(c) A lawyer shall make reasonable efforts to prevent the inadvertent or unauthorized disclosure of, or unauthorized access to, information relating to the representation of a client." No mention of vendors, AI or waiver. Rule 1.1 text not read. | https://federalstatelaw.com/library/aba-model-rules/1.6 (reproduction; ABA page 403) | verified |
+| "well-capitalised AI-native firms, launched under current rules (TechCrunch, Citations)" | softened | TechCrunch: "Crosby is an actual law firm using AI to provide legal services at a speed never before possible"; "Rather than selling tech to lawyers, Crosby has hired lawyers who use its internally developed AI software." Page does not mention rules, licensing or regulation. The sheet's E8 line ("operating with lawyers under current rules") is "per the outline" and "Not yet read for this sheet". "Amortise fixed costs" marked our inference. | https://techcrunch.com/2025/06/17/sequoia-backed-crosby-launches-a-new-kind-of-ai-powered-law-firm | verified |
+| "The empirical effect is not established. Our inference: ..." (part 4) | unchanged | Sheet E4: "Does not show: any AI cause, or future hiring." Consistent. E4 has no link and is not cited. | none | n/a |
+| "Our pass-2 memo skipped this branch as mainly tool access and treated vendor warranties as candidate loss-bearers ... correcting the earlier single-variable reading of checking cost" | rewritten (part 7) | Pass-2: "Skipped: **3b** — the privilege split matters to tool access, but 3a and 3c bear directly on who forms and who bears loss." Pass-2 already said "the map treats checking cost as one variable." Supplement covered 3b: "access follows privilege-risk tolerance and capital"; loss falls "on clients' secrets and lawyers' competence exposure, not on any vendor." Supplement does not use "counterparty", "custodian" or "operator". | local files | n/a |
+| "sending them to a third party is what triggers waiver" (part 1) | softened to "under the premise" | premise, not a finding | none | n/a |
+| Part 2 chain (in-house counsel and insurers demand controls; compliance premium; etc.) | marked "our inference" | not established | none | n/a |
+| Part 6 "first reported decision or bar ethics opinion" | clarified | Feb 2026 rulings involved non-lawyer users | none | n/a |
+| Dahl et al. (E2) | unchanged | indexed by four resolvers | doi link | verified |
+
+## Part (7)
+Original said pass-2 "treated vendor warranties as candidate loss-bearers" and "corrected the earlier single-variable reading of checking cost." Pass-2 treated warranties only conditionally ("warranties pay only if limits and exclusions survive") and itself criticised the map for treating checking cost as one variable. The supplement on 3b exists and was not mentioned. Sentence rewritten with quotes.
+
+## Could not check
+- ABA's own PDF, news page and rule pages return 403; the opinion was read in a copy hosted by LawSites, which I did not byte-compare with the ABA original.
+- Heppner opinion (CourtListener) is a scanned image with no text layer; Warner opinion not opened. Both read via secondary summaries.
+- Rule 1.1 text; E4 NALP release (no link, uncited).
+
+## For Michael to decide
+- Whether the Heppner/Warner paragraph in part 5 widens the argument too much; it is easy to cut back to "not established".
+- Whether the LawSites copy is acceptable as the E1 source link in place of the ABA URL.

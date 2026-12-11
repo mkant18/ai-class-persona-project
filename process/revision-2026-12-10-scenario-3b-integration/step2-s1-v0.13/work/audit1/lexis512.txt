@@ -1,0 +1,259 @@
+       ABA Ethics Opinion 512 & You
+ChatGPT Is Not a Lawyer: Using Generative AI
+     Responsibly and Ethically in Law
+
+            By Edward S. Cheng and Mariem Marquetti
+ABA Formal Opinion 512, July 29, 2024
+• Key Takeaway: Lawyers should keep
+  themselves informed with AI and
+  understand the risks that use of AI imposes
+  not just on potential liability but on the
+  attorney-client relationship.
+• Core Areas:
+   • Competence
+   • Client Confidentiality
+   • Communication with Clients on the
+      Use of AI
+   • Meritorious Claims and Candor
+      Toward the Tribunal
+   • Supervisory Responsibilities
+   • Billing                                    2
+                                           AI
+A.I. in its current state really distills down to mathematics.
+As explained by Olga Megorskya, the Founder and CEO of Toloka A.I.,
+“[y]ou collect large amounts of data, then using the methods of machine
+learning, algorithms learn to find inter-dependencies among these pieces
+of data and then reproduce this logic on every new piece of data they
+meet.”
+A.I. systems don’t “know” anything. A.I. doesn’t have real-world
+experience or “the human elements of common sense or quick thinking” ;
+it must determine connections and relationships based on patterns.
+
+From BBO Article:
+https://bbopublic.massbbo.org/web/f/The_Wild_West_of_Artificial_Intelligence.pdf
+
+                                                                                   3
+                            Turing Test
+Turing test, called the imitation game by Alan Turing in 1950,
+Is a machine “intelligent?” Proxy test: Conversation with the computer
+Human evaluator would judge natural language conversations between a
+human and a machine designed to generate human-like responses.
+Evaluator aware that one of the two partners in conversation was a
+machine, and all participants would be separated from one another.
+Conversation limited to text-only channel
+If the evaluator could not reliably tell the machine from the human, the
+machine would be said to have passed the test.
+                                                                           4
+                   Chinese Room Argument
+Chinese Room Argument – 1980 article by philosopher John Searle.
+Searle in a room following a computer program for responding to
+Chinese characters slipped under the door.
+Searle understands no Chinese, and yet, by following the program for
+manipulating symbols and numerals just as a computer does, sends
+appropriate strings of Chinese characters back out under the door,
+Leads those outside to believe there is a Chinese speaker in the room.
+Programming a digital computer may make it appear to understand
+language but could not produce real understanding.
+Searle argues that computers merely use syntactic rules to manipulate
+symbol strings, but have no understanding of meaning or semantics.
+
+                                                                         5
+                           Risk of Degenerative AI
+                              NY Times Article
+
+• Generative AI essentially uses a
+  large volume of data
+
+• Feedback Loop Problem
+
+• Emphasis on the Importance on
+  Always Checking Your Work
+  Especially After Using AI
+
+
+
+                                                     6
+                 The ChatGPT Lawyer
+Roberto Mata v. Avianca, Inc., S.D.NY. (22-cv-1461).
+Plaintiff Roberto Mata sued the airline Avianca for an injury he
+suffered when a serving cart hit his knee during a 2019 flight.
+Avianca sought to dismiss the case based on the statute of limitations.
+Plaintiff’s counsel prepared a 10-page brief, citing cases like
+Martinez v. Delta Air Lines and Varghese v. China Southern Airlines.
+When defense counsel could not find these cases anywhere, it was
+revealed to Judge P. Kevin Castel that plaintiff’s counsel had used
+ChatGPT to draft the brief.
+ChatGPT is an artificial intelligence (“AI”) generator of written
+material. ChatGPT stands for Chat Generative Pre-trained
+Transformer, and is a computer program developed by OpenAI as a
+language chatbot launched on November 30, 2022.                           7
+                     The ChatGPT Lawyer
+Its core function is to mimic a human conversation, but its output can be
+used as a written product like a story, an article – or in the Mata case – a
+legal brief. ChatGPT is a creator of content as opposed to Westlaw and
+Lexis/Nexis search engines, which search for caselaw, statutes, and other
+legal material.
+     The Mata brief contained fabricated citations to nonexistent cases
+and included wholesale fictional quotes. The Court was very unhappy
+when counsel admitted to having used ChatGPT. Judge Castel wrote a
+lengthy 34-page Order for Sanctions requiring plaintiff’s counsel to:
+(1) disclose the Order to their client;
+(2) disclose the Order to each judge falsely identified as author of a fake
+cases; and
+(3) pay $5,000 fine themselves.
+                                                                               8
+https://www.damiencharlotin.com/hallucinations/?page=2&page=3&page=4&page=5&page=6   9
+10
+                          Fed.R.Civ.P. 11
+Rule 11. Signing Pleadings, Motions, and Other Papers; Representations
+to the Court; Sanctions
+(a) Signature. Every pleading, written motion, and other paper must be signed
+by at least one attorney of record in the attorney’s name—or by a party
+personally if the party is unrepresented. . . .
+(b) Representations to the Court. By presenting to the court a pleading, written
+motion, or other paper—whether by signing, filing, submitting, or later
+advocating it—an attorney or unrepresented party certifies that to the best of
+the person’s knowledge, information, and belief, formed after an inquiry
+reasonable under the circumstances:
+...
+(2) the claims, defenses, and other legal contentions are warranted by
+existing law or by a nonfrivolous argument for extending, modifying, or
+reversing existing law or for establishing new law;
+
+                                                                                   11
+              ABA Model Rule 1.1: Competence
+Client-Lawyer Relationship
+
+A lawyer shall provide competent representation to a client. Competent
+representation requires the legal knowledge, skill, thoroughness and
+preparation reasonably necessary for the representation.
+
+Maintaining Competence
+[8] To maintain the requisite knowledge and skill, a lawyer should keep
+abreast of changes in the law and its practice, including the benefits
+and risks associated with relevant technology, engage in continuing
+study and education and comply with all continuing legal education
+requirements to which the lawyer is subject.
+                                                                          12
+       Rule 3.1: Meritorious Claims & Contentions
+
+
+A lawyer shall not bring or defend a proceeding, or assert or
+controvert an issue therein, unless there is a basis in law and
+fact for doing so that is not frivolous, which includes a good
+faith argument for an extension, modification or reversal of
+existing law. A lawyer for the defendant in a criminal
+proceeding, or the respondent in a proceeding that could result
+in incarceration, may nevertheless so defend the proceeding as
+to require that every element of the case be established.
+
+
+                                                                  13
+                     Comment 2 to Rule 3.1
+[2] The filing of an action or defense or similar action taken for a
+client is not frivolous merely because the facts have not first been
+fully substantiated or because the lawyer expects to develop vital
+evidence only by discovery. What is required of lawyers, however, is
+that they inform themselves about the facts of their clients' cases and
+the applicable law and determine that they can make good faith
+arguments in support of their clients' positions. Such action is not
+frivolous even though the lawyer believes that the client's position
+ultimately will not prevail. The action is frivolous, however, if the
+lawyer is unable either to make a good faith argument on the merits of
+the action taken or to support the action taken by a good faith
+argument for an extension, modification or reversal of existing law.
+
+                                                                          14
+      Legal Assistant Type AI Tools
+                                    Document
+                                     review
+      Searching
+       database                                       Contract policy
+                                                       compliance
+
+
+Summarizing                    What is it good for?
+ depositions
+                                                         Chronologies
+                                                       from documents
+                Extracting
+               contract data           Abstract
+                                       contracts
+
+
+                           But how smart is the AI?
+                                                                        15
+                 Casetext Official Statement
+Official statement from Casetext about the capabilities of their AI-based
+legal research tool:
+
+“Unlike even the most advanced LLMs, CoCounsel does not make up
+facts, or ‘hallucinate,’ because we’ve implemented controls to limit
+CoCounsel to answering from known, reliable data sources—such as our
+comprehensive, up-to-date database of case law, statutes, regulations, and
+codes—or not to answer at all.” (Casetext, 2023) (emphasis added).
+
+
+
+
+                                                                             16
+                  Lexis Official Statement
+
+Official statement from Lexis about the capabilities of their AI-based
+legal research tool:
+
+“Unlike other vendors, however, Lexis+ AI delivers 100% hallucination-
+free linked legal citations connected to source documents, grounding
+those responses in authoritative resources that can be relied upon with
+confidence.” (Serena Wellen. 2024. How Lexis+ AI Delivers
+Hallucination-Free Linked Legal Citations.) (emphasis added).
+
+
+
+                                                                          17
+          Thomson Reuters Official Statement
+Official statement from Thomson Reuters about the capabilities of their
+AI-based legal research tool:
+
+“We avoid [hallucinations] by relying on the trusted content within
+Westlaw and building in checks and balances that ensure our answers are
+grounded in good law.” (Thomson Reuters, 2023) (emphasis added).
+“We’ve all heard horror stories where generative AI just makes things up.
+That doesn’t work for the legal industry. They have to trust the content
+that AI serves up. With Ask Practical Law AI, all the responses are based
+on the expert resources of Practical Law.” (Thomson Reuters,
+2024)(emphasis added)
+
+
+                                                                            18
+Hallucination-Free? Assessing the Reliability of Leading AI
+                  Legal Research Tools
+
+Article by Stanford University examining the reliability of AI Research
+Tools, originally published June 6, 2024, accepted March 14, 2025
+Hallucination-Free? Assessing the Reliability of Leading AI Legal
+Research Tools, Stanford University
+Varun Magesh, Faiz Surani, Matthew Dahl, Mirac Suzgun, Christopher
+Manning, Daniel Ho.
+https://dho.stanford.edu/wp-
+content/uploads/Legal_RAG_Hallucinations.pdf
+
+                                                                          19
+20
+21
+ABA Formal Opinion 512, July 29, 2024
+• Key Takeaway: Lawyers should keep
+  themselves informed with AI and
+  understand the risks that use of AI imposes
+  not just on potential liability but on the
+  attorney-client relationship.
+• Core Areas:
+   • Competence
+   • Client Confidentiality
+   • Communication with Clients on the
+      Use of AI
+   • Meritorious Claims and Candor
+      Toward the Tribunal
+   • Supervisory Responsibilities
+   • Billing                                    22
+

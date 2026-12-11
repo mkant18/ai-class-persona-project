@@ -1,0 +1,48 @@
+# sha256, 2026-12-10T19:34:27.677Z (v0.12 cut pass)
+# Written as sha256s-v0.12.txt so the v0.11 pass's sha256s.txt stays as it was.
+## new files
+a92f31b4da88eb838a69f2a1140881986b5d70b9c31eed9ed1c40bc7b9e872fe  writing/deliverable/scenario-1-draft-2026-12-10-v0.12.md
+6d79e409d461c2af2309e55a4080fb1339de917d9f7e662b3a50db37dc4b5712  writing/deliverable/scenario-1-draft-2026-12-10-v0.12.docx
+## history v0.1-v0.11 (md and v0.11 docx), now
+0fcc8217a451627b59be85fcc7824f52beba64edb92c7c7149cdbb57a24ca437  writing/deliverable/scenario-1-draft-2026-12-10-v0.1.md
+a78b1a5ea2cc77c71ab45609418e94d6ff629446d4021a9aae1e56de0192e5c9  writing/deliverable/scenario-1-draft-2026-12-10-v0.10.md
+4bc9e475a8b961eea738aadc30340b37ca3e4d38e919fa2e3aa0bf2fd3979deb  writing/deliverable/scenario-1-draft-2026-12-10-v0.11.md
+92173be9aea5149de85147b142bdfa1523e09ef79ba07e92fa39a370877c566f  writing/deliverable/scenario-1-draft-2026-12-10-v0.2.md
+f8e6953768b64533324f3b1324c52dda6f3a42765b18692c48b080327d86c30e  writing/deliverable/scenario-1-draft-2026-12-10-v0.3.md
+1e8b0e96bdef77acfa0d58875252a429272b66531838ede4f2f589eaf8f6f310  writing/deliverable/scenario-1-draft-2026-12-10-v0.4.md
+660a0a422f9482239625572ceefe665f975f18574d7af3b4db0752178750e90e  writing/deliverable/scenario-1-draft-2026-12-10-v0.5.md
+26c165d5774c4ae97922d7cdc59b486c97eba2ebc38f75dc69e254f42743a4e0  writing/deliverable/scenario-1-draft-2026-12-10-v0.6.md
+a6c7fa0e6eaabe1b698639b754a02bf5cb1d0727e5edbde4ac3bab6e15d91824  writing/deliverable/scenario-1-draft-2026-12-10-v0.7.md
+c6240cba21845150606d331b21b83b96f8223b281f12d30311624320c3d540c2  writing/deliverable/scenario-1-draft-2026-12-10-v0.8.md
+6af637cfc6d4b834d36c5ee026c3050cbb8c89c124f1321a78a37630103a9fb3  writing/deliverable/scenario-1-draft-2026-12-10-v0.9.md
+c18286a08c94c8db35d730c6998e86bf2ed6b65cf975f35bb0ff2da790c34dd4  writing/deliverable/scenario-1-draft-2026-12-10-v0.11.docx
+## pre-edit values (taken before v0.12 was written)
+0fcc8217a451627b59be85fcc7824f52beba64edb92c7c7149cdbb57a24ca437  writing/deliverable/scenario-1-draft-2026-12-10-v0.1.md
+a78b1a5ea2cc77c71ab45609418e94d6ff629446d4021a9aae1e56de0192e5c9  writing/deliverable/scenario-1-draft-2026-12-10-v0.10.md
+4bc9e475a8b961eea738aadc30340b37ca3e4d38e919fa2e3aa0bf2fd3979deb  writing/deliverable/scenario-1-draft-2026-12-10-v0.11.md
+92173be9aea5149de85147b142bdfa1523e09ef79ba07e92fa39a370877c566f  writing/deliverable/scenario-1-draft-2026-12-10-v0.2.md
+f8e6953768b64533324f3b1324c52dda6f3a42765b18692c48b080327d86c30e  writing/deliverable/scenario-1-draft-2026-12-10-v0.3.md
+1e8b0e96bdef77acfa0d58875252a429272b66531838ede4f2f589eaf8f6f310  writing/deliverable/scenario-1-draft-2026-12-10-v0.4.md
+660a0a422f9482239625572ceefe665f975f18574d7af3b4db0752178750e90e  writing/deliverable/scenario-1-draft-2026-12-10-v0.5.md
+26c165d5774c4ae97922d7cdc59b486c97eba2ebc38f75dc69e254f42743a4e0  writing/deliverable/scenario-1-draft-2026-12-10-v0.6.md
+a6c7fa0e6eaabe1b698639b754a02bf5cb1d0727e5edbde4ac3bab6e15d91824  writing/deliverable/scenario-1-draft-2026-12-10-v0.7.md
+c6240cba21845150606d331b21b83b96f8223b281f12d30311624320c3d540c2  writing/deliverable/scenario-1-draft-2026-12-10-v0.8.md
+6af637cfc6d4b834d36c5ee026c3050cbb8c89c124f1321a78a37630103a9fb3  writing/deliverable/scenario-1-draft-2026-12-10-v0.9.md
+c18286a08c94c8db35d730c6998e86bf2ed6b65cf975f35bb0ff2da790c34dd4  writing/deliverable/scenario-1-draft-2026-12-10-v0.11.docx
+
+History unchanged: true
+Note: v0.11.md was 604a9cf3... when sha256s.txt was written; it was revised later in the v0.11 pass (14:24) to 4bc9e475..., which is the baseline used here and is unchanged.
+## receipt and check artifacts
+c113713098121492995a3ed7e99eab50792c45be13aa2b9836643eace678eda1  process/setup-2026-12-10-scenario-1-sources-verification/receipt.json
+cbd284aa6b8f7bcf5a2800af0c97d81c2132a87b220837150d28e48e37d84e3a  cuts-from-v0.12.md
+289265229385318e6e0a5a219b1c2b7d99ce11f81bf1e12e8dbe4cb36cab789d  moved-from-v0.12-about-and-cited-in.md
+585540f9ed80e5e8d313b45b31723a86012789dd9148c69a9416211cd0af03da  check-memo-v0.12.txt
+ff2489fbfb0c061e753061a3c771730a18a596de19a5491051f83697ecf41fbb  url-audit-v0.12.txt
+e80ebc41a7611f1bfc003e50d2b05171cd13db5a0ac6571580485a863de03c75  footnote-order-v0.12.txt
+7541c0eb28e5d2433a4bde18481396062f324cdc129fd9e5c211002d81343b60  tokcheck-v0.12.py
+d6b97074861bad56f38d02007e7877d71cc9650515ee22d236aad3d05712e8d0  tokcheck-v0.12.txt
+81eb012107cb8ceee8f3abf2dc4fde92beb952c314af049e43fa4f9adde88844  checks-v0.12.py
+c9f97fe1bd04ac5a9c2e68aeb38b767c0414595f9df70f60914c6f01476851ad  coverage-v0.12.txt
+9d69c7fc3f78f33bec2fd6dacc7ac206cafe277d4c2090d422071b031a5d3443  word-counts-v0.12.txt
+cf2427d04b6be2d2ee4a8af547b25d91e65b4019b820e2fad820a5f2b9ee3687  v0.11-to-v0.12-text-diff.txt
+c3e369ac4649fee68513450ffd629935f872a8715b3689419d2562d39cf1a05e  docx-validate-v0.12.txt

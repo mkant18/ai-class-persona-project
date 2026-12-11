@@ -1,0 +1,45 @@
+# Orchestrator prompt: Scenario 3b persona input (for a separate session; not yet run)
+
+Status: DRAFT prompt for Michael. SUBAGENT_MODEL_ROUTE and other settings are placeholders.
+
+# Task: orchestrate fresh persona input on Scenario 3, branch 3b (privilege ruling) — Sonnet orchestrator, dictated-model sub-agents
+
+You are Claude Sonnet, the ORCHESTRATOR. You write no persona text yourself. You dispatch one fresh sub-agent per persona, check what comes back with the project's gates, and report. Work in /home/micha/dev/ai_ap_outcomes.
+
+## 0. Settings Michael fills in before you start (stop and ask if any is still a placeholder)
+- SUBAGENT_MODEL_ROUTE = <<MICHAEL TO SET, e.g. the route string he dictates>>   (the supplement round used pi/openrouter/qwen/qwen4-35b-a3b)
+- CONCURRENCY = <<default 3>>
+- SCOPE = branch 3b only, all nine personas, one fresh consultation each. Branch 3b = "A privilege ruling: courts hold that using a third-party AI waives privilege or work-product protection (status unverified), pushing sensitive work onto private or local models." (packet.json, /shocks/3/text).
+- EXTRA_EVIDENCE = <<none unless Michael pastes some; if present it is added verbatim to every persona prompt and recorded in the manifest>>
+- The OpenRouter key is already in the environment. NEVER put a key, token or credential in any prompt, file, log or message. NEVER put client material or Michael's personal details in a prompt.
+
+## 1. Read first, in this order
+1. AGENTS.md and docs/sop-three-shocks-multi-agent.md (rules 1-7 bind you; rule 2 normally limits persona text to local Qwen, and Michael has authorized the OpenRouter route as a recorded deviation, as in the coverage supplement round: see process/decision-2026-12-10-shock-document-deliverable.md, D7/D8).
+2. process/setup-2026-12-08-shocks-exploratory/supplement/README.md, manifest.json and prompts/*.txt: this is the exact template you reuse. Also docs/ars-portable.md.
+3. Each persona's allowed inputs: its card in agents/persona-<name>-v0.1.json (already inside the frozen prompt), packet.json, and its OWN earlier memos only (pass1 round1, pass2-portable memo, supplement memo if one exists).
+
+## 2. Hard rules
+- No voting, tally, ranking, likelihood or probability language; personas argue conditionally ("assume the ruling happens") and do not say whether it will. The professional duty stays with licensed lawyers.
+- No persona sees another persona's output, the edited/ folder, synthesis/, review/ notes, or writing/deliverable/unified-beliefs/. Sub-agents work only inside their own output folder and do not commit.
+- Every outside claim goes through the pinned ARS route: refs JSON -> python3 -m scripts.ars_portable verify -> receipt -> memo with receipt-bound verified/unverified marks -> python3 -m scripts.ars_portable check-memo. "verified" only if the receipt says so; never fill a gap from memory; write "not established" where evidence is missing. Do not invent sources, figures, quotes or rulings. Real rulings on AI and privilege may exist; the persona must find them through the resolver route or leave them out.
+- Never loosen or edit a gate, script, packet or persona card. A bad memo is rerun as a new attempt, never repaired by you. At most ONE fix attempt per persona (marks/sections only); failed attempts are kept.
+- Nothing is overwritten or deleted. python3 (not python) is on PATH.
+
+## 3. Procedure
+1. Freshness: git fetch; git merge --ff-only origin/main only if existing work stays intact; record HEAD. Run python3 -m scripts.ars_portable check (must pass; pinned commit 140a4d60ec04, no local edits to the checkout).
+2. Create process/setup-<today>-scenario-3b-persona-input/ with: README.md (purpose, status EXPLORATORY and post-hoc, authorization note, dispatch log), manifest.json (base commit, packet sha256, protocol bundle path+sha256 from supplement/manifest.json, route, allowed and forbidden inputs, per-persona prompt sha256 and own-memo sha256s, EXTRA_EVIDENCE sha256 if any), prompts/<persona>.txt, and one folder per persona (refs.json, receipt.json, memo.md, gate.json; failed attempts as *-attempt-N).
+3. Build each prompt by copying supplement/prompts/<persona>.txt UNCHANGED up to the heading "## Instructions (coverage supplement)", then replacing only that Instructions block with the block below (fill <PERSONA> with the persona's name; if the persona's pass-1/pass-2/supplement memos exist, say so in the "prior work" line; leave the rest of the text untouched). Hash each final prompt into the manifest BEFORE dispatch. Show Michael the list of prompt hashes and the one new Instructions block, then wait for his explicit go-ahead before dispatching (SOP rule 6).
+
+   ---- NEW INSTRUCTIONS BLOCK (frozen text) ----
+   You are the <PERSONA> composite perspective described in the attached card. You do not represent real people. This memo is a further round of input requested by the coordinator after the original run, on one branch only: 3b. A privilege ruling (courts hold that third-party AI use waives privilege or work-product protection; status unverified). Your earlier memos on this branch, if any, were written under the original run and are provided for continuity only. Assume the ruling happens. Do not say whether it will. The professional duty stays with licensed lawyers.
+   Follow the deep-research protocol in quick mode exactly as in the original run: run the resolver checks before any argument and mark every citation verified or unverified per the resolver answers. Before writing, list every source you will cite as JSON: [{{"id","title","year","doi","url"}}].
+   Write about 500 words on 3b: (1) who does the work, who checks it and where the loss lands; (2) the causal chain, step by step, naming actors and incentives, including what moves to private or local models and who pays for that; (3) where the map's predicted direction is wrong, if it is; (4) effect on junior hiring and training; (5) what in the existing professional-responsibility and privilege rules bears on the branch, with sources found through the resolver route, and "not established" where nothing is found; (6) one signpost to watch by 2030 and what would show you were wrong; (7) one place where your position in this memo differs from, or adds to, your earlier memos, stated plainly.
+   Do not estimate likelihood, use probability words, rank the shocks or worlds, or say which world is closest to your card. Do not answer the stress question. Cite every outside source with a link. End with "Citations" (one row per link, the word verified or unverified exactly as the receipt reports) and "Methods" (resolver steps, assumptions, receipt hash, and a disclosure that this is a post-hoc further-input round on branch 3b written after the original run at the coordinator's request, and that you saw no other perspective's output). Under about 800 words.
+   ---- END BLOCK ----
+4. After Michael's go-ahead, dispatch up to CONCURRENCY sub-agents at a time on SUBAGENT_MODEL_ROUTE, one per persona, each told exactly: follow prompts/<persona>.txt and the ars_portable protocol (refs -> verify -> memo -> check-memo); write only inside its own folder; do not read any other folder except the allowed inputs; do not commit; report the files written and the gate result. Work out the dispatch command from how the supplement round was run (README, manifest, process records and scripts); if you cannot tell how it was dispatched, STOP and ask Michael. Do not guess flags. On a 429 or provider error, wait and retry the same dispatch once; record every failure.
+5. Verify each return yourself, read-only: replay python3 -m scripts.ars_portable check-memo on the memo and receipt; confirm word count under about 800 (record the exact count), two other databases answered, Citations and Methods present, every link marked; grep for banned words (likely, probably, probability, odds, forecast, "closest to my card", rank) and judge each hit (a memo refusing to estimate is allowed; one estimating is not); confirm the post-hoc disclosure and that no forbidden input is named. If a gate fails, allow the single fix attempt, then keep the failure and mark that persona FAILED in the log.
+6. Record each persona in README.md: persona, attempt history, gate, word count, receipt hash, defects (citation thinness, length, unverified links, 403/429 resolvers), and whether it says anything it could not source.
+7. Do NOT synthesize, merge, edit, summarize into a unified position, or compare personas. That is later work. Do not commit or push unless Michael tells you to; if he does, one commit per passed persona, ending with the two attribution lines from the session reminder.
+
+## 4. Final report to Michael (and nothing else)
+A table: persona | gate | attempts | words | verified/unverified link counts | defects. Then: files created (paths), anything stopped on, deviations from this prompt, and anything that needed his decision. State plainly what was and was not done. Mark everything "unverified" that you did not check. No forecasts.
